@@ -6,10 +6,7 @@ import CyberDailyBrief from '../components/CyberDailyBrief.astro';
 import CyberNumbers from '../components/CyberNumbers.astro';
 import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
-import reviewed from '../data/reviewedIncidents.json';
-const ranked = [...reviewed].sort((a,b) => b.lastUpdated.localeCompare(a.lastUpdated) || b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
-const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost\.com|bloomberg\.com|ft\.com|reuters\.com|forbes\.com)$/.test(new URL(url).hostname) ? ' (may require subscription)' : '';
-const topicLabel = (t: string) => t === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident';
+import CyberNationalList from '../components/CyberNationalList.astro';
 ---
 <Base title="U.S. Cybersecurity Updates" description="National cyber incident reporting and a searchable archive of public breach notices and federal advisories.">
   <main class="container cyber-updates-page">
@@ -36,46 +33,19 @@ const topicLabel = (t: string) => t === 'ai-agent-security' ? 'AI agent security
     <CyberTicker />
     <CyberDailyBrief />
     <CyberNumbers />
-    <section class="national" aria-labelledby="national-title"><p class="overline">Reviewed coverage</p><h2 id="national-title">National incidents</h2><p>The 10 reviewed cases with the most recent material developments. New public reports appear in the ticker while verification is underway. Earlier cases remain in <a href="#cyber-archive-title">Browse the reports</a>.</p><div class="national-filter" role="group" aria-label="Filter reviewed incidents" data-national-filter hidden><button type="button" aria-pressed="true" data-topic="">All</button><button type="button" aria-pressed="false" data-topic="national-cyber">National cyber incidents</button><button type="button" aria-pressed="false" data-topic="ai-agent-security">AI agent security</button><button type="button" aria-pressed="false" data-recent="14">Updated in last 14 days</button></div><ul data-national-list>
-      {ranked.map((c, i) => (
-        <li id={c.id} data-topic={c.topic} data-updated={c.lastUpdated} hidden={i >= 10} class="national-card">
-          <p class="national-meta"><time datetime={c.date}>{c.date}</time><span class="national-cat">{topicLabel(c.topic)}</span><span>{c.evidence}</span>{c.timeline.length > 1 && <span class="national-updated">Updated <time datetime={c.lastUpdated}>{c.lastUpdated}</time></span>}</p>
-          <h3><a href={`#${c.id}`}>{c.title}</a></h3>
-          <dl class="national-brief">
-            <div><dt>What happened</dt><dd>{c.happened}</dd></div>
-            <div><dt>What was affected</dt><dd>{c.affected}</dd></div>
-            <div><dt>Who confirmed it</dt><dd>{c.confirmed}</dd></div>
-            <div><dt>What is still unknown</dt><dd>{c.unknown}</dd></div>
-          </dl>
-          <div class="national-history">
-            <p class="national-latest"><span>{c.timeline.length > 1 ? 'Latest update' : 'First disclosed'}</span> <time datetime={c.lastUpdated}>{c.lastUpdated}</time> · <b>{c.timeline[c.timeline.length - 1].kind}.</b> {c.timeline[c.timeline.length - 1].fact} <a href={c.timeline[c.timeline.length - 1].source.url} target="_blank" rel="noopener noreferrer">{c.timeline[c.timeline.length - 1].source.label}{accessLabel(c.timeline[c.timeline.length - 1].source.url)}</a></p>
-            {c.timeline.length > 1 && (
-              <details>
-                <summary>How this story developed ({c.timeline.length} updates)</summary>
-                <ol class="national-timeline">
-                  {[...c.timeline].reverse().map((t) => (
-                    <li><time datetime={t.date}>{t.date}</time><div><b>{t.kind}.</b> {t.fact} <span class="national-by">Established by <a href={t.source.url} target="_blank" rel="noopener noreferrer">{t.source.label}{accessLabel(t.source.url)}</a></span></div></li>
-                  ))}
-                </ol>
-              </details>
-            )}
-          </div>
-          <p class="national-links"><span>Sources</span>{c.sources.map((src) => <a href={src.url} target="_blank" rel="noopener noreferrer">{src.label}{accessLabel(src.url)}</a>)}</p>
-          <div class="national-actions">
-            <button type="button" data-copy-brief>Copy briefing</button>
-            <button type="button" data-copy-link>Copy link</button>
-            <span class="national-copied" role="status" aria-live="polite"></span>
-          </div>
-          <script type="application/json" data-brief set:html={JSON.stringify(c).replace(/</g, '\\u003c')}></script>
-        </li>
-      ))}
-    </ul></section>
+    <section class="national" aria-labelledby="national-title"><p class="overline">Reviewed coverage</p><h2 id="national-title">National incidents</h2><p>The 10 reviewed cases with the most recent material developments. New public reports appear in the ticker while verification is underway. This list refreshes as reviewed cases are published. Earlier cases remain in <a href="#cyber-archive-title">Browse the reports</a>.</p><div class="national-filter" role="group" aria-label="Filter reviewed incidents" data-national-filter hidden><button type="button" aria-pressed="true" data-topic="">All</button><button type="button" aria-pressed="false" data-topic="national-cyber">National cyber incidents</button><button type="button" aria-pressed="false" data-topic="ai-agent-security">AI agent security</button><button type="button" aria-pressed="false" data-recent="14">Updated in last 14 days</button></div><p data-national-freshness>Checking for newly reviewed cases.</p><CyberNationalList /></section>
     <CyberArchive />
     <StateCoverage />
     <CyberSourceBank />
   </main>
 </Base>
 <script>
+  const list = document.querySelector('[data-national-list]');
+  const freshness = document.querySelector('[data-national-freshness]');
+  const reviewedUrl = '/cybersecurity-data/reviewed-incidents/';
+  const cadence = 60_000;
+  let checking = false, lastCheck = 0, pending = null;
+  const signature = (element) => Array.from(element.querySelectorAll('[data-brief]'), node => node.textContent).join('\n');
   const labels = [['happened','What happened'],['affected','What was affected'],['confirmed','Who confirmed it'],['unknown','What is still unknown']];
   const pageUrl = 'https://www.dal-x.com/cybersecurity/';
   async function copyText(text, status) {
@@ -83,21 +53,23 @@ const topicLabel = (t: string) => t === 'ai-agent-security' ? 'AI agent security
     catch { status.textContent = 'Copy failed. Select the text manually.'; }
     setTimeout(() => { status.textContent = ''; }, 2500);
   }
-  for (const card of document.querySelectorAll('.national-card')) {
+  list.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-copy-brief], [data-copy-link]');
+    if (!button) return;
+    const card = button.closest('.national-card');
     const data = JSON.parse(card.querySelector('[data-brief]').textContent);
     const status = card.querySelector('.national-copied');
-    card.querySelector('[data-copy-brief]').addEventListener('click', () => {
-      const lines = [`${data.title} (${data.date})`, `Evidence: ${data.evidence}`, ...labels.map(([k, l]) => `${l}: ${data[k]}`),
-        'Timeline:', ...[...data.timeline].map((t) => `  ${t.date}: ${t.kind}. ${t.fact} (${t.source.label})`), `Sources: ${data.sources.map((s) => `${s.label} ${s.url}`).join('; ')}`, `Via DAL-X US Cybersecurity Updates: ${pageUrl}#${data.id}`];
-      copyText(lines.join('\n'), status);
-    });
-    card.querySelector('[data-copy-link]').addEventListener('click', () => copyText(`${pageUrl}#${data.id}`, status));
-  }
+    if (button.hasAttribute('data-copy-link')) return copyText(`${pageUrl}#${data.id}`, status);
+    const lines = [`${data.title} (${data.date})`, `Evidence: ${data.evidence}`, ...labels.map(([k, l]) => `${l}: ${data[k]}`),
+      'Timeline:', ...data.timeline.map((t) => `  ${t.date}: ${t.kind}. ${t.fact} (${t.source.label} ${t.source.url})`),
+      `Sources: ${data.sources.map((s) => `${s.label} ${s.url}`).join('; ')}`, `Via DAL-X US Cybersecurity Updates: ${pageUrl}#${data.id}`];
+    copyText(lines.join('\n'), status);
+  });
   const filter = document.querySelector('[data-national-filter]');
-  const cards = Array.from(document.querySelectorAll('[data-national-list] > li'));
   let active = null;
-  function showCards(followHash = false) {
-    const target = followHash && cards.find(card => `#${card.id}` === location.hash);
+  function showCards(scroll = false) {
+    const cards = Array.from(list.children);
+    const target = cards.find(card => `#${card.id}` === location.hash);
     const cutoff = active?.dataset.recent ? Date.now() - Number(active.dataset.recent) * 86_400_000 : 0;
     let slots = target ? 9 : 10;
     for (const card of cards) {
@@ -107,9 +79,39 @@ const topicLabel = (t: string) => t === 'ai-agent-security' ? 'AI agent security
       card.classList.toggle('is-target', pinned);
       card.hidden = !pinned && (!match || slots-- <= 0);
     }
-    if (target) target.scrollIntoView({ block:'start' });
+    if (target && scroll) target.scrollIntoView({ block:'start' });
   }
+  function applyReview() {
+    if (!pending || list.contains(document.activeElement)) return;
+    const open = new Set([...list.querySelectorAll('details[open]')].map(node => node.closest('li').id));
+    list.replaceChildren(...Array.from(pending.children));
+    pending = null;
+    for (const card of list.children) if (open.has(card.id) && card.querySelector('details')) card.querySelector('details').open = true;
+    showCards();
+    list.dispatchEvent(new Event('reviewed-refresh', { bubbles:true }));
+  }
+  async function checkReviewed() {
+    if (checking || document.hidden || Date.now() - lastCheck < cadence) return;
+    checking = true;
+    lastCheck = Date.now();
+    try {
+      const res = await fetch(reviewedUrl, { cache:'no-cache', signal:AbortSignal.timeout(8000) });
+      if (!res.ok) throw new Error('Reviewed cases unavailable');
+      const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+      const next = doc.querySelector('[data-national-list]');
+      if (!next || !next.children.length || !Array.from(next.children).every(card => card.matches('li.national-card') && card.querySelector('[data-brief]'))) throw new Error('Invalid reviewed cases');
+      pending = signature(next) === signature(list) ? null : next;
+      applyReview();
+      const newest = (pending || list).firstElementChild?.dataset.updated;
+      freshness.textContent = `Latest reviewed development: ${newest}. Checks every minute while this tab is open.`;
+    } catch { freshness.textContent = 'Could not check for newly reviewed cases. Showing the last published list.'; }
+    finally { checking = false; }
+  }
+  list.addEventListener('focusout', () => queueMicrotask(applyReview));
+  document.addEventListener('visibilitychange', checkReviewed);
+  setInterval(checkReviewed, cadence);
   showCards(true);
+  checkReviewed();
   addEventListener('hashchange', () => showCards(true));
   if (filter) {
     filter.hidden = false;

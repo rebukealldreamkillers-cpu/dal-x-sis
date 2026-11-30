@@ -2,14 +2,14 @@
   <div class="cyber-archive__intro">
     <p class="cyber-archive__label">Searchable history / 90-day window</p>
     <h2 id="cyber-archive-title">Browse the reports</h2>
-    <p>Search organizations, headlines, sources, or CVE IDs. Dates reflect when a report was filed or published, or when CISA added a vulnerability to its catalog.</p>
+    <p>Search organizations, headlines, sources, or CVE IDs. Dates show when each report was filed or published, when CISA added a vulnerability, or when a reviewed case last had a material update. Dates use U.S. Eastern time.</p>
   </div>
   <div class="cyber-archive__controls" hidden>
     <label class="cyber-archive__search">Search reports<input type="search" data-filter="query" placeholder="Organization, acronym, headline, or CVE ID"></label>
     <label>Topic<select data-filter="topic"><option value="">All topics</option><option value="national-cyber">National cyber incidents</option><option value="ai-agent-security">AI agent security</option></select></label>
     <label>Type<select data-filter="kind"><option value="">All types</option><option value="news">Breaking report</option><option value="incident">Reviewed incident</option><option value="breach">Breach notice</option><option value="filing">SEC filing</option><option value="agency">Law enforcement announcement</option><option value="advisory">Advisory</option><option value="kev">Exploited vulnerability</option></select></label>
     <label>Source<select data-filter="source"><option value="">All sources</option></select></label>
-    <label>Period<select data-filter="days"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="7">Last 7 days</option><option value="3650">All dates</option></select></label>
+    <label>Period<select data-filter="days"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="7">Last 7 days</option><option value="">All available dates</option></select></label>
   </div>
   <p class="cyber-archive__coverage" data-archive-freshness>Searching the published archive. Checking the latest public reports…</p>
   <p class="cyber-archive__status" role="status">Loading reports…</p>

@@ -66,6 +66,44 @@ class NewsLinksTest(unittest.TestCase):
                       url='https://www.bleepingcomputer.com/news/security/example/')
         self.assertEqual(feed.cluster_news([row, public, direct])[0]['url'], direct['url'])
 
+class NewsDiscoveryTest(unittest.TestCase):
+    def test_observed_roundups_do_not_enter_public_surfaces(self):
+        titles = [
+            'Wake-Up Call: Unreported Ransomware Is Surging',
+            'Unauthorized Access: Latest News, Reports & Analysis',
+            "A data breach is only the beginning. Here's what criminals may do next",
+            'September 2026 Healthcare Data Breach Report',
+            'Ransomware Attacks Spike 23% in October with Recovery Taking Weeks',
+            'Cybersecurity roundup: hospitals hit by ransomware',
+            'Cook County Circuit Court portal down due to cybersecurity incident',
+        ]
+        now = feed.timestamp('2026-11-29T18:00:00Z')
+        results = {k: [] for k in feed.SOURCES}
+        results['gnews'] = [dict(title=title, outlet='CBS News', date='2026-11-29T17:00:00Z',
+                                 id=str(i), url=f'https://news.google.com/rss/articles/{i}') for i, title in enumerate(titles)]
+        doc, _, _ = feed.make_snapshot(dict(items=[], sources={}, generatedAt='2026-11-29'), results, {}, now)
+        self.assertCountEqual([i['title'] for i in doc['discoveryReports']], titles[:-1])
+        self.assertEqual([i['title'] for i in doc['items']], titles[-1:])
+        self.assertEqual([i['title'] for i in doc['recentReports']], titles[-1:])
+        self.assertEqual(doc['dailyBrief']['days']['2026-11-29']['byType'], {'news': 1})
+
+    def test_roundup_is_retained_by_the_parser_for_discovery(self):
+        body = rss('https://news.google.com/rss/articles/example').replace(b'Data breach reported in California', b'Unauthorized Access: Latest News, Reports &amp; Analysis')
+        row, = feed.parse('gnews', body)
+        self.assertTrue(feed.discovery_only(row))
+
+    def test_generic_similarity_does_not_merge_unrelated_incidents(self):
+        titles = ['Alpha hospital discloses customer data breach', 'Beta hospital discloses customer data breach']
+        rows = [dict(title=t, source='BleepingComputer', sourceId='bleeping', date='2026-11-29T17:00:00Z', url=f'https://www.bleepingcomputer.com/news/{i}') for i, t in enumerate(titles)]
+        self.assertEqual(len(feed.cluster_news(rows)), 2)
+
+    def test_cook_county_synonyms_group_this_cycle_only(self):
+        title = ['Cook Co. Circuit Court online portal down due to cybersecurity incident',
+                 'Cook County Circuit Court Clerk hit with service disruption after cybersecurity incident']
+        rows = [dict(title=t, source='CBS News', sourceId='gnews', date='2026-11-29T17:00:00Z', url=f'https://news.google.com/rss/articles/{i}') for i, t in enumerate(title)]
+        self.assertEqual(len(feed.cluster_news(rows)), 1)
+
+
 
 if __name__ == '__main__':
     unittest.main()

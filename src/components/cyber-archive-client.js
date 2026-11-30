@@ -1,22 +1,26 @@
 import { onCyberFeed } from './cyber-live-state.js';
 import { breakingStoryKey, indexReport, matchesReport, normalize } from './cyber-archive-index.js';
 
+import { dayStamp, reportingDay } from './cyber-reporting-data.js';
+
 const archiveEndpoint = '/cybersecurity-data/archive-snapshot.json';
-const typeNames = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'National incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
+const typeNames = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'Reviewed incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
 const archiveHosts = {
-  'official-breaking':['bsaefiling.fincen.gov'],
+  'official-breaking':['bsaefiling.fincen.gov','newsroom.collegeboard.org'],
   gnews:['news.google.com'], gnewsincident:['news.google.com'], bleeping:['www.bleepingcomputer.com'], record:['therecord.media'], securityweek:['www.securityweek.com'], cyberscoop:['cyberscoop.com'],
   id:['www.ag.idaho.gov'], sc:['consumer.sc.gov'], in:['www.in.gov'], tx:['oag.my.site.com'],
   mt:['dojmt.gov'], nh:['mm.nh.gov'], ri:['riag.ri.gov'], ne:['nebraska.gov'], il:['databreachnoticetoattorneygeneral.illinoisattorneygeneral.gov'],
   hhs:['ocrportal.hhs.gov'],ia:['www.iowaattorneygeneral.gov'],ma:['www.mass.gov'],sec:['www.sec.gov'],ic3:['www.ic3.gov'],doj:['www.justice.gov'],
-  reviewed:["bsaefiling.fincen.gov","oit.colorado.gov","apnews.com","bnnbloomberg.ca","cursor.com","cyberscoop.com","gambit.security","hscnews.unm.edu","news.vanderbilt.edu","oag.ca.gov","openai.com","thehill.com","therecord.media","unit42.paloaltonetworks.com","wikimediafoundation.org","workos.com","www.anthropic.com","www.azcourts.gov","www.bleepingcomputer.com","www.cbsnews.com","www.chainalysis.com","www.chfs.ky.gov","www.crowdstrike.com","www.ibtimes.co.uk","www.mckesson.com","www.microsoft.com","www.nbcnews.com","www.reuters.com","www.sec.gov"],
+
   breach:['oag.ca.gov'], wa:['www.atg.wa.gov','agportal-s3bucket.s3.amazonaws.com'],
   or:['justice.oregon.gov'], vt:['ago.vermont.gov'], advisory:['www.cisa.gov'], kev:['www.cisa.gov'],
 };
 const dayMs = 86_400_000;
 const pageSize = 12;
+const archiveSource = i => i.kind==='news' ? `publisher:${normalize(i.source)}` : i.sourceId;
 
 function archiveLink(item) {
+  if (item.kind === 'incident') return item.sourceId === 'reviewed' && /^#[a-z0-9-]+$/.test(item.url);
   try {
     const u = new URL(item.url);
     return u.protocol === 'https:' && !u.username && !u.password && !u.port &&
@@ -28,10 +32,10 @@ function reportRow(item) {
   const row = document.createElement('li');
   const link = document.createElement('a');
   link.href=item.url; link.textContent=item.title;
-  link.target='_blank'; link.rel='noopener noreferrer';
+  if (item.kind !== 'incident') { link.target='_blank'; link.rel='noopener noreferrer'; }
   const meta = document.createElement('span'); meta.className='cyber-archive__meta';
   const kind = document.createElement('span'); kind.className='cyber-archive__type'; kind.textContent=typeNames[item.kind];
-  const date = document.createElement('time'); date.dateTime=item.date; date.textContent=item.date.slice(0,10);
+  const date = document.createElement('time'); date.dateTime=item.date; date.textContent=reportingDay(item.date);
   const source = document.createElement('span'); source.textContent=item.source;
   meta.append(kind,source,date);
   if (item.topic === 'ai-agent-security' || item.topic === 'national-cyber') {
@@ -48,38 +52,51 @@ async function initArchive(root) {
   const results=root.querySelector('.cyber-archive__results'), more=root.querySelector('.cyber-archive__more');
   const field=(name)=>root.querySelector(`[data-filter="${name}"]`);
   const query=field('query'), kind=field('kind'), source=field('source'), days=field('days'), topic=field('topic');
-  let doc;
+  let doc, savedAvailable=true;
   try {
     const response = await fetch(archiveEndpoint,{cache:'no-cache',signal:AbortSignal.timeout(5000)});
     if(!response.ok) throw new Error('Archive unavailable');
     doc=await response.json();
     if(doc?.version!==1 || !Array.isArray(doc.items) || !Number.isFinite(Date.parse(doc.generatedAt))) throw new Error('Invalid archive');
-  } catch { status.textContent='Report history is unavailable. Try refreshing the page.'; return; }
+  } catch { doc={items:[]}; savedAvailable=false; }
   const freshness=root.querySelector('[data-archive-freshness]');
-  let now=Date.parse(doc.generatedAt), items=[];
+  if (!savedAvailable) freshness.textContent='Published archive unavailable. Reviewed cases remain searchable.';
+  let now=dayStamp(reportingDay(new Date().toISOString())), items=[], liveRows=[];
   const valid=i=>i && typeof i.id==='string' && typeof i.title==='string' && typeof i.source==='string' &&
     Object.hasOwn(typeNames,i.kind) && Number.isFinite(Date.parse(i.date)) && archiveLink(i);
-  const saved=doc.items.filter(valid);
-  function setItems(recent=[]) {
-    const sharedListings=new Set(['or','vt','hhs','ma','tx','in','il']);
+  const saved=doc.items.filter(i=>valid(i) && i.kind!=='incident');
+  function reviewedItems() {
+    return Array.from(document.querySelectorAll('[data-national-list] [data-brief]'), (node) => {
+      const c=JSON.parse(node.textContent);
+      return { id:c.id, title:c.title, date:c.lastUpdated, url:`#${c.id}`, sourceId:'reviewed', source:'DAL-X reviewed coverage', kind:'incident',
+        topic:c.topic, evidence:c.evidence, links:c.sources.map(s=>s.url),
+        searchDetails:[c.happened,c.affected,c.confirmed,...c.sources.map(s=>s.label)].join(' ') };
+    }).filter(valid);
+  }
+  function setItems() {
+    const sharedListings=new Set(['or','vt','hhs','ma','tx','in','il','nh','ri','mt','ne']);
     const key=i=>{
+      if (i.kind==='incident') return `reviewed:${i.id}`;
       const story=breakingStoryKey(i);
       if(story) return story;
       const u=new URL(i.url);
       const keyedByRecord=!sharedListings.has(i.sourceId) && !['/','/privacy/databreach/list','/identity-theft-unit/security-breach-notices','/consumer-protection/security-breaches/','/data-breach-notifications'].includes(u.pathname);
-      return keyedByRecord ? `${i.sourceId}:${u.hostname}${u.pathname.replace(/\/$/,'')}${u.search}` : `${i.sourceId}:${normalize(i.title)}:${i.date.slice(0,10)}`;
+      return keyedByRecord ? `${i.sourceId}:${u.hostname}${u.pathname.replace(/\/$/,'')}${u.search}` : `${i.sourceId}:${normalize(i.title)}:${reportingDay(i.date)}`;
     };
-    const collected=new Map(saved.map(i=>[key(i),i]));
-    const reviewedUrls=new Set(saved.filter(i=>i.kind==='incident').map(i=>i.url));
-    for(const i of recent.filter(valid)) {
-      if(i.sourceId==='reviewed' || i.kind==='incident' || (i.kind==='news' && reviewedUrls.has(i.url)))continue;
+    const reviewed=reviewedItems();
+    const linkKey=raw=>{ const u=new URL(raw); return `${u.hostname}${u.pathname.replace(/\/$/,'')}${u.search}`; };
+    const reviewedUrls=new Set(reviewed.flatMap(i=>i.links.map(linkKey)));
+    const collected=new Map();
+    for (const i of [...saved,...liveRows.filter(valid),...reviewed]) {
+      if(i.kind==='news' && reviewedUrls.has(linkKey(i.url))) continue;
       const k=key(i), prior=collected.get(k);
-      collected.set(k,prior ? {...i,...prior,topic:prior.topic || i.topic} : i);
+      collected.set(k,prior ? {...prior,...i,topic:i.topic || prior.topic} : i);
     }
-    items=[...collected.values()].sort((a,b)=>Date.parse(b.date)-Date.parse(a.date))
-      .map(i=>({...i,searchText:indexReport(i,`${i.title} ${i.source} ${typeNames[i.kind]} ${i.note ?? ''} ${i.evidence ?? ''} ${i.topic === 'ai-agent-security' ? 'AI agent security' : i.topic === 'national-cyber' ? 'National cyber incident' : ''}`)}));
+    items=[...collected.values()].sort((a,b)=>reportingDay(b.date).localeCompare(reportingDay(a.date)) ||
+        Number(b.kind==='incident')-Number(a.kind==='incident') || Date.parse(b.date)-Date.parse(a.date))
+      .map(i=>({...i,day:dayStamp(reportingDay(i.date)),searchText:indexReport(i,`${i.title} ${i.source} ${typeNames[i.kind]} ${i.note ?? ''} ${i.evidence ?? ''} ${i.searchDetails ?? ''} ${i.topic === 'ai-agent-security' ? 'AI agent security' : i.topic === 'national-cyber' ? 'National cyber incident' : ''}`)}));
     const known=new Set([...source.options].map(o=>o.value));
-    for(const [k,label] of new Map(items.map(i=>[i.sourceId,i.source]))) {
+    for(const [k,label] of new Map(items.map(i=>[archiveSource(i),i.source])).entries()) {
       if (!known.has(k)) source.add(new Option(label,k));
     }
   }
@@ -88,9 +105,9 @@ async function initArchive(root) {
   let limit=pageSize;
   function render(focusIndex=-1) {
     const phrase=query.value;
-    const since=now-Number(days.value)*dayMs;
-    const match=items.filter(i=>(!kind.value || i.kind===kind.value) && (!source.value || i.sourceId===source.value) &&
-      (!topic.value || i.topic===topic.value) && Date.parse(i.date)>=since && matchesReport(i.searchText,phrase));
+    const since=days.value ? now-(Number(days.value)-1)*dayMs : -Infinity;
+    const match=items.filter(i=>(!kind.value || i.kind===kind.value) && (!source.value || archiveSource(i)===source.value) &&
+      (!topic.value || i.topic===topic.value) && i.day>=since && i.day<=now && matchesReport(i.searchText,phrase));
     const visible=match.slice(0,limit);
     results.replaceChildren(...visible.map(reportRow));
     more.hidden=match.length<=limit;
@@ -101,15 +118,23 @@ async function initArchive(root) {
   query.addEventListener('input',reset);
   for(const element of [kind,source,days,topic]) element.addEventListener('change',reset);
   more.addEventListener('click',()=>{const old=limit;limit+=pageSize;render(old);});
+  let pendingRender=false;
+  function renderWhenReady(){
+    pendingRender=results.contains(document.activeElement);
+    if(!pendingRender) render();
+  }
+  results.addEventListener('focusout',()=>queueMicrotask(()=>{if(pendingRender) renderWhenReady();}));
+  document.addEventListener('reviewed-refresh',()=>{setItems();renderWhenReady();});
   render();
   onCyberFeed(({feed,delayed})=>{
     if (feed?.recentReports && Array.isArray(feed.recentReports)) {
-      now=Math.max(now,Date.parse(feed.generatedAt));
-      setItems(feed.recentReports);
-      freshness.textContent=delayed ? 'Searching the archive and last saved public reports. Live refresh delayed.' : 'Searching the published archive and recent public reports from the latest source checks.';
+      now=dayStamp(reportingDay(new Date().toISOString()));
+      liveRows=[...(Array.isArray(feed.publicRecords) ? feed.publicRecords : []),...feed.recentReports];
+      setItems();
+      freshness.textContent=delayed ? 'Searching the archive and last saved public reports. Live refresh delayed.' : savedAvailable ? 'Searching the published archive and recent public reports from the latest source checks.' : 'Published archive unavailable. Searching reviewed cases and the latest public records.';
       // Keep the user's filter selection and how many rows they opened.
-      if(!results.contains(document.activeElement)) render();
-    } else if(delayed) freshness.textContent='Live public reports unavailable. The published archive is still searchable.';
+      renderWhenReady();
+    } else if(delayed) freshness.textContent=savedAvailable ? 'Live public reports unavailable. The published archive is still searchable.' : 'Public report sources unavailable. Reviewed cases remain searchable.';
   });
 }
 

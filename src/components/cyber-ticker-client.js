@@ -1,3 +1,4 @@
+import { reportingDay } from './cyber-reporting-data.js';
 import { updateCyberFeed } from './cyber-live-state.js';
 
 const endpoint = '/cybersecurity-data/ticker-feed.json';
@@ -7,7 +8,7 @@ const staleMs = 2 * 60 * 60_000;
 const expireMs = 24 * 60 * 60_000;
 const labels = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'National incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
 const endpoints = {
-  'official-breaking':['news',['bsaefiling.fincen.gov','/']],
+  'official-breaking':['news',['bsaefiling.fincen.gov','/'],['newsroom.collegeboard.org','/securityupdate']],
   gnews:['news',['news.google.com','/rss/articles/']],
   gnewsincident:['news',['news.google.com','/rss/articles/']],
   bleeping:['news',['www.bleepingcomputer.com','/news/']],
@@ -44,7 +45,7 @@ function listItem(item, copy = false) {
   a.target = '_blank';
   a.rel = 'noopener noreferrer';
   if (copy) a.tabIndex = -1;
-  const date = textNode('time', 'date', item.date.slice(0, 10));
+  const date = textNode('time', 'date', reportingDay(item.date));
   date.dateTime = item.date;
   const topic = item.topic === 'ai-agent-security' ? 'AI agent security · ' : '';
   a.append(textNode('span', 'tag', `${topic}${labels[item.kind]} · ${item.source}`),
