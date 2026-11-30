@@ -1,3 +1,4 @@
+import { readReviewedCases } from './cyber-reviewed-data.js';
 import { onCyberFeed } from './cyber-live-state.js';
 import { breakingStoryKey, indexReport, matchesReport, normalize } from './cyber-archive-index.js';
 
@@ -66,8 +67,7 @@ async function initArchive(root) {
     Object.hasOwn(typeNames,i.kind) && Number.isFinite(Date.parse(i.date)) && archiveLink(i);
   const saved=doc.items.filter(i=>valid(i) && i.kind!=='incident');
   function reviewedItems() {
-    return Array.from(document.querySelectorAll('[data-national-list] [data-brief]'), (node) => {
-      const c=JSON.parse(node.textContent);
+    return readReviewedCases().map(c => {
       return { id:c.id, title:c.title, date:c.lastUpdated, url:`#${c.id}`, sourceId:'reviewed', source:'DAL-X reviewed coverage', kind:'incident',
         topic:c.topic, evidence:c.evidence, links:c.sources.map(s=>s.url),
         searchDetails:[c.happened,c.affected,c.confirmed,...c.sources.map(s=>s.label)].join(' ') };
