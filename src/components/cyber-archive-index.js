@@ -4,6 +4,8 @@ export const normalize = (value) => value.normalize('NFKC').toLowerCase()
 
 // Index names readers use, not names inferred from initials or unrelated mentions.
 const aliases = [
+  ['Fédération Internationale de Football Association', 'FIFA'],
+  ['International Federation of Association Football', 'FIFA'],
   ['National Crime Information Center', 'NCIC', 'FBI NCIC'],
   ['Federal Bureau of Investigation', 'FBI'],
   ['Financial Crimes Enforcement Network', 'FinCEN', 'US financial crimes bureau', 'Treasury FinCEN'],

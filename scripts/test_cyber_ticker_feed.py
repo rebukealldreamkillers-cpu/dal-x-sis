@@ -104,6 +104,22 @@ class NewsDiscoveryTest(unittest.TestCase):
         self.assertEqual(len(feed.cluster_news(rows)), 1)
 
 
+    def test_older_reports_survive_in_history_without_reentering_ticker(self):
+        now = feed.timestamp('2026-11-29T23:00:00Z')
+        results = {k: [] for k in feed.SOURCES}
+        titles = ['Example University discloses November data breach',
+                  'Cybersecurity roundup: hospitals hit by ransomware',
+                  'FIFA confirms unauthorized access to personal information']
+        results['gnewsarchive'] = [dict(title=t, outlet='AP News', date='2026-11-25T20:00:00Z',
+                                        id=str(i), url=f'https://news.google.com/rss/articles/{i}') for i,t in enumerate(titles)]
+        seed = dict(items=[], sources={}, generatedAt='2026-11-29',
+                    reviewedNewsCycles=[dict(fromDate='2026-11-25', throughDate='2026-11-28', name='FIFA')])
+        doc, _, _ = feed.make_snapshot(seed, results, {}, now)
+        self.assertEqual([r['title'] for r in doc['archivedBreakingReports']], titles[:1])
+        self.assertEqual(doc['archivedBreakingReports'][0]['sourceId'], 'gnews')
+        self.assertEqual(doc['items'], [])
+        self.assertEqual(doc['recentReports'], [])
+
 
 if __name__ == '__main__':
     unittest.main()
