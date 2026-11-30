@@ -7,7 +7,7 @@ const topicLabel = (t: string) => t === 'ai-agent-security' ? 'AI agent security
 <ul data-national-list>
       {ranked.map((c, i) => (
         <li id={c.id} data-topic={c.topic} data-updated={c.lastUpdated} hidden={i >= 10} class="national-card">
-          <p class="national-meta"><time datetime={c.date}>{c.date}</time><span class="national-cat">{topicLabel(c.topic)}</span><span>{c.evidence}</span>{c.timeline.length > 1 && <span class="national-updated">Updated <time datetime={c.lastUpdated}>{c.lastUpdated}</time></span>}</p>
+          <p class="national-meta"><time datetime={c.date}>{c.date}</time><span class="national-cat">{'coverage' in c && c.coverage === 'cross-border' ? 'Cross-border cyber incident' : topicLabel(c.topic)}</span><span>{c.evidence}</span>{c.timeline.length > 1 && <span class="national-updated">Updated <time datetime={c.lastUpdated}>{c.lastUpdated}</time></span>}</p>
           <h3><a href={`#${c.id}`}>{c.title}</a></h3>
           <dl class="national-brief">
             <div><dt>What happened</dt><dd>{c.happened}</dd></div>

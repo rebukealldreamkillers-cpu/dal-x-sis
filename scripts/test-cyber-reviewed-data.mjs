@@ -14,7 +14,7 @@ test('canonical reviewed cases replace the stale archive copies without affectin
   const feed = {generatedAt:'2026-11-30T00:30:00Z', publicRecords:[]};
   const canonical = totals(withReviewedCases(archive,cards),feed);
   const previous = totals(archive,feed);
-  assert.equal(canonical.reviewed.total,34);
+  assert.equal(canonical.reviewed.total,35);
   assert.equal(canonical.agent.total,12);
   assert.equal(canonical.public.total,previous.public.total);
 });

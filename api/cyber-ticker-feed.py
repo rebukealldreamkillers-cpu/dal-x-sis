@@ -19,9 +19,11 @@ DAY = 24 * HOUR
 MAX_BYTES = 5 * 1024 * 1024
 MAX_NEWS_URL_LENGTH = 8192
 NEWS_INTERVAL = 15 * 60
-GOOGLE_NEWS_SOURCES = ('gnews', 'gnewsincident')
-NEWS_SOURCES = ('gnews', 'gnewsincident', 'bleeping', 'record', 'securityweek', 'cyberscoop')
-NEWS_HOSTS = {'gnews': 'news.google.com', 'gnewsincident': 'news.google.com', 'bleeping': 'www.bleepingcomputer.com', 'record': 'therecord.media',
+ARCHIVE_NEWS = {'gnewsarchive': 'gnews', 'gnewsincidentarchive': 'gnewsincident'}
+ARCHIVE_NEWS_DAYS = 30
+GOOGLE_NEWS_SOURCES = ('gnews', 'gnewsincident', *ARCHIVE_NEWS)
+NEWS_SOURCES = (*GOOGLE_NEWS_SOURCES, 'bleeping', 'record', 'securityweek', 'cyberscoop')
+NEWS_HOSTS = {**dict.fromkeys(ARCHIVE_NEWS, 'news.google.com'), 'gnews': 'news.google.com', 'gnewsincident': 'news.google.com', 'bleeping': 'www.bleepingcomputer.com', 'record': 'therecord.media',
               'securityweek': 'www.securityweek.com', 'cyberscoop': 'cyberscoop.com'}
 NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
 NEWS_SKIP = re.compile(r"^(?:what|how|why|when|opinion|podcast|webinar|video|watch|listen|week in review|the week)\b|\b(?:could|tips|guide|explained|best practices|survey|report finds|funding|raises|acquires|launches|appoint|appoints|taps|nominee|wasn['’]t|isn['’]t|let['’]s)\b|\((?:OB|LSE|TSX|ASX|NSE|HKEX|KRX|TYO|EPA|ETR):", re.I)
@@ -60,6 +62,11 @@ SOURCES = {
     'cyberscoop': ('CyberScoop', 'https://cyberscoop.com/feed/', NEWS_INTERVAL),
     'kev': ('CISA KEV', 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json', HOUR),
 }
+
+# The archive has a separate lookback, not a larger ticker. Source indexes may omit records.
+for history_key, recent_key in ARCHIVE_NEWS.items():
+    label, url, _ = SOURCES[recent_key]
+    SOURCES[history_key] = (f'{label} archive lookback', url.replace('when:2d', 'when:30d'), 6 * HOUR)
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
@@ -485,6 +492,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     public_records = []
     recovered_count = 0
     news_rows = []
+    history_rows = []
     for key, (label, _, _) in SOURCES.items():
         fresh = results[key]
         if fresh is CACHED and key in records:
@@ -507,17 +515,21 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
             latest = datetime.fromtimestamp(now, EASTERN).date()
             public_records.extend(dict(clean_output(i), kind=kind, sourceId=key, source=label)
                                   for i in current[:800] if earliest.isoformat() <= report_day(i['date']) <= latest.isoformat())
-        recent = [i for i in current if now - 14 * DAY <= timestamp(i['date']) <= now + DAY]
-        recent.sort(key=lambda i: timestamp(i['date']), reverse=True)
         feed_health[key] = dict(health[key], latestReportAt=current[0]['date'] if current else None)
-        recent_window = 3 * DAY if key in NEWS_SOURCES else 14 * DAY
-        recent = [i for i in recent if now - recent_window <= timestamp(i['date'])]
-        shaped = [dict(clean_output(i), kind=kind, sourceId=key, source=i.get('outlet') or label, topic=public_topic(i, kind)) for i in recent]
+        source_id = ARCHIVE_NEWS.get(key, key)
         if key in NEWS_SOURCES:
-            news_rows.extend(shaped)
-            if fresh is not None:
-                daily_rows.extend(i for i in shaped if not discovery_only(i))
+            history = [dict(clean_output(i), kind='news', sourceId=source_id, source=i.get('outlet') or label, topic=None)
+                       for i in current if now - ARCHIVE_NEWS_DAYS * DAY <= timestamp(i['date']) <= now]
+            history_rows.extend(history)
+            if key not in ARCHIVE_NEWS:
+                current_news = [i for i in history if timestamp(i['date']) >= now - 3 * DAY]
+                news_rows.extend(current_news)
+                if fresh is not None:
+                    daily_rows.extend(i for i in current_news if not discovery_only(i))
             continue
+        recent = sorted((i for i in current if now - 14 * DAY <= timestamp(i['date']) <= now + DAY),
+                        key=lambda i: timestamp(i['date']), reverse=True)
+        shaped = [dict(clean_output(i), kind=kind, sourceId=key, source=label, topic=public_topic(i, kind)) for i in recent]
         archive_rows.extend(shaped[:25])
         if fresh is not None:
             daily_rows.extend(shaped)
@@ -527,15 +539,27 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     discovery = sorted(discovery.values(), key=lambda i: timestamp(i['date']), reverse=True)[:20]
     public_disclosures = [i for i in seed.get('publicBreakingReports', [])
                           if now - 3 * DAY <= timestamp(i['date']) <= now and public_report(i)]
-    # A dated, editorially matched primary source supersedes media copies of that disclosure.
-    for disclosure in public_disclosures:
-        news_rows = [i for i in news_rows if not (
-            abs(timestamp(i['date']) - timestamp(disclosure['date'])) <= 2 * DAY
-            and any(name in i['title'].casefold() for name in disclosure['supersedes'])
-            and NEWS_EVENT.search(i['title'])
-        )]
-    breaking = sorted([*public_disclosures, *(r for r in cluster_news(news_rows) if public_report(r))],
-                      key=lambda i: timestamp(i['date']), reverse=True)
+    def same_reviewed_cycle(item):
+        return any(cycle['fromDate'] <= report_day(item['date']) <= cycle['throughDate'] and
+                   re.search(r'\b' + re.escape(cycle['name']) + r'\b', item['title'], re.I)
+                   for cycle in seed.get('reviewedNewsCycles', []))
+
+    saved_disclosures = [i for i in seed.get('publicBreakingReports', [])
+                         if now - ARCHIVE_NEWS_DAYS * DAY <= timestamp(i['date']) <= now and public_report(i)]
+
+    def covered_by_disclosure(i):
+        return any(abs(timestamp(i['date']) - timestamp(d['date'])) <= 2 * DAY and
+                   any(name in i['title'].casefold() for name in d['supersedes']) and NEWS_EVENT.search(i['title'])
+                   for d in saved_disclosures)
+
+    def admission(rows):
+        # Filter before clustering so a removed report cannot suppress a different eligible lead.
+        return cluster_news([i for i in rows if public_report(i) and not same_reviewed_cycle(i) and not covered_by_disclosure(i)])
+
+    breaking = sorted([*public_disclosures, *admission(news_rows)], key=lambda i: timestamp(i['date']), reverse=True)
+    # Cluster the complete lookback independently, then retain only older rows; this avoids relisting recent stories.
+    archived_breaking = sorted([*saved_disclosures, *admission(history_rows)], key=lambda i: timestamp(i['date']), reverse=True)
+    archived_breaking = [i for i in archived_breaking if timestamp(i['date']) < now - 3 * DAY][:400]
     archive_rows.extend(breaking[:40])
     other = sorted(items, key=lambda i: timestamp(i['date']), reverse=True)
     # Give each automatically checked source with recent rows a slot before filling by date.
@@ -552,7 +576,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     last_success = stamp if recovered_count else previous_success
     return (dict(version=2, generatedAt=stamp, lastSuccessfulCheck=last_success, archiveAsOf=seed['generatedAt'],
                  live=True, cachedMinutes=15, sources=health, items=selected[:24],
-                 failedSources=failures, connectedSources=len(SOURCES), feedHealth=feed_health, recentReports=archive_rows, publicRecords=public_records, discoveryReports=discovery,
+                 failedSources=failures, connectedSources=len(SOURCES), feedHealth=feed_health, recentReports=archive_rows, archivedBreakingReports=archived_breaking, publicRecords=public_records, discoveryReports=discovery,
                  dailyBrief=build_daily_brief(now, recovered_count, [*daily_rows, *public_disclosures],
                                              lambda i: public_report(i) and open_news_link(i))), records, last_success)
 

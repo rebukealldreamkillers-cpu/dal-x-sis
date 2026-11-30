@@ -40,7 +40,7 @@ function reportRow(item) {
   const source = document.createElement('span'); source.textContent=item.source;
   meta.append(kind,source,date);
   if (item.topic === 'ai-agent-security' || item.topic === 'national-cyber') {
-    const topicLabel = document.createElement('span'); topicLabel.textContent = item.topic === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident'; meta.append(topicLabel);
+    const topicLabel = document.createElement('span'); topicLabel.textContent = item.topic === 'ai-agent-security' ? 'AI agent security' : item.coverage === 'cross-border' ? 'Cross-border cyber incident' : 'National cyber incident'; meta.append(topicLabel);
     if (typeof item.evidence === 'string') { const evidence = document.createElement('span'); evidence.textContent = item.evidence; meta.append(evidence); }
   }
   row.append(meta,link);
@@ -69,7 +69,7 @@ async function initArchive(root) {
   function reviewedItems() {
     return readReviewedCases().map(c => {
       return { id:c.id, title:c.title, date:c.lastUpdated, url:`#${c.id}`, sourceId:'reviewed', source:'DAL-X reviewed coverage', kind:'incident',
-        topic:c.topic, evidence:c.evidence, links:c.sources.map(s=>s.url),
+        topic:c.topic, coverage:c.coverage, evidence:c.evidence, links:c.sources.map(s=>s.url),
         searchDetails:[c.happened,c.affected,c.confirmed,...c.sources.map(s=>s.label)].join(' ') };
     }).filter(valid);
   }
@@ -94,7 +94,7 @@ async function initArchive(root) {
     }
     items=[...collected.values()].sort((a,b)=>reportingDay(b.date).localeCompare(reportingDay(a.date)) ||
         Number(b.kind==='incident')-Number(a.kind==='incident') || Date.parse(b.date)-Date.parse(a.date))
-      .map(i=>({...i,day:dayStamp(reportingDay(i.date)),searchText:indexReport(i,`${i.title} ${i.source} ${typeNames[i.kind]} ${i.note ?? ''} ${i.evidence ?? ''} ${i.searchDetails ?? ''} ${i.topic === 'ai-agent-security' ? 'AI agent security' : i.topic === 'national-cyber' ? 'National cyber incident' : ''}`)}));
+      .map(i=>({...i,day:dayStamp(reportingDay(i.date)),searchText:indexReport(i,`${i.title} ${i.source} ${typeNames[i.kind]} ${i.note ?? ''} ${i.evidence ?? ''} ${i.searchDetails ?? ''} ${i.coverage === 'cross-border' ? 'Cross-border cyber incident' : ''} ${i.topic === 'ai-agent-security' ? 'AI agent security' : i.topic === 'national-cyber' ? 'National cyber incident' : ''}`)}));
     const known=new Set([...source.options].map(o=>o.value));
     for(const [k,label] of new Map(items.map(i=>[archiveSource(i),i.source])).entries()) {
       if (!known.has(k)) source.add(new Option(label,k));
@@ -129,7 +129,7 @@ async function initArchive(root) {
   onCyberFeed(({feed,delayed})=>{
     if (feed?.recentReports && Array.isArray(feed.recentReports)) {
       now=dayStamp(reportingDay(new Date().toISOString()));
-      liveRows=[...(Array.isArray(feed.publicRecords) ? feed.publicRecords : []),...feed.recentReports];
+      liveRows=[...(Array.isArray(feed.publicRecords) ? feed.publicRecords : []),...(Array.isArray(feed.archivedBreakingReports) ? feed.archivedBreakingReports : []),...feed.recentReports];
       setItems();
       freshness.textContent=delayed ? 'Searching the archive and last saved public reports. Live refresh delayed.' : savedAvailable ? 'Searching the published archive and recent public reports from the latest source checks.' : 'Published archive unavailable. Searching reviewed cases and the latest public records.';
       // Keep the user's filter selection and how many rows they opened.
