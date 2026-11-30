@@ -24,7 +24,7 @@ function recordKey(r, url, day) {
 }
 export function mergeReporting(archive, feed) {
   const items = new Map();
-  const date = reportingDay(feed?.generatedAt) || reportingDay(archive.generatedAt);
+  const date = [reportingDay(feed?.generatedAt), reportingDay(archive.generatedAt)].sort().at(-1);
   const recent = feed?.publicRecords ?? feed?.recentReports ?? [];
   for (const [rows, live] of [[archive.items, false], [recent, true]]) {
     for (const r of rows) {

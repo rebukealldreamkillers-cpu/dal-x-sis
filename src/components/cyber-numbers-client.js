@@ -1,5 +1,6 @@
 import { buildNumbers } from './cyber-numbers-data.js';
 import { mergeReporting } from './cyber-reporting-data.js';
+import { readReviewedCases, withReviewedCases } from './cyber-reviewed-data.js';
 import { onCyberFeed } from './cyber-live-state.js';
 
 const names={reviewed:'Reviewed entries',agent:'AI agent security',public:'Public records'};
@@ -15,7 +16,9 @@ const csvCell=(v)=>`"${String(v).replace(/"/g,'""')}"`;
 function init(root){
   const get=s=>root.querySelector(s);
   const archive=JSON.parse(get('[data-numbers-json]').textContent);
-  let data=buildNumbers(mergeReporting(archive));
+  let feed=null;
+  let records=withReviewedCases(archive,readReviewedCases());
+  let data=buildNumbers(mergeReporting(records));
   const scope=get('[data-numbers-scope]'), range=get('[data-numbers-window]');
   const bars=get('[data-numbers-bars]'), legend=get('[data-numbers-legend]'), table=get('[data-numbers-table]');
   const detailTitle=get('[data-numbers-detail-title]'), detailCount=get('[data-numbers-detail-count]');
@@ -95,16 +98,21 @@ function init(root){
     const url=URL.createObjectURL(new Blob([content],{type:'text/csv;charset=utf-8'}));
     const link=el('a');link.href=url;link.download=`dal-x-${scope.value}-${range.value}d-${data.asOf}.csv`;root.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
-  draw();panel.hidden=false;
-  let lastStamp;
-  onCyberFeed(({feed,delayed})=>{
-    const stamp=feed?.generatedAt;
-    get('[data-numbers-status]').textContent=!stamp ? 'Published archive through' : delayed || feed.failedSources?.length ? 'Latest available records through' : 'Archive and live records through';
-    if (!stamp || stamp===lastStamp) return;
-    lastStamp=stamp;
-    data=buildNumbers(mergeReporting(archive,feed));
+  function refreshNumbers(){
+    data=buildNumbers(mergeReporting(records,feed));
     const time=get('[data-numbers-asof]');time.dateTime=data.asOf;time.textContent=data.asOf;
     draw();
+  }
+  refreshNumbers();panel.hidden=false;
+  document.addEventListener('reviewed-refresh',()=>{
+    records=withReviewedCases(archive,readReviewedCases());
+    refreshNumbers();
+  });
+  onCyberFeed(({feed:next,delayed})=>{
+    get('[data-numbers-status]').textContent=!next ? 'Published records through' : delayed || next.failedSources?.length ? 'Latest available records through' : 'Archive and live records through';
+    if (!next || next.generatedAt===feed?.generatedAt) return;
+    feed=next;
+    refreshNumbers();
   });
 }
 

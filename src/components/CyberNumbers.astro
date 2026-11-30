@@ -1,8 +1,10 @@
 ---
+import reviewed from '../data/reviewedIncidents.json';
+import { withReviewedCases } from './cyber-reviewed-data.js';
 import archive from '../../public/cybersecurity-data/archive-snapshot.json';
 import { buildNumbers } from './cyber-numbers-data.js';
 import { mergeReporting } from './cyber-reporting-data.js';
-const data=buildNumbers(mergeReporting(archive));
+const data=buildNumbers(mergeReporting(withReviewedCases(archive, reviewed)));
 const initial=data.windows[90];
 const labels=[['reviewed','Reviewed entries','Editorial reports and campaign write-ups.'],['agent','AI agent security','A subset of reviewed entries, not an additional total.'],['public','Public records','Notices, filings, advisories, and catalog entries.']];
 const serialized=JSON.stringify(archive).replace(/</g,'\\u003c');
@@ -10,7 +12,7 @@ const serialized=JSON.stringify(archive).replace(/</g,'\\u003c');
 <section id="the-numbers" class="cyber-numbers" aria-labelledby="numbers-title" data-cyber-numbers>
   <header class="numbers-head">
     <div><p class="numbers-kicker">Disclosure trends</p><h2 id="numbers-title">The numbers</h2></div>
-    <p class="numbers-date"><span data-numbers-status>Published archive through</span> <time data-numbers-asof datetime={data.asOf}>{data.asOf}</time></p>
+    <p class="numbers-date"><span data-numbers-status>Published records through</span> <time data-numbers-asof datetime={data.asOf}>{data.asOf}</time></p>
   </header>
   <p class="numbers-intro">See how reviewed incidents and public reports appear over time. These are disclosure volumes from the saved archive and latest source checks, not counts of attacks or affected organizations.</p>
   <div class="numbers-kpis">
