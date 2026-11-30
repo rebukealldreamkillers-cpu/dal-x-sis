@@ -97,6 +97,13 @@ class NewsDiscoveryTest(unittest.TestCase):
         rows = [dict(title=t, source='BleepingComputer', sourceId='bleeping', date='2026-11-29T17:00:00Z', url=f'https://www.bleepingcomputer.com/news/{i}') for i, t in enumerate(titles)]
         self.assertEqual(len(feed.cluster_news(rows)), 2)
 
+    def test_cook_county_synonyms_group_this_cycle_only(self):
+        title = ['Cook Co. Circuit Court online portal down due to cybersecurity incident',
+                 'Cook County Circuit Court Clerk hit with service disruption after cybersecurity incident']
+        rows = [dict(title=t, source='CBS News', sourceId='gnews', date='2026-11-29T17:00:00Z', url=f'https://news.google.com/rss/articles/{i}') for i, t in enumerate(title)]
+        self.assertEqual(len(feed.cluster_news(rows)), 1)
+
+
 
 if __name__ == '__main__':
     unittest.main()

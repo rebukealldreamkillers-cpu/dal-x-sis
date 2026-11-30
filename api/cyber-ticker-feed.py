@@ -416,11 +416,16 @@ def tokens(title):
 
 
 def current_story(row):
-    # Match only this Air Force Cloud One reporting cycle, not all Air Force stories.
+    # Match only these dated reporting cycles, not all coverage of the organizations.
     day = report_day(row['date'])
     title = row['title'].casefold()
-    if '2026-11-27' <= day <= '2026-11-30' and 'air force' in title and 'cloud' in title:
-        return 'usaf-cloud-one-2026-11'
+    if '2026-11-27' <= day <= '2026-11-30':
+        if 'air force' in title and 'cloud' in title:
+            return 'usaf-cloud-one-2026-11'
+        if re.search(r'\bcook (?:county|co\.)', title) and 'court' in title:
+            return 'cook-county-court-2026-11'
+        if re.search(r'\bsap\b', title) and ('github' in title or 'source code' in title):
+            return 'sap-source-code-2026-11'
     return None
 
 
@@ -434,7 +439,9 @@ def cluster_news(rows):
             union = words | group[1]
             distinctive = (words & group[1]) - GENERIC
             known = current_story(row)
-            if (known is not None and known == current_story(lead)) or union and (len(distinctive) >= 2 and len(words & group[1]) / len(union) >= 0.4 or words == lead['_words']) and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY:
+            exact_story = known is not None and known == current_story(lead)
+            similar = bool(union) and ((len(distinctive) >= 2 and len(words & group[1]) / len(union) >= 0.4) or words == lead['_words'])
+            if exact_story or (similar and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY):
                 group[2].append(row)
                 group[1] |= words
                 break
