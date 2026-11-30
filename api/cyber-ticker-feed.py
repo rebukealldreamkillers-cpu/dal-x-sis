@@ -415,6 +415,15 @@ def tokens(title):
     return out
 
 
+def current_story(row):
+    # Match only this Air Force Cloud One reporting cycle, not all Air Force stories.
+    day = report_day(row['date'])
+    title = row['title'].casefold()
+    if '2026-11-27' <= day <= '2026-11-30' and 'air force' in title and 'cloud' in title:
+        return 'usaf-cloud-one-2026-11'
+    return None
+
+
 def cluster_news(rows):
     groups = []
     for row in sorted((r for r in rows if not discovery_only(r)), key=lambda r: timestamp(r['date'])):
@@ -424,7 +433,8 @@ def cluster_news(rows):
             lead = group[0]
             union = words | group[1]
             distinctive = (words & group[1]) - GENERIC
-            if union and (len(distinctive) >= 2 and len(words & group[1]) / len(union) >= 0.4 or words == lead['_words']) and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY:
+            known = current_story(row)
+            if (known is not None and known == current_story(lead)) or union and (len(distinctive) >= 2 and len(words & group[1]) / len(union) >= 0.4 or words == lead['_words']) and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY:
                 group[2].append(row)
                 group[1] |= words
                 break
@@ -513,7 +523,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     # A dated, editorially matched primary source supersedes media copies of that disclosure.
     for disclosure in public_disclosures:
         news_rows = [i for i in news_rows if not (
-            abs(timestamp(i['date']) - timestamp(disclosure['date'])) <= DAY
+            abs(timestamp(i['date']) - timestamp(disclosure['date'])) <= 2 * DAY
             and any(name in i['title'].casefold() for name in disclosure['supersedes'])
             and NEWS_EVENT.search(i['title'])
         )]

@@ -6,7 +6,7 @@ import { dayStamp, reportingDay } from './cyber-reporting-data.js';
 const archiveEndpoint = '/cybersecurity-data/archive-snapshot.json';
 const typeNames = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'Reviewed incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
 const archiveHosts = {
-  'official-breaking':['bsaefiling.fincen.gov'],
+  'official-breaking':['bsaefiling.fincen.gov','newsroom.collegeboard.org'],
   gnews:['news.google.com'], gnewsincident:['news.google.com'], bleeping:['www.bleepingcomputer.com'], record:['therecord.media'], securityweek:['www.securityweek.com'], cyberscoop:['cyberscoop.com'],
   id:['www.ag.idaho.gov'], sc:['consumer.sc.gov'], in:['www.in.gov'], tx:['oag.my.site.com'],
   mt:['dojmt.gov'], nh:['mm.nh.gov'], ri:['riag.ri.gov'], ne:['nebraska.gov'], il:['databreachnoticetoattorneygeneral.illinoisattorneygeneral.gov'],

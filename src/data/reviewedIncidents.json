@@ -1,5 +1,51 @@
 [
   {
+    "id": "college-board-account-and-css-profile-cyber-incident",
+    "date": "2026-11-27",
+    "lastUpdated": "2026-11-29",
+    "topic": "national-cyber",
+    "evidence": "Confirmed compromise; AI involvement provisional",
+    "title": "College Board confirms account compromise and takes CSS Profile offline",
+    "happened": "College Board says unauthorized users accessed systems for new account creation and CSS Profile financial aid applications. It disabled new registrations and took CSS Profile offline.",
+    "affected": "Basic account information for a subset of users was accessed, and password resets were initiated in some cases. College Board said it had no evidence that test scores or test content were accessed.",
+    "confirmed": "College Board confirmed the compromise. It says AI involvement is preliminary; a spokesperson told NPR the incident showed signs of a specific AI tool.",
+    "unknown": "College Board has not disclosed the affected count, the full scope of financial aid data exposure, the attribution, or a restoration date.",
+    "sources": [
+      {
+        "label": "College Board security incident updates",
+        "url": "https://newsroom.collegeboard.org/securityupdate"
+      },
+      {
+        "label": "BleepingComputer, quoting College Board",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "label": "NPR, quoting a College Board spokesperson",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "kind": "Initial disclosure",
+        "fact": "The organization confirmed unauthorized access to account registration and CSS Profile systems and took both functions offline.",
+        "source": {
+          "label": "College Board security incident updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "kind": "Preliminary assessment",
+        "fact": "A College Board spokesperson told NPR the incident showed signs of a specific AI tool. AI use was not confirmed.",
+        "source": {
+          "label": "NPR, quoting a College Board spokesperson",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+        }
+      }
+    ]
+  },
+  {
     "id": "turnitin-unauthorized-activity-november-2026",
     "date": "2026-11-23",
     "topic": "national-cyber",
