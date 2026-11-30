@@ -1,5 +1,189 @@
 [
   {
+    "id": "turnitin-unauthorized-activity-november-2026",
+    "date": "2026-11-23",
+    "topic": "national-cyber",
+    "title": "Turnitin discloses unauthorized activity on customer-facing systems",
+    "evidence": "Confirmed unauthorized activity",
+    "happened": "Turnitin identified and stopped unauthorized activity involving certain customer-facing systems, launched an investigation, and notified authorities.",
+    "affected": "Turnitin did not name the affected systems. It said they do not collect government identification credentials or institutional financial information. CU Boulder reported no indication its data was exposed.",
+    "confirmed": "Turnitin’s CEO disclosed the incident. CU Boulder confirmed it was in contact with Turnitin and increased monitoring around its Canvas integration.",
+    "unknown": "Turnitin has not disclosed which systems were involved, whether customer data was accessed or copied, or how many institutions were affected.",
+    "sources": [
+      {
+        "label": "Turnitin CEO’s Nov. 23 letter",
+        "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-23-November-2026"
+      },
+      {
+        "label": "University of Colorado Boulder Office of Information Technology",
+        "url": "https://oit.colorado.edu/news/turnitin-security-incident"
+      },
+      {
+        "label": "BleepingComputer reporting",
+        "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-23",
+        "kind": "Initial disclosure",
+        "fact": "Turnitin’s CEO disclosed unauthorized activity and said services were operational.",
+        "source": {
+          "label": "Turnitin CEO’s Nov. 23 letter",
+          "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-23-November-2026"
+        }
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "Customer update",
+        "fact": "CU Boulder said it had no indication that its data was exposed and increased monitoring around Canvas.",
+        "source": {
+          "label": "University of Colorado Boulder Office of Information Technology",
+          "url": "https://oit.colorado.edu/news/turnitin-security-incident"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-24"
+  },
+  {
+    "id": "cook-county-circuit-court-cyber-incident",
+    "date": "2026-11-27",
+    "topic": "national-cyber",
+    "title": "Cook County Circuit Court Clerk shifts to paper filings after cyber incident",
+    "evidence": "Confirmed disruption",
+    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. The clerk’s office says it will switch to paper-only operations beginning Nov. 30 while it restores services.",
+    "affected": "The CCC Portal and Enterprise Justice system were unavailable. The clerk said hearings would proceed as scheduled and filings could be made in person.",
+    "confirmed": "The Cook County Circuit Court Clerk confirmed the outage on its website and described the paper filing plan in a statement reported by CBS Chicago.",
+    "unknown": "The method, attribution, and restoration date were not disclosed. The clerk reported no indication that personal information was compromised.",
+    "sources": [
+      {
+        "label": "Cook County Circuit Court Clerk, service notice",
+        "url": "https://www.cookcountyclerkofcourt.org/"
+      },
+      {
+        "label": "CBS Chicago, initial report",
+        "url": "https://www.cbsnews.com/chicago/video/cook-co-circuit-court-online-portal-down-due-to-cybersecurity-incident/"
+      },
+      {
+        "label": "CBS Chicago, quoting the clerk’s Nov. 29 statement",
+        "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-service-disruption-cybersecurity-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "kind": "Initial disclosure",
+        "fact": "The clerk’s office attributed the portal and case-search outage to a cybersecurity incident, CBS Chicago reported.",
+        "source": {
+          "label": "CBS Chicago, initial report",
+          "url": "https://www.cbsnews.com/chicago/video/cook-co-circuit-court-online-portal-down-due-to-cybersecurity-incident/"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "kind": "Service update",
+        "fact": "The clerk said the office would switch to paper filings on Nov. 30 while hearings proceed as scheduled.",
+        "source": {
+          "label": "CBS Chicago, quoting the clerk’s Nov. 29 statement",
+          "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-service-disruption-cybersecurity-incident/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "peninsula-energy-lance-wyoming-cyber-incident",
+    "date": "2026-11-23",
+    "topic": "national-cyber",
+    "title": "Peninsula Energy prepares to restart Wyoming uranium operations after cyber incident",
+    "evidence": "Confirmed disruption",
+    "happened": "Strata Energy detected a cyber incident on Nov. 20 and shut down its Lance operation as a precaution. Peninsula Energy says it restored affected software from backups and is preparing a staged restart.",
+    "affected": "Plant and wellfield control software at Lance, Wyoming. Peninsula says corporate systems and local logic controllers were unaffected. It found no evidence of data theft as of its latest filing.",
+    "confirmed": "Peninsula Energy confirmed the outage, scope, and software restoration in filings to the Australian Securities Exchange.",
+    "unknown": "The entry method and attribution have not been disclosed. Full operations have not been confirmed; the company expects a phased return over four to six weeks.",
+    "sources": [
+      {
+        "label": "Peninsula Energy, ASX trading halt filing",
+        "url": "https://wcsecure.weblink.com.au/pdf/PEN/03164951.pdf"
+      },
+      {
+        "label": "Peninsula Energy, ASX incident update",
+        "url": "https://wcsecure.weblink.com.au/pdf/PEN/03166214.pdf"
+      },
+      {
+        "label": "Peninsula Energy, ASX restart filing (PDF copy)",
+        "url": "https://mininghub.com/asx-articles/17246227/PEN-2026-11-29-Peninsula-to-Commence-Re-Commissioning-of-Lance-Operations.pdf"
+      },
+      {
+        "label": "The Register reporting",
+        "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-23",
+        "kind": "Initial disclosure",
+        "fact": "Peninsula cited a cybersecurity incident at its Wyoming site in a trading halt request.",
+        "source": {
+          "label": "Peninsula Energy, ASX trading halt filing",
+          "url": "https://wcsecure.weblink.com.au/pdf/PEN/03164951.pdf"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Scope update",
+        "fact": "Peninsula said it shut down the site and isolated affected plant and wellfield systems.",
+        "source": {
+          "label": "Peninsula Energy, ASX incident update",
+          "url": "https://wcsecure.weblink.com.au/pdf/PEN/03166214.pdf"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "kind": "Recovery update",
+        "fact": "In an ASX filing dated Nov. 30 in Australia and released Nov. 29 U.S. time, Peninsula said it restored the affected software from backups. It expects staged operations to begin within three to five days and kept its 2027 production guidance unchanged.",
+        "source": {
+          "label": "Peninsula Energy, ASX restart filing (PDF copy)",
+          "url": "https://mininghub.com/asx-articles/17246227/PEN-2026-11-29-Peninsula-to-Commence-Re-Commissioning-of-Lance-Operations.pdf"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "boston-scientific-cloud-data-breach-november-2026",
+    "date": "2026-11-25",
+    "topic": "national-cyber",
+    "title": "Boston Scientific discloses cloud data theft",
+    "evidence": "Confirmed compromise",
+    "happened": "Boston Scientific says unauthorized parties used phone-based social engineering to access cloud business applications and downloaded data from May 7 to 12. Its review determined on Nov. 5 that personal information was involved.",
+    "affected": "Personal information in certain cloud business apps. Boston Scientific says patient medical record systems, connected devices, and remote monitoring data were not involved. It reported no disruption to manufacturing, ordering, or distribution.",
+    "confirmed": "Boston Scientific’s notice filed with the California Attorney General confirmed unauthorized access and downloading.",
+    "unknown": "The California filing does not give a total affected count or identify the attacker. Data categories can differ by individual notice.",
+    "sources": [
+      {
+        "label": "California Attorney General, Boston Scientific notice",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633449"
+      },
+      {
+        "label": "BleepingComputer reporting",
+        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "kind": "Company disclosure",
+        "fact": "The California Attorney General published Boston Scientific’s sample notice confirming personal information was downloaded from cloud business applications.",
+        "source": {
+          "label": "California Attorney General, Boston Scientific notice",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633449"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-25"
+  },
+  {
     "id": "fincen-confirms-unauthorized-access-and-takes-some-systems-offline",
     "date": "2026-11-24",
     "title": "FinCEN confirms unauthorized access and takes some systems offline",
@@ -45,10 +229,10 @@
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
     "date": "2026-11-23",
     "title": "Colorado takes myColorado digital ID app offline after unauthorized access",
-    "happened": "The Colorado Office of Information Technology found unauthorized access to app data on November 18 and shut down the app to protect users while it investigated.",
-    "affected": "The state estimated that data for 50,000 to 150,000 people may have been affected. The estimate is not a confirmed count. The app had about 2.1 million users.",
-    "confirmed": "Colorado’s Office of Information Technology confirmed the access and shutdown. The Colorado Sun reported the app was still unavailable on November 24.",
-    "unknown": "Which data was accessed or copied, the final number of affected people, and when the app will return.",
+    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Nov. 28 the state said direct notifications were expected to begin Nov. 30.",
+    "affected": "OIT estimates that roughly 100,000 people had data involved. The accessed files included user-uploaded PDFs and photos of documents such as passports, vehicle registrations, and insurance cards. Payment information was not involved.",
+    "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. Denver7 quoted the agency’s revised notification schedule.",
+    "unknown": "The final count, entry method, attribution, and app restoration date have not been disclosed.",
     "sources": [
       {
         "label": "Colorado Office of Information Technology",
@@ -57,6 +241,14 @@
       {
         "label": "The Colorado Sun",
         "url": "https://coloradosun.com/2026/11/24/mycolorado-digital-id-app-down-cyber-security-incident/"
+      },
+      {
+        "label": "Colorado Office of Information Technology, Nov. 25 update",
+        "url": "https://oit.colorado.gov/press-releases/office-of-information-technology-oit-provides-status-update-on-mycolorado"
+      },
+      {
+        "label": "Denver7, quoting Colorado OIT’s Nov. 28 statement",
+        "url": "https://www.denver7.com/news/local-news/direct-notifications-to-mycolorado-users-affected-by-cybersecurity-incident-to-go-out-monday"
       }
     ],
     "timeline": [
@@ -77,11 +269,29 @@
           "label": "The Colorado Sun",
           "url": "https://coloradosun.com/2026/11/24/mycolorado-digital-id-app-down-cyber-security-incident/"
         }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Scope update",
+        "fact": "OIT confirmed access to user-uploaded documents and estimated that roughly 100,000 people were affected. It said payment information was not involved.",
+        "source": {
+          "label": "Colorado Office of Information Technology, Nov. 25 update",
+          "url": "https://oit.colorado.gov/press-releases/office-of-information-technology-oit-provides-status-update-on-mycolorado"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "kind": "Notification update",
+        "fact": "OIT said direct notifications are now expected to begin Nov. 30, rather than Nov. 27.",
+        "source": {
+          "label": "Denver7, quoting Colorado OIT’s Nov. 28 statement",
+          "url": "https://www.denver7.com/news/local-news/direct-notifications-to-mycolorado-users-affected-by-cybersecurity-incident-to-go-out-monday"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-11-24"
+    "lastUpdated": "2026-11-28"
   },
   {
     "id": "u-s-ports-report-a-surge-in-attempted-cyberattacks",

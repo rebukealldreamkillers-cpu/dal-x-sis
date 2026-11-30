@@ -1,3 +1,4 @@
+import { reportingDay } from './cyber-reporting-data.js';
 import { updateCyberFeed } from './cyber-live-state.js';
 
 const endpoint = '/cybersecurity-data/ticker-feed.json';
@@ -44,7 +45,7 @@ function listItem(item, copy = false) {
   a.target = '_blank';
   a.rel = 'noopener noreferrer';
   if (copy) a.tabIndex = -1;
-  const date = textNode('time', 'date', item.date.slice(0, 10));
+  const date = textNode('time', 'date', reportingDay(item.date));
   date.dateTime = item.date;
   const topic = item.topic === 'ai-agent-security' ? 'AI agent security · ' : '';
   a.append(textNode('span', 'tag', `${topic}${labels[item.kind]} · ${item.source}`),

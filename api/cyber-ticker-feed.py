@@ -25,6 +25,21 @@ NEWS_HOSTS = {'gnews': 'news.google.com', 'gnewsincident': 'news.google.com', 'b
               'securityweek': 'www.securityweek.com', 'cyberscoop': 'cyberscoop.com'}
 NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
 NEWS_SKIP = re.compile(r"^(?:what|how|why|when|opinion|podcast|webinar|video|watch|listen|week in review|the week)\b|\b(?:could|tips|guide|explained|best practices|survey|report finds|funding|raises|acquires|launches|appoint|appoints|taps|nominee|wasn['’]t|isn['’]t|let['’]s)\b|\((?:OB|LSE|TSX|ASX|NSE|HKEX|KRX|TYO|EPA|ETR):", re.I)
+NEWS_DISCOVERY = re.compile(
+    r"\b(?:round[ -]?up|recap|news digest|weekly briefing|top stor(?:y|ies)|this week in|week(?:ly)? in review)\b"
+    r"|\blatest news,? reports? (?:&|and) analysis\b"
+    r"|^(?:wake[- ]up call|a data breach is only the beginning)\b"
+    r"|\bhere['’]s what (?:criminals|hackers) may do next\b"
+    r"|\b(?:monthly|weekly|quarterly|annual|20\d{2}) (?:healthcare )?(?:cybersecurity|data breach|ransomware) report\b"
+    r"|\b(?:ransomware|cyberattack|data breach)(?: attacks?)?s? (?:is |are )?(?:surging|spike|rise|increase|jump|soar|fall|drop)s?\b",
+    re.I,
+)
+
+
+def discovery_only(item):
+    return bool(NEWS_DISCOVERY.search(item['title']))
+
+
 SOURCES = {
     'breach': ('California DOJ', 'https://oag.ca.gov/privacy/databreach/list', HOUR),
     'wa': ('Washington AG', 'https://www.atg.wa.gov/data-breach-notifications', HOUR),
@@ -128,7 +143,7 @@ def safe_url(raw, base, prefixes):
 
 
 def timestamp(v):
-    t = datetime.fromisoformat(v)
+    t = datetime.fromisoformat(v.replace('Z', '+00:00'))
     return t.replace(tzinfo=t.tzinfo or UTC).timestamp()
 
 
@@ -263,7 +278,7 @@ def parse(key, body):
             if key in GOOGLE_NEWS_SOURCES and not ref.path.startswith('/rss/articles/'):
                 continue
             # Discovery only: headline, outlet, and link. No article text is stored or republished.
-            if not title or not NEWS_EVENT.search(title) or NEWS_SKIP.search(title):
+            if not title or not ((NEWS_EVENT.search(title) and not NEWS_SKIP.search(title)) or discovery_only({'title': title})):
                 continue
             date = t.replace(tzinfo=t.tzinfo or UTC).astimezone(UTC).isoformat()
             url = urlunsplit((ref.scheme, ref.netloc, ref.path, ref.query if key in GOOGLE_NEWS_SOURCES else '', ''))
@@ -386,7 +401,7 @@ SYNONYM = {'cyberattack': 'attack', 'cyberattacks': 'attack', 'attacks': 'attack
 GENERIC = {'data','breach','attack','hack','cyber','security','incident','system','customer','patient','information','info','expose',
            'exposed','stole','stolen','ransomware','network','user','account','record','million','warn','target','access',
            'vulnerability','flaw','exploit','service','outage','investigating','investigate','apparent','reportedly','allegedly','hit',
-           'say','major','day','week','recent','after','could','may','affected','new'}
+           'say','disclose','hospital','major','day','week','recent','after','could','may','affected','new'}
 
 
 def tokens(title):
@@ -402,14 +417,14 @@ def tokens(title):
 
 def cluster_news(rows):
     groups = []
-    for row in sorted(rows, key=lambda r: timestamp(r['date'])):
+    for row in sorted((r for r in rows if not discovery_only(r)), key=lambda r: timestamp(r['date'])):
         words = tokens(row['title'])
         row = dict(row, _words=words)
         for group in groups:
             lead = group[0]
             union = words | group[1]
             distinctive = (words & group[1]) - GENERIC
-            if union and (len(distinctive) >= 2 or len(words & group[1]) / len(union) >= 0.5) and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY:
+            if union and (len(distinctive) >= 2 and len(words & group[1]) / len(union) >= 0.4 or words == lead['_words']) and abs(timestamp(row['date']) - timestamp(lead['date'])) <= 3 * DAY:
                 group[2].append(row)
                 group[1] |= words
                 break
@@ -442,7 +457,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     reviewed_links = {source_key(url) for url in seed.get('reviewedSourceUrls', [])}
 
     def public_report(item):
-        return item.get('kind') != 'incident' and item.get('sourceId') != 'reviewed' and source_key(item['url']) not in reviewed_links
+        return not (item.get('kind') == 'news' and discovery_only(item)) and item.get('kind') != 'incident' and item.get('sourceId') != 'reviewed' and source_key(item['url']) not in reviewed_links
 
     items = [i for i in seed['items'] if i['sourceId'] not in SOURCES and public_report(i)
              and now - 14 * DAY <= timestamp(i['date']) <= now + DAY]
@@ -484,12 +499,15 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
         if key in NEWS_SOURCES:
             news_rows.extend(shaped)
             if fresh is not None:
-                daily_rows.extend(shaped)
+                daily_rows.extend(i for i in shaped if not discovery_only(i))
             continue
         archive_rows.extend(shaped[:25])
         if fresh is not None:
             daily_rows.extend(shaped)
         items.extend([i for i in shaped if public_report(i)][:2])
+    # Keep qualifying roundup links for editorial coverage checks, not public report lists.
+    discovery = {i['url']: i for i in news_rows if discovery_only(i) and open_news_link(i)}
+    discovery = sorted(discovery.values(), key=lambda i: timestamp(i['date']), reverse=True)[:20]
     public_disclosures = [i for i in seed.get('publicBreakingReports', [])
                           if now - 3 * DAY <= timestamp(i['date']) <= now and public_report(i)]
     # A dated, editorially matched primary source supersedes media copies of that disclosure.
@@ -517,7 +535,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     last_success = stamp if recovered_count else previous_success
     return (dict(version=2, generatedAt=stamp, lastSuccessfulCheck=last_success, archiveAsOf=seed['generatedAt'],
                  live=True, cachedMinutes=15, sources=health, items=selected[:24],
-                 failedSources=failures, connectedSources=len(SOURCES), feedHealth=feed_health, recentReports=archive_rows, publicRecords=public_records,
+                 failedSources=failures, connectedSources=len(SOURCES), feedHealth=feed_health, recentReports=archive_rows, publicRecords=public_records, discoveryReports=discovery,
                  dailyBrief=build_daily_brief(now, recovered_count, [*daily_rows, *public_disclosures],
                                              lambda i: public_report(i) and open_news_link(i))), records, last_success)
 
