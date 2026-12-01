@@ -1,6 +1,6 @@
 <section class="cyber-archive" data-cyber-archive aria-labelledby="cyber-archive-title">
   <div class="cyber-archive__intro">
-    <p class="cyber-archive__label">Searchable history / 90-day window</p>
+    <p class="cyber-archive__label">Searchable history / 90-day default</p>
     <h2 id="cyber-archive-title">Browse the reports</h2>
     <p>Search organizations, headlines, sources, or CVE IDs. Dates show when each report was filed or published, when CISA added a vulnerability, or when a reviewed case last had a material update. Dates use U.S. Eastern time.</p>
   </div>
@@ -15,7 +15,7 @@
   <p class="cyber-archive__status" role="status">Loading reports…</p>
   <ul class="cyber-archive__results"></ul>
   <button type="button" class="cyber-archive__more" hidden>Show more reports</button>
-  <p class="cyber-archive__coverage">Includes published history, reviewed incidents, and a separate 30-day lookback for breaking reports where source feeds make them available. A single incident can appear as a state notice, an SEC filing, and a reviewed report. These are not counts of unique incidents.</p>
+  <p class="cyber-archive__coverage">Includes published history, reviewed incidents, and saved individual breaking reports. A separate 30-day lookback helps recover reports still available from source feeds. Select All available dates to search beyond the 90-day default. A single incident can appear as a state notice, an SEC filing, and a reviewed report. These are not counts of unique incidents.</p>
   <slot />
 </section>
 <script>

@@ -5,6 +5,7 @@ import { breakingStoryKey, indexReport, matchesReport, normalize, stateFilingKey
 import { dayStamp, reportingDay } from './cyber-reporting-data.js';
 
 const archiveEndpoint = '/cybersecurity-data/archive-snapshot.json';
+const historyEndpoint = '/cybersecurity-data/breaking-report-history.json';
 const typeNames = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'Reviewed incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
 const archiveHosts = {
   'official-breaking':['bsaefiling.fincen.gov','newsroom.collegeboard.org'],
@@ -53,19 +54,22 @@ async function initArchive(root) {
   const results=root.querySelector('.cyber-archive__results'), more=root.querySelector('.cyber-archive__more');
   const field=(name)=>root.querySelector(`[data-filter="${name}"]`);
   const query=field('query'), kind=field('kind'), source=field('source'), days=field('days'), topic=field('topic');
-  let doc, savedAvailable=true;
-  try {
-    const response = await fetch(archiveEndpoint,{cache:'no-cache',signal:AbortSignal.timeout(5000)});
+  const load = async (endpoint) => {
+    const response = await fetch(endpoint,{cache:'no-cache',signal:AbortSignal.timeout(5000)});
     if(!response.ok) throw new Error('Archive unavailable');
-    doc=await response.json();
-    if(doc?.version!==1 || !Array.isArray(doc.items) || !Number.isFinite(Date.parse(doc.generatedAt))) throw new Error('Invalid archive');
-  } catch { doc={items:[]}; savedAvailable=false; }
+    const doc = await response.json();
+    if(doc?.version!==1 || !Array.isArray(doc.items)) throw new Error('Invalid archive');
+    return doc.items;
+  };
+  const [published,history] = await Promise.allSettled([load(archiveEndpoint),load(historyEndpoint)]);
+  const savedAvailable=published.status==='fulfilled' && history.status==='fulfilled';
+  const savedRows=[...(published.value ?? []),...(history.value ?? [])];
   const freshness=root.querySelector('[data-archive-freshness]');
-  if (!savedAvailable) freshness.textContent='Published archive unavailable. Reviewed cases remain searchable.';
+  if (!savedAvailable) freshness.textContent='Part of the published archive is unavailable. Reviewed cases remain searchable.';
   let now=dayStamp(reportingDay(new Date().toISOString())), items=[], liveRows=[];
   const valid=i=>i && typeof i.id==='string' && typeof i.title==='string' && typeof i.source==='string' &&
     Object.hasOwn(typeNames,i.kind) && Number.isFinite(Date.parse(i.date)) && archiveLink(i);
-  const saved=doc.items.filter(i=>valid(i) && i.kind!=='incident');
+  const saved=savedRows.filter(i=>valid(i) && i.kind!=='incident');
   function reviewedItems() {
     return readReviewedCases().map(c => {
       return { id:c.id, title:c.title, date:c.lastUpdated, url:`#${c.id}`, sourceId:'reviewed', source:'DAL-X reviewed coverage', kind:'incident',
@@ -133,10 +137,10 @@ async function initArchive(root) {
       now=dayStamp(reportingDay(new Date().toISOString()));
       liveRows=[...(Array.isArray(feed.publicRecords) ? feed.publicRecords : []),...(Array.isArray(feed.archivedBreakingReports) ? feed.archivedBreakingReports : []),...feed.recentReports];
       setItems();
-      freshness.textContent=delayed ? 'Searching the archive and last saved public reports. Live refresh delayed.' : savedAvailable ? 'Searching the published archive and recent public reports from the latest source checks.' : 'Published archive unavailable. Searching reviewed cases and the latest public records.';
+      freshness.textContent=delayed ? 'Searching the archive and last saved public reports. Live refresh delayed.' : savedAvailable ? 'Searching the published archive and recent public reports from the latest source checks.' : 'Part of the published archive is unavailable. Searching available records and reviewed cases.';
       // Keep the user's filter selection and how many rows they opened.
       renderWhenReady();
-    } else if(delayed) freshness.textContent=savedAvailable ? 'Live public reports unavailable. The published archive is still searchable.' : 'Public report sources unavailable. Reviewed cases remain searchable.';
+    } else if(delayed) freshness.textContent=savedAvailable ? 'Live public reports unavailable. The published archive is still searchable.' : 'Some public report sources are unavailable. Available records and reviewed cases remain searchable.';
   });
 }
 
