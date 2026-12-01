@@ -1,6 +1,6 @@
 import { readReviewedCases } from './cyber-reviewed-data.js';
 import { onCyberFeed } from './cyber-live-state.js';
-import { breakingStoryKey, indexReport, matchesReport, normalize } from './cyber-archive-index.js';
+import { breakingStoryKey, indexReport, matchesReport, normalize, stateFilingKey } from './cyber-archive-index.js';
 
 import { dayStamp, reportingDay } from './cyber-reporting-data.js';
 
@@ -79,6 +79,8 @@ async function initArchive(root) {
       if (i.kind==='incident') return `reviewed:${i.id}`;
       const story=breakingStoryKey(i);
       if(story) return story;
+      const filing=stateFilingKey(i);
+      if(filing) return filing;
       const u=new URL(i.url);
       const keyedByRecord=!sharedListings.has(i.sourceId) && !['/','/privacy/databreach/list','/identity-theft-unit/security-breach-notices','/consumer-protection/security-breaches/','/data-breach-notifications'].includes(u.pathname);
       return keyedByRecord ? `${i.sourceId}:${u.hostname}${u.pathname.replace(/\/$/,'')}${u.search}` : `${i.sourceId}:${normalize(i.title)}:${reportingDay(i.date)}`;

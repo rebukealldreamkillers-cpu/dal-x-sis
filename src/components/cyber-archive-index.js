@@ -62,3 +62,11 @@ export function breakingStoryKey(report) {
   }
   return '';
 }
+
+// Some official indexes publish multiple distinct cases for one entity on one date.
+export function stateFilingKey(report) {
+  if (report.kind !== 'breach') return '';
+  if (report.sourceId === 'il' && /^il:\d{2}-\d{2}-\d+$/.test(report.id)) return report.id;
+  if (report.sourceId === 'ma' && /^ma:\d{4}:\d+$/.test(report.id)) return report.id;
+  return '';
+}
