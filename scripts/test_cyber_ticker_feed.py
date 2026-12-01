@@ -75,6 +75,7 @@ class NewsDiscoveryTest(unittest.TestCase):
             'September 2026 Healthcare Data Breach Report',
             'Ransomware Attacks Spike 23% in October with Recovery Taking Weeks',
             'Cybersecurity roundup: hospitals hit by ransomware',
+            'News Wrap: College Board investigating AI cyberattack',
             'Cook County Circuit Court portal down due to cybersecurity incident',
         ]
         now = feed.timestamp('2026-11-29T18:00:00Z')

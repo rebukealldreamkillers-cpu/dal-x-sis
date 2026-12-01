@@ -28,7 +28,7 @@ NEWS_HOSTS = {**dict.fromkeys(ARCHIVE_NEWS, 'news.google.com'), 'gnews': 'news.g
 NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
 NEWS_SKIP = re.compile(r"^(?:what|how|why|when|opinion|podcast|webinar|video|watch|listen|week in review|the week)\b|\b(?:could|tips|guide|explained|best practices|survey|report finds|funding|raises|acquires|launches|appoint|appoints|taps|nominee|wasn['’]t|isn['’]t|let['’]s)\b|\((?:OB|LSE|TSX|ASX|NSE|HKEX|KRX|TYO|EPA|ETR):", re.I)
 NEWS_DISCOVERY = re.compile(
-    r"\b(?:round[ -]?up|recap|news digest|weekly briefing|top stor(?:y|ies)|this week in|week(?:ly)? in review)\b"
+    r"\b(?:round[ -]?up|recap|news[ -]+wrap(?:[ -]?up)?|news digest|weekly briefing|top stor(?:y|ies)|this week in|week(?:ly)? in review)\b"
     r"|\blatest news,? reports? (?:&|and) analysis\b"
     r"|^(?:wake[- ]up call|a data breach is only the beginning)\b"
     r"|\bhere['’]s what (?:criminals|hackers) may do next\b"

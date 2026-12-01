@@ -40,13 +40,13 @@
   {
     "id": "college-board-account-and-css-profile-cyber-incident",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-11-30",
     "topic": "national-cyber",
     "evidence": "Confirmed compromise; AI involvement provisional",
     "title": "College Board confirms account compromise and takes CSS Profile offline",
-    "happened": "College Board says unauthorized users accessed systems for new account creation and CSS Profile financial aid applications. It disabled new registrations and took CSS Profile offline.",
+    "happened": "College Board confirmed unauthorized access to account creation and CSS Profile financial aid systems. On Nov. 30, it said existing accounts remained accessible with reduced functionality, but registration and CSS Profile were still unavailable.",
     "affected": "Basic account information for a subset of users was accessed, and password resets were initiated in some cases. College Board said it had no evidence that test scores or test content were accessed.",
-    "confirmed": "College Board confirmed the compromise. It says AI involvement is preliminary; a spokesperson told NPR the incident showed signs of a specific AI tool.",
+    "confirmed": "College Board confirmed the compromise, said it notified federal law enforcement, and described possible use of sophisticated AI tools as a preliminary assessment. A spokesperson told NPR the incident showed signs of a specific tool, but its role was not confirmed.",
     "unknown": "College Board has not disclosed the affected count, the full scope of financial aid data exposure, the attribution, or a restoration date.",
     "sources": [
       {
@@ -60,6 +60,10 @@
       {
         "label": "NPR, quoting a College Board spokesperson",
         "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+      },
+      {
+        "label": "Associated Press, quoting College Board",
+        "url": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3"
       }
     ],
     "timeline": [
@@ -80,6 +84,15 @@
           "label": "NPR, quoting a College Board spokesperson",
           "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
         }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Organization update",
+        "fact": "College Board publicly described AI involvement as a preliminary assessment and said it notified federal law enforcement. Existing accounts remained accessible with reduced functionality, while new registration and CSS Profile remained unavailable.",
+        "source": {
+          "label": "College Board security incident updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        }
       }
     ]
   },
@@ -87,12 +100,12 @@
     "id": "turnitin-unauthorized-activity-november-2026",
     "date": "2026-11-23",
     "topic": "national-cyber",
-    "title": "Turnitin discloses unauthorized activity on customer-facing systems",
-    "evidence": "Confirmed unauthorized activity",
-    "happened": "Turnitin identified and stopped unauthorized activity involving certain customer-facing systems, launched an investigation, and notified authorities.",
-    "affected": "Turnitin did not name the affected systems. It said they do not collect government identification credentials or institutional financial information. CU Boulder reported no indication its data was exposed.",
-    "confirmed": "Turnitin’s CEO disclosed the incident. CU Boulder confirmed it was in contact with Turnitin and increased monitoring around its Canvas integration.",
-    "unknown": "Turnitin has not disclosed which systems were involved, whether customer data was accessed or copied, or how many institutions were affected.",
+    "title": "Turnitin confirms unauthorized access to integrity systems",
+    "evidence": "Confirmed compromise; account data may have been exposed",
+    "happened": "Turnitin confirmed unauthorized access to some systems supporting Similarity, SimCheck, iThenticate, and Turnitin Feedback Studio between Oct. 1 and Nov. 23. It said it contained the intrusion and its systems were fully operational.",
+    "affected": "Names and email addresses for a subset of users may have been exposed. Turnitin said it had no indication student submissions were accessed. It said ExamSoft, Gradescope, LiftUpp, and ProctorExam were not affected.",
+    "confirmed": "Turnitin’s CEO confirmed the access. UC Berkeley said Turnitin notified it that its account was affected and that the forensic review of its account data remained open.",
+    "unknown": "Turnitin has not disclosed how many people or institutions were affected or which records were accessed at each institution. It said affected institutions would receive formal notices by Dec. 14.",
     "sources": [
       {
         "label": "Turnitin CEO’s Nov. 23 letter",
@@ -105,6 +118,14 @@
       {
         "label": "BleepingComputer reporting",
         "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
+      },
+      {
+        "label": "Turnitin CEO’s Nov. 30 letter",
+        "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
+      },
+      {
+        "label": "UC Berkeley, notice of Turnitin security incident",
+        "url": "https://rtl.berkeley.edu/news/notice-turnitin-security-incident"
       }
     ],
     "timeline": [
@@ -125,9 +146,18 @@
           "label": "University of Colorado Boulder Office of Information Technology",
           "url": "https://oit.colorado.edu/news/turnitin-security-incident"
         }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Scope and notification update",
+        "fact": "Turnitin confirmed unauthorized access to systems supporting four integrity products between Oct. 1 and Nov. 23. It said names and email addresses may be involved and expects formal notices to affected institutions by Dec. 14.",
+        "source": {
+          "label": "Turnitin CEO’s Nov. 30 letter",
+          "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
+        }
       }
     ],
-    "lastUpdated": "2026-11-24"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "cook-county-circuit-court-cyber-incident",
