@@ -5,3 +5,9 @@ Run `python3 scripts/capture_cyber_breaking.py` as part of the daily website mai
 The 30-day independent lookback can backfill some missed reports. It is not permanent storage and can miss an article a publisher removes before capture. Investigate gaps rather than treating a successful fetch as full coverage. Verify on production using Browse the reports, Breaking report, and All available dates. Do not add roundups or duplicate coverage of the same event without a material reason.
 
 Review material updates from primary organizations, authorities, and courts first. Aim to publish a dated timeline entry within 24 hours of verification. Keep the original disclosure date, describe what actually changed, and preserve distinctions between confirmed compromise, provisional attribution, attempts, and allegations. Unverified counts stay out until supported by a primary disclosure.
+
+## Full state source audit
+
+Every 30 days from the last completed full audit, recheck official source availability, connection status and the newest verifiable notice for all 50 states and the District of Columbia. Recheck even the jurisdictions currently listed as unavailable. Record the official link, date field, result and unresolved access issues for each jurisdiction. Advance `auditDate` in `src/components/StateCoverage.astro` only after all 51 jurisdictions have been audited. A verified lack of a usable source can be an audit result; an unverified check is not a completed row. The November 21, 2026 baseline makes the next full audit due December 21, 2026.
+
+Between full audits, continue automatic feed checks and review the periodic registers every seven days. Update affected rows and archive records as verified, without moving the full-audit date.
