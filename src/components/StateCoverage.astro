@@ -2,13 +2,14 @@
 import coverage from '../data/stateCyberCoverage.json';
 const feedIds: Record<string, string> = { CA: 'breach', ID: 'id', IA: 'ia', OR: 'or', SC: 'sc', VT: 'vt', WA: 'wa' };
 const auditDate = '2026-11-21';
+const auditLabel = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(auditDate));
 const modes = { automatic: 'Automatic', periodic: 'Periodic', unavailable: 'Unavailable' };
 const count = (key: string) => coverage.filter((row) => row.status === key).length;
 const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
 ---
 <section id="state-coverage" class="state-coverage" aria-labelledby="state-coverage-title">
   <h2 id="state-coverage-title">State breach notice coverage</h2>
-  <p>All 50 states and the District of Columbia, with a baseline audit on <time datetime={auditDate}>November 21, 2026</time>. The table tracks official notice registers, not where an incident occurred. A missing feed does not mean a state had no incidents.</p>
+  <p>Official breach notice sources for all 50 states and the District of Columbia. The table tracks where notices are reported, not where an incident occurred. A missing feed does not mean a state had no incidents.</p>
   <div class="state-coverage__summary" aria-label="Audit totals">
     <span><strong>{count('automatic')}</strong> Automatic</span>
     <span><strong>{count('periodic')}</strong> Periodic</span>
@@ -36,6 +37,7 @@ const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
       </tr>
     ))}</tbody>
   </table>
+  <p data-state-audit-methodology><strong>Last full coverage audit:</strong> <time datetime={auditDate}>{auditLabel}</time>. We recheck all 50 states and the District of Columbia every 30 days. The dates in the table show the latest verified notices and source checks, not the date of the full audit.</p>
   <p>Dates use the official source’s available date field as explained in each row. They are not comparable as attack dates. National incidents, federal filings, and media reports are listed separately.</p>
 </section>
 <script>
