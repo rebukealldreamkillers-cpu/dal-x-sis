@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { breakingStoryKey, indexReport, matchesReport } from '../src/components/cyber-archive-index.js';
+import { breakingStoryKey, indexReport, matchesReport, stateFilingKey } from '../src/components/cyber-archive-index.js';
 
 const archive = JSON.parse(readFileSync(new URL('../public/cybersecurity-data/archive-snapshot.json', import.meta.url), 'utf8'));
 const canonical = archive.items.find((row) => row.url === 'https://therecord.media/fbi-cyberattack-data-breach');
@@ -40,4 +40,12 @@ test('FinCEN and Treasury names find the November 24 incident disclosure once', 
   for (const query of ['FinCEN', 'Financial Crimes Enforcement Network', 'Treasury Department', 'BSA E-Filing']) {
     assert.deepEqual(archive.items.filter((row) => search(row, query)).filter((row) => row.title.startsWith('FinCEN')), fincen);
   }
+});
+
+
+test('separate state case IDs survive when entity and date match', () => {
+  const matching = archive.items.filter(r => r.sourceId === 'il' && r.date === '2026-11-30' && r.title === 'CARLE FOUNDATION HOSPITAL');
+  assert.deepEqual(matching.map(stateFilingKey).sort(), ['il:26-11-1708','il:26-11-1709']);
+  const ma = archive.items.filter(r => r.sourceId === 'ma' && r.date === '2026-11-20' && r.title === 'The Village Bank');
+  assert.deepEqual(ma.map(stateFilingKey).sort(), ['ma:2026:2055','ma:2026:2063']);
 });
