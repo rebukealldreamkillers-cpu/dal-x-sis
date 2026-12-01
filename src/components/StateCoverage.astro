@@ -1,18 +1,20 @@
 ---
 import coverage from '../data/stateCyberCoverage.json';
+const feedIds: Record<string, string> = { CA: 'breach', ID: 'id', IA: 'ia', OR: 'or', SC: 'sc', VT: 'vt', WA: 'wa' };
+const auditDate = '2026-11-21';
 const modes = { automatic: 'Automatic', periodic: 'Periodic', unavailable: 'Unavailable' };
 const count = (key: string) => coverage.filter((row) => row.status === key).length;
 const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
 ---
 <section id="state-coverage" class="state-coverage" aria-labelledby="state-coverage-title">
   <h2 id="state-coverage-title">State breach notice coverage</h2>
-  <p>All 50 states and the District of Columbia, audited <time datetime="2026-11-21">November 21, 2026</time>. The table tracks official notice registers, not where an incident occurred. A missing feed does not mean a state had no incidents.</p>
+  <p>All 50 states and the District of Columbia, with a baseline audit on <time datetime={auditDate}>November 21, 2026</time>. The table tracks official notice registers, not where an incident occurred. A missing feed does not mean a state had no incidents.</p>
   <div class="state-coverage__summary" aria-label="Audit totals">
     <span><strong>{count('automatic')}</strong> Automatic</span>
     <span><strong>{count('periodic')}</strong> Periodic</span>
     <span><strong>{count('unavailable')}</strong> Unavailable for current ingest</span>
   </div>
-  <p><strong>Automatic:</strong> the ticker checks the register through our shared cache. <strong>Periodic:</strong> the archive contains a reviewed import or sample, not an automatic feed. <strong>Unavailable:</strong> no usable current statewide public register was verified. Some rows still link to older archives or reporting instructions.</p>
+  <p><strong>Automatic:</strong> the newest verified notice date and last successful check refresh with the ticker feed. <strong>Periodic:</strong> a manual source review, not an automatic feed. A manual check is due after seven days. <strong>Unavailable:</strong> no usable current statewide public register was verified. Some rows still link to older archives or reporting instructions.</p>
   <div class="state-coverage__filters" hidden>
     <label>Find a state<input type="search" data-state-query placeholder="State name or code"></label>
     <label>Connection<select data-state-mode><option value="">All statuses</option><option value="automatic">Automatic</option><option value="periodic">Periodic</option><option value="unavailable">Unavailable</option></select></label>
@@ -21,10 +23,15 @@ const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
   <table aria-label="Official breach notice sources by jurisdiction">
     <thead><tr><th scope="col">Jurisdiction</th><th scope="col" class="state-coverage__connection">Connection</th><th scope="col">Newest date verified</th><th scope="col">Official source and finding</th></tr></thead>
     <tbody>{sorted.map((row) => (
-      <tr data-state-row data-jurisdiction={row.state} data-state-code={row.code} data-mode={row.status}>
+      <tr data-state-row data-jurisdiction={row.state} data-state-code={row.code} data-mode={row.status} data-state-feed={feedIds[row.code]} data-saved-date={row.newest ?? ''} data-manual-check={row.status === 'periodic' ? ('checkedOn' in row ? row.checkedOn : auditDate) : undefined}>
         <th scope="row">{row.state}</th>
         <td class="state-coverage__connection" data-label="Connection"><span class:list={['state-coverage__badge', row.status]}>{modes[row.status as keyof typeof modes]}</span></td>
-        <td data-label="Newest date verified">{row.newest ? <time datetime={row.newest}>{row.newest}</time> : 'Not verified'}</td>
+        <td data-label="Newest date verified">
+          <time data-state-newest datetime={row.newest ?? undefined} hidden={!row.newest}>{row.newest}</time>
+          {!row.newest && 'Not verified'}
+          {row.status === 'automatic' && <small data-state-check>Saved date. Live check pending.</small>}
+          {row.status === 'periodic' && <small data-state-check>Last manual review: {'checkedOn' in row ? String(row.checkedOn) : auditDate}.</small>}
+        </td>
         <td data-label="Official source and finding"><a href={row.url} target="_blank" rel="noopener noreferrer">Official source<span class="state-sr-only"> for {row.state}</span></a><span class="state-note">{row.note}</span></td>
       </tr>
     ))}</tbody>
@@ -32,6 +39,9 @@ const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
   <p>Dates use the official source’s available date field as explained in each row. They are not comparable as attack dates. National incidents, federal filings, and media reports are listed separately.</p>
 </section>
 <script>
+  import { onCyberFeed } from './cyber-live-state.js';
+  import { automaticState, manualReviewDue } from './cyber-state-freshness.js';
+  const easternCheck = new Intl.DateTimeFormat('en-US', { timeZone:'America/New_York', month:'short', day:'numeric', hour:'numeric', minute:'2-digit', timeZoneName:'short' });
   const section = document.querySelector<HTMLElement>('.state-coverage');
   if (section) {
     const form = section.querySelector<HTMLElement>('.state-coverage__filters');
@@ -39,6 +49,28 @@ const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
     const mode = section.querySelector<HTMLSelectElement>('[data-state-mode]');
     const count = section.querySelector<HTMLElement>('[data-state-count]');
     const rows = Array.from(section.querySelectorAll<HTMLElement>('[data-state-row]'));
+    onCyberFeed(({ feed, delayed }) => {
+      for (const row of rows) {
+        const check = row.querySelector<HTMLElement>('[data-state-check]');
+        if (!check) continue;
+        const manual = row.dataset.manualCheck;
+        const key = row.dataset.stateFeed;
+        if (manual) {
+          check.textContent = `Last manual review: ${manual}.${manualReviewDue(manual) ? ' Review due.' : ''}`;
+        } else if (key) {
+          const state = automaticState(row.dataset.savedDate ?? '', feed?.feedHealth?.[key], feed?.generatedAt, delayed);
+          const latest = row.querySelector<HTMLTimeElement>('[data-state-newest]');
+          if (latest && state.newest) {
+            latest.dateTime = state.newest;
+            latest.textContent = state.newest;
+            latest.hidden = false;
+          }
+          check.textContent = state.checkedAt
+            ? `${state.status}. Last successful check: ${easternCheck.format(new Date(state.checkedAt))}.`
+            : `${state.status}. Showing saved date.`;
+        }
+      }
+    });
     if (form && query && mode && count) {
       form.hidden = false;
       const filter = () => {
@@ -57,6 +89,7 @@ const sorted = [...coverage].sort((a,b)=>a.state.localeCompare(b.state));
 </script>
 <style>
   .state-coverage{margin-block:clamp(2.5rem,6vw,5rem);scroll-margin-top:1rem;overflow-wrap:anywhere}
+  .state-coverage small{display:block;margin-top:.25rem;color:#ded4cd;font-size:.78rem}
   .state-coverage [hidden]{display:none!important}
   .state-coverage h2{font-size:clamp(1.8rem,5vw,3rem);line-height:1.1;margin:.3rem 0 .8rem}
   .state-coverage p{line-height:1.55;margin:.7rem 0;color:#ded4cd;max-width:82ch}
