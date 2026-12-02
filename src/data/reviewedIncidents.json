@@ -343,10 +343,10 @@
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
     "date": "2026-11-23",
     "title": "Colorado takes myColorado digital ID app offline after unauthorized access",
-    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Nov. 28 the state said direct notifications were expected to begin Nov. 30.",
+    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Dec. 1 the state said it had given Experian the data needed to mail notification letters, expected to begin later this week.",
     "affected": "OIT estimates that roughly 100,000 people had data involved. The accessed files included user-uploaded PDFs and photos of documents such as passports, vehicle registrations, and insurance cards. Payment information was not involved.",
-    "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. Denver7 quoted the agency’s revised notification schedule.",
-    "unknown": "The final count, entry method, attribution, and app restoration date have not been disclosed.",
+    "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. KOAA quoted the agency’s Dec. 1 statement on the notification delay, and CBS Colorado reported the agency’s status.",
+    "unknown": "The final count, entry method, attribution, letter mailing date, and app restoration date have not been disclosed.",
     "sources": [
       {
         "label": "Colorado Office of Information Technology",
@@ -363,6 +363,14 @@
       {
         "label": "Denver7, quoting Colorado OIT’s Nov. 28 statement",
         "url": "https://www.denver7.com/news/local-news/direct-notifications-to-mycolorado-users-affected-by-cybersecurity-incident-to-go-out-monday"
+      },
+      {
+        "label": "KOAA, quoting Colorado OIT’s Dec. 1 statement",
+        "url": "https://www.koaa.com/news/local-news/impacted-mycolorado-users-still-waiting-for-data-breach-update-no-timeline-yet-for-getting-app-back-online"
+      },
+      {
+        "label": "CBS Colorado",
+        "url": "https://www.cbsnews.com/colorado/news/questions-remain-two-weeks-after-mycolorado-cyber-security-incident/"
       }
     ],
     "timeline": [
@@ -401,11 +409,20 @@
           "label": "Denver7, quoting Colorado OIT’s Nov. 28 statement",
           "url": "https://www.denver7.com/news/local-news/direct-notifications-to-mycolorado-users-affected-by-cybersecurity-incident-to-go-out-monday"
         }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Notification update",
+        "fact": "OIT said it gave Experian the data for about 100,000 affected people and expects letters to begin later this week. It said the Nov. 30 start date was an error that did not account for address verification. The app remains offline with no restoration date.",
+        "source": {
+          "label": "KOAA, quoting Colorado OIT’s Dec. 1 statement",
+          "url": "https://www.koaa.com/news/local-news/impacted-mycolorado-users-still-waiting-for-data-breach-update-no-timeline-yet-for-getting-app-back-online"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-11-28"
+    "lastUpdated": "2026-12-01"
   },
   {
     "id": "u-s-ports-report-a-surge-in-attempted-cyberattacks",
@@ -1627,5 +1644,157 @@
       }
     ],
     "lastUpdated": "2026-08-07"
+  },
+  {
+    "id": "osaic-wealth-state-breach-notices-november-2026",
+    "date": "2026-11-30",
+    "topic": "national-cyber",
+    "title": "Osaic Wealth reports unauthorized access affecting 3.3 million people",
+    "evidence": "State breach notice",
+    "happened": "Osaic Wealth, a Scottsdale, Arizona broker-dealer and investment adviser, said an unauthorized party accessed some of its systems and client data between Nov. 1 and Nov. 9. It detected possible unauthorized access on Nov. 9 and began mailing notices on Nov. 25.",
+    "affected": "Oregon’s database lists 3,336,120 people. Notice samples list names, Social Security numbers, account numbers, phone numbers and email addresses.",
+    "confirmed": "Osaic’s filings with the California Attorney General and the Oregon Department of Justice, both listed Nov. 30. SecurityWeek reported the Oregon count.",
+    "unknown": "Who carried out the intrusion, how access was gained, and whether any data was misused. The Oregon database reflects the initial report, and the count can change.",
+    "sources": [
+      {
+        "label": "California Attorney General",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+      },
+      {
+        "label": "Oregon Department of Justice",
+        "url": "https://justice.oregon.gov/consumer/databreach/"
+      },
+      {
+        "label": "SecurityWeek",
+        "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "kind": "Notices mailed",
+        "fact": "Osaic began notifying affected people by mail, according to its Oregon filing.",
+        "source": {
+          "label": "Oregon Department of Justice",
+          "url": "https://justice.oregon.gov/consumer/databreach/"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "State filing",
+        "fact": "Osaic filed with California and Oregon. The California filing lists the breach dates as Nov. 1 to Nov. 9, and Oregon lists 3,336,120 people.",
+        "source": {
+          "label": "California Attorney General",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "Press report",
+        "fact": "SecurityWeek reported the count and said no cybercrime group had claimed the hack.",
+        "source": {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "luminis-health-confirms-data-removed-in-august-attack",
+    "date": "2026-11-30",
+    "topic": "national-cyber",
+    "title": "Luminis Health confirms data was removed in August attack",
+    "evidence": "Health system notice",
+    "happened": "Luminis Health, a Maryland health system, posted a HIPAA substitute notice on Nov. 30. It said an unauthorized third party accessed and removed data from its network between Aug. 16 and Aug. 31, a cyber incident it first disclosed Sept. 1.",
+    "affected": "Data that may be involved includes names, dates of birth, addresses, medical record numbers, diagnoses, test results, treatment, insurance and billing information. For some people it may include Social Security numbers, driver’s license numbers and financial account information. The incident disrupted MyChart and phone systems until Oct. 8.",
+    "confirmed": "Luminis Health’s own cybersecurity incident page and breach notice, as reported by Becker’s Hospital Review. It said the system storing patient records was not affected and it knows of no misuse.",
+    "unknown": "How many people are affected, who carried out the attack, and whether a ransom was involved.",
+    "sources": [
+      {
+        "label": "Luminis Health",
+        "url": "https://www.luminishealth.org/en/cybersecurity-incident-update?language_content_entity=en"
+      },
+      {
+        "label": "Becker’s Hospital Review",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/luminis-health-issues-breach-notice-after-cyberattack/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-01",
+        "kind": "First disclosure",
+        "fact": "Luminis Health publicly disclosed a cybersecurity incident that disrupted MyChart and phone systems.",
+        "source": {
+          "label": "Becker’s Hospital Review",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/luminis-health-issues-breach-notice-after-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-10-08",
+        "kind": "Service status",
+        "fact": "Luminis Health said its systems had been restored.",
+        "source": {
+          "label": "Luminis Health",
+          "url": "https://www.luminishealth.org/en/node/52921?language_content_entity=en"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Confirmation",
+        "fact": "Luminis Health posted a HIPAA substitute notice and said data was accessed and removed between Aug. 16 and Aug. 31. It did not give a count.",
+        "source": {
+          "label": "Luminis Health",
+          "url": "https://www.luminishealth.org/en/cybersecurity-incident-update?language_content_entity=en"
+        }
+      }
+    ],
+    "lastUpdated": "2026-11-30"
+  },
+  {
+    "id": "waterbury-public-schools-accounts-accessed-in-attempted-ransomware",
+    "date": "2026-12-01",
+    "topic": "national-cyber",
+    "title": "Waterbury schools report about 1,500 accounts accessed in attempted ransomware",
+    "evidence": "Officials’ statements to press",
+    "happened": "Waterbury, Connecticut officials said hackers accessed about 1,500 of roughly 3,500 school district accounts starting Nov. 25 in what they believe was an attempt at ransomware. The district took systems offline and said the operation was stopped before ransomware was deployed.",
+    "affected": "Email and human resources documents may have been accessed. The mayor said protected personal information is not believed to be involved. School ran with limited disruption, including phones and meal service.",
+    "confirmed": "Mayor Paul Pernerewski’s Dec. 1 briefing, as reported by WTNH and FOX61. CT Insider reported the FBI and CISA are involved. A city or district statement was not located.",
+    "unknown": "Which data was taken, how the attackers got in, who they are, and the final impact. The mayor said identifying what was accessed could take about a month.",
+    "sources": [
+      {
+        "label": "WTNH",
+        "url": "https://www.wtnh.com/news/connecticut/new-haven/mayor-to-hold-press-conference-on-cybersecurity-incident-identified-by-waterbury-public-schools/amp/"
+      },
+      {
+        "label": "FOX61",
+        "url": "https://www.fox61.com/article/news/education/waterbury-school-district-hit-by-attempted-ransomware-attack-1500-employee-accounts-breached/520-9ee828b2-1af9-43d1-af0f-f78c03901670"
+      },
+      {
+        "label": "CT Insider",
+        "url": "https://www.ctinsider.com/waterbury/article/waterbury-schools-cyberattack-investigation-22557047.php"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "kind": "First reports",
+        "fact": "CT Insider reported the district had taken affected systems offline, and that the FBI and CISA were working with the city.",
+        "source": {
+          "label": "CT Insider",
+          "url": "https://www.ctinsider.com/waterbury/article/waterbury-schools-cyberattack-investigation-22557047.php"
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Scope",
+        "fact": "The mayor said about 1,500 of roughly 3,500 accounts were accessed and the operation was halted before ransomware.",
+        "source": {
+          "label": "WTNH",
+          "url": "https://www.wtnh.com/news/connecticut/new-haven/mayor-to-hold-press-conference-on-cybersecurity-incident-identified-by-waterbury-public-schools/amp/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-01"
   }
 ]
