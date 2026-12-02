@@ -1896,9 +1896,9 @@
     "title": "Proliance Surgeons reports a breach affecting 1,689,801 people",
     "evidence": "Confirmed compromise",
     "happened": "The Seattle provider reported unauthorized activity found Sept. 2, with filings dating the breach from July 30. It disclosed the incident publicly Nov. 7, began notifying people Nov. 10, and filed with the Oregon Department of Justice Nov. 30.",
-    "affected": "Oregon DOJ lists 1,689,801 people affected. The company notice says patients, employees and contractors may be affected, with names, health and insurance information, and for some people Social Security numbers.",
+    "affected": "Oregon DOJ lists 1,689,801 people affected. The company notice says patients, employees and contractors may be affected. Reports differ on Social Security numbers: SecurityWeek says some people had them exposed, while The HIPAA Journal, citing the notice filed with the California Attorney General, says Social Security, driver’s license and financial account information were not in the impacted files. Names, birth dates, medical record numbers, diagnostic and insurance information are reported.",
     "confirmed": "The Oregon Department of Justice breach listing and the company notice, as reported by SecurityWeek.",
-    "unknown": "Entry method and the attacker. Payouts King claimed an Aug. 18 attack and says it stole 6 TB. The company has not confirmed that claim. The Oregon count may not be limited to Oregon residents.",
+    "unknown": "Whether Social Security numbers were involved, the entry method, and the attacker. The California filing lists July 30 as the breach date and The HIPAA Journal reports access began July 26. Payouts King claimed an Aug. 18 attack and says it stole 6 TB. The company has not confirmed that claim.",
     "sources": [
       {
         "label": "Oregon Department of Justice listing",
@@ -1907,6 +1907,14 @@
       {
         "label": "SecurityWeek",
         "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+      },
+      {
+        "label": "California Attorney General filing",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633493"
+      },
+      {
+        "label": "The HIPAA Journal",
+        "url": "https://www.hipaajournal.com/proliance-surgeons-data-breach/"
       }
     ],
     "timeline": [
@@ -1917,6 +1925,15 @@
         "source": {
           "label": "Oregon Department of Justice listing",
           "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Filing",
+        "fact": "Also filed a sample notice with the California Attorney General, listing a July 30 breach date.",
+        "source": {
+          "label": "California Attorney General filing",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633493"
         }
       },
       {
