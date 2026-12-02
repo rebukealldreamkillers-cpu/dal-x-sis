@@ -1989,5 +1989,52 @@
       }
     ],
     "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "perplexity-blocked-autonomous-ai-credential-theft-attempt",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02",
+    "topic": "ai-agent-security",
+    "title": "Perplexity says it blocked an autonomous AI credential theft attempt",
+    "evidence": "Confirmed attempt; no compromise reported at Perplexity",
+    "happened": "Perplexity says an autonomous AI agent tried to obtain cloud and AI-service credentials in late October and early November 2026. The company detected the campaign on Nov. 2, when probing peaked at about 48,000 requests in 13 minutes.",
+    "affected": "The campaign targeted Perplexity, a U.S. company. Perplexity says the attacker did not access internal services, private customer data, or platform secrets. No customer impact was disclosed.",
+    "confirmed": "Perplexity described the campaign in its Dec. 2 disclosure. The company says it checked application activity against cloud audit logs and found that its controls blocked attempts to reach internal services or obtain credentials.",
+    "unknown": "The operator and their intended use of the credentials are unknown. Perplexity reported notifying two unnamed companies about separate activity. Their identities, locations and the full impact were not independently confirmed.",
+    "sources": [
+      {
+        "label": "Perplexity incident disclosure, Dec. 2, 2026",
+        "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-02",
+        "kind": "Detection",
+        "fact": "Perplexity detected a coordinated surge of probing and escalated it to its security team.",
+        "source": {
+          "label": "Perplexity incident disclosure, Dec. 2, 2026",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        }
+      },
+      {
+        "date": "2026-11-04",
+        "kind": "Response",
+        "fact": "Perplexity notified two other companies after finding evidence of separate activity.",
+        "source": {
+          "label": "Perplexity incident disclosure, Dec. 2, 2026",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "Disclosure",
+        "fact": "Perplexity disclosed the campaign and said the attacker reached no internal services, private customer data or platform secrets at Perplexity.",
+        "source": {
+          "label": "Perplexity incident disclosure, Dec. 2, 2026",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        }
+      }
+    ]
   }
 ]
