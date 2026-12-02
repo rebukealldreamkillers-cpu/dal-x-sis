@@ -1796,5 +1796,181 @@
       }
     ],
     "lastUpdated": "2026-12-01"
+  },
+  {
+    "id": "east-greenwich-ri-town-systems-offline-after-cyber-incident",
+    "date": "2026-12-01",
+    "topic": "national-cyber",
+    "title": "East Greenwich, Rhode Island takes town computer systems offline after cyber incident",
+    "evidence": "Officials’ statements to press",
+    "happened": "Town Manager Andy Nota said an incident detected Nov. 25 led the town to take all local computer systems offline. Email, online payments and permitting are disrupted. 911 and other emergency services continue with help from outside agencies. Rhode Island State Police and state and federal officials are involved.",
+    "affected": "Town services, including email, online payments and permitting. The town said it does not yet know whether personal information was involved. It said it will notify people if the investigation finds it was.",
+    "confirmed": "Town Manager statements on Dec. 1, reported by East Greenwich News and WPRI. East Greenwich News also described the incident as ransomware. The town’s quoted statements do not use that word. A town statement was not located.",
+    "unknown": "Whether data was accessed, who is responsible, how the attackers got in, and when unauthorized activity began. The town manager said it may predate Nov. 25. Restoration could take weeks.",
+    "sources": [
+      {
+        "label": "East Greenwich News",
+        "url": "https://eastgreenwichnews.com/town-hit-by-cyber-attack/"
+      },
+      {
+        "label": "WPRI",
+        "url": "https://www.wpri.com/news/local-news/west-bay/east-greenwich-investigating-cybersecurity-incident-that-disrupted-services/amp/"
+      },
+      {
+        "label": "East Greenwich News, recovery report",
+        "url": "https://eastgreenwichnews.com/town-employees-work-around-disruptions-after-ransomware-attack/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "kind": "Detection",
+        "fact": "The town learned of the incident and took systems offline.",
+        "source": {
+          "label": "East Greenwich News",
+          "url": "https://eastgreenwichnews.com/town-hit-by-cyber-attack/"
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Disclosure",
+        "fact": "The town manager announced the incident and said email, payments and permitting were down.",
+        "source": {
+          "label": "WPRI",
+          "url": "https://www.wpri.com/news/local-news/west-bay/east-greenwich-investigating-cybersecurity-incident-that-disrupted-services/amp/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "shook-hardy-bacon-employee-computer-accessed-files-copied",
+    "date": "2026-11-25",
+    "topic": "national-cyber",
+    "title": "Shook, Hardy & Bacon reports files copied after a social engineering attack",
+    "evidence": "Confirmed compromise",
+    "happened": "The law firm told the California Attorney General that on Oct. 27, 2026 an employee was targeted by a social engineering attack. An unauthorized actor accessed the employee’s computer and copied a small number of files. The firm finished reviewing the files Nov. 3 and notified law enforcement.",
+    "affected": "People whose data the firm held while providing legal services to an unnamed client. A Texas Attorney General listing, as reported by BreachNews, shows 631 Texans and includes Social Security, medical and date of birth information.",
+    "confirmed": "The firm’s sample notice letter on file with the California Attorney General, filed Nov. 25.",
+    "unknown": "The total number affected, the client, and who the attacker is. A leak site claim reported by BreachNews is unverified and is not used here.",
+    "sources": [
+      {
+        "label": "California Attorney General filing",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633428"
+      },
+      {
+        "label": "Sample notice letter",
+        "url": "https://oag.ca.gov/system/files/SHB%20Sample%20Notification%20letter.pdf"
+      },
+      {
+        "label": "BreachNews, Texas listing",
+        "url": "https://breachnews.com/breaches/shook-hardy-bacon-data-breach-leakeddata-claim/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-27",
+        "kind": "Compromise",
+        "fact": "An employee was targeted and files were copied.",
+        "source": {
+          "label": "Sample notice letter",
+          "url": "https://oag.ca.gov/system/files/SHB%20Sample%20Notification%20letter.pdf"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Disclosure",
+        "fact": "The firm filed its notice with the California Attorney General.",
+        "source": {
+          "label": "California Attorney General filing",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633428"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "proliance-surgeons-breach-1-69-million-oregon-doj",
+    "date": "2026-11-30",
+    "topic": "national-cyber",
+    "title": "Proliance Surgeons reports a breach affecting 1,689,801 people",
+    "evidence": "Confirmed compromise",
+    "happened": "The Seattle provider reported unauthorized activity found Sept. 2, with filings dating the breach from July 30. It disclosed the incident publicly Nov. 7, began notifying people Nov. 10, and filed with the Oregon Department of Justice Nov. 30.",
+    "affected": "Oregon DOJ lists 1,689,801 people affected. The company notice says patients, employees and contractors may be affected, with names, health and insurance information, and for some people Social Security numbers.",
+    "confirmed": "The Oregon Department of Justice breach listing and the company notice, as reported by SecurityWeek.",
+    "unknown": "Entry method and the attacker. Payouts King claimed an Aug. 18 attack and says it stole 6 TB. The company has not confirmed that claim. The Oregon count may not be limited to Oregon residents.",
+    "sources": [
+      {
+        "label": "Oregon Department of Justice listing",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "SecurityWeek",
+        "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-02",
+        "kind": "Discovery",
+        "fact": "The company discovered unauthorized activity.",
+        "source": {
+          "label": "Oregon Department of Justice listing",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Filing",
+        "fact": "Filed with the Oregon DOJ, listing 1,689,801 affected.",
+        "source": {
+          "label": "Oregon Department of Justice listing",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "omni-insurance-company-breach-1-49-million-oregon-doj",
+    "date": "2026-11-25",
+    "topic": "national-cyber",
+    "title": "Omni Insurance Company reports a breach affecting 1,491,437 people",
+    "evidence": "Confirmed compromise; incident type not specified",
+    "happened": "Omni Insurance Company filed a breach report with the Oregon Department of Justice on Nov. 25. It lists the breach as Oct. 8 to Oct. 11, 2026, discovered Oct. 10, with notices sent Nov. 25.",
+    "affected": "Oregon DOJ lists 1,491,437 people affected. The listing does not say what information was involved.",
+    "confirmed": "The Oregon Department of Justice breach listing, as reported by SecurityWeek.",
+    "unknown": "The type of incident, the data involved, the attacker, and how many affected people live in Oregon. SecurityWeek found no group claiming credit.",
+    "sources": [
+      {
+        "label": "Oregon Department of Justice listing",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "SecurityWeek",
+        "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-10",
+        "kind": "Discovery",
+        "fact": "Omni detected the incident.",
+        "source": {
+          "label": "Oregon Department of Justice listing",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Filing",
+        "fact": "Filed with the Oregon DOJ and sent notices.",
+        "source": {
+          "label": "Oregon Department of Justice listing",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
   }
 ]
