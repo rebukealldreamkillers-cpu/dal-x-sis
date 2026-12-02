@@ -76,6 +76,7 @@ class NewsDiscoveryTest(unittest.TestCase):
             'Ransomware Attacks Spike 23% in October with Recovery Taking Weeks',
             'Cybersecurity roundup: hospitals hit by ransomware',
             'News Wrap: College Board investigating AI cyberattack',
+            'Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge',
             'Cook County Circuit Court portal down due to cybersecurity incident',
         ]
         now = feed.timestamp('2026-11-29T18:00:00Z')
