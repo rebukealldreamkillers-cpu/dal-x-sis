@@ -32,6 +32,13 @@ const initial = buildRollingBrief(mergeReporting(archive));
       <p class="brief__latest-meta"><span data-daily-detail hidden></span> <span data-daily-record hidden></span> <span data-daily-time>Reporting days use Eastern Time</span></p>
     </div>
   </div>
+  <aside id="reuters-incident-response" class="brief__context" aria-labelledby="reuters-context-title">
+    <p class="brief__kicker">Reporting context · Reuters · <time datetime="2026-11-30">November 30, 2026</time></p>
+    <h3 id="reuters-context-title">Why public disclosures and response demand can diverge</h3>
+    <p>Reuters surveyed 16 firms across cybersecurity, technology and insurance. Most reported more incidents in October, and some incident response firms turned away new clients. Others reported flat incident counts or no increase in severe cases. Experts Reuters interviewed pointed to AI tools as one factor.</p>
+    <p><strong>How to read this alongside DAL-X:</strong> Reuters describes what the firms it surveyed were seeing. DAL-X counts public disclosures, not all attacks or requests for help. Responders can get busier without a matching rise in public notices. The survey does not establish a U.S. attack rate or show whether AI was used in any specific case on this page.</p>
+    <a href="https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/">Read Raphael Satter’s reporting at Reuters</a>
+  </aside>
 </section>
 <script>
   import './cyber-daily-brief-client.js';
@@ -83,6 +90,10 @@ const initial = buildRollingBrief(mergeReporting(archive));
 .brief__latest-copy{margin:0;font-size:.86rem;line-height:1.5;color:#e2d7cf}
 .brief__latest-meta{margin:.15rem 0 0;font-size:.76rem;line-height:1.5;color:#ad9e94}
 .brief__latest-meta a{color:#f4b88f}
+.brief__context{margin-top:1.25rem;padding:clamp(.9rem,2.5vw,1.4rem);border:1px solid #4b3a31;border-inline-start:3px solid #d87745;border-radius:.45rem;background:#1e1916;scroll-margin-top:1.5rem}
+.brief__context h3{margin:.4rem 0 .55rem;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.3;color:#f2ebe6}
+.brief__context p:not(.brief__kicker){max-width:76ch;font-size:.9rem;line-height:1.6;color:#e2d7cf;margin:0 0 .55rem}
+.brief__context a{display:inline-flex;align-items:center;min-height:44px;color:#f4b88f;font-size:.88rem;text-decoration:underline;text-underline-offset:.18em}
 .brief :is(summary,a,li[tabindex]):focus-visible{outline:2px solid #f6a26d;outline-offset:2px}
 @media(max-width:820px){.brief__top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.brief__stats{grid-template-columns:minmax(0,1fr);gap:.8rem}.brief__stats li{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem}.brief__stat-context{flex-basis:100%}}
