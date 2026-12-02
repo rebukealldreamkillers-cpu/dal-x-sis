@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CyberWeeklySignup from '../../components/CyberWeeklySignup.astro';
 ---
 <Base title="U.S. Cybersecurity Weekly Brief: Sample" description="Read a free sample of the DAL-X weekly cybersecurity brief: three sourced developments, what is confirmed, and what to watch next.">
   <main class="container weekly-brief" id="weekly-brief">
@@ -8,6 +9,7 @@ import Base from '../../layouts/Base.astro';
       <p class="eyebrow">Jochanni Labs · Sample edition</p>
       <h1>U.S. Cybersecurity Weekly Brief</h1>
       <p class="lede">Three public developments worth bringing to your team, with the original sources and what to watch next.</p>
+      <p><a href="#signup">Get the weekly email</a></p>
       <p class="edition"><time datetime="2026-12-01">December 1, 2026</time> · Published facts as of this edition</p>
     </header>
     <article aria-label="December 1 sample edition">
@@ -33,11 +35,7 @@ import Base from '../../layouts/Base.astro';
         <p class="links"><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">CISA’s November 30 advisory</a><a href="/cybersecurity#cyber-archive-title">Browse the reports</a></p>
       </section>
     </article>
-    <aside id="signup" aria-labelledby="signup-title">
-      <h2 id="signup-title">Free weekly email</h2>
-      <p>Signup is not open yet. The sample and the public tracker are free to read.</p>
-      <a href="/cybersecurity">Back to the tracker</a>
-    </aside>
+    <CyberWeeklySignup id="signup" />
   </main>
 </Base>
 <style>
@@ -55,5 +53,4 @@ import Base from '../../layouts/Base.astro';
   article section{border-top:1px solid #503e32;padding:1.25rem 0}
   .links{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.1rem;margin-bottom:0}
   .links a{display:inline-flex;align-items:center;min-height:44px}
-  aside{margin-top:.75rem;padding:clamp(1rem,3vw,1.5rem);background:#201916;border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;scroll-margin-top:1rem}
 </style>

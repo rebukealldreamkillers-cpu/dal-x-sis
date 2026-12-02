@@ -7,6 +7,7 @@ import CyberNumbers from '../components/CyberNumbers.astro';
 import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
 import CyberNationalList from '../components/CyberNationalList.astro';
+import CyberWeeklySignup from '../components/CyberWeeklySignup.astro';
 ---
 <Base title="U.S. Cybersecurity Updates" description="National cyber incident reporting and a searchable archive of public breach notices and federal advisories.">
   <main class="container cyber-updates-page">
@@ -29,10 +30,7 @@ import CyberNationalList from '../components/CyberNationalList.astro';
         </div>
       </div>
       <p class="cyber-updates-note">This page reports public disclosures. It is not live attack telemetry.</p>
-      <aside id="weekly-email" class="cyber-weekly-callout" aria-labelledby="cyber-weekly-title">
-        <div><h2 id="cyber-weekly-title">U.S. Cybersecurity Weekly Brief</h2><p>The strongest sourced findings of the week, what they confirm, and what to watch next. Email signup is not open yet.</p></div>
-        <a href="/cybersecurity/weekly-brief">Read the free sample</a>
-      </aside>
+      <CyberWeeklySignup showSample />
     </header>
     <CyberTicker />
     <CyberDailyBrief />
@@ -138,11 +136,6 @@ import CyberNationalList from '../components/CyberNationalList.astro';
 .cyber-updates-why p{font-size:.92rem;margin:0;color:#d6cac1}
 .cyber-updates-note{font:.74rem/1.5 ui-monospace,monospace!important;color:#a99a90!important;margin-top:.8rem!important}
 @media(max-width:760px){.cyber-updates-why{grid-template-columns:minmax(0,1fr)}}
-.cyber-weekly-callout{margin-top:1.15rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1.25rem;padding:.85rem clamp(.85rem,2vw,1.25rem);border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;background:#201916;scroll-margin-top:1rem}
-.cyber-weekly-callout h2{margin:0;color:#fff;font-size:1.05rem;line-height:1.35}
-.cyber-weekly-callout p{margin:.25rem 0 0;font-size:.88rem}
-.cyber-weekly-callout a{display:inline-flex;align-items:center;min-height:44px;color:#f4b88f;text-underline-offset:.18em;font-weight:600}
-.cyber-weekly-callout a:focus-visible{outline:2px solid #f6a26d;outline-offset:3px}
 .cyber-updates-page .overline{font:.75rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#f1a373}
 .national-updated{color:#1a120d;background:#f6a26d;border-radius:999px;padding:0 .5rem;font-weight:600}
 .national-updated time{color:inherit}

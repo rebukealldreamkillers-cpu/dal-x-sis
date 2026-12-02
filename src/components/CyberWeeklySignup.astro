@@ -1,0 +1,27 @@
+---
+const { id = 'weekly-email', showSample = false } = Astro.props;
+const signup = 'https://docs.google.com/forms/d/e/1FAIpQLSdd5H7gVJlMqPXNT04lg5y_3L6CYT4pxW00hMvGI6exMsTYBA/viewform';
+---
+<aside id={id} class="weekly-signup" aria-labelledby={`${id}-title`}>
+  <div>
+    <h2 id={`${id}-title`}>Get the free weekly brief</h2>
+    <p>One short email each week with sourced U.S. cybersecurity findings and what to watch next.</p>
+    <p class="fine-print">No Google account or payment needed. Unsubscribe anytime by replying.</p>
+  </div>
+  <div class="weekly-actions">
+    <a class="signup-button" href={signup}>Sign up free</a>
+    {showSample && <a class="sample-link" href="/cybersecurity/weekly-brief">Read the sample</a>}
+  </div>
+</aside>
+<style>
+  .weekly-signup{margin-top:1.15rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1.25rem;padding:clamp(.9rem,2vw,1.25rem);border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;background:#201916;scroll-margin-top:1rem;min-width:0}
+  .weekly-signup h2{margin:0;color:#fff;font-size:1.18rem;line-height:1.35}
+  .weekly-signup p{margin:.3rem 0 0;color:#e9ded6;line-height:1.5;font-size:.94rem}
+  .weekly-signup .fine-print{color:#c9b9ae;font-size:.82rem}
+  .weekly-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .85rem}
+  .weekly-actions a{display:inline-flex;min-height:44px;align-items:center;font-weight:650;font-size:.9rem;text-underline-offset:.18em}
+  .signup-button{background:#f6ac80;color:#1a120d;padding:0 .85rem;border-radius:.3rem;text-decoration:none}
+  .signup-button:hover{background:#ffd1b5;text-decoration:underline}
+  .sample-link{color:#f4b88f}
+  .weekly-actions a:focus-visible{outline:2px solid #f6a26d;outline-offset:3px}
+</style>
