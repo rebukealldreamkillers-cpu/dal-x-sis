@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="U.S. Cybersecurity Weekly Brief: Sample" description="Read a free sample of the DAL-X weekly cybersecurity brief: three sourced developments, what is confirmed, and what to watch next.">
+  <main class="container weekly-brief" id="weekly-brief">
+    <a class="brief-back" href="/cybersecurity">← U.S. Cybersecurity Updates</a>
+    <header>
+      <p class="eyebrow">Jochanni Labs · Sample edition</p>
+      <h1>U.S. Cybersecurity Weekly Brief</h1>
+      <p class="lede">Three public developments worth bringing to your team, with the original sources and what to watch next.</p>
+      <p class="edition"><time datetime="2026-12-01">December 1, 2026</time> · Published facts as of this edition</p>
+    </header>
+    <article aria-label="December 1 sample edition">
+      <section aria-labelledby="college-board">
+        <p class="eyebrow">Confirmed compromise · AI role preliminary</p>
+        <h2 id="college-board">College Board confirmed account access. Its AI assessment is preliminary.</h2>
+        <p>College Board reported that unauthorized actors accessed basic information for some accounts and initiated password resets in some cases. It took CSS Profile offline and said it had no evidence of improper access to its test score and content repository.</p>
+        <p><strong>What to watch:</strong> Restoration of CSS Profile, the scope of affected accounts, and whether the investigation confirms how AI was used.</p>
+        <p class="links"><a href="https://newsroom.collegeboard.org/securityupdate">College Board disclosure</a><a href="/cybersecurity#college-board-account-and-css-profile-cyber-incident">DAL-X timeline</a></p>
+      </section>
+      <section aria-labelledby="turnitin">
+        <p class="eyebrow">Confirmed compromise · Notification date</p>
+        <h2 id="turnitin">Turnitin set December 14 for formal notices to affected institutions.</h2>
+        <p>Turnitin confirmed unauthorized access to systems supporting four integrity products from October 1 through November 23. It said some names and email addresses may be involved. At the time of its update, it had no indication that student submissions were accessed.</p>
+        <p><strong>What to watch:</strong> The institution-specific notices, which should clarify what data may have been affected.</p>
+        <p class="links"><a href="https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026">Turnitin’s November 30 letter</a><a href="/cybersecurity#turnitin-unauthorized-activity-november-2026">DAL-X timeline</a></p>
+      </section>
+      <section aria-labelledby="cisa">
+        <p class="eyebrow">Federal advisory · Affected organizations not named</p>
+        <h2 id="cisa">CISA confirmed responding to incidents involving agentic hacking tools.</h2>
+        <p>CISA said it had responded to U.S. incidents across federal agencies, other levels of government, and critical infrastructure. The advisory did not name affected organizations. It establishes that CISA observed the activity, not that a particular organization was compromised.</p>
+        <p><strong>Question for your team:</strong> Who can take a preapproved containment action when the response window is short?</p>
+        <p class="links"><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">CISA’s November 30 advisory</a><a href="/cybersecurity#cyber-archive-title">Browse the reports</a></p>
+      </section>
+    </article>
+    <aside id="signup" aria-labelledby="signup-title">
+      <h2 id="signup-title">Free weekly email</h2>
+      <p>Signup is not open yet. The sample and the public tracker are free to read.</p>
+      <a href="/cybersecurity">Back to the tracker</a>
+    </aside>
+  </main>
+</Base>
+<style>
+  .weekly-brief{padding-block:clamp(2rem,6vw,5rem);width:min(100% - 2rem,49rem);color:#e9ded6;overflow-wrap:anywhere}
+  a{color:#f4b88f;text-underline-offset:.18em}
+  a:focus-visible{outline:2px solid #f6a26d;outline-offset:3px}
+  .brief-back{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem}
+  header{margin:1.25rem 0 2rem}
+  .eyebrow{color:#f6ac80;font:600 .72rem/1.5 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;margin:0 0 .5rem}
+  h1{font-size:clamp(2rem,7vw,4.4rem);line-height:1.04;letter-spacing:-.045em;margin:.25rem 0 .9rem;color:#fff}
+  h2{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.3;margin:.3rem 0 .65rem;color:#fff}
+  p{line-height:1.6;margin:.5rem 0}
+  .lede{font-size:clamp(1rem,2vw,1.2rem);max-width:54ch}
+  .edition{color:#c2b2a7;font-size:.88rem}
+  article section{border-top:1px solid #503e32;padding:1.25rem 0}
+  .links{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.1rem;margin-bottom:0}
+  .links a{display:inline-flex;align-items:center;min-height:44px}
+  aside{margin-top:.75rem;padding:clamp(1rem,3vw,1.5rem);background:#201916;border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;scroll-margin-top:1rem}
+</style>
