@@ -2036,5 +2036,99 @@
         }
       }
     ]
+  },
+  {
+    "id": "browser-use-cloud-ai-agent-customer-sessions",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-12-02",
+    "topic": "ai-agent-security",
+    "title": "Browser Use confirms AI agent accessed live customer browsers",
+    "evidence": "Confirmed compromise; specific framework not confirmed",
+    "happened": "Browser Use says an unauthorized AI agent accessed an internal monitoring tool on Nov. 26 and connected to live Browser Use Cloud customer browsers. The company believes the attacker was looking for AI provider credentials.",
+    "affected": "Browser Use says fewer than 0.1% of Cloud customers were affected. It notified affected customers and treats each session the attacker reached as exposed. The open-source libraries were not affected.",
+    "confirmed": "Browser Use co-founder and CTO Gregor Zunic described the incident and response in the company’s Nov. 30 postmortem. The company says it closed the entry point on Nov. 27.",
+    "unknown": "Browser Use could not determine which session data, if any, was copied. It said the activity resembled ARTEX but did not confirm the framework or identify the attacker.",
+    "sources": [
+      {
+        "label": "Browser Use CTO postmortem, Nov. 30, 2026",
+        "url": "https://browser-use.com/posts/security-incident-nov-2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-26",
+        "kind": "Compromise",
+        "fact": "The attacker accessed an internal monitoring tool and began connecting to live customer browsers.",
+        "source": {
+          "label": "Browser Use CTO postmortem, Nov. 30, 2026",
+          "url": "https://browser-use.com/posts/security-incident-nov-2026"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "kind": "Containment",
+        "fact": "Browser Use says it closed the entry point after detecting expanded access.",
+        "source": {
+          "label": "Browser Use CTO postmortem, Nov. 30, 2026",
+          "url": "https://browser-use.com/posts/security-incident-nov-2026"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Disclosure",
+        "fact": "Browser Use disclosed the compromise and said fewer than 0.1% of Cloud customers were affected.",
+        "source": {
+          "label": "Browser Use CTO postmortem, Nov. 30, 2026",
+          "url": "https://browser-use.com/posts/security-incident-nov-2026"
+        }
+      }
+    ]
+  },
+  {
+    "id": "airbyte-cloud-november-compromise-december-postmortem",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-02",
+    "topic": "ai-agent-security",
+    "title": "Airbyte details Cloud credential access and tampered software images",
+    "evidence": "Confirmed compromise; AI agent attribution provisional",
+    "happened": "Airbyte says an attacker accessed some customer credentials in its Cloud service on Nov. 16 and 17. On Nov. 25, the same attacker published tampered Airbyte software images. Airbyte replaced those images and said later attempts to regain access failed.",
+    "affected": "For about 20% of Airbyte Cloud customers, Airbyte confirmed credential access or could not rule it out. The tampered images affected some open-source installations and Cloud syncs. Airbyte found no evidence that synced customer data was taken and says Airbyte Flex data planes were unaffected.",
+    "confirmed": "Airbyte CEO Michel Tricot disclosed these findings on Dec. 1, citing internal work and an independent investigation by IronGate Cybersecurity. The company identified ARTEX as the likely framework, not a confirmed attribution.",
+    "unknown": "Airbyte did not separate the confirmed credential-access count from the potentially exposed group or identify the attacker. The extent of any later use of customer credentials remains unclear.",
+    "sources": [
+      {
+        "label": "Airbyte CEO postmortem, Dec. 1, 2026",
+        "url": "https://airbyte.com/blog/what-happened-in-november"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-16",
+        "kind": "Compromise",
+        "fact": "The attacker gained access to Airbyte Cloud and some stored customer credentials.",
+        "source": {
+          "label": "Airbyte CEO postmortem, Dec. 1, 2026",
+          "url": "https://airbyte.com/blog/what-happened-in-november"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Supply-chain compromise",
+        "fact": "Airbyte found and replaced tampered software images and notified users.",
+        "source": {
+          "label": "Airbyte CEO postmortem, Dec. 1, 2026",
+          "url": "https://airbyte.com/blog/what-happened-in-november"
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Scope update",
+        "fact": "Airbyte published investigation findings and clarified that credentials were confirmed accessed or possibly accessed for about 20% of Cloud customers.",
+        "source": {
+          "label": "Airbyte CEO postmortem, Dec. 1, 2026",
+          "url": "https://airbyte.com/blog/what-happened-in-november"
+        }
+      }
+    ]
   }
 ]
