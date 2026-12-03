@@ -165,10 +165,10 @@
     "topic": "national-cyber",
     "title": "Cook County Circuit Court Clerk shifts to paper filings after cyber incident",
     "evidence": "Confirmed disruption",
-    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. The clerk’s office says it will switch to paper-only operations beginning Nov. 30 while it restores services.",
-    "affected": "The CCC Portal and Enterprise Justice system were unavailable. The clerk said hearings would proceed as scheduled and filings could be made in person.",
-    "confirmed": "The Cook County Circuit Court Clerk confirmed the outage on its website and described the paper filing plan in a statement reported by CBS Chicago.",
-    "unknown": "The method, attribution, and restoration date were not disclosed. The clerk reported no indication that personal information was compromised.",
+    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. On Dec. 1 the clerk said the FBI determined it was a “ransomware issue.” The clerk’s office is operating on paper while it restores services.",
+    "affected": "The CCC Portal and Enterprise Justice (Odyssey) platforms were unavailable. Cook County’s separate GIS mapping server also went down, and the Bureau of Technology called that a cyberattack. Hearings proceed as scheduled and filings are made in person.",
+    "confirmed": "The clerk said the FBI determined the court incident was ransomware, as reported by WTTW and CBS Chicago. County officials confirmed the GIS outage was a cyberattack. The FBI said it is aware and in communication with the appropriate parties.",
+    "unknown": "Whether the court and GIS incidents are related, how the attackers got in, who is responsible, and when services return are not disclosed. The clerk reported no indication that personal information was compromised.",
     "sources": [
       {
         "label": "Cook County Circuit Court Clerk, service notice",
@@ -181,6 +181,14 @@
       {
         "label": "CBS Chicago, quoting the clerk’s Nov. 29 statement",
         "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-service-disruption-cybersecurity-incident/"
+      },
+      {
+        "label": "WTTW News, clerk statement on ransomware",
+        "url": "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says"
+      },
+      {
+        "label": "CBS Chicago, officials confirm ransomware and second system",
+        "url": "https://www.cbsnews.com/chicago/news/cook-county-court-cyberattack-gis-mapping-service-ransomware/"
       }
     ],
     "timeline": [
@@ -201,9 +209,27 @@
           "label": "CBS Chicago, quoting the clerk’s Nov. 29 statement",
           "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-service-disruption-cybersecurity-incident/"
         }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Material update",
+        "fact": "The clerk said the FBI determined the incident was a “ransomware issue,” that the county GIS server was hit in a separate cyberattack, and that there was no indication personal data was compromised.",
+        "source": {
+          "label": "WTTW News, clerk statement on ransomware",
+          "url": "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "Material update",
+        "fact": "County officials confirmed ransomware was involved in the court outage. The Bureau of Technology said it was still investigating the GIS outage and restoring services.",
+        "source": {
+          "label": "CBS Chicago, officials confirm ransomware and second system",
+          "url": "https://www.cbsnews.com/chicago/news/cook-county-court-cyberattack-gis-mapping-service-ransomware/"
+        }
       }
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-12-02"
   },
   {
     "id": "peninsula-energy-lance-wyoming-cyber-incident",
@@ -2130,5 +2156,34 @@
         }
       }
     ]
+  },
+  {
+    "id": "lifestance-health-third-party-marketing-vendor-access",
+    "date": "2026-12-02",
+    "topic": "national-cyber",
+    "title": "LifeStance Health confirms third-party access to company data through a marketing vendor site",
+    "evidence": "Confirmed unauthorized access · Company statement to press",
+    "happened": "A hacking group called Redwire emailed LifeStance Health patients on Dec. 2 and claimed to have stolen their data. LifeStance confirmed to TechCrunch that a third party gained unauthorized access to certain company data through a third-party site tied to a marketing vendor.",
+    "affected": "TechCrunch reviewed a copy of the data and verified part of it against public records. It contained patient names, email addresses, phone numbers, referral sources, some provider names, and patient reviews and support tickets.",
+    "confirmed": "LifeStance confirmed the unauthorized access and said it has no indication that patients’ electronic health records were accessed. TechCrunch verified part of the data the group published.",
+    "unknown": "The number of affected people is not confirmed. The group claims 2.1 million. It also claims insurance carrier and appointment data, which LifeStance has not confirmed. How the data was taken is unknown. LifeStance said its review is ongoing. Its own notice was not located.",
+    "sources": [
+      {
+        "label": "TechCrunch, LifeStance statement and data review",
+        "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "kind": "Initial disclosure",
+        "fact": "LifeStance confirmed unauthorized third-party access through a marketing vendor site after patients received the group’s email.",
+        "source": {
+          "label": "TechCrunch, LifeStance statement and data review",
+          "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-02"
   }
 ]
