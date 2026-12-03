@@ -402,10 +402,10 @@
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
     "date": "2026-11-23",
     "title": "Colorado takes myColorado digital ID app offline after unauthorized access",
-    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Dec. 1 the state said it had given Experian the data needed to mail notification letters, expected to begin later this week.",
+    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Dec. 3 the state said it had restored the Digital ID function for existing users. New account creation and other app features remain unavailable. OIT said notification letters to affected people are expected this week.",
     "affected": "OIT estimates that roughly 100,000 people had data involved. The accessed files included user-uploaded PDFs and photos of documents such as passports, vehicle registrations, and insurance cards. Payment information was not involved.",
-    "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. KOAA quoted the agency’s Dec. 1 statement on the notification delay, and CBS Colorado reported the agency’s status.",
-    "unknown": "The final count, entry method, attribution, letter mailing date, and app restoration date have not been disclosed.",
+    "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. KOAA quoted the agency’s Dec. 1 statement on the notification delay, and CBS Colorado and StateScoop reported the agency’s Dec. 3 statement on the partial restoration.",
+    "unknown": "The final count, entry method, attribution, letter mailing date, and restoration date for the remaining app features have not been disclosed.",
     "sources": [
       {
         "label": "Colorado Office of Information Technology",
@@ -430,6 +430,14 @@
       {
         "label": "CBS Colorado",
         "url": "https://www.cbsnews.com/colorado/news/questions-remain-two-weeks-after-mycolorado-cyber-security-incident/"
+      },
+      {
+        "label": "CBS Colorado, Dec. 3 restoration",
+        "url": "https://www.cbsnews.com/colorado/news/mycolorado-app-back-online-cybersecurity-incident/"
+      },
+      {
+        "label": "StateScoop, quoting the OIT news release",
+        "url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/"
       }
     ],
     "timeline": [
@@ -477,11 +485,20 @@
           "label": "KOAA, quoting Colorado OIT’s Dec. 1 statement",
           "url": "https://www.koaa.com/news/local-news/impacted-mycolorado-users-still-waiting-for-data-breach-update-no-timeline-yet-for-getting-app-back-online"
         }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Service status",
+        "fact": "OIT said the Digital ID function is restored for existing users, who must update the app. New account creation and other features remain unavailable. OIT said it is coordinating notices to about 100,000 people whose data was involved, with credit monitoring, expected this week.",
+        "source": {
+          "label": "StateScoop, quoting the OIT news release",
+          "url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-12-01"
+    "lastUpdated": "2026-12-03"
   },
   {
     "id": "u-s-ports-report-a-surge-in-attempted-cyberattacks",
