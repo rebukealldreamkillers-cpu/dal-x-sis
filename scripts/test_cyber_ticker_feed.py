@@ -123,5 +123,22 @@ class NewsDiscoveryTest(unittest.TestCase):
         self.assertEqual(doc['recentReports'], [])
 
 
+class CuratedAdvisoryTest(unittest.TestCase):
+    def test_nsa_advisory_is_in_ticker_and_saved_archive_not_live_incident_records(self):
+        import json
+
+        seed = json.loads(feed.SEED.read_text())
+        archive = json.loads(feed.SEED.with_name('archive-snapshot.json').read_text())
+        now = feed.timestamp('2026-12-03T02:22:00Z')
+        result, _, _ = feed.make_snapshot(seed, dict.fromkeys(feed.SOURCES, []), {}, now)
+        match = lambda row: row['sourceId'] == 'nsa' and '/4662430/' in row['url']
+        row, = filter(match, result['items'])
+        self.assertEqual(row['kind'], 'advisory')
+        self.assertEqual(row['date'], '2026-12-02')
+        self.assertEqual(row, next(filter(match, archive['items'])))
+        self.assertFalse(any(map(match, result['publicRecords'])))
+        self.assertNotIn('nsa', result['feedHealth'])
+
+
 if __name__ == '__main__':
     unittest.main()
