@@ -6,6 +6,8 @@ The 30-day independent lookback can backfill some missed reports. It is not perm
 
 Review material updates from primary organizations, authorities, and courts first. Aim to publish a dated timeline entry within 24 hours of verification. Keep the original disclosure date, describe what actually changed, and preserve distinctions between confirmed compromise, provisional attribution, attempts, and allegations. Unverified counts stay out until supported by a primary disclosure.
 
+Check the [NSA cybersecurity release index](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Tag/55841/cybersecurity/) directly during advisory review. The ticker does not poll NSA automatically. To publish selected guidance, add the same `advisory` record with `sourceId: nsa` and the original release URL to `snapshot.json` and `archive-snapshot.json`. Preserve the agency publication date and do not add a reviewed incident unless separate evidence qualifies.
+
 ## Full state source audit
 
 Every 30 days from the last completed full audit, recheck official source availability, connection status and the newest verifiable notice for all 50 states and the District of Columbia. Recheck even the jurisdictions currently listed as unavailable. Record the official link, date field, result and unresolved access issues for each jurisdiction. Advance `auditDate` in `src/components/StateCoverage.astro` only after all 51 jurisdictions have been audited. A verified lack of a usable source can be an audit result; an unverified check is not a completed row. The November 21, 2026 baseline makes the next full audit due December 21, 2026.

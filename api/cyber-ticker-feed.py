@@ -563,10 +563,10 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     archived_breaking = [i for i in archived_breaking if timestamp(i['date']) < now - 3 * DAY][:400]
     archive_rows.extend(breaking[:40])
     other = sorted(items, key=lambda i: timestamp(i['date']), reverse=True)
-    # Give each automatically checked source with recent rows a slot before filling by date.
+    # Reserve a slot for each checked source and for selected NSA advisories.
     reserved = {}
     for i in other:
-        if i['sourceId'] in SOURCES:
+        if i['sourceId'] in SOURCES or i['sourceId'] == 'nsa':
             reserved.setdefault(i['sourceId'], i)
     picked = set(i['id'] for i in reserved.values())
     remaining = [i for i in other if i['id'] not in picked]
