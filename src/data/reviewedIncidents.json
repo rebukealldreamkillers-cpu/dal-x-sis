@@ -2202,5 +2202,47 @@
       }
     ],
     "lastUpdated": "2026-12-03"
+  },
+  {
+    "id": "jeld-wen-vermont-breach-notice-unverified-ransomware-claim",
+    "date": "2026-11-23",
+    "topic": "national-cyber",
+    "title": "JELD-WEN reports a data breach to Vermont; a ransomware group’s larger claim is unverified",
+    "evidence": "Confirmed unauthorized file access · State breach notice; separate group claim unverified",
+    "happened": "JELD-WEN, Inc., a door and window manufacturer, reported a data breach to the Vermont Attorney General on Nov. 23, 2026. The trade press summary of the notice letter says the company learned of a network disruption on Nov. 17 and found files accessed or acquired without authorization.",
+    "affected": "The Vermont listing shows 1 Vermont resident affected and financial account and credit or debit card information involved. The total number of people affected nationwide is not disclosed.",
+    "confirmed": "The Vermont Attorney General’s listing confirms the Nov. 23 report, the single resident count and the data categories. Per the trade press summary of the letter, JELD-WEN found no evidence of misuse of the information.",
+    "unknown": "A group called WhiteArmor claims it holds 5.27 million warranty claim records and more than 30,000 employee records and demanded $700,000. JELD-WEN has made no public statement, and it is not established that the notice relates to that claim. The overall scope, the method of access and any attribution are unknown.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General security breach notices, Nov. 23, 2026 listing",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      },
+      {
+        "label": "U.S. Glass Magazine, summary of the notice letter and the group’s claim",
+        "url": "https://www.usglassmag.com/jeld-wen-reports-data-security-incident-following-ransomware-claims/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-17",
+        "kind": "Detection",
+        "fact": "Per the trade press summary of the notice letter, JELD-WEN became aware of a network disruption and began an investigation.",
+        "source": {
+          "label": "U.S. Glass Magazine, summary of the notice letter and the group’s claim",
+          "url": "https://www.usglassmag.com/jeld-wen-reports-data-security-incident-following-ransomware-claims/"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "State notice",
+        "fact": "JELD-WEN, Inc. reported the breach to the Vermont Attorney General, listing 1 Vermont resident and financial account and card data.",
+        "source": {
+          "label": "Vermont Attorney General security breach notices, Nov. 23, 2026 listing",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-03"
   }
 ]
