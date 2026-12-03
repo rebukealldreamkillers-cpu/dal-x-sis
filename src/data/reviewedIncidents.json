@@ -2019,14 +2019,14 @@
   {
     "id": "perplexity-blocked-autonomous-ai-credential-theft-attempt",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "topic": "ai-agent-security",
     "title": "Perplexity says it blocked an autonomous AI credential theft attempt",
     "evidence": "Confirmed attempt; no compromise reported at Perplexity",
     "happened": "Perplexity says an autonomous AI agent tried to obtain cloud and AI-service credentials in late October and early November 2026. The company detected the campaign on Nov. 2, when probing peaked at about 48,000 requests in 13 minutes.",
-    "affected": "The campaign targeted Perplexity, a U.S. company. Perplexity says the attacker did not access internal services, private customer data, or platform secrets. No customer impact was disclosed.",
-    "confirmed": "Perplexity described the campaign in its Dec. 2 disclosure. The company says it checked application activity against cloud audit logs and found that its controls blocked attempts to reach internal services or obtain credentials.",
-    "unknown": "The operator and their intended use of the credentials are unknown. Perplexity reported notifying two unnamed companies about separate activity. Their identities, locations and the full impact were not independently confirmed.",
+    "affected": "The campaign targeted Perplexity, a U.S. company. Perplexity says the attacker did not access internal services, private customer data, or platform secrets. No customer impact was disclosed at Perplexity. Perplexity also says the attacker’s recovered workspaces showed active intrusions against two other companies, which it did not name.",
+    "confirmed": "Perplexity described the campaign in its Dec. 2 disclosure. The company says it checked application activity against cloud audit logs and found that its controls blocked attempts to reach internal services or obtain credentials. Perplexity says it notified both other companies' security teams while the activity was underway.",
+    "unknown": "The operator and their intended use of the credentials are unknown. The two other companies are unnamed, their locations are unknown, and the scope of their compromise was not independently confirmed. Perplexity cautions that agent records can overstate access.",
     "sources": [
       {
         "label": "Perplexity incident disclosure, Dec. 2, 2026",
@@ -2046,7 +2046,7 @@
       {
         "date": "2026-11-04",
         "kind": "Response",
-        "fact": "Perplexity notified two other companies after finding evidence of separate activity.",
+        "fact": "Perplexity notified two other companies after its recovered workspaces showed active intrusions against them.",
         "source": {
           "label": "Perplexity incident disclosure, Dec. 2, 2026",
           "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
@@ -2162,12 +2162,20 @@
     "date": "2026-12-02",
     "topic": "national-cyber",
     "title": "LifeStance Health confirms third-party access to company data through a marketing vendor site",
-    "evidence": "Confirmed unauthorized access · Company statement to press",
-    "happened": "A hacking group called Redwire emailed LifeStance Health patients on Dec. 2 and claimed to have stolen their data. LifeStance confirmed to TechCrunch that a third party gained unauthorized access to certain company data through a third-party site tied to a marketing vendor.",
-    "affected": "TechCrunch reviewed a copy of the data and verified part of it against public records. It contained patient names, email addresses, phone numbers, referral sources, some provider names, and patient reviews and support tickets.",
-    "confirmed": "LifeStance confirmed the unauthorized access and said it has no indication that patients’ electronic health records were accessed. TechCrunch verified part of the data the group published.",
-    "unknown": "The number of affected people is not confirmed. The group claims 2.1 million. It also claims insurance carrier and appointment data, which LifeStance has not confirmed. How the data was taken is unknown. LifeStance said its review is ongoing. Its own notice was not located.",
+    "evidence": "Confirmed unauthorized access at a vendor · Company notice",
+    "happened": "A hacking group called Redwire emailed LifeStance Health patients on Dec. 2 and claimed to have stolen their data. On Dec. 3 LifeStance said one of its third-party vendors had a cybersecurity incident that led to unauthorized access to LifeStance data held on the vendor’s systems.",
+    "affected": "LifeStance says the data includes patient names, phone numbers and email addresses, plus other limited elements still being assessed. It says the exposure was confined to a single vendor and that its own systems and electronic health records were not compromised. Patients reported receiving messages that claimed to link to their data.",
+    "confirmed": "LifeStance confirmed the vendor incident in a Dec. 3 press release and patient notice. It says it has confirmed Social Security numbers, insurance policy numbers, financial information and its electronic health records system were not accessed. It says business operations and patient care are not affected and the incident has not been determined to be material. TechCrunch verified part of the data the group published.",
+    "unknown": "The number of affected people is not confirmed. The group claims 2.1 million. It also claims insurance carrier and appointment data, which LifeStance has not addressed directly. LifeStance’s own pages describe the vendor as both a marketing vendor and a patient engagement vendor and do not name it. How the data was taken is unknown. The investigation is ongoing.",
     "sources": [
+      {
+        "label": "LifeStance Health Group press release, Dec. 3, 2026",
+        "url": "https://www.prnewswire.com/news-releases/lifestance-health-group-statement-on-cybersecurity-incident-302956980.html"
+      },
+      {
+        "label": "LifeStance Notice of Data Incident, updated Dec. 3, 2026",
+        "url": "https://www.lifestance.com/patient-update"
+      },
       {
         "label": "TechCrunch, LifeStance statement and data review",
         "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
@@ -2182,8 +2190,17 @@
           "label": "TechCrunch, LifeStance statement and data review",
           "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
         }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Company statement",
+        "fact": "LifeStance issued a press release and a patient notice saying a third-party vendor was breached and listing the data involved and the data it says was not accessed.",
+        "source": {
+          "label": "LifeStance Health Group press release, Dec. 3, 2026",
+          "url": "https://www.prnewswire.com/news-releases/lifestance-health-group-statement-on-cybersecurity-incident-302956980.html"
+        }
       }
     ],
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   }
 ]
