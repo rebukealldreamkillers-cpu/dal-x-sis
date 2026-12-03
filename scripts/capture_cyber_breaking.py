@@ -15,7 +15,7 @@ feed = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(feed)
 FIELDS = ('id', 'date', 'title', 'kind', 'sourceId', 'source', 'url', 'note', 'topic')
 PUBLIC_IDS = {k: v for k, v in feed.NEWS_HOSTS.items() if k not in feed.ARCHIVE_NEWS}
-PUBLIC_IDS['official-breaking'] = {'bsaefiling.fincen.gov', 'newsroom.collegeboard.org'}
+PUBLIC_IDS['official-breaking'] = {'bsaefiling.fincen.gov', 'newsroom.collegeboard.org', 'help.doordash.com'}
 
 
 def key(row):
