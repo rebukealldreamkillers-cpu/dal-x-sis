@@ -33,6 +33,116 @@
     ]
   },
   {
+    "id": "american-bar-association-website-offline-ai-powered-malicious-activity",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-03",
+    "topic": "national-cyber",
+    "evidence": "Confirmed disruption · Breach claim unverified",
+    "title": "American Bar Association takes its website offline, citing AI-powered malicious activity",
+    "happened": "The American Bar Association said on Dec. 2, 2026 that its website was unavailable because of a high volume of AI-powered malicious activity. In a statement to BleepingComputer on Dec. 3, the association said it proactively took the site offline on Nov. 24 and that it remains down while it carries out remediation and testing.",
+    "affected": "The public website is down and online membership renewals cannot be processed. The ABA said no memberships will be suspended until the site is restored. Event registration continues through a third-party platform. No count of affected people has been disclosed.",
+    "confirmed": "The ABA confirmed the shutdown, the date it began, and its description of the cause as AI-powered malicious activity. BleepingComputer and LawSites both reported the notice and the statement. BleepingComputer also reported that one anonymous source alleged a breach and an extortion demand. The ABA did not answer questions about either, and BleepingComputer could not verify them, so DAL-X treats them as unverified.",
+    "unknown": "Whether any systems or data were breached, whether an extortion demand was made, the nature of the attack, how AI was used, who is responsible, and when the site will return have not been disclosed.",
+    "sources": [
+      {
+        "label": "American Bar Association, website outage update (Dec. 2, 2026)",
+        "url": "https://www.americanbar.org"
+      },
+      {
+        "label": "BleepingComputer, quoting the ABA's Dec. 3 statement",
+        "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+      },
+      {
+        "label": "LawSites",
+        "url": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-24",
+        "kind": "Shutdown",
+        "fact": "The ABA said it proactively took its website offline on this date after a high volume of AI-powered malicious activity.",
+        "source": {
+          "label": "BleepingComputer, quoting the ABA's Dec. 3 statement",
+          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "Disclosure",
+        "fact": "The ABA posted an outage notice describing AI-powered malicious activity, said it had no restoration date, and said no memberships would be suspended until the site returns.",
+        "source": {
+          "label": "American Bar Association, website outage update (Dec. 2, 2026)",
+          "url": "https://www.americanbar.org"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Statement",
+        "fact": "The ABA told BleepingComputer the site remains down during remediation and testing. It did not respond to questions about a breach or an extortion demand, which one anonymous source had alleged.",
+        "source": {
+          "label": "BleepingComputer, quoting the ABA's Dec. 3 statement",
+          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "state-bar-of-texas-texasbarcle-customer-data-and-website-outage",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-03",
+    "topic": "national-cyber",
+    "evidence": "Confirmed compromise at a vendor-managed site · Website disruption",
+    "title": "State Bar of Texas reports a TexasBarCLE data incident and takes its main website offline",
+    "happened": "On Dec. 1, 2026 the State Bar of Texas said it was alerted to suspicious activity on texasbarcle.com, a continuing legal education website hosted apart from its main network and managed by an outside vendor. It said certain information was impacted and reported the incident to the Texas Attorney General. It also took texasbar.com and related systems offline over separate suspicious activity. On Dec. 3 it said the website and services were back online.",
+    "affected": "About 3,439 TexasBarCLE customers in Texas who made purchases on the site in September and October. The State Bar said individual notices will follow. It said it has no evidence that State Bar data or attorney information was affected by the texasbar.com disruption.",
+    "confirmed": "The State Bar of Texas confirmed the TexasBarCLE incident, the customer count, the Texas Attorney General report, the main website shutdown, and the restoration. It extended applicable deadlines by 30 days and offered fee relief. The Texas Lawbook reports that the Attorney General listing, dated Nov. 23, names account numbers and card numbers among the affected data. DAL-X has not read that listing directly, so the data types are reported, not confirmed.",
+    "unknown": "The cause, who is responsible, the vendor's name, exactly which data was taken, whether the two events are connected, and the outcome of the investigation into texasbar.com are not disclosed.",
+    "sources": [
+      {
+        "label": "State Bar of Texas statement (Dec. 1, 2026)",
+        "url": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/"
+      },
+      {
+        "label": "State Bar of Texas, website and services restored (Dec. 3, 2026)",
+        "url": "https://blog.texasbar.com/2026/12/articles/news/state-bar-website-and-services-restored/"
+      },
+      {
+        "label": "The Texas Lawbook, citing the Texas Attorney General listing",
+        "url": "https://texaslawbook.net/state-bar-website-down-following-suspicious-activity-duration-of-outage-unclear/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-23",
+        "kind": "Regulator report",
+        "fact": "The Texas Attorney General listing for the State Bar of Texas is dated this day, per The Texas Lawbook.",
+        "source": {
+          "label": "The Texas Lawbook, citing the Texas Attorney General listing",
+          "url": "https://texaslawbook.net/state-bar-website-down-following-suspicious-activity-duration-of-outage-unclear/"
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Disclosure",
+        "fact": "The State Bar of Texas disclosed the TexasBarCLE incident affecting about 3,439 customers and said texasbar.com had been taken offline over suspicious activity, with no evidence of data impact so far.",
+        "source": {
+          "label": "State Bar of Texas statement (Dec. 1, 2026)",
+          "url": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Service status",
+        "fact": "The State Bar said its website and services were restored, the investigation continues, deadlines are extended 30 days, and notices will go to affected TexasBarCLE customers.",
+        "source": {
+          "label": "State Bar of Texas, website and services restored (Dec. 3, 2026)",
+          "url": "https://blog.texasbar.com/2026/12/articles/news/state-bar-website-and-services-restored/"
+        }
+      }
+    ]
+  },
+  {
     "id": "fifa-confirms-cross-border-data-breach-november-2026",
     "date": "2026-11-25",
     "lastUpdated": "2026-11-25",
