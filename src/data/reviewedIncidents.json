@@ -33,6 +33,207 @@
     ]
   },
   {
+    "id": "railway-october-security-incident-ai-provider-keys",
+    "date": "2026-10-22",
+    "lastUpdated": "2026-11-10",
+    "topic": "ai-agent-security",
+    "evidence": "Confirmed compromise · AI agent use is the company's assessment",
+    "title": "Railway reports attackers used AI agents to break into its systems and decrypt customer secrets",
+    "happened": "Railway, a cloud hosting platform, said an attacker exploited a previously unknown flaw in its build infrastructure on Oct. 20, 2026, moved between internal systems, and decrypted stored environment variables for some customers. Railway says the attacker was fully evicted at 09:24 UTC on Oct. 21. It published a preliminary report on Oct. 22 and a full incident report on Nov. 10. Railway describes the response as a contest of agent speed, against an attacker using a harness similar to ARTEX, according to the security firm Wiz.",
+    "affected": "At most 1.85% of workspaces, about 100,000, could have had environment variables decrypted. Railway calls this an upper bound, not a confirmed count. The attacker also read the stored histories of 353 builds, and decrypted linked-account tokens for 1,852 users, which Railway reset. Railway estimates about $740,000 in unauthorized spend on stolen AI provider keys.",
+    "confirmed": "Railway confirmed the intrusion, the upper-bound workspace figure, the token resets and the spend estimate in its own reports. It says forensics did not show customer databases were accessed and that it found no logins to Railway accounts using the stolen credentials. Railway reported the incident to the FBI's IC3, notified affected AI and developer-service providers so they could revoke keys, and is working with providers on refunds. BleepingComputer reported the same figures.",
+    "unknown": "The attacker's identity, how large a role AI agents played, how many workspaces had secrets taken, and whether Railway's belief that the keys were meant for resale is correct have not been established. Railway's investigation with an outside forensics firm is ongoing, and it has not published technical indicators.",
+    "sources": [
+      {
+        "label": "Railway, preliminary report (Oct. 22, 2026)",
+        "url": "https://blog.railway.com/p/preliminary-report-october-security-incident"
+      },
+      {
+        "label": "Railway, full incident report (Nov. 10, 2026)",
+        "url": "https://blog.railway.com/p/incident-report-october-security-incident"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-20",
+        "kind": "Intrusion",
+        "fact": "Railway says the attacker exploited a previously unknown flaw in its build infrastructure and began moving through internal systems.",
+        "source": {
+          "label": "Railway, full incident report (Nov. 10, 2026)",
+          "url": "https://blog.railway.com/p/incident-report-october-security-incident"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "kind": "Containment",
+        "fact": "Railway says it fully evicted the attacker at 09:24 UTC after halting builds, rotating internal credentials and asking providers to revoke potentially exposed keys.",
+        "source": {
+          "label": "Railway, full incident report (Nov. 10, 2026)",
+          "url": "https://blog.railway.com/p/incident-report-october-security-incident"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Disclosure",
+        "fact": "Railway published a preliminary report and began contacting customers at high risk of having secrets stolen.",
+        "source": {
+          "label": "Railway, preliminary report (Oct. 22, 2026)",
+          "url": "https://blog.railway.com/p/preliminary-report-october-security-incident"
+        }
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Scope update",
+        "fact": "Railway published its full report: at most 1.85% of workspaces (about 100,000) affected, 353 build histories read, 1,852 users' linked-account tokens reset, and about $740,000 in unauthorized AI provider spend estimated.",
+        "source": {
+          "label": "Railway, full incident report (Nov. 10, 2026)",
+          "url": "https://blog.railway.com/p/incident-report-october-security-incident"
+        }
+      }
+    ]
+  },
+  {
+    "id": "warp-vendor-compromise-agent-traces-telemetry",
+    "date": "2026-10-26",
+    "lastUpdated": "2026-11-04",
+    "topic": "ai-agent-security",
+    "evidence": "Confirmed compromise through a vendor · Agent swarm attribution is the company's early assessment",
+    "title": "Warp says attackers exploited a vendor and reached users' AI agent trace and telemetry data",
+    "happened": "Warp, a New York developer tools company, said on Oct. 26, 2026 that on Friday, Oct. 23 it became aware of what it believes was active exploitation of a vendor in its infrastructure. CEO Zach Lloyd said the company detected the operation within hours and that the attack appeared to come from an agent swarm using a sophisticated technique that likely started with a hole in a vendor dependency. The attackers reached a limited amount of agent trace and telemetry data.",
+    "affected": "Warp puts the upper bound at roughly 1% of its users and says it has notified the people it positively identified. It has not published a user count.",
+    "confirmed": "The CEO's statement, which Warp reposted, confirms the exploitation, the data categories, the upper bound, and that Warp engaged CrowdStrike and informed law enforcement. On Nov. 4 Warp rotated a Linux package signing key as a precaution after what it called a security incident the week before, and said it had no evidence of misuse. BleepingComputer reported the CEO's statement.",
+    "unknown": "Warp has not named the vendor or the flaw, and has not said whether the exposed traces included source code, prompts or credentials. The agent swarm description has not been independently confirmed. The attacker's identity and the investigation's findings are not public.",
+    "sources": [
+      {
+        "label": "Warp CEO Zach Lloyd, statement on LinkedIn (Oct. 26, 2026)",
+        "url": "https://www.linkedin.com/posts/zachlloyd_on-friday-we-became-aware-of-what-we-believe-activity-7520566943272140802-0B7N"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/"
+      },
+      {
+        "label": "Warp, signing key rotation notice (Nov. 4, 2026)",
+        "url": "https://www.warp.dev/blog/updated-gpg-signing-key-for-warp-linux-releases"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-23",
+        "kind": "Detection",
+        "fact": "Warp says it became aware of active exploitation of a vendor in its infrastructure and detected the operation within hours.",
+        "source": {
+          "label": "Warp CEO Zach Lloyd, statement on LinkedIn (Oct. 26, 2026)",
+          "url": "https://www.linkedin.com/posts/zachlloyd_on-friday-we-became-aware-of-what-we-believe-activity-7520566943272140802-0B7N"
+        }
+      },
+      {
+        "date": "2026-10-26",
+        "kind": "Disclosure",
+        "fact": "The CEO disclosed the incident, an upper bound of roughly 1% of users, notifications to identified users, and the engagement of CrowdStrike and law enforcement.",
+        "source": {
+          "label": "Warp CEO Zach Lloyd, statement on LinkedIn (Oct. 26, 2026)",
+          "url": "https://www.linkedin.com/posts/zachlloyd_on-friday-we-became-aware-of-what-we-believe-activity-7520566943272140802-0B7N"
+        }
+      },
+      {
+        "date": "2026-11-04",
+        "kind": "Precaution",
+        "fact": "Warp rotated a Linux package signing subkey because of the incident and said it had no evidence of misuse.",
+        "source": {
+          "label": "Warp, signing key rotation notice (Nov. 4, 2026)",
+          "url": "https://www.warp.dev/blog/updated-gpg-signing-key-for-warp-linux-releases"
+        }
+      }
+    ]
+  },
+  {
+    "id": "binance-october-29-hot-wallet-theft-attributed-to-north-korea",
+    "date": "2026-10-29",
+    "lastUpdated": "2026-12-02",
+    "topic": "national-cyber",
+    "coverage": "cross-border",
+    "evidence": "Confirmed compromise · Attributed by U.S. authorities · U.S. user impact not established",
+    "title": "Binance confirms theft of about $6.3 billion from its hot wallets, which the Justice Department attributes to North Korea",
+    "happened": "Binance said its hot wallets were compromised at about 20:05 UTC on Oct. 29, 2026, with about $6.34 billion in digital assets impacted. It suspended withdrawals and restored them on Nov. 26, according to CoinDesk. The Justice Department said on Nov. 12 that members of the North Korean military, which the FBI calls TraderTraitor, stole more than $6 billion from Binance, and on Nov. 23 filed an action to forfeit over $1.1 billion of the proceeds.",
+    "affected": "Binance says it covered the losses from its own funds and that users did not bear them. The company reported about $2.85 billion frozen or intercepted. The Justice Department said U.S. and private sector efforts had helped freeze, seize or return over $2.9 billion by Nov. 23. The number of customers affected has not been published.",
+    "confirmed": "Binance confirmed the theft and amount in its own incident updates and its Nov. 3 findings report. The Justice Department and the FBI confirmed the attribution and the recovery actions. Binance describes a multi-stage campaign that combined social engineering, malicious software, compromised internal AI tooling and endpoint compromise, and says it rebuilt the affected systems. It said it will publish a full technical post-mortem.",
+    "unknown": "Whether any U.S. customers were affected, the exact initial access path, the final recovered total and the date of the promised post-mortem have not been disclosed. DAL-X does not publish wallet or transaction technical detail.",
+    "sources": [
+      {
+        "label": "Binance, security incident update #2 (Oct. 30, 2026)",
+        "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
+      },
+      {
+        "label": "Binance, initial findings and response update (Nov. 3, 2026)",
+        "url": "https://www.binance.com/en/blog/community/3229153443759566763"
+      },
+      {
+        "label": "U.S. Department of Justice, actions against North Korean cryptocurrency theft (Nov. 12, 2026)",
+        "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+      },
+      {
+        "label": "U.S. Department of Justice, forfeiture action over Binance theft proceeds (Nov. 23, 2026)",
+        "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean"
+      },
+      {
+        "label": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-29",
+        "kind": "Compromise",
+        "fact": "Binance says its hot wallets were compromised at about 20:05 UTC, impacting about $6.34 billion in assets, and it suspended withdrawals.",
+        "source": {
+          "label": "Binance, security incident update #2 (Oct. 30, 2026)",
+          "url": "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
+        }
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "Findings",
+        "fact": "Binance published initial findings, saying it had rebuilt affected systems and that FBI information indicates North Korea is responsible.",
+        "source": {
+          "label": "Binance, initial findings and response update (Nov. 3, 2026)",
+          "url": "https://www.binance.com/en/blog/community/3229153443759566763"
+        }
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "Attribution",
+        "fact": "The Justice Department said North Korean military actors known to the FBI as TraderTraitor stole more than $6 billion and that over $2.7 billion had been frozen.",
+        "source": {
+          "label": "U.S. Department of Justice, actions against North Korean cryptocurrency theft (Nov. 12, 2026)",
+          "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "Recovery",
+        "fact": "The Justice Department filed a civil action to forfeit over $1.1 billion in USDC tied to the theft.",
+        "source": {
+          "label": "U.S. Department of Justice, forfeiture action over Binance theft proceeds (Nov. 23, 2026)",
+          "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "Service status",
+        "fact": "Binance restored withdrawals, according to CoinDesk, though some networks remained under maintenance.",
+        "source": {
+          "label": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+        }
+      }
+    ]
+  },
+  {
     "id": "american-bar-association-website-offline-ai-powered-malicious-activity",
     "date": "2026-12-02",
     "lastUpdated": "2026-12-03",
