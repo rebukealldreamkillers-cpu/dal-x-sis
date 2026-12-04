@@ -33,6 +33,117 @@
     ]
   },
   {
+    "id": "enerflo-solar-software-third-party-reporting-tool-california-notice",
+    "date": "2026-12-02",
+    "topic": "national-cyber",
+    "title": "Enerflo reports unauthorized access to its databases through a flaw in a third-party reporting tool",
+    "evidence": "Confirmed unauthorized access · State breach notice",
+    "happened": "Enerflo, Inc., which provides software that solar companies use to manage sales and financing applications, filed a sample breach notice with the California Attorney General on Dec. 2, 2026. The notice says unauthorized access to Enerflo databases happened on Sept. 2, 2026 through a vulnerability in a third-party reporting tool Enerflo uses, and was first detected on or about Sept. 9. On Oct. 20, 2026, Enerflo determined that personal information may have been affected.",
+    "affected": "The number of people notified is not disclosed. The notice is addressed to people who applied for financing through a solar company that uses Enerflo. It says the information may include name, address, email address, phone number, date of birth, Social Security number, and income and employer information, and that the data types differed for each person.",
+    "confirmed": "Enerflo's own notice confirms the access and the review. It says Enerflo hired cybersecurity experts, installed the software update that fixed the vulnerability, disabled the account the unauthorized party used, and added safeguards. It says it found no evidence the information was misused.",
+    "unknown": "How many people were affected, which solar companies' customers are included, which third-party tool was involved, who was responsible and whether other states received notices are not disclosed.",
+    "sources": [
+      {
+        "label": "California Attorney General, Enerflo, Inc. breach notification listing (Dec. 2, 2026)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633758"
+      },
+      {
+        "label": "Enerflo, Inc. sample notice letter filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Enerflo_Sample_Notice_California.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-02",
+        "kind": "Event window",
+        "fact": "Per the notice, unauthorized access to Enerflo databases occurred through a vulnerability in a third-party reporting tool.",
+        "source": {
+          "label": "Enerflo, Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Enerflo_Sample_Notice_California.pdf"
+        }
+      },
+      {
+        "date": "2026-09-09",
+        "kind": "Detection",
+        "fact": "Enerflo says the access was first detected on or about this date.",
+        "source": {
+          "label": "Enerflo, Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Enerflo_Sample_Notice_California.pdf"
+        }
+      },
+      {
+        "date": "2026-10-20",
+        "kind": "Review finding",
+        "fact": "Enerflo says it determined that personal information may have been impacted.",
+        "source": {
+          "label": "Enerflo, Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Enerflo_Sample_Notice_California.pdf"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "State notice",
+        "fact": "Enerflo filed a sample notice with the California Attorney General. The letter is dated Dec. 2.",
+        "source": {
+          "label": "California Attorney General, Enerflo, Inc. breach notification listing (Dec. 2, 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633758"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-04"
+  },
+  {
+    "id": "onbe-prepaid-card-platform-offline-california-notice",
+    "date": "2026-12-02",
+    "topic": "national-cyber",
+    "title": "Onbe reports unauthorized activity on a platform and says usernames, passwords and emails may have been accessed",
+    "evidence": "Confirmed unauthorized access · State breach notice",
+    "happened": "Onbe Inc., which runs prepaid card programs for corporate customers, filed a sample breach notice with the California Attorney General on Dec. 2, 2026. The notice says Onbe became aware on Oct. 25, 2026 of potential unauthorized activity within one of its platforms, took that platform offline the same day, and determined on Nov. 2 that the unauthorized party may have accessed personal information.",
+    "affected": "The number of people notified is not disclosed. The notice is addressed to people who may be enrolled in a prepaid card program. It says the information may have included username, password and email address.",
+    "confirmed": "Onbe's own notice confirms the unauthorized activity and the platform shutdown. It says Onbe engaged an independent incident response firm, blocked the unauthorized party's access, rotated credentials and rebuilt the affected platform, and that it is not aware of actual or attempted misuse.",
+    "unknown": "How many people were affected, which platform was involved, how access was gained, who was responsible and whether other states received notices are not disclosed.",
+    "sources": [
+      {
+        "label": "California Attorney General, Onbe Inc. breach notification listing (Dec. 2, 2026)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633753"
+      },
+      {
+        "label": "Onbe Inc. sample notice letter filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Onbe%20Individual%20Notice%20-%202026.12.02.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-25",
+        "kind": "Detection",
+        "fact": "Onbe says it became aware of potential unauthorized activity within one of its platforms and took the platform offline the same day.",
+        "source": {
+          "label": "Onbe Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Onbe%20Individual%20Notice%20-%202026.12.02.pdf"
+        }
+      },
+      {
+        "date": "2026-11-02",
+        "kind": "Review finding",
+        "fact": "Onbe says its investigation determined the unauthorized party may have accessed personal information.",
+        "source": {
+          "label": "Onbe Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Onbe%20Individual%20Notice%20-%202026.12.02.pdf"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "State notice",
+        "fact": "Onbe filed a sample notice with the California Attorney General. The letter is dated Dec. 2.",
+        "source": {
+          "label": "California Attorney General, Onbe Inc. breach notification listing (Dec. 2, 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633753"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-04"
+  },
+  {
     "id": "7-eleven-franchise-applicant-documents-california-notice",
     "date": "2026-12-02",
     "topic": "national-cyber",
