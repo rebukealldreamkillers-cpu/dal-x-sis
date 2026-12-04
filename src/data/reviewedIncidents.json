@@ -2,14 +2,14 @@
   {
     "id": "doordash-november-2026-ai-assisted-data-breach",
     "date": "2026-12-03",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-04",
     "topic": "national-cyber",
     "evidence": "Confirmed compromise; autonomous agent use not established",
     "title": "DoorDash confirms AI-assisted access to user information",
     "happened": "DoorDash said it discovered in November that attackers used automated AI tools to access user information. The company stopped the access, investigated, and patched the affected systems. CBC News reported that DoorDash dated the data access to Oct. 22 through Nov. 25.",
     "affected": "Most of the information was contact and delivery details, such as names, email addresses, phone numbers, and delivery addresses or drop-off locations. DoorDash says no passwords, payment card information, or full bank account information were accessed. For consumers, it also ruled out government-issued ID numbers and driver’s license information.",
     "confirmed": "DoorDash confirmed the breach in its U.S. Help Center, said it notified affected users as required, and reported the incident to law enforcement. The company said it had no evidence the information had been used to cause harm.",
-    "unknown": "DoorDash has not disclosed how many users were affected, how many were in the U.S., who was responsible, or whether the automated tools included an autonomous agent.",
+    "unknown": "DoorDash has not disclosed how many users were affected overall or in each country, who was responsible, or whether the automated tools included an autonomous agent. New Zealand is named only in Bloomberg Law's report.",
     "sources": [
       {
         "label": "DoorDash Help Center, incident notice",
@@ -18,6 +18,14 @@
       {
         "label": "CBC News, quoting DoorDash customer notice",
         "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
+      },
+      {
+        "label": "DoorDash Help Center, Australia notice",
+        "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
+      },
+      {
+        "label": "Bloomberg Law, citing DoorDash help page",
+        "url": "https://news.bloomberglaw.com/california-brief/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
       }
     ],
     "timeline": [
@@ -28,6 +36,15 @@
         "source": {
           "label": "DoorDash Help Center, incident notice",
           "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "Update",
+        "fact": "DoorDash published matching incident pages for Canada and Australia, with an Australian toll-free call line. Bloomberg Law reported, citing DoorDash's help page, that affected users are in the U.S., Canada, Australia and New Zealand.",
+        "source": {
+          "label": "DoorDash Help Center, Australia notice",
+          "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
         }
       }
     ]
