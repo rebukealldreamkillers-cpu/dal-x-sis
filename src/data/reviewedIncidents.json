@@ -50,6 +50,88 @@
     ]
   },
   {
+    "id": "acquia-november-2026-platform-intrusion-customer-credentials",
+    "date": "2026-11-24",
+    "lastUpdated": "2026-12-04",
+    "topic": "national-cyber",
+    "title": "Acquia detects unauthorized access to its platforms and tells customers to rotate stored credentials",
+    "evidence": "Confirmed unauthorized access · Company disclosure",
+    "happened": "Acquia Inc., a Boston company that provides a cloud platform for Drupal websites, says it detected unauthorized third-party activity in its platforms and systems on Nov. 21, 2026. It took Cloud API administration offline on Nov. 22 to rotate credentials and restored services in stages from Nov. 23. On Nov. 27 it reported renewed suspicious activity and restarted containment, and remediation resumed on Nov. 28. Acquia says its preliminary findings suggest the activity may have allowed unauthorized individuals to copy configuration data held in customer environments, including environment variables, which may include credentials.",
+    "affected": "The number of affected customers is not disclosed. Acquia asks every customer and partner to treat credentials stored in Acquia environments and Pipelines as at risk, and to delete and reissue them. Live customer websites stayed online throughout, according to Acquia.",
+    "confirmed": "Acquia's own status page and customer actions page confirm the unauthorized activity, the service outages, the engagement of an independent forensic firm and the preliminary finding about copied configuration data. Acquia says it is still determining the full scope of the incident and will give account-specific notice if a customer's systems or data are found to be affected. An early update said the incident appeared limited to credential harvesting and that Acquia had not identified evidence that specific customer data was impacted. Later updates widened the advice to credentials kept in files and databases.",
+    "unknown": "How many customers were affected, whether any stolen credential was used against a customer, who was responsible and how the access began are not disclosed. Acquia says the investigation is ongoing and its statements may change.",
+    "sources": [
+      {
+        "label": "Acquia Status, November 2026 security incident updates",
+        "url": "https://status.acquia.com"
+      },
+      {
+        "label": "Acquia Product Documentation, Customer and Partner actions: November 2026 security incident (updated Dec. 3, 2026)",
+        "url": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident"
+      },
+      {
+        "label": "SecurityWeek, Acquia Data Breach Puts Customer Credentials at Risk (Dec. 4, 2026)",
+        "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-21",
+        "kind": "Detection",
+        "fact": "Acquia says it detected unauthorized third-party activity within its platforms and systems and activated its incident response plan.",
+        "source": {
+          "label": "Acquia Status, November 2026 security incident updates",
+          "url": "https://status.acquia.com"
+        }
+      },
+      {
+        "date": "2026-11-22",
+        "kind": "Service disruption",
+        "fact": "Acquia took Cloud API administration offline to rotate credentials. Customer websites continued to serve visitors.",
+        "source": {
+          "label": "Acquia Status, November 2026 security incident updates",
+          "url": "https://status.acquia.com"
+        }
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "Customer notice",
+        "fact": "Acquia published its customer and partner actions page, asking customers to delete and reissue credentials stored in their Acquia environments.",
+        "source": {
+          "label": "Acquia Product Documentation, Customer and Partner actions: November 2026 security incident (updated Dec. 3, 2026)",
+          "url": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "kind": "Renewed activity",
+        "fact": "Acquia reported renewed suspicious activity, paused restoration and restarted containment. It said file systems and credentials may have been affected to varying extents.",
+        "source": {
+          "label": "Acquia Status, November 2026 security incident updates",
+          "url": "https://status.acquia.com"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "kind": "Remediation",
+        "fact": "Acquia resumed remediation after containment.",
+        "source": {
+          "label": "SecurityWeek, Acquia Data Breach Puts Customer Credentials at Risk (Dec. 4, 2026)",
+          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Customer guidance",
+        "fact": "Acquia expanded its required actions to cover credentials kept in files, configuration and databases, and SAML keys stored in customer environments. It repeated that its preliminary findings suggest configuration data may have been copied.",
+        "source": {
+          "label": "Acquia Product Documentation, Customer and Partner actions: November 2026 security incident (updated Dec. 3, 2026)",
+          "url": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident"
+        }
+      }
+    ]
+  },
+  {
     "id": "enerflo-solar-software-third-party-reporting-tool-california-notice",
     "date": "2026-12-02",
     "topic": "national-cyber",
