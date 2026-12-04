@@ -33,6 +33,57 @@
     ]
   },
   {
+    "id": "7-eleven-franchise-applicant-documents-california-notice",
+    "date": "2026-12-02",
+    "topic": "national-cyber",
+    "title": "7-Eleven reports an unauthorized party accessed systems that store franchise application documents",
+    "evidence": "Confirmed unauthorized access · State breach notice",
+    "happened": "7-Eleven, Inc. filed a sample breach notice with the California Attorney General on Dec. 2, 2026. The notice says that on April 8, 2026, an unauthorized third party gained access to certain 7-Eleven systems used to store franchisee documents. After reviewing the affected documents, the company determined on Nov. 9, 2026 that they held information people gave 7-Eleven during the franchise application process.",
+    "affected": "The number of people notified is not disclosed. The notice describes franchise applicants, and does not describe store customers or payment card data. It says the information includes name and address, plus further data types that the public template leaves blank because they differ from person to person.",
+    "confirmed": "The company's own notice confirms the unauthorized access and the document review. It says 7-Eleven started an investigation with a forensics firm, and it is offering up to 24 months of identity theft protection and monitoring through IDX, with an enrollment deadline of March 2, 2027.",
+    "unknown": "How many people were affected, which data types each person had involved, how the third party gained access, who was responsible, whether other systems were reached and whether other states received notices are not disclosed.",
+    "sources": [
+      {
+        "label": "California Attorney General, 7-Eleven, Inc. breach notification listing (Dec. 2, 2026)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633728"
+      },
+      {
+        "label": "7-Eleven, Inc. sample notice letter filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/7-Eleven%20-%20California%20Notification.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-04-08",
+        "kind": "Event window",
+        "fact": "Per the notice, an unauthorized third party gained access to systems used to store franchisee documents.",
+        "source": {
+          "label": "7-Eleven, Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/7-Eleven%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-11-09",
+        "kind": "Review finding",
+        "fact": "7-Eleven says its review of the affected documents found they included franchise application information.",
+        "source": {
+          "label": "7-Eleven, Inc. sample notice letter filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/7-Eleven%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "State notice",
+        "fact": "7-Eleven filed a sample notice with the California Attorney General. The letter is dated Dec. 2.",
+        "source": {
+          "label": "California Attorney General, 7-Eleven, Inc. breach notification listing (Dec. 2, 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633728"
+        }
+      }
+    ],
+    "lastUpdated": "2026-12-04"
+  },
+  {
     "id": "railway-october-security-incident-ai-provider-keys",
     "date": "2026-10-22",
     "lastUpdated": "2026-11-10",
