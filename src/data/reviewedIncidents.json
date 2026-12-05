@@ -50,6 +50,48 @@
     ]
   },
   {
+    "id": "mixpanel-security-incident-open-source-vulnerability",
+    "date": "2026-12-04",
+    "lastUpdated": "2026-12-05",
+    "topic": "national-cyber",
+    "title": "Mixpanel says an unauthorized party accessed its systems through a third-party software vulnerability",
+    "evidence": "Confirmed unauthorized access · Company security update",
+    "happened": "Mixpanel, a U.S. product analytics company, said in a security update published Dec. 4, 2026 that an incident affecting a subset of its customers began earlier that week. It said an investigation supported by outside cybersecurity experts found the issue stemmed from a vulnerability in third-party, open-source software used by its web application, which has since been addressed.",
+    "affected": "Mixpanel says a subset of its customers was affected and that it has notified customers directly where it has evidence their accounts were affected. It has not said how many customers are affected.",
+    "confirmed": "Mixpanel's own notice confirms an unauthorized party gained access, that the vulnerability was patched and the party's access blocked, and that it signed out all users, rotated internal credentials, disabled project API secret authentication for its export and query APIs (which now accept service accounts only), revoked access for third-party applications connected through OAuth and purged cached content. It warns customers to watch for phishing messages that ask for credentials or payment.",
+    "unknown": "The notice does not say how many customers are affected, what data was exposed, which software was involved, who is responsible or exactly when the incident began. The investigation is described as ongoing. This is a separate incident from the one Mixpanel disclosed in November 2025.",
+    "sources": [
+      {
+        "label": "Mixpanel Trust Center, Security Update (published Dec. 4, 2026)",
+        "url": "https://trust.mixpanel.com/updates"
+      },
+      {
+        "label": "BleepingComputer, Mixpanel discloses new security breach impacting customers (Dec. 5, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "kind": "Company notice",
+        "fact": "Mixpanel published a security update describing an ongoing investigation into an incident that began earlier that week, the open-source software vulnerability behind it, and its remediation steps.",
+        "source": {
+          "label": "Mixpanel Trust Center, Security Update (published Dec. 4, 2026)",
+          "url": "https://trust.mixpanel.com/updates"
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "Press report",
+        "fact": "BleepingComputer reported the notice and said Mixpanel had not disclosed the vulnerability, the number of customers or the data exposed.",
+        "source": {
+          "label": "BleepingComputer, Mixpanel discloses new security breach impacting customers (Dec. 5, 2026)",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      }
+    ]
+  },
+  {
     "id": "nrg-energy-unauthorized-access-customer-information",
     "date": "2026-12-04",
     "lastUpdated": "2026-12-05",
