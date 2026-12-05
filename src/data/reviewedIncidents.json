@@ -829,10 +829,10 @@
     "topic": "national-cyber",
     "title": "Cook County Circuit Court Clerk shifts to paper filings after cyber incident",
     "evidence": "Confirmed disruption",
-    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. On Dec. 1 the clerk said the FBI determined it was a “ransomware issue.” The clerk’s office is operating on paper while it restores services.",
+    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. On Dec. 1 the clerk said the FBI determined it was a “ransomware issue.” The clerk’s office is operating on paper while it restores services. On Dec. 4 CBS Chicago reported the court would restore the Enterprise Justice (Odyssey) case management system at 8 a.m. Saturday, Dec. 5, with the public CCC Portal staying offline until further notice.",
     "affected": "The CCC Portal and Enterprise Justice (Odyssey) platforms were unavailable. Cook County’s separate GIS mapping server also went down, and the Bureau of Technology called that a cyberattack. Hearings proceed as scheduled and filings are made in person.",
     "confirmed": "The clerk said the FBI determined the court incident was ransomware, as reported by WTTW and CBS Chicago. County officials confirmed the GIS outage was a cyberattack. The FBI said it is aware and in communication with the appropriate parties.",
-    "unknown": "Whether the court and GIS incidents are related, how the attackers got in, who is responsible, and when services return are not disclosed. The clerk reported no indication that personal information was compromised.",
+    "unknown": "Whether the court and GIS incidents are related, how the attackers got in, who is responsible, whether any data was accessed beyond the clerk's statement that there is no indication personal information was compromised, and when the public CCC Portal returns are not disclosed.",
     "sources": [
       {
         "label": "Cook County Circuit Court Clerk, service notice",
@@ -853,6 +853,10 @@
       {
         "label": "CBS Chicago, officials confirm ransomware and second system",
         "url": "https://www.cbsnews.com/chicago/news/cook-county-court-cyberattack-gis-mapping-service-ransomware/"
+      },
+      {
+        "label": "CBS Chicago, court to restore case management system Saturday (Dec. 4, 2026)",
+        "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-restoring-odyssey-online-platform-cyberattack/"
       }
     ],
     "timeline": [
@@ -891,9 +895,18 @@
           "label": "CBS Chicago, officials confirm ransomware and second system",
           "url": "https://www.cbsnews.com/chicago/news/cook-county-court-cyberattack-gis-mapping-service-ransomware/"
         }
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "Restoration plan",
+        "fact": "CBS Chicago reported that the clerk's Enterprise Justice (Odyssey) case management system, used by clerk staff, would be restored at 8 a.m. on Saturday, Dec. 5. The public CCC Portal stays offline until further notice, and filings remain paper only at 22 courthouses. Officials say ransomware was involved and the investigation continues. As of 00:58 UTC on Dec. 5 the clerk's home page still listed both systems as unavailable.",
+        "source": {
+          "label": "CBS Chicago, court to restore case management system Saturday (Dec. 4, 2026)",
+          "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-restoring-odyssey-online-platform-cyberattack/"
+        }
       }
     ],
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-05"
   },
   {
     "id": "peninsula-energy-lance-wyoming-cyber-incident",
