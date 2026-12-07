@@ -1,0 +1,80 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Decision Governance Weekly | 30 Nov to 6 Dec 2026 | Issue 11" description="Perplexity reports blocking an autonomous agent from internal services. Issue 11 also covers an OpenAI SDK fix and the distinction between policy approval and action authority. Published by Jochanni Labs." type="article" publishedDate="2026-12-07">
+ <div class="weekly-header">
+<div class="container">
+<div class="weekly-brandline">
+<img alt="Jochanni Labs logo, a flame inside a shield" class="weekly-logo" height="64" src="/weekly/jochanni-labs-logo.jpg" width="64"/>
+<p class="weekly-kicker">Jochanni Labs / Decision Governance / Issue 11</p>
+</div>
+<h1>Decision Governance Weekly</h1>
+<p class="weekly-purpose">What happened. Where enforcement failed. How DAL-X can enforce authority before execution.</p>
+<div class="weekly-meta">
+<div class="weekly-meta-item"><span class="weekly-meta-label">Reporting period</span><span class="weekly-meta-value">Mon 30 Nov to Sun 6 Dec 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publication date</span><span class="weekly-meta-value">7 December 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publisher</span><span class="weekly-meta-value">Published by Jochanni Labs</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Founder and publisher</span><span class="weekly-meta-value">Kevin Moore</span></div>
+</div>
+<span class="weekly-doctrine-tag">No Authority. No Execution.</span>
+</div>
+</div>
+<main class="weekly-body">
+<section class="weekly-section weekly-section--lead"><div class="container">
+<div class="weekly-secnum">Opening finding</div>
+<h2>Perplexity says it blocked an autonomous agent from reaching internal services</h2>
+<p class="weekly-lead-p">Perplexity disclosed on 2 December that an attacker-run agent tried to reach internal services and obtain credentials in late October and early November. The company says outbound destination validation and authorization checks stopped the attempts: the agent reached no internal services, private customer data or platform secrets.<sup><a href="#s1">1</a></sup></p>
+<p>The reported refusal happened at the service boundary. Detecting the probes helped the security team investigate, but detection was not what stopped the requests.</p>
+<div class="weekly-limit"><span class="weekly-limit-label">Evidence limits</span>Perplexity cites its own logs. The report does not show a named reviewer, approval bound to a specific action, or independent verification.</div>
+<div class="weekly-figure" role="figure" aria-label="Explanatory diagram of the boundary Perplexity describes">
+<div class="weekly-figcaption-label">Explanatory diagram / Perplexity's account</div>
+<div class="weekly-flow weekly-flow--3">
+<div class="weekly-flow-step"><span class="weekly-flow-num">01 / REQUEST</span><b>Outside agent</b><span>Asks a public feature to fetch a destination.</span></div>
+<div class="weekly-flow-step weekly-flow-step--blocked"><span class="weekly-flow-num">02 / CHECK</span><b>Service boundary</b><span>Checks the destination and access.</span></div>
+<div class="weekly-flow-step"><span class="weekly-flow-num">03 / RESULT</span><b>No internal access</b><span>Company reports no access to its internal services.</span></div>
+</div><p class="weekly-figcaption">Conceptual diagram, not a system schematic. Source: <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity's incident disclosure</a>, 2 December 2026. Credit: Jochanni Labs.</p></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">01 / Market Response</div>
+<h2>A rule for tool calls is not approval for a transaction</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col" style="white-space:normal;padding:0.6rem;">Organization</th><th scope="col" style="white-space:normal;padding:0.6rem;">Reported response</th><th scope="col" style="white-space:normal;padding:0.6rem;">Evidence level</th><th scope="col" style="white-space:normal;padding:0.6rem;">Unverified</th></tr></thead><tbody><tr><td style="white-space:normal;padding:0.6rem;" data-label="Organization">AWS<sup><a href="#s3">3</a></sup><sup><a href="#s4">4</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Reported response">Greenlight checks approved rules outside the agent for tool calls routed through its enforcement point.</td><td style="white-space:normal;padding:0.6rem;" data-label="Evidence level">1 December preview; vendor refund example.</td><td style="white-space:normal;padding:0.6rem;" data-label="Unverified">Whether a customer refund service refuses every unapproved route.</td></tr><tr><td style="white-space:normal;padding:0.6rem;" data-label="Organization">Salesforce<sup><a href="#s5">5</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Reported response">Scoped Access limits what employee-delegated agents can do in Salesforce.</td><td style="white-space:normal;padding:0.6rem;" data-label="Evidence level">3 December announcement; availability announced for 8 December.</td><td style="white-space:normal;padding:0.6rem;" data-label="Unverified">Whether a specific record change needs separately validated authority.</td></tr></tbody></table></div>
+<p>Approving a policy defines what may run under that policy. It does not, by itself, establish who authorized a particular refund or record change.</p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">02 / Incidents and Enforcement Gaps</div>
+<h2>One blocked attempt and one disclosed tool-call vulnerability</h2>
+<p><strong>New disclosure, blocked attempt:</strong> Perplexity detected the campaign on 2 November and published its account on 2 December. The company says its checks were already in place. No compromise of Perplexity was disclosed.<sup><a href="#s1">1</a></sup></p>
+<p><strong>New disclosure, demonstrated vulnerability:</strong> OpenAI's 1 December Agents JavaScript SDK release credits a report that an already rejected tool call could still run. Version 0.23.1 addresses the risk. The release gives no affected customer, live execution, or resulting state change.<sup><a href="#s2">2</a></sup></p>
+<p>Among the cases included in this review: one blocked attempt, one demonstrated vulnerability and no confirmed unauthorized execution. Both were new disclosures in the reviewed sources, not updates to earlier public cases.</p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">03 / Domains Requiring Enforcement</div>
+<h2>Check the request before it reaches the protected system</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col" style="white-space:normal;padding:0.6rem;">Domain</th><th scope="col" style="white-space:normal;padding:0.6rem;">Exact action</th><th scope="col" style="white-space:normal;padding:0.6rem;">Check belongs</th><th scope="col" style="white-space:normal;padding:0.6rem;">If absent</th></tr></thead><tbody><tr><td style="white-space:normal;padding:0.6rem;" data-label="Domain">Internal service access<sup><a href="#s1">1</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Exact action">Fetch an internal destination on an external request.</td><td style="white-space:normal;padding:0.6rem;" data-label="Check belongs">The service that fetches the destination, before making the request.</td><td style="white-space:normal;padding:0.6rem;" data-label="If absent">The external requester could receive internal data.</td></tr><tr><td style="white-space:normal;padding:0.6rem;" data-label="Domain">Agent tool execution<sup><a href="#s2">2</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Exact action">Run a tool call that was already rejected.</td><td style="white-space:normal;padding:0.6rem;" data-label="Check belongs">The execution dispatcher and the receiving service for consequential actions.</td><td style="white-space:normal;padding:0.6rem;" data-label="If absent">The tool could change a system despite the recorded denial.</td></tr><tr><td style="white-space:normal;padding:0.6rem;" data-label="Domain">Customer refunds<sup><a href="#s4">4</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Exact action">Issue a refund over the sample policy's $500 threshold.</td><td style="white-space:normal;padding:0.6rem;" data-label="Check belongs">The refund service, before it releases funds.</td><td style="white-space:normal;padding:0.6rem;" data-label="If absent">The agent could issue a refund without valid approval.</td></tr></tbody></table></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">04 / Enforcement Evidence and DAL Impact</div>
+<h2>Rejection must hold where the action executes</h2>
+<p>Perplexity reports actual rejection by its service controls, not per-action review. AWS describes a sample in which a manager approval step must precede refunds over $500. Formal verification of that rule is evidence about calls under the modeled policy, not a payment processor's refusal or proof that the approver was entitled to authorize the exact refund.<sup><a href="#s1">1</a>, <a href="#s4">4</a></sup></p>
+<p>Decision Governance is the category. The Decision Authority Layer is the runtime enforcement layer. DAL-X is the application Jochanni Labs is building. Enterprise trigger logic identifies actions requiring an authority decision. System access does not establish authority to execute a specific action.<sup><a href="#s6">6</a></sup></p>
+<p><strong>Conditional assessment:</strong> The control could stop an agent from issuing an unapproved refund over $500 if the enterprise marks it as governed and the refund service rejects execution without valid authority. The authorization must bind the exact agent, target, action and payload, including order and amount. The system must verify that the reviewer still has authority, consume the authorization once, and enforce the same checks on every execution path. The documentation describes these controls; this review did not verify them at a payment processor.<sup><a href="#s6">6</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">05 / Enterprise Check and Next Week's Watch</div>
+<h2>Ask the refund service to prove what it refuses</h2>
+<p>In a controlled test, submit a refund above your approval threshold with no action-specific authorization. Repeat with an authorized refund whose amount has changed, and with an authorization already used. Require a recorded refusal and an unchanged ledger for each, across agent, direct service and batch paths.</p>
+<p>Watch for customer-side rejection evidence from AWS's preview and Salesforce's announced 8 December availability for agents acting on behalf of employees.<sup><a href="#s3">3</a>, <a href="#s5">5</a></sup></p>
+<div class="weekly-question">Which system would refuse an agent's refund if its credentials were valid but the exact amount had not been authorized?</div>
+<nav aria-label="Further reading" class="weekly-explore"><a class="weekly-explore-link" href="https://decisionauthoritylayer.com/architecture">Decision Authority Layer architecture<span>What the downstream system checks</span></a><a class="weekly-explore-link" href="https://www.dal-x.com/briefings/Strategic_Intelligence_Briefing_01/">Strategic Intelligence Series<span>Why governance without runtime authority is incomplete</span></a></nav>
+</div></section>
+<div class="weekly-sources"><div class="container"><h2>Sources and evidence scope</h2><ol>
+<li id="s1"><a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity: How Perplexity defended against an autonomous AI attacker</a>, 2 December 2026. Primary operator disclosure.</li>
+<li id="s2"><a href="https://github.com/openai/openai-agents-js/releases/tag/%40openai%2Fagents%400.23.1">OpenAI: Agents JavaScript SDK 0.23.1 release</a>, 1 December 2026. Primary maintainer release.</li>
+<li id="s3"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/">AWS: Greenlight preview announcement</a>, 1 December 2026. Primary announcement.</li>
+<li id="s4"><a href="https://builder.aws.com/content/3MwChkCHWxQEsXWpYitXOC1uTp8/cut-human-approvals-on-ai-agent-actions-with-aws-greenlight">AWS Builder Center: Greenlight refund example</a>, 2 December 2026; <a href="https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html">AWS: Add your first policies to an AI agent</a>, reviewed 7 December 2026. Vendor example and technical documentation.</li>
+<li id="s5"><a href="https://www.salesforce.com/news/stories/agent-identity-business-context/">Salesforce: Agent Identity announcement</a>, 3 December 2026. Primary announcement.</li>
+<li id="s6"><a href="https://decisionauthoritylayer.com/architecture">Jochanni Labs: Authority in the Execution Path</a>, reviewed 7 December 2026. Mechanism documentation only.</li>
+</ol><p class="weekly-sources-note">Public sources only. No private telemetry or independent vendor testing. Absence of public evidence does not establish absence of enforcement.</p></div></div>
+<div class="weekly-pilot-cta"><div class="container"><p class="weekly-pilot-cta-label">Integration Action</p><h2>Verify Authority Before Execution</h2><p>Discuss how to verify authority before a consequential agent action executes.</p><div class="weekly-pilot-cta-row"><a class="btn-primary" href="https://www.dal-x.com/contact" rel="noopener noreferrer" target="_blank">Contact Jochanni Labs</a><a class="btn-outline" href="https://www.dal-x.com/weekly/" rel="noopener noreferrer" target="_blank">All issues</a></div></div></div>
+</main>
+</Base>
