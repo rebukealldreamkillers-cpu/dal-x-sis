@@ -1,5 +1,101 @@
 [
   {
+    "id": "nestle-unauthorized-access-employee-consumer-data-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "Nestlé says attackers accessed employee, consumer and partner data",
+    "evidence": "Confirmed unauthorized access · Company statement · Scope not stated",
+    "happened": "Nestlé said on Dec. 10, 2026 that it had identified unauthorized access to some company data. It said it had taken steps to contain the incident and engaged outside specialists to investigate and respond.",
+    "affected": "Nestlé said the data included employee information and certain consumer and partner data. It said business operations and its ability to serve customers and consumers remain unaffected. The company is Swiss, and the DAL-X page covers this because U.S. consumers and employees may be among those affected, which Nestlé has not said.",
+    "confirmed": "Nestlé gave a statement, reported by Reuters. We did not find the statement on Nestlé's own site at last check. The statement is the company's and is not independently verified.",
+    "unknown": "Nestlé has not said how many people are affected, which countries, what kinds of data, how the attacker got in, who is responsible, or whether this is ransomware or data theft.",
+    "sources": [
+      {
+        "label": "Reuters, via AOL, Nestle says employee, consumer data accessed in cybersecurity incident (Dec. 10, 2026)",
+        "url": "https://www.aol.com/articles/nestle-says-employee-consumer-data-092018000.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "Company statement",
+        "fact": "Nestlé said it identified unauthorized access to some company data including employee, consumer and partner data, contained the incident and engaged external specialists.",
+        "source": {
+          "label": "Reuters, via AOL, Nestle says employee, consumer data accessed in cybersecurity incident (Dec. 10, 2026)",
+          "url": "https://www.aol.com/articles/nestle-says-employee-consumer-data-092018000.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cgi-advantage-hosted-state-systems-offline-december-2026",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "CGI takes hosted state financial systems offline after suspicious activity",
+    "evidence": "Confirmed attempted access · Precautionary outage · No data theft found so far per vendor",
+    "happened": "The Illinois Comptroller said CGI, its third-party hosting partner, took the Statewide Accounting Management System offline after suspicious activity was detected on CGI servers. CGI told the office it detected the activity on Dec. 8 on a server supporting its Advantage environment at its Phoenix Data Center. CGI said initial observations indicated an unauthorized actor was attempting to gain access to Advantage databases, and it took all hosted Advantage environments offline as containment.",
+    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Illinois release says Colorado applied similar protocols and that Arizona is reportedly affected. Those two states have not been checked against their own notices.",
+    "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified.",
+    "unknown": "CGI has not said who is responsible, how the actor reached the server, when systems will be restored, or whether any data was accessed. The extent of impact in other states is not confirmed here.",
+    "sources": [
+      {
+        "label": "Office of the Illinois Comptroller, Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern (Dec. 10, 2026)",
+        "url": "https://www.einpresswire.com/article/961564979/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Activity detected",
+        "fact": "CGI said it detected suspicious activity on a server supporting its Advantage environment at its Phoenix Data Center and took all hosted Advantage environments offline.",
+        "source": {
+          "label": "Office of the Illinois Comptroller, Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern (Dec. 10, 2026)",
+          "url": "https://www.einpresswire.com/article/961564979/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Official notice",
+        "fact": "The Illinois Comptroller announced the state accounting system was offline because of the CGI containment decision and said payments were delayed.",
+        "source": {
+          "label": "Office of the Illinois Comptroller, Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern (Dec. 10, 2026)",
+          "url": "https://www.einpresswire.com/article/961564979/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+        }
+      }
+    ]
+  },
+  {
+    "id": "texas-workforce-commission-cyber-incident-unemployment-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "Texas Workforce Commission confirms a cyber incident as unemployment systems stay offline",
+    "evidence": "Confirmed disruption · Agency statement · Cause and data access not established",
+    "happened": "The Texas Workforce Commission told BleepingComputer it is responding to a cyber incident, working with the Texas Cyber Command, the Governor’s Office and the Department of Information Resources. BleepingComputer reported that several TWC systems, including unemployment benefits and tax services, had been down for days under an emergency maintenance notice.",
+    "affected": "TWC said some systems and services may be temporarily unavailable and that unemployment payments for eligible claimants continue. BleepingComputer reported that Texas residents said their accounts were hijacked. TWC did not address that. Maryland, covered in a separate card, and other states have also reported unemployment system outages.",
+    "confirmed": "TWC's statement to BleepingComputer is the only official account found. Maryland Governor Wes Moore said on Dec. 10 that multiple states are managing unemployment outages. A report that at least 17 states were hit and that the Labor Department opened a criminal probe comes from The Washington Post via BleepingComputer and is not confirmed here.",
+    "unknown": "TWC has not said whether the account takeovers are linked to the outage, whether data was accessed, who is responsible, or when systems return. Links between the state outages are not established.",
+    "sources": [
+      {
+        "label": "BleepingComputer, Texas, Maryland confirm cyber incidents as unemployment sites go dark (Dec. 10, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "Agency statement",
+        "fact": "TWC said it is responding to a cyber incident with state cyber and technology agencies and that payments to eligible claimants continue.",
+        "source": {
+          "label": "BleepingComputer, Texas, Maryland confirm cyber incidents as unemployment sites go dark (Dec. 10, 2026)",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        }
+      }
+    ]
+  },
+  {
     "id": "osaic-wealth-api-unauthorized-access-november-2026",
     "date": "2026-11-30",
     "lastUpdated": "2026-12-10",
