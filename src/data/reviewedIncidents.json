@@ -1,5 +1,47 @@
 [
   {
+    "id": "fortra-cobalt-strike-license-revocation-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-09",
+    "topic": "national-cyber",
+    "title": "Fortra says a cyberattack with an AI-assisted component forced Cobalt Strike license revocation",
+    "evidence": "Confirmed cyberattack · Company statement · AI involvement per company",
+    "happened": "Fortra said it identified an AI-driven cybersecurity event, took the Cobalt Strike download server offline and revoked all current license keys. On Dec. 9 a Fortra spokesperson told Dark Reading the event was a cyberattack that Fortra identified as having an AI-assisted component.",
+    "affected": "Cobalt Strike downloads and licensing were disrupted for several days. Fortra said it was reissuing licenses to all customers and had released version 4.13.1. It said Cobalt Strike customer information and download packages were not affected.",
+    "confirmed": "Fortra described the event, the revocation and the reissuance on its Cobalt Strike blog and confirmed to Dark Reading that it was a cyberattack. Fortra's investigation was still ongoing at last report.",
+    "unknown": "Fortra has not said how the attacker gained access, who was responsible, how AI was used or whether other Fortra products or data were affected.",
+    "sources": [
+      {
+        "label": "Fortra, Cobalt Strike 4.13.1 and license reissuance",
+        "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
+      },
+      {
+        "label": "Dark Reading, quoting a Fortra spokesperson (Dec. 9, 2026)",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "Company disclosure",
+        "fact": "Fortra said it identified an AI-driven cybersecurity event, took its Cobalt Strike download server offline, revoked all current license keys and began reissuing licenses. It said customer information and download packages were not affected.",
+        "source": {
+          "label": "Fortra, Cobalt Strike 4.13.1 and license reissuance",
+          "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "Company confirmation",
+        "fact": "A Fortra spokesperson said the event was a cyberattack with an AI-assisted component. Fortra said it had found no evidence of customer information being compromised.",
+        "source": {
+          "label": "Dark Reading, quoting a Fortra spokesperson (Dec. 9, 2026)",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+        }
+      }
+    ]
+  },
+  {
     "id": "hashicorp-hcp-terraform-unauthorized-access-december-2026",
     "date": "2026-12-07",
     "lastUpdated": "2026-12-09",
@@ -1792,13 +1834,29 @@
     "id": "usda-intrusion-into-a-farm-payment-system-reported",
     "date": "2026-11-20",
     "topic": "national-cyber",
-    "title": "USDA: intrusion into a farm-payment system reported",
-    "evidence": "Media report; not independently confirmed",
-    "happened": "Intruders accessed a U.S. Department of Agriculture system used to make payments to farmers, NBC News reported.",
-    "affected": "A USDA farm-payment system. Any data exposure has not been confirmed.",
-    "confirmed": "NBC News, citing sources familiar with the incident. USDA has not publicly confirmed details.",
-    "unknown": "What data was accessed, who was responsible, and whether payments were affected.",
+    "title": "USDA official says systems were shut down in response to a cyber threat",
+    "evidence": "Confirmed disruption · Official statement · Cause and data access not established",
+    "happened": "The U.S. Department of Agriculture's security operations center uncovered a security incident, according to an internal email reported by Nextgov/FCW on Nov. 19. USDA reset database passwords and took applications offline, which disrupted Farm Service Agency loan software and Natural Resources Conservation Service payment tools. On Nov. 20, Under Secretary Richard Fordyce told farm broadcasters that USDA systems were shut down in response to a cyber threat, DTN reported. NBC News also reported on Nov. 20, citing sources, that intruders accessed a system used to pay farmers.",
+    "affected": "Farm Service Agency loan software and NRCS conservation payment tools were disrupted for about a week, according to DTN and AgWeb. USDA has not said how many farmers or payments were affected.",
+    "confirmed": "Fordyce said on the record, as reported by DTN, that systems were shut down in response to a cyber threat and that no personally identifiable information or data was lost. DTN reported on Nov. 24 that USDA had not explained the basis for that assessment. Those statements are USDA's and are not independently verified.",
+    "unknown": "USDA has not publicly said who was responsible, how the intruders got in, or whether any data was accessed or copied. The New York Times reported on Dec. 6, citing unnamed U.S. officials and security experts, that China-linked hackers using an AI framework called Artex most likely carried out this and other federal intrusions. No agency has confirmed that attribution, and it is reported here as unverified.",
     "sources": [
+      {
+        "label": "Nextgov/FCW, USDA grapples with security breach as IT staff take multiple systems offline (Nov. 19, 2026)",
+        "url": "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/"
+      },
+      {
+        "label": "AgWeb, Cyberattack Hits USDA, Agency Expects FSA Programs to be Up and Running Soon (Nov. 20, 2026)",
+        "url": "https://www.agweb.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon"
+      },
+      {
+        "label": "DTN, USDA Cybersecurity Incident Leaves Questions Unanswered About Farm Data, Outages (Nov. 24, 2026)",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves"
+      },
+      {
+        "label": "The Indian Express, republishing New York Times, Aided by AI, China is said to have hacked several US agencies (Dec. 6, 2026)",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/aided-by-ai-china-is-said-to-have-hacked-several-us-agencies-10993597/"
+      },
       {
         "label": "NBC News",
         "url": "https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497"
@@ -1806,16 +1864,52 @@
     ],
     "timeline": [
       {
+        "date": "2026-11-16",
+        "kind": "Incident found",
+        "fact": "An internal USDA email, reported by Nextgov/FCW, said the security operations center uncovered a security incident and all database passwords were being reset, causing application outages.",
+        "source": {
+          "label": "Nextgov/FCW, USDA grapples with security breach as IT staff take multiple systems offline (Nov. 19, 2026)",
+          "url": "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/"
+        }
+      },
+      {
         "date": "2026-11-20",
         "kind": "First report",
-        "fact": "NBC News reported intruders accessed a USDA farm-payment system, citing sources. USDA has not publicly confirmed details.",
+        "fact": "NBC News reported intruders accessed a USDA farm-payment system, citing sources.",
         "source": {
           "label": "NBC News",
           "url": "https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497"
         }
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "Official statement",
+        "fact": "Under Secretary Fordyce told farm broadcasters that USDA systems were shut down in response to a cyber threat and that no personally identifiable information or data was lost, DTN reported.",
+        "source": {
+          "label": "DTN, USDA Cybersecurity Incident Leaves Questions Unanswered About Farm Data, Outages (Nov. 24, 2026)",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves"
+        }
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "Report",
+        "fact": "DTN reported USDA had given few details, had not said whether systems were fully restored and had not explained its no-data-loss assessment.",
+        "source": {
+          "label": "DTN, USDA Cybersecurity Incident Leaves Questions Unanswered About Farm Data, Outages (Nov. 24, 2026)",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "Unverified attribution",
+        "fact": "The New York Times, citing unnamed officials, reported the intrusion likely involved China-linked hackers using Artex. No agency confirmed this.",
+        "source": {
+          "label": "The Indian Express, republishing New York Times, Aided by AI, China is said to have hacked several US agencies (Dec. 6, 2026)",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/aided-by-ai-china-is-said-to-have-hacked-several-us-agencies-10993597/"
+        }
       }
     ],
-    "lastUpdated": "2026-11-20"
+    "lastUpdated": "2026-12-07"
   },
   {
     "id": "separate-vendor-incidents-reported-by-chase-visa-and-masterc",
