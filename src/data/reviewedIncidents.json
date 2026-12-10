@@ -1,5 +1,52 @@
 [
   {
+    "id": "1password-backend-systems-unauthorized-access-november-2026",
+    "date": "2026-11-25",
+    "lastUpdated": "2026-12-09",
+    "topic": "national-cyber",
+    "title": "1Password says an attacker copied limited account data from its backend systems",
+    "evidence": "Confirmed compromise · Company statement · Vaults not affected per company",
+    "happened": "1Password said it began investigating on Nov. 19, 2026 after indications that an attacker gained access to an employee's corporate GitHub account. The company said the attacker used it to reach source code, push malicious code to backend services and download administrative data about a subset of customers. 1Password said it contained the activity, restored clean versions of the affected service and rotated internal credentials.",
+    "affected": "1Password said the copied records include names, email addresses, account identifiers, sign-in times, public keys and tokens in some emailed invitation and recovery links. It also said source code from private repositories was copied and its CI/CD system was accessed. The company said customer vault contents were not accessed and that it finished notifying affected customers on Dec. 1.",
+    "confirmed": "1Password published the account on its own blog on Nov. 25 and updated it on Nov. 26 and Dec. 1. These statements are the company’s own and are not independently verified.",
+    "unknown": "1Password has not said how many customers were affected or who was responsible. It promised a root cause analysis once its investigation is complete, and none had been published at last check.",
+    "sources": [
+      {
+        "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
+        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-19",
+        "kind": "Investigation began",
+        "fact": "1Password began investigating indications that an attacker had accessed an employee corporate GitHub account.",
+        "source": {
+          "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Company disclosure",
+        "fact": "1Password published its account of the incident, saying limited customer account information was copied and vaults were not affected.",
+        "source": {
+          "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "kind": "Notifications complete",
+        "fact": "1Password said it had finished notifying all affected customers and would publish a root cause analysis in the coming weeks.",
+        "source": {
+          "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+        }
+      }
+    ]
+  },
+  {
     "id": "maryland-beacon-unemployment-portal-disruption-dec-2026",
     "date": "2026-12-09",
     "lastUpdated": "2026-12-09",
