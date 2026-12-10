@@ -1,5 +1,47 @@
 [
   {
+    "id": "nvidia-extortion-group-leak-third-party-supplier-december-2026",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "Nvidia says most data leaked by an extortion group came from a third-party supplier",
+    "evidence": "Attacker claim · Company partial statement · Breach of Nvidia systems not confirmed",
+    "happened": "A ransomware group calling itself The Gentlemen said it stole Nvidia data in November and posted it. Nvidia told Reuters and The Register on Dec. 9 that the majority of the information the group presented is technical information from a third-party supplier’s environment. A second group, Inc Ransomware, has also claimed to hold Nvidia data.",
+    "affected": "Nvidia said it has no indication the group has Nvidia customer or employee data. The group claims the files include engineering documents, intellectual property and tens of thousands of emails. Those claims are not verified.",
+    "confirmed": "The only confirmed information is Nvidia’s own statement to the press. Nvidia has not confirmed a breach of its own systems and has not said whether it is investigating Inc Ransomware’s claims. It declined to name the supplier.",
+    "unknown": "Which supplier was affected, whether any Nvidia systems were accessed, what the leaked files contain, and whether the two groups’ claims overlap. File counts and sizes in news reports come from the groups or from research platforms and are not used here.",
+    "sources": [
+      {
+        "label": "Reuters, via Investing.com, Nvidia says most data posted by hacking group came from third-party supplier (Dec. 9, 2026)",
+        "url": "https://www.investing.com/news/economy-news/nvidia-says-most-data-posted-by-hacking-group-came-from-thirdparty-supplier-5077569"
+      },
+      {
+        "label": "The Register, Nvidia blames ransomware gang’s leak on third-party supplier (Dec. 10, 2026)",
+        "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Attacker claim",
+        "fact": "The Gentlemen said it had posted all Nvidia data its affiliates allegedly stole in November, according to The Register.",
+        "source": {
+          "label": "The Register, Nvidia blames ransomware gang’s leak on third-party supplier (Dec. 10, 2026)",
+          "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "Company statement",
+        "fact": "An Nvidia spokesperson said most of the information presented was technical information from a third-party supplier’s environment and that it had no indication the actor held customer or employee data.",
+        "source": {
+          "label": "Reuters, via Investing.com, Nvidia says most data posted by hacking group came from third-party supplier (Dec. 9, 2026)",
+          "url": "https://www.investing.com/news/economy-news/nvidia-says-most-data-posted-by-hacking-group-came-from-thirdparty-supplier-5077569"
+        }
+      }
+    ]
+  },
+  {
     "id": "multistate-unemployment-systems-outages-cyberattack-reports-december-2026",
     "date": "2026-12-09",
     "lastUpdated": "2026-12-10",
