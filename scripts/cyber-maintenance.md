@@ -8,6 +8,10 @@ Review material updates from primary organizations, authorities, and courts firs
 
 Check the [NSA cybersecurity release index](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Tag/55841/cybersecurity/) directly during advisory review. The ticker does not poll NSA automatically. To publish selected guidance, add the same `advisory` record with `sourceId: nsa` and the original release URL to `snapshot.json` and `archive-snapshot.json`. Preserve the agency publication date and do not add a reviewed incident unless separate evidence qualifies.
 
+## Follow-up: state unemployment portal outages
+
+On the next coverage check, read the [original AP report](https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e), [Maryland BEACON notice](https://beacon.labor.maryland.gov/claimant/) and [U.S. Department of Labor releases](https://www.dol.gov/newsroom/releases) directly. Look for named agencies, restoration, verified scope and official attribution. Keep observed outages separate from compromised systems. A healthy Google News source check is not proof the publisher was indexed: replay the original headline through the parser and compare it with the raw RSS and public archive.
+
 ## Full state source audit
 
 Every 30 days from the last completed full audit, recheck official source availability, connection status and the newest verifiable notice for all 50 states and the District of Columbia. Recheck even the jurisdictions currently listed as unavailable. Record the official link, date field, result and unresolved access issues for each jurisdiction. Advance `auditDate` in `src/components/StateCoverage.astro` only after all 51 jurisdictions have been audited. A verified lack of a usable source can be an audit result; an unverified check is not a completed row. The November 21, 2026 baseline makes the next full audit due December 21, 2026.
