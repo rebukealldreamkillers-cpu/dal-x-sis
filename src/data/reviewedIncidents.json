@@ -768,14 +768,14 @@
   {
     "id": "principal-financial-group-suspicious-activity-systems-offline",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-10",
     "topic": "national-cyber",
     "title": "Principal Financial Group says suspicious activity led it to take all systems offline",
     "evidence": "Confirmed disruption · Company statement",
-    "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took its systems offline to protect customers. As of Dec. 8, the company was still investigating and testing its systems before restoring access.",
-    "affected": "Principal said access to some services was still limited and it was working to resume retirement account transactions. It said retirement savings remained invested, insurance coverage stayed in place, claims were being processed with possible delays, and core trading and asset management continued.",
-    "confirmed": "Principal confirmed the disruption and described service availability on its Dec. 8 customer update page. On Dec. 6 it said its investigation had found no impact to customer data or accounts. On Dec. 8 it said it would notify people directly if it determined their personal information was affected.",
-    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, how many customers experienced disruptions or when all services will be restored. It has not confirmed a data breach.",
+    "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took certain back-end systems offline. On Dec. 3 it took its customer-facing systems offline out of caution to protect customer data and accounts. As of its Dec. 10 update, the company was still investigating with outside cybersecurity experts and testing systems before bringing them back.",
+    "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating.",
+    "confirmed": "Principal confirmed the disruption on its customer update page, updated Dec. 10. On Dec. 6 it said its investigation had found no impact to customer data or accounts. Its Dec. 10 update instead says the investigation into the nature and scope of the incident, including what information was involved, is ongoing, and that it will contact individuals as appropriate if personal information is found to be affected.",
+    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. It has not confirmed a data breach.",
     "sources": [
       {
         "label": "Principal Financial Group customer update (Dec. 8, 2026)",
@@ -824,6 +824,24 @@
         "fact": "Principal said access to some services remained limited and it was working to resume retirement account transactions. Retirement savings remained invested, insurance coverage stayed in place, and core trading and asset management continued. The company gave no date for full restoration.",
         "source": {
           "label": "Principal Financial Group customer update (Dec. 8, 2026)",
+          "url": "https://www.principal.com/service-update"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "Company statement",
+        "fact": "Principal said it decided on this date to take its customer-facing systems offline out of caution, after taking certain back-end systems offline on Dec. 2.",
+        "source": {
+          "label": "Principal Financial Group customer update (Dec. 10, 2026)",
+          "url": "https://www.principal.com/service-update"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Service update",
+        "fact": "Principal said what information was involved remains under investigation, replacing its Dec. 6 statement of no impact to customer data. It said retirement transactions are not yet restored and insurance claims may see some delay.",
+        "source": {
+          "label": "Principal Financial Group customer update (Dec. 10, 2026)",
           "url": "https://www.principal.com/service-update"
         }
       }
