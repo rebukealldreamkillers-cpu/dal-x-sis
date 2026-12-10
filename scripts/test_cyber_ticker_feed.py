@@ -55,6 +55,16 @@ class NewsLinksTest(unittest.TestCase):
         self.assertIn('%22cybersecurity+incident%22', feed.SOURCES['gnewsincident'][1])
         self.assertIn('%22unauthorized+access%22', feed.SOURCES['gnewsincident'][1])
 
+    def test_ap_ai_attack_headline_reaches_breaking_admission(self):
+        url = 'https://news.google.com/rss/articles/CBMiUnemployment?oc=5'
+        title = 'AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says'
+        body = rss(url).replace(b'Data breach reported in California', title.encode()).replace(b'BleepingComputer', b'AP News')
+        row, = feed.parse('gnewsincident', body)
+        result, = feed.cluster_news([dict(row, sourceId='gnewsincident', source=row['outlet'])])
+        self.assertEqual(result['title'], title)
+        self.assertIn('%22AI+attacks%22', feed.SOURCES['gnewsincident'][1])
+        self.assertIn('%22AI+attacks%22', feed.SOURCES['gnewsincidentarchive'][1])
+
     def test_public_breaking_links_exclude_subscription_only_coverage(self):
         title = 'Example hospital confirms unauthorized access'
         row = dict(title=title, url='https://news.google.com/rss/articles/example',

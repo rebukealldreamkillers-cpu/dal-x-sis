@@ -25,7 +25,7 @@ GOOGLE_NEWS_SOURCES = ('gnews', 'gnewsincident', *ARCHIVE_NEWS)
 NEWS_SOURCES = (*GOOGLE_NEWS_SOURCES, 'bleeping', 'record', 'securityweek', 'cyberscoop')
 NEWS_HOSTS = {**dict.fromkeys(ARCHIVE_NEWS, 'news.google.com'), 'gnews': 'news.google.com', 'gnewsincident': 'news.google.com', 'bleeping': 'www.bleepingcomputer.com', 'record': 'therecord.media',
               'securityweek': 'www.securityweek.com', 'cyberscoop': 'cyberscoop.com'}
-NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
+NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|ai attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
 NEWS_SKIP = re.compile(r"^(?:what|how|why|when|opinion|podcast|webinar|video|watch|listen|week in review|the week)\b|\b(?:could|tips|guide|explained|best practices|survey|report finds|funding|raises|acquires|launches|appoint|appoints|taps|nominee|wasn['’]t|isn['’]t|let['’]s)\b|\((?:OB|LSE|TSX|ASX|NSE|HKEX|KRX|TYO|EPA|ETR):", re.I)
 NEWS_DISCOVERY = re.compile(
     r"\b(?:round[ -]?up|recap|news[ -]+wrap(?:[ -]?up)?|news digest|weekly briefing|top stor(?:y|ies)|this week in|week(?:ly)? in review)\b"
@@ -56,7 +56,7 @@ SOURCES = {
     'sc': ('South Carolina Consumer Affairs', 'https://consumer.sc.gov/identity-theft-unit/security-breach-notices', HOUR),
     'gnews': ('Google News (U.S.)', 'https://news.google.com/rss/search?q=cyberattack+OR+hackers+OR+%22data+breach%22+OR+ransomware+OR+%22cyber+incident%22+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
     # Official disclosures often say 'cybersecurity incident' or 'unauthorized access' rather than 'cyberattack'.
-    'gnewsincident': ('Google News (U.S.) incident disclosures', 'https://news.google.com/rss/search?q=%22cybersecurity+incident%22+OR+%22security+incident%22+OR+%22unauthorized+access%22+OR+intrusion+OR+breached+OR+%22systems+offline%22+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
+    'gnewsincident': ('Google News (U.S.) incident disclosures', 'https://news.google.com/rss/search?q=%22cybersecurity+incident%22+OR+%22security+incident%22+OR+%22unauthorized+access%22+OR+intrusion+OR+breached+OR+%22systems+offline%22+OR+%22AI+attacks%22+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
     'bleeping': ('BleepingComputer', 'https://www.bleepingcomputer.com/feed/', NEWS_INTERVAL),
     'record': ('The Record', 'https://therecord.media/feed', NEWS_INTERVAL),
     'securityweek': ('SecurityWeek', 'https://www.securityweek.com/feed/', NEWS_INTERVAL),
