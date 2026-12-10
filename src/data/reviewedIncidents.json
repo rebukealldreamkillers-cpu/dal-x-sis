@@ -1,5 +1,176 @@
 [
   {
+    "id": "hashicorp-hcp-terraform-unauthorized-access-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-09",
+    "topic": "national-cyber",
+    "title": "HashiCorp suspends HCP Terraform after confirming unauthorized access",
+    "evidence": "Confirmed unauthorized access and disruption",
+    "happened": "HashiCorp first disclosed suspicious activity involving its software build systems on Dec. 7. On Dec. 9 it confirmed unauthorized access in its hosted HCP Terraform environment and suspended the service as a containment measure.",
+    "affected": "HashiCorp said self-managed and on-premises products were outside the scope of the unauthorized access. It reported no evidence that published community or enterprise releases were compromised.",
+    "confirmed": "HashiCorp confirmed the unauthorized access and suspension in its security bulletin and on its service status page.",
+    "unknown": "HashiCorp has not confirmed impact to client data, identified affected clients or given a date for full service restoration.",
+    "sources": [
+      {
+        "label": "HashiCorp security bulletin HCSEC-2026-64",
+        "url": "https://discuss.hashicorp.com/t/78844"
+      },
+      {
+        "label": "HashiCorp service status",
+        "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "Initial disclosure",
+        "fact": "HashiCorp opened a public bulletin about suspicious activity involving its software build systems.",
+        "source": {
+          "label": "HashiCorp security bulletin HCSEC-2026-64",
+          "url": "https://discuss.hashicorp.com/t/78844"
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "Investigation update",
+        "fact": "HashiCorp reported no evidence that the published releases it had examined were compromised. Its broader investigation remained open.",
+        "source": {
+          "label": "HashiCorp security bulletin HCSEC-2026-64",
+          "url": "https://discuss.hashicorp.com/t/78844"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "Cloud access and outage",
+        "fact": "HashiCorp confirmed unauthorized access in HCP Terraform and suspended hosted services. It said self-managed products were outside scope.",
+        "source": {
+          "label": "HashiCorp service status",
+          "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+        }
+      }
+    ]
+  },
+  {
+    "id": "international-bancshares-ibc-bank-data-theft-december-2026",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "topic": "national-cyber",
+    "title": "International Bancshares confirms theft of International Bank of Commerce customer data",
+    "evidence": "Confirmed data theft",
+    "happened": "International Bancshares said an unauthorized party accessed and stole certain International Bank of Commerce (IBC Bank) customer records from an offsite cloud account in late November.",
+    "affected": "The filing lists names, addresses, account numbers, Social Security numbers and government-issued identification numbers among the affected information. The company said customer funds were not accessed and core banking operations were unaffected.",
+    "confirmed": "International Bancshares Corporation confirmed the theft and the scope known so far in its Dec. 8 SEC filing.",
+    "unknown": "The company has not disclosed how many customers were affected. It is still investigating the scope of the affected data.",
+    "sources": [
+      {
+        "label": "International Bancshares Corporation, SEC Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "SEC disclosure",
+        "fact": "International Bancshares disclosed the theft of customer records from an offsite cloud account. It said customer funds and core banking operations were unaffected.",
+        "source": {
+          "label": "International Bancshares Corporation, SEC Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agco-ptx-manufacturing-disruption-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "topic": "national-cyber",
+    "title": "AGCO says cyber incident disrupted PTx manufacturing and delayed orders",
+    "evidence": "Confirmed unauthorized access and disruption",
+    "happened": "AGCO said it detected unauthorized access to some business and manufacturing systems at PTx, its precision agriculture technology business, on Nov. 15.",
+    "affected": "Some PTx facilities had temporarily unavailable operations and some orders were delayed. AGCO said it found no evidence of an impact on the safety or quality of products already in the market or of a broader compromise of its corporate environment.",
+    "confirmed": "AGCO disclosed the incident in a Dec. 7 SEC filing. It said delays were reasonably likely to materially affect fourth-quarter and full-year 2026 results.",
+    "unknown": "AGCO has not established the full scope, total financial impact or timing of recovery.",
+    "sources": [
+      {
+        "label": "AGCO Corporation, SEC Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "SEC disclosure",
+        "fact": "AGCO disclosed unauthorized access to PTx systems, temporary disruption at some facilities and delays fulfilling orders.",
+        "source": {
+          "label": "AGCO Corporation, SEC Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "avant-customer-data-unauthorized-access-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "topic": "national-cyber",
+    "title": "Avant discloses unauthorized access to personal information",
+    "evidence": "Confirmed unauthorized access to personal information",
+    "happened": "Avant said an unauthorized party accessed data it stored using a third-party vendor’s credentials. It identified an alert on Oct. 27 and believes the earliest unauthorized access was April 8.",
+    "affected": "Avant said its investigation determined on Nov. 7 that personal information was involved. The public California sample does not specify which data fields were affected for each recipient.",
+    "confirmed": "Avant confirmed the unauthorized access in a consumer notice filed with the California Attorney General. It said it contained the incident, revoked the credentials and notified law enforcement.",
+    "unknown": "The California sample does not give a nationwide total. It does not establish that the same data fields were affected for all people notified.",
+    "sources": [
+      {
+        "label": "Avant consumer notice, California Attorney General",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634041"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "State notice",
+        "fact": "California listed Avant’s notice confirming unauthorized access to personal information and saying the vendor credentials had been revoked.",
+        "source": {
+          "label": "Avant consumer notice, California Attorney General",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634041"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nycers-third-party-vendor-ransomware-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "topic": "national-cyber",
+    "title": "NYC Employees’ Retirement System confirms ransomware at a vendor",
+    "evidence": "Confirmed vendor ransomware incident",
+    "happened": "The New York City Employees’ Retirement System (NYCERS) said it was notified that a third-party vendor had suffered a ransomware attack.",
+    "affected": "The city comptroller said NYCERS’ own systems were not breached. The scope of the vendor breach and any impact on members’ personal information were still being investigated.",
+    "confirmed": "NYCERS confirmed the vendor incident in a Dec. 7 member alert. The New York City Comptroller separately confirmed the breach was at the vendor.",
+    "unknown": "The primary notices did not name the vendor, specify which member records may have been affected or give an affected count.",
+    "sources": [
+      {
+        "label": "NYCERS member security update",
+        "url": "https://www.nycers.org/member-resources/updates-alerts/important-security-update-for-nycers-members"
+      },
+      {
+        "label": "New York City Comptroller statement",
+        "url": "https://comptroller.nyc.gov/newsroom/comptroller-levine-statement-on-nycers-cyber-attack/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "Member and city statements",
+        "fact": "NYCERS disclosed the vendor ransomware incident. The comptroller said NYCERS’ own systems were not breached and that investigators were assessing the scope.",
+        "source": {
+          "label": "New York City Comptroller statement",
+          "url": "https://comptroller.nyc.gov/newsroom/comptroller-levine-statement-on-nycers-cyber-attack/"
+        }
+      }
+    ]
+  },
+  {
     "id": "us-state-department-shifts-payment-disruption-2026-12",
     "date": "2026-12-07",
     "lastUpdated": "2026-12-07",
