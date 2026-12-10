@@ -36,13 +36,21 @@
     "title": "CGI takes hosted state financial systems offline after suspicious activity",
     "evidence": "Confirmed attempted access · Precautionary outage · No data theft found so far per vendor",
     "happened": "The Illinois Comptroller said CGI, its third-party hosting partner, took the Statewide Accounting Management System offline after suspicious activity was detected on CGI servers. CGI told the office it detected the activity on Dec. 8 on a server supporting its Advantage environment at its Phoenix Data Center. CGI said initial observations indicated an unauthorized actor was attempting to gain access to Advantage databases, and it took all hosted Advantage environments offline as containment.",
-    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Illinois release says Colorado applied similar protocols and that Arizona is reportedly affected. Those two states have not been checked against their own notices.",
+    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Arizona Department of Administration said a national CGI outage left the state unable to issue about 39,000 state employee paychecks as planned, so it will rerun its Nov. 26 payroll, which may cause overpayments and underpayments. The Illinois release says Colorado applied similar protocols. Colorado has not been checked against its own notice.",
     "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified.",
-    "unknown": "CGI has not said who is responsible, how the actor reached the server, when systems will be restored, or whether any data was accessed. The extent of impact in other states is not confirmed here.",
+    "unknown": "CGI has not said who is responsible, how the actor reached the server, when systems will be restored, or whether any data was accessed. Arizona's department said the root cause of the outage had not been determined and did not call it a cyberattack. Colorado's status is not confirmed here.",
     "sources": [
       {
         "label": "Office of the Illinois Comptroller, Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern (Dec. 10, 2026)",
         "url": "https://www.einpresswire.com/article/961564979/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+      },
+      {
+        "label": "FOX 10 Phoenix, reporting Arizona Department of Administration statements (Dec. 9, 2026)",
+        "url": "https://www.fox10phoenix.com/news/nationwide-outage-disrupts-paychecks-nearly-40000-arizona-state-employees"
+      },
+      {
+        "label": "12News, quoting Arizona Department of Administration deputy director Timothy Tait (Dec. 9, 2026)",
+        "url": "https://www.12news.com/article/news/local/valley/national-system-outage-causes-arizona-to-rerun-payroll-for-state-employees-weeks-ahead-of-holidays-technology-vendor-cgi/75-16841fd9-d5ad-48e7-b962-4fd810d21e8f"
       }
     ],
     "timeline": [
@@ -62,6 +70,15 @@
         "source": {
           "label": "Office of the Illinois Comptroller, Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern (Dec. 10, 2026)",
           "url": "https://www.einpresswire.com/article/961564979/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "State impact",
+        "fact": "The Arizona Department of Administration said a nationwide CGI outage left it unable to issue about 39,000 paychecks as planned and that it would rerun its Nov. 26 payroll. It said the root cause was not yet determined.",
+        "source": {
+          "label": "FOX 10 Phoenix, reporting Arizona Department of Administration statements (Dec. 9, 2026)",
+          "url": "https://www.fox10phoenix.com/news/nationwide-outage-disrupts-paychecks-nearly-40000-arizona-state-employees"
         }
       }
     ]
