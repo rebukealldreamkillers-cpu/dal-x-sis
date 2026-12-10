@@ -22,6 +22,7 @@ const endpoints = {
   ia:['breach',['www.iowaattorneygeneral.gov','/media/cms/']],
   ma:['breach',['www.mass.gov','/doc/data-breach-report-2026/']],
   sec:['filing',['www.sec.gov','/Archives/edgar/']],
+  crowdstrike:['advisory',['www.crowdstrike.com','/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/']],
   nsa:['advisory',['www.nsa.gov','/Press-Room/Press-Releases-Statements/Press-Release-View/Article/']],
   ic3:['advisory',['www.ic3.gov','/CSA/'],['www.ic3.gov','/PSA/']],
   doj:['agency',['www.justice.gov','/opa/pr/']],
