@@ -1,5 +1,90 @@
 [
   {
+    "id": "columbus-mckinnon-unauthorized-access-exfiltration-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "Columbus McKinnon says an unauthorized party accessed and took files from its systems",
+    "evidence": "Confirmed unauthorized access and data theft · SEC filing · Scope under investigation",
+    "happened": "Columbus McKinnon Corporation said in a Form 8-K filed Dec. 10, 2026 that on Dec. 3 it detected suspicious activity involving access to some of its information systems by an unauthorized third party. It activated incident response, brought in outside advisors and cybersecurity experts, notified insurers and is coordinating with law enforcement.",
+    "affected": "The company said the third party accessed and exfiltrated files containing commercially sensitive and confidential information, including files in its collaborative environment. It said regular business operations and its ability to fulfill orders have not been affected.",
+    "confirmed": "The company’s own SEC filing confirms the access and the exfiltration. The company said it believes the incident is not reasonably likely to have a material impact on its operations or finances. That is the company’s assessment.",
+    "unknown": "The company has not said what specific information was taken, whether personal information is included, how many people are affected, how the attacker got in, or who is responsible. It said it will notify affected parties and regulators as required by law.",
+    "sources": [
+      {
+        "label": "SEC EDGAR, Columbus McKinnon Corporation Form 8-K, Item 8.01 (Dec. 10, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/cmco-20261210.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "kind": "Company detection",
+        "fact": "Columbus McKinnon said it detected suspicious activity involving unauthorized third-party access to some of its information systems.",
+        "source": {
+          "label": "SEC EDGAR, Columbus McKinnon Corporation Form 8-K, Item 8.01 (Dec. 10, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/cmco-20261210.htm"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "SEC filing",
+        "fact": "The company disclosed in a Form 8-K that the third party accessed and exfiltrated certain files, that its investigation of the scope is ongoing, and that it does not expect a material impact.",
+        "source": {
+          "label": "SEC EDGAR, Columbus McKinnon Corporation Form 8-K, Item 8.01 (Dec. 10, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/cmco-20261210.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lcnb-corp-social-engineering-intrusion-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "LCNB National Bank says a threat actor used social engineering to reach an employee computer",
+    "evidence": "Confirmed unauthorized access · SEC filing · Scope under investigation",
+    "happened": "LCNB Corp. said in a Form 8-K filed Dec. 10, 2026 that on or around Dec. 3 a threat actor used social engineering to gain unauthorized access to an LCNB National Bank employee’s company-issued computer and accessed a number of files. LCNB activated its incident response plan on Dec. 4 and disabled the employee’s account.",
+    "affected": "LCNB said the threat actor gained access to certain non-public information and attempted to continue a credential harvesting scheme. The filing does not say which information or whose.",
+    "confirmed": "LCNB’s own SEC filing confirms the unauthorized access and the containment steps. The company said it is investigating with cybersecurity experts and will notify affected customers and coordinate with regulators as required.",
+    "unknown": "LCNB has not said how many customers are affected, what kinds of information were involved, who is responsible, or whether any customer accounts were misused.",
+    "sources": [
+      {
+        "label": "SEC EDGAR, LCNB Corp. Form 8-K, Item 8.01 (Dec. 10, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "kind": "Company detection",
+        "fact": "LCNB said a threat actor used social engineering to access an employee’s company-issued computer on or around this date.",
+        "source": {
+          "label": "SEC EDGAR, LCNB Corp. Form 8-K, Item 8.01 (Dec. 10, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm"
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "Company response",
+        "fact": "LCNB said it activated its incident response plan and disabled the affected employee’s account.",
+        "source": {
+          "label": "SEC EDGAR, LCNB Corp. Form 8-K, Item 8.01 (Dec. 10, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "SEC filing",
+        "fact": "LCNB disclosed the incident in a Form 8-K and said the investigation into scope continues.",
+        "source": {
+          "label": "SEC EDGAR, LCNB Corp. Form 8-K, Item 8.01 (Dec. 10, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm"
+        }
+      }
+    ]
+  },
+  {
     "id": "dhl-group-unauthorized-access-two-employee-accounts-december-2026",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
