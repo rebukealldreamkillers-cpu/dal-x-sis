@@ -1,5 +1,69 @@
 [
   {
+    "id": "osaic-wealth-api-unauthorized-access-november-2026",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-12-10",
+    "topic": "national-cyber",
+    "title": "Osaic Wealth tells state regulators an attacker took client data through exposed APIs",
+    "evidence": "Confirmed compromise · State regulator filings · Attacker not identified",
+    "happened": "Osaic Wealth said an unknown actor emailed the company on Nov. 9, 2026 claiming to hold its data. Osaic said its investigation confirmed on Nov. 11 a vulnerability in internet-accessible API endpoints that the actor exploited to acquire data. The company said the unauthorized access ran from Nov. 1 to Nov. 9 and that it has since remediated the vulnerability.",
+    "affected": "Osaic told Oregon regulators that 3,336,120 people were affected. In Iowa it reported 68,899 residents. It said the records included names, Social Security numbers, financial account numbers, phone numbers, email addresses and other information clients had given Osaic. Notice letters dated Nov. 25 offer 12 months of credit monitoring.",
+    "confirmed": "The account comes from Osaic's own notice letter and from filings made to the Iowa Attorney General, the Oregon Department of Justice and the California Attorney General. The Oregon figure is the initial count Osaic reported and may change.",
+    "unknown": "Osaic has not named the attacker, said whether the data was published or sold, or said whether any client accounts were accessed or money taken.",
+    "sources": [
+      {
+        "label": "Iowa Attorney General, Osaic Wealth incident notification and sample notice (Nov. 30, 2026)",
+        "url": "https://www.iowaattorneygeneral.gov/media/cms/11302026_Osaic_Wealth_Inc_29F7E2F5A626F.pdf"
+      },
+      {
+        "label": "Oregon Department of Justice, Data Security Breaches list (Osaic Wealth, Inc., reported Nov. 30, 2026)",
+        "url": "https://justice.oregon.gov/consumer/databreach/"
+      },
+      {
+        "label": "California Attorney General, Osaic Wealth, Inc. breach notification sample (Nov. 30, 2026)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-09",
+        "kind": "Claim received",
+        "fact": "Osaic said it received an email from an unknown actor claiming data from its systems had been acquired without authorization.",
+        "source": {
+          "label": "Iowa Attorney General, Osaic Wealth incident notification and sample notice (Nov. 30, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/11302026_Osaic_Wealth_Inc_29F7E2F5A626F.pdf"
+        }
+      },
+      {
+        "date": "2026-11-11",
+        "kind": "Vulnerability confirmed",
+        "fact": "Osaic said its investigation confirmed a vulnerability in internet-accessible API endpoints and evidence of unauthorized access to client data.",
+        "source": {
+          "label": "Iowa Attorney General, Osaic Wealth incident notification and sample notice (Nov. 30, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/11302026_Osaic_Wealth_Inc_29F7E2F5A626F.pdf"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Notices mailed",
+        "fact": "Osaic began mailing notification letters offering 12 months of credit monitoring.",
+        "source": {
+          "label": "Iowa Attorney General, Osaic Wealth incident notification and sample notice (Nov. 30, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/11302026_Osaic_Wealth_Inc_29F7E2F5A626F.pdf"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Regulator filings",
+        "fact": "Osaic reported the incident to the Iowa, Oregon and California attorneys general or departments of justice. Oregon lists 3,336,120 people affected.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (Osaic Wealth, Inc., reported Nov. 30, 2026)",
+          "url": "https://justice.oregon.gov/consumer/databreach/"
+        }
+      }
+    ]
+  },
+  {
     "id": "1password-backend-systems-unauthorized-access-november-2026",
     "date": "2026-11-25",
     "lastUpdated": "2026-12-09",
