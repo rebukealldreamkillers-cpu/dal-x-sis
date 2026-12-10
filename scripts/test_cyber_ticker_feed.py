@@ -76,6 +76,17 @@ class NewsLinksTest(unittest.TestCase):
                       url='https://www.bleepingcomputer.com/news/security/example/')
         self.assertEqual(feed.cluster_news([row, public, direct])[0]['url'], direct['url'])
 
+class VendorAdvisoryTest(unittest.TestCase):
+    def test_direct_crowdstrike_record_stays_an_advisory(self):
+        import json
+        seed = json.loads((Path(__file__).resolve().parents[1] / 'public/cybersecurity-data/snapshot.json').read_text())
+        now = feed.timestamp('2026-12-10T02:20:00Z')
+        doc, _, _ = feed.make_snapshot(seed, {k: [] for k in feed.SOURCES}, {}, now)
+        row, = [i for i in doc['items'] if i['id'] == 'crowdstrike-nemesiis-exploitation-dec-2026']
+        self.assertEqual(row['kind'], 'advisory')
+        self.assertEqual(row['date'], '2026-12-09')
+
+
 class NewsDiscoveryTest(unittest.TestCase):
     def test_observed_roundups_do_not_enter_public_surfaces(self):
         titles = [
