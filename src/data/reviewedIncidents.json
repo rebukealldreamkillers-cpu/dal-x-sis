@@ -1,5 +1,52 @@
 [
   {
+    "id": "github-may-2026-internal-repositories-customer-information-december-update",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-11",
+    "topic": "national-cyber",
+    "title": "GitHub says about 4,300 internal repositories were copied in May and some held customer information",
+    "evidence": "Confirmed unauthorized access and data theft · Company statement · Customer data in GitHub-owned repositories, not customer repositories",
+    "happened": "GitHub said that on May 18, 2026 an attacker stole a GitHub CLI token from an employee laptop through a malicious release of the Nx Console Visual Studio Code extension. GitHub said the attacker used it to copy about 4,300 internal repositories, up from the roughly 3,800 reported in May, and to run unauthorized workflows in 11 internal repositories to extract secrets. GitHub said it considers the incident contained as of May 23.",
+    "affected": "GitHub said some of its own internal repositories held a limited amount of customer-provided information, mostly operational and administrative, and in some cases names and business contact details. GitHub said it found no evidence the attacker accessed customer enterprises, organizations or repositories. It rotated exposed credentials, including the GitHub Enterprise Server update-package signing key.",
+    "confirmed": "GitHub confirmed this in its own blog post on Dec. 10, 2026, after a third-party firm finished reviewing the copied data. GitHub said it notified affected enterprise customers directly on Dec. 10 and does not expect to find additional impact.",
+    "unknown": "GitHub has not said how many customers were notified, and has not named who is responsible. It said it would update the post if more impact is found.",
+    "sources": [
+      {
+        "label": "GitHub Blog, Update on the May 2026 GitHub security incident (Dec. 10, 2026)",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-18",
+        "kind": "Compromise",
+        "fact": "GitHub said an employee laptop was compromised through a malicious Nx Console extension version, and the attacker began copying internal repositories within hours.",
+        "source": {
+          "label": "GitHub Blog, Update on the May 2026 GitHub security incident (Dec. 10, 2026)",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      },
+      {
+        "date": "2026-05-23",
+        "kind": "Containment",
+        "fact": "GitHub said it considered the incident contained and began rotating its Enterprise Server update-package signing key.",
+        "source": {
+          "label": "GitHub Blog, Update on the May 2026 GitHub security incident (Dec. 10, 2026)",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Company update",
+        "fact": "GitHub said a third-party review found limited customer-provided information in its internal repositories, raised the copied repository count to about 4,300, and notified affected enterprise customers.",
+        "source": {
+          "label": "GitHub Blog, Update on the May 2026 GitHub security incident (Dec. 10, 2026)",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      }
+    ]
+  },
+  {
     "id": "columbus-mckinnon-unauthorized-access-exfiltration-december-2026",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
