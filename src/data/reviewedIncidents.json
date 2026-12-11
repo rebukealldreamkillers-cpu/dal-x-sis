@@ -1020,10 +1020,10 @@
     "topic": "national-cyber",
     "title": "Principal Financial Group says suspicious activity led it to take all systems offline",
     "evidence": "Confirmed disruption · Company statement",
-    "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took certain back-end systems offline. On Dec. 3 it took its customer-facing systems offline out of caution to protect customer data and accounts. As of its Dec. 10 update, the company was still investigating with outside cybersecurity experts and testing systems before bringing them back.",
-    "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating. CNBC reported that employers including American Express, McCormick, Casey’s General Stores and First Community Bankshares told employees their Principal-run 401(k) accounts were affected. Participants of some could not log in or change contributions.",
+    "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took certain back-end systems offline. On Dec. 3 it took its customer-facing systems offline out of caution to protect customer data and accounts. As of its Dec. 11 update, the company was still investigating with outside cybersecurity experts and testing systems before bringing them back.",
+    "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating. CNBC reported that employers including American Express, McCormick, Casey’s General Stores and First Community Bankshares told employees their Principal-run 401(k) accounts were affected. Participants of some could not log in or change contributions. Principal said on Dec. 11 that automated ACH payments are restored across its annuity, defined benefit and Pension Risk Transfer businesses, that its custody business is processing ACH and wire transactions, and that pension and annuity payments needing physical checks remain delayed because it cannot print and mail checks.",
     "confirmed": "Principal confirmed the disruption on its customer update page, updated Dec. 10. On Dec. 6 it said its investigation had found no impact to customer data or accounts. Its Dec. 10 update instead says the investigation into the nature and scope of the incident, including what information was involved, is ongoing, and that it will contact individuals as appropriate if personal information is found to be affected.",
-    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. It has not confirmed a data breach. Principal has not said how many plans are affected. Employer notices describe retirement plan blackouts, not data theft.",
+    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. Its Dec. 11 update says it has no confirmed date for full restoration. It has not confirmed a data breach. Principal has not said how many plans are affected. Employer notices describe retirement plan blackouts, not data theft.",
     "sources": [
       {
         "label": "Principal Financial Group customer update (Dec. 8, 2026)",
@@ -1040,6 +1040,10 @@
       {
         "label": "CNBC, American Express, McCormick disclose Principal outage affecting 401(k)s, citing company filings and notices (Dec. 11, 2026)",
         "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+      },
+      {
+        "label": "Principal Financial Group customer update (Dec. 11, 2026)",
+        "url": "https://www.principal.com/service-update"
       }
     ],
     "timeline": [
@@ -1104,6 +1108,15 @@
         "source": {
           "label": "CNBC, American Express, McCormick disclose Principal outage affecting 401(k)s, citing company filings and notices (Dec. 11, 2026)",
           "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Service update",
+        "fact": "Principal said automated ACH payments are restored across its annuity, defined benefit and Pension Risk Transfer systems, check printing and mailing is still down, the investigation into what information was involved continues, and there is no confirmed date for full restoration.",
+        "source": {
+          "label": "Principal Financial Group customer update (Dec. 11, 2026)",
+          "url": "https://www.principal.com/service-update"
         }
       }
     ]
