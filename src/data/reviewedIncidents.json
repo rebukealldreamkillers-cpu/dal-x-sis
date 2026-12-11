@@ -338,8 +338,8 @@
     "title": "CGI takes hosted state financial systems offline after suspicious activity",
     "evidence": "Confirmed attempted access · Precautionary outage · No data theft found so far per vendor",
     "happened": "The Illinois Comptroller said CGI, its third-party hosting partner, took the Statewide Accounting Management System offline after suspicious activity was detected on CGI servers. CGI told the office it detected the activity on Dec. 8 on a server supporting its Advantage environment at its Phoenix Data Center. CGI said initial observations indicated an unauthorized actor was attempting to gain access to Advantage databases, and it took all hosted Advantage environments offline as containment.",
-    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Arizona Department of Administration said a national CGI outage left the state unable to issue about 39,000 state employee paychecks as planned, so it will rerun its Nov. 26 payroll, which may cause overpayments and underpayments. The Illinois release says Colorado applied similar protocols. Nevada said its CORE.NV enterprise resource planning system, also run by CGI, has been unavailable since Dec. 8 and is expected to stay down through Dec. 11. Nevada said it does not anticipate an adverse impact on payroll next week. Colorado has not been checked against its own notice.",
-    "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified. Nevada’s Office of Project Management said CGI told it that its preventative efforts appear to have been successful and that there is no indication Nevada state data was compromised, and that CGI’s investigation has reached a preliminary resolution for CORE.NV. Nevada said access will not resume until the state confirms its data and systems are secure.",
+    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Arizona Department of Administration said a national CGI outage left the state unable to issue about 39,000 state employee paychecks as planned, so it will rerun its Nov. 26 payroll, which may cause overpayments and underpayments. The Illinois release says Colorado applied similar protocols. Nevada said its CORE.NV enterprise resource planning system, also run by CGI, has been unavailable since Dec. 8 and is expected to stay down through Dec. 11. Nevada said it does not anticipate an adverse impact on payroll next week. Iowa said CGI took the system it uses for all state payments, including payroll and vendor payments, offline, that some payments could be delayed, and that it expected restoration on Dec. 10. Colorado has not been checked against its own notice.",
+    "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified. Nevada’s Office of Project Management said CGI told it that its preventative efforts appear to have been successful and that there is no indication Nevada state data was compromised, and that CGI’s investigation has reached a preliminary resolution for CORE.NV. Nevada said access will not resume until the state confirms its data and systems are secure. Iowa’s governor said there is no indication that any Iowa systems or data, including its unemployment system, were compromised.",
     "unknown": "CGI has not said who is responsible, how the actor reached the server, when systems will be restored, or whether any data was accessed. Arizona's department said the root cause of the outage had not been determined and did not call it a cyberattack. Colorado's status is not confirmed here.",
     "sources": [
       {
@@ -357,6 +357,10 @@
       {
         "label": "News 3 Las Vegas, reporting Nevada Office of Project Management statement on CORE.NV (Dec. 10, 2026)",
         "url": "https://news3lv.com/news/local/corenv-outage-continues-after-vendor-takes-systems-offline-amid-suspicious-activity"
+      },
+      {
+        "label": "Iowa Governor Kim Reynolds, State of Iowa payment processing system taken offline by CGI out of abundance of caution (Dec. 10, 2026)",
+        "url": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
       }
     ],
     "timeline": [
@@ -394,6 +398,15 @@
         "source": {
           "label": "News 3 Las Vegas, reporting Nevada Office of Project Management statement on CORE.NV (Dec. 10, 2026)",
           "url": "https://news3lv.com/news/local/corenv-outage-continues-after-vendor-takes-systems-offline-amid-suspicious-activity"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State impact",
+        "fact": "Iowa said CGI took its statewide payment processing system offline because of suspicious activity in CGI server environments, that payroll could be delayed, and that it saw no indication Iowa systems or data were compromised.",
+        "source": {
+          "label": "Iowa Governor Kim Reynolds, State of Iowa payment processing system taken offline by CGI out of abundance of caution (Dec. 10, 2026)",
+          "url": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
         }
       }
     ]
