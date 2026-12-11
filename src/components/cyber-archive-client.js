@@ -9,7 +9,7 @@ const historyEndpoint = '/cybersecurity-data/breaking-report-history.json';
 const typeNames = { news:'Breaking report', filing:'SEC filing', agency:'Law enforcement announcement', incident:'Reviewed incident', breach:'Breach notice', advisory:'Advisory', kev:'Exploited vulnerability' };
 const archiveHosts = {
   'official-breaking':['bsaefiling.fincen.gov','newsroom.collegeboard.org'],
-  'manual-breaking':['bnonews.com','www.cp24.com','apnews.com'],
+  'manual-breaking':['bnonews.com','www.cp24.com','apnews.com','www.bloomberg.com'],
   gnews:['news.google.com'], gnewsincident:['news.google.com'], bleeping:['www.bleepingcomputer.com'], record:['therecord.media'], securityweek:['www.securityweek.com'], cyberscoop:['cyberscoop.com'],
   id:['www.ag.idaho.gov'], sc:['consumer.sc.gov'], in:['www.in.gov'], tx:['oag.my.site.com'],
   mt:['dojmt.gov'], nh:['mm.nh.gov'], ri:['riag.ri.gov'], ne:['nebraska.gov'], il:['databreachnoticetoattorneygeneral.illinoisattorneygeneral.gov'],
@@ -29,6 +29,7 @@ function archiveLink(item) {
   try {
     const u = new URL(item.url);
     return u.protocol === 'https:' && !u.username && !u.password && !u.port &&
+      (u.hostname !== 'www.bloomberg.com' || u.href === 'https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident') &&
       Object.hasOwn(archiveHosts,item.sourceId) && archiveHosts[item.sourceId].includes(u.hostname);
   } catch { return false; }
 }
