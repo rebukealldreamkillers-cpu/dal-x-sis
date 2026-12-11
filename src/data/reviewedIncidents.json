@@ -158,14 +158,14 @@
   {
     "id": "multistate-unemployment-systems-outages-cyberattack-reports-december-2026",
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "topic": "national-cyber",
-    "title": "Unemployment systems offline in multiple states; Labor Department inspector general confirms cybersecurity incidents",
-    "evidence": "Confirmed disruption in several states · Inspector general and three states cite security incidents or concerns · Wider attack count and AI role unverified",
+    "title": "Unemployment systems hit in multiple states; New Jersey and South Carolina confirm personal data exposed",
+    "evidence": "Confirmed disruption and data exposure in two states · Inspector general and several states cite security incidents · Wider attack count and AI role unverified",
     "happened": "Unemployment benefit portals in at least nine states were unavailable or down on Dec. 9 and 10, according to USA TODAY, ABC News and CBS News: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin. Maryland said it took its system offline in response to a cybersecurity incident. Texas confirmed a cyber incident. Wisconsin said it took its portal offline to protect claimants’ information while addressing security concerns. The Labor Department inspector general said it is aware of cybersecurity incidents affecting state workforce agencies, and the department has an open criminal investigation.",
     "affected": "Claimants in the affected states could not use online filing systems, and some state sites told users to file by other methods. Maryland said the system was offline to protect user data. Texas said unemployment payments to eligible claimants continue.",
-    "confirmed": "Maryland and Texas have each acknowledged a cyber or cybersecurity incident. A spokesperson for Wisconsin Gov. Tony Evers said the portal was taken offline over security concerns raised by reports of bad actors trying to infiltrate state unemployment systems, and that claims continue to be processed. Labor Department Inspector General Anthony D’Esposito said in a statement on Dec. 9 that his office is aware of cybersecurity incidents affecting state workforce agencies. Kansas called its outage a technical incident. Other states’ outages were observed by reporters, and their causes were not confirmed in the sources reviewed.",
-    "unknown": "The Washington Post and the Associated Press, citing anonymous officials, reported that at least 17 states were hit since about Dec. 4, that seven took portals offline, and that AI was involved. A fraud-prevention group analysis reported by the Post cited unusual changes to claimant bank and email details. None of this is confirmed by a named official, and it is not established that the outages are linked to one another or to the reported attacks. Data exposure, attacker identity and restoration dates are unknown.",
+    "confirmed": "Maryland and Texas have each acknowledged a cyber or cybersecurity incident. A spokesperson for Wisconsin Gov. Tony Evers said the portal was taken offline over security concerns raised by reports of bad actors trying to infiltrate state unemployment systems, and that claims continue to be processed. Labor Department Inspector General Anthony D’Esposito said in a statement on Dec. 9 that his office is aware of cybersecurity incidents affecting state workforce agencies. Kansas called its outage a technical incident. Other states’ outages were observed by reporters, and their causes were not confirmed in the sources reviewed. New Jersey said its Labor Department took its unemployment, disability, family leave and workers’ compensation systems offline on Dec. 2, blocked several attempts to export claimant data, and has notified 112 people whose personal information was compromised. South Carolina said an unauthorized user downloaded names, one quarter of wages and the last four digits of Social Security numbers for about 2,400 workers from its employer tax system, through a vendor software flaw, and that its benefits system was not involved. Missouri said it briefly took its system offline after its monitoring found suspicious activity and attempted unauthorized access, and that the system is restored.",
+    "unknown": "The Washington Post and the Associated Press, citing anonymous officials, reported that at least 17 states were hit, that seven took portals offline, and that AI was involved. None of this is confirmed by a named official, and it is not established that the outages are linked to one another. New Jersey’s own timeline shows its systems were taken offline on Dec. 2, earlier than the Dec. 4 start the anonymous source gave. States have not said who is responsible, what type of data New Jersey’s 112 people lost, or when all portals will be restored.",
     "sources": [
       {
         "label": "USA TODAY, Unemployment portals offline in at least 8 states; feds launch criminal probe (Dec. 9, 2026)",
@@ -190,6 +190,18 @@
       {
         "label": "CBS News, Suspected AI cyberattacks hit multiple state unemployment websites (updated Dec. 10, 2026)",
         "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+      },
+      {
+        "label": "New Jersey Department of Labor and Workforce Development press release, as published by InsiderNJ (Dec. 10, 2026)",
+        "url": "https://www.insidernj.com/press-release/directed-by-governor-sherrill-new-jersey-department-of-labor-proactively-protects-workers-and-families-after-systems-incident/"
+      },
+      {
+        "label": "Missouri Governor Mike Kehoe, State of Missouri Provides Update on IT System Security (Dec. 10, 2026)",
+        "url": "https://governor.mo.gov/press-releases/archive/state-missouri-provides-update-it-system-security"
+      },
+      {
+        "label": "SC Daily Gazette, Cybersecurity breach impacted personal information of 2,400 SC workers, quoting the Department of Employment and Workforce (Dec. 10, 2026)",
+        "url": "https://scdailygazette.com/2026/12/10/cybersecurity-breach-impacted-personal-information-of-2400-sc-workers/"
       }
     ],
     "timeline": [
@@ -236,6 +248,42 @@
         "source": {
           "label": "CBS News, Suspected AI cyberattacks hit multiple state unemployment websites (updated Dec. 10, 2026)",
           "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "State statement",
+        "fact": "New Jersey said it took its unemployment, disability, family leave and workers’ compensation systems offline on the evening of Dec. 2 after the state homeland security office flagged unusual activity on its single sign-on servers.",
+        "source": {
+          "label": "New Jersey Department of Labor and Workforce Development press release, as published by InsiderNJ (Dec. 10, 2026)",
+          "url": "https://www.insidernj.com/press-release/directed-by-governor-sherrill-new-jersey-department-of-labor-proactively-protects-workers-and-families-after-systems-incident/"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State statement",
+        "fact": "New Jersey said 112 people had personal information compromised, no bank account information was exposed, and its unemployment adjudication system was restored Dec. 9.",
+        "source": {
+          "label": "New Jersey Department of Labor and Workforce Development press release, as published by InsiderNJ (Dec. 10, 2026)",
+          "url": "https://www.insidernj.com/press-release/directed-by-governor-sherrill-new-jersey-department-of-labor-proactively-protects-workers-and-families-after-systems-incident/"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State statement",
+        "fact": "South Carolina said about 2,400 workers’ names, quarterly wages and last four Social Security digits were downloaded from its employer tax system through a vendor flaw. It said the benefits system was not involved.",
+        "source": {
+          "label": "SC Daily Gazette, Cybersecurity breach impacted personal information of 2,400 SC workers, quoting the Department of Employment and Workforce (Dec. 10, 2026)",
+          "url": "https://scdailygazette.com/2026/12/10/cybersecurity-breach-impacted-personal-information-of-2400-sc-workers/"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State statement",
+        "fact": "Missouri said it briefly took its unemployment system offline late last week after detecting suspicious activity and attempted unauthorized access, and has restored it.",
+        "source": {
+          "label": "Missouri Governor Mike Kehoe, State of Missouri Provides Update on IT System Security (Dec. 10, 2026)",
+          "url": "https://governor.mo.gov/press-releases/archive/state-missouri-provides-update-it-system-security"
         }
       }
     ]
