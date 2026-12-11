@@ -1,5 +1,52 @@
 [
   {
+    "id": "deloitte-us-payroll-records-unauthorized-access-september-2026",
+    "date": "2026-09-21",
+    "lastUpdated": "2026-12-11",
+    "topic": "national-cyber",
+    "title": "Deloitte tells US staff an unauthorized party accessed payroll records in September",
+    "evidence": "Confirmed compromise (company statement as reported) · Scope not disclosed",
+    "happened": "Bloomberg News reported on Dec. 11, from an internal email, that Deloitte told US personnel an unauthorized third party accessed internal data relating to certain US firm payroll records on Sept. 21. Deloitte determined in November that some employees’ personal information was compromised.",
+    "affected": "US firm personnel payroll records, including some employees’ personal information. Deloitte has not said how many people or which data fields.",
+    "confirmed": "A Deloitte managing director, Jonathan Gandal, acknowledged the incident in a statement to Bloomberg, saying no clients or client systems were affected and that the firm reported the incident to law enforcement and is notifying regulators and affected personnel. The email said there is no evidence the data was made public. These are Deloitte statements; DAL-X reviewed them through press relays, not a Deloitte release.",
+    "unknown": "The number of people affected, the data fields taken, who was responsible, and how access was gained are not public. An unverified separate claim by an actor using the alias \"303\" about Deloitte source code is not confirmed by Deloitte and is not part of this card.",
+    "sources": [
+      {
+        "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
+        "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-21",
+        "kind": "Reported intrusion",
+        "fact": "Deloitte’s staff email dates the unauthorized access to Sept. 21.",
+        "source": {
+          "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
+          "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "Compromise determined",
+        "fact": "Deloitte said it determined in November that some employees’ personal information was compromised. The exact date was not given.",
+        "source": {
+          "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
+          "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Statement",
+        "fact": "Deloitte acknowledged the incident, said no clients or client systems were affected, and said it reported to law enforcement and is notifying regulators and personnel.",
+        "source": {
+          "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
+          "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+        }
+      }
+    ]
+  },
+  {
     "id": "ladwp-my-account-portal-offline-attempted-malicious-activity-december-2026",
     "date": "2026-12-06",
     "lastUpdated": "2026-12-11",
@@ -843,14 +890,14 @@
   {
     "id": "hashicorp-hcp-terraform-unauthorized-access-december-2026",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-11",
     "topic": "national-cyber",
     "title": "HashiCorp suspends HCP Terraform after confirming unauthorized access",
     "evidence": "Confirmed unauthorized access and disruption",
     "happened": "HashiCorp first disclosed suspicious activity involving its software build systems on Dec. 7. On Dec. 9 it confirmed unauthorized access in its hosted HCP Terraform environment and suspended the service as a containment measure.",
-    "affected": "HashiCorp said self-managed and on-premises products were outside the scope of the unauthorized access. It reported no evidence that published community or enterprise releases were compromised.",
+    "affected": "HashiCorp said self-managed and on-premises products were outside the scope of the unauthorized access. It reported no evidence that published community or enterprise releases were compromised. HashiCorp said on Dec. 11 that a small subset of customers was impacted and that it has notified them directly.",
     "confirmed": "HashiCorp confirmed the unauthorized access and suspension in its security bulletin and on its service status page.",
-    "unknown": "HashiCorp has not confirmed impact to client data, identified affected clients or given a date for full service restoration.",
+    "unknown": "HashiCorp has not confirmed impact to client data, identified affected clients or given a date for full service restoration. HashiCorp has not said how many customers were impacted or when HCP Terraform will be restored.",
     "sources": [
       {
         "label": "HashiCorp security bulletin HCSEC-2026-64",
@@ -886,6 +933,15 @@
         "fact": "HashiCorp confirmed unauthorized access in HCP Terraform and suspended hosted services. It said self-managed products were outside scope.",
         "source": {
           "label": "HashiCorp service status",
+          "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Status update",
+        "fact": "HashiCorp said a small subset of customers was impacted and notified directly. HCP Terraform stays suspended during security hardening before restoration. The investigation is ongoing and no restoration date was given.",
+        "source": {
+          "label": "HashiCorp service status, HCP Terraform incident update (Dec. 11, 2026)",
           "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
         }
       }
