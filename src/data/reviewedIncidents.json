@@ -295,6 +295,10 @@
       {
         "label": "WANE 15, reporting Indiana Department of Workforce Development release (Dec. 11, 2026)",
         "url": "https://www.wane.com/news/indiana/indianas-unemployment-insurance-system-targeted-during-nationwide-cyberattack/amp/"
+      },
+      {
+        "label": "South Carolina Department of Employment and Workforce press release (Dec. 11, 2026)",
+        "url": "https://www.einpresswire.com/article/961942478/south-carolina-department-of-employment-and-workforce-responds-to-recent-cyber-incident"
       }
     ],
     "timeline": [
@@ -386,6 +390,15 @@
         "source": {
           "label": "WANE 15, reporting Indiana Department of Workforce Development release (Dec. 11, 2026)",
           "url": "https://www.wane.com/news/indiana/indianas-unemployment-insurance-system-targeted-during-nationwide-cyberattack/amp/"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "State statement",
+        "fact": "South Carolina’s own release confirmed about 2,400 workers’ names, one quarter of wages and last four Social Security digits were downloaded, that the system was patched a second time Wednesday, and that affected workers will be notified with free credit monitoring.",
+        "source": {
+          "label": "South Carolina Department of Employment and Workforce press release (Dec. 11, 2026)",
+          "url": "https://www.einpresswire.com/article/961942478/south-carolina-department-of-employment-and-workforce-responds-to-recent-cyber-incident"
         }
       }
     ]
@@ -2390,9 +2403,9 @@
     "date": "2026-11-24",
     "title": "FinCEN confirms unauthorized access and takes some systems offline",
     "happened": "FinCEN said an unauthorized party accessed a limited subset of its systems. The bureau took some systems offline as a precaution.",
-    "affected": "The BSA E-Filing website remained operational, but some services could be unavailable. The Financial Institutions Hotline was not affected.",
+    "affected": "The BSA E-Filing website remained operational, but some services could be unavailable. The Financial Institutions Hotline was not affected. As of Dec. 11 FinCEN’s alert says it is targeting Dec. 14, 2026 to make Secure Direct Transfer Mode services available, with instructions for resuming submissions to follow.",
     "confirmed": "FinCEN confirmed unauthorized access in its BSA E-Filing alert. A separate November 24 order extended certain filing deadlines to December 30 because of a service disruption.",
-    "unknown": "Which systems were accessed, whether data was taken, when access began, and when all services will return. No public evidence links this incident to other recent federal reports.",
+    "unknown": "Which systems were accessed, whether data was taken, when access began, and when all services will return. FinCEN has given only the Dec. 14 target for Secure Direct Transfer Mode. OCCRP reported on Dec. 11 that banks are still not getting responses to filings, a claim from a compliance executive that FinCEN has not addressed. No public evidence links this incident to other recent federal reports.",
     "sources": [
       {
         "label": "FinCEN BSA E-Filing alert",
@@ -2421,11 +2434,20 @@
           "label": "FinCEN Order FIN-2026-R002",
           "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf"
         }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Disclosure",
+        "fact": "FinCEN’s alert said it is targeting Dec. 14, 2026 to make Secure Direct Transfer Mode services available.",
+        "source": {
+          "label": "FinCEN BSA E-Filing alert, read Dec. 11, 2026",
+          "url": "https://bsaefiling.fincen.gov/"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-11-24"
+    "lastUpdated": "2026-12-11"
   },
   {
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
