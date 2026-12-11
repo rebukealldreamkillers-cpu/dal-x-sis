@@ -385,8 +385,8 @@
     "title": "CGI takes hosted state financial systems offline after suspicious activity",
     "evidence": "Confirmed attempted access · Precautionary outage · No data theft found so far per vendor",
     "happened": "The Illinois Comptroller said CGI, its third-party hosting partner, took the Statewide Accounting Management System offline after suspicious activity was detected on CGI servers. CGI told the office it detected the activity on Dec. 8 on a server supporting its Advantage environment at its Phoenix Data Center. CGI said initial observations indicated an unauthorized actor was attempting to gain access to Advantage databases, and it took all hosted Advantage environments offline as containment.",
-    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Arizona Department of Administration said a national CGI outage left the state unable to issue about 39,000 state employee paychecks as planned, so it will rerun its Nov. 26 payroll, which may cause overpayments and underpayments. The Illinois release says Colorado applied similar protocols. Nevada said its CORE.NV enterprise resource planning system, also run by CGI, has been unavailable since Dec. 8 and is expected to stay down through Dec. 11. Nevada said it does not anticipate an adverse impact on payroll next week. Iowa said CGI took the system it uses for all state payments, including payroll and vendor payments, offline, that some payments could be delayed, and that it expected restoration on Dec. 10. Colorado has not been checked against its own notice.",
-    "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified. Nevada’s Office of Project Management said CGI told it that its preventative efforts appear to have been successful and that there is no indication Nevada state data was compromised, and that CGI’s investigation has reached a preliminary resolution for CORE.NV. Nevada said access will not resume until the state confirms its data and systems are secure. Iowa’s governor said there is no indication that any Iowa systems or data, including its unemployment system, were compromised.",
+    "affected": "Illinois uses the system to process state employee and retiree pay and vendor payments, and the Comptroller said pending payments are delayed. The Arizona Department of Administration said a national CGI outage left the state unable to issue about 39,000 state employee paychecks as planned, so it will rerun its Nov. 26 payroll, which may cause overpayments and underpayments. The Illinois release says Colorado applied similar protocols. Nevada said its CORE.NV enterprise resource planning system, also run by CGI, has been unavailable since Dec. 8 and is expected to stay down through Dec. 11. Nevada said it does not anticipate an adverse impact on payroll next week. Iowa said CGI took the system it uses for all state payments, including payroll and vendor payments, offline, that some payments could be delayed, and that it expected restoration on Dec. 10. Colorado’s Department of Personnel and Administration said CGI took its CORE financial system and vendor self-service portal offline, that state payroll is not affected, and that payments to vendors and allocations to local governments may be. The Associated Press reported that Wyoming was also affected.",
+    "confirmed": "The account comes from an Illinois Comptroller release quoting CGI. CGI said there is no evidence any client data has been exfiltrated, that it believes it found the initial point of entry and that its forensic investigation is ongoing. These are CGI statements and are not independently verified. Nevada’s Office of Project Management said CGI told it that its preventative efforts appear to have been successful and that there is no indication Nevada state data was compromised, and that CGI’s investigation has reached a preliminary resolution for CORE.NV. Nevada said access will not resume until the state confirms its data and systems are secure. Iowa’s governor said there is no indication that any Iowa systems or data, including its unemployment system, were compromised. Colorado said it does not know whether Colorado data was affected.",
     "unknown": "CGI has not said who is responsible, how the actor reached the server, when systems will be restored, or whether any data was accessed. Arizona's department said the root cause of the outage had not been determined and did not call it a cyberattack. Colorado's status is not confirmed here.",
     "sources": [
       {
@@ -408,6 +408,10 @@
       {
         "label": "Iowa Governor Kim Reynolds, State of Iowa payment processing system taken offline by CGI out of abundance of caution (Dec. 10, 2026)",
         "url": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+      },
+      {
+        "label": "The Denver Post, quoting the Colorado Department of Personnel and Administration statement and spokesman Doug Platt (Dec. 10, 2026)",
+        "url": "https://www.coloradohometownweekly.com/2026/12/10/colorado-cyberattack-payment-system-cgi/"
       }
     ],
     "timeline": [
@@ -454,6 +458,15 @@
         "source": {
           "label": "Iowa Governor Kim Reynolds, State of Iowa payment processing system taken offline by CGI out of abundance of caution (Dec. 10, 2026)",
           "url": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State impact",
+        "fact": "Colorado said CGI took its CORE financial system offline after detecting suspicious activity on Dec. 8, that payroll is unaffected, and that it does not yet know whether Colorado data was affected.",
+        "source": {
+          "label": "The Denver Post, quoting the Colorado Department of Personnel and Administration statement and spokesman Doug Platt (Dec. 10, 2026)",
+          "url": "https://www.coloradohometownweekly.com/2026/12/10/colorado-cyberattack-payment-system-cgi/"
         }
       }
     ]
@@ -1003,14 +1016,14 @@
   {
     "id": "principal-financial-group-suspicious-activity-systems-offline",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "topic": "national-cyber",
     "title": "Principal Financial Group says suspicious activity led it to take all systems offline",
     "evidence": "Confirmed disruption · Company statement",
     "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took certain back-end systems offline. On Dec. 3 it took its customer-facing systems offline out of caution to protect customer data and accounts. As of its Dec. 10 update, the company was still investigating with outside cybersecurity experts and testing systems before bringing them back.",
-    "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating.",
+    "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating. CNBC reported that employers including American Express, McCormick, Casey’s General Stores and First Community Bankshares told employees their Principal-run 401(k) accounts were affected. Participants of some could not log in or change contributions.",
     "confirmed": "Principal confirmed the disruption on its customer update page, updated Dec. 10. On Dec. 6 it said its investigation had found no impact to customer data or accounts. Its Dec. 10 update instead says the investigation into the nature and scope of the incident, including what information was involved, is ongoing, and that it will contact individuals as appropriate if personal information is found to be affected.",
-    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. It has not confirmed a data breach.",
+    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. It has not confirmed a data breach. Principal has not said how many plans are affected. Employer notices describe retirement plan blackouts, not data theft.",
     "sources": [
       {
         "label": "Principal Financial Group customer update (Dec. 8, 2026)",
@@ -1023,6 +1036,10 @@
       {
         "label": "BleepingComputer, Principal Financial Group cyberattack forces systems offline (Dec. 6, 2026)",
         "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+      },
+      {
+        "label": "CNBC, American Express, McCormick disclose Principal outage affecting 401(k)s, citing company filings and notices (Dec. 11, 2026)",
+        "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
       }
     ],
     "timeline": [
@@ -1078,6 +1095,15 @@
         "source": {
           "label": "Principal Financial Group customer update (Dec. 10, 2026)",
           "url": "https://www.principal.com/service-update"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Employer notices",
+        "fact": "CNBC reported that American Express said its plan blackout began Dec. 4 and McCormick Dec. 3, and that Casey’s and First Community Bankshares also told employees of account disruption. Principal’s own page was still last updated Dec. 10.",
+        "source": {
+          "label": "CNBC, American Express, McCormick disclose Principal outage affecting 401(k)s, citing company filings and notices (Dec. 11, 2026)",
+          "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
         }
       }
     ]
