@@ -4,19 +4,32 @@
     "date": "2026-12-01",
     "lastUpdated": "2026-12-11",
     "topic": "national-cyber",
-    "title": "Oregon Treasury says a Vestwell breach exposed personal information of more than 650,000 OregonSaves enrollees",
-    "evidence": "Confirmed compromise · Third-party administrator · Treasury systems not affected",
-    "happened": "The Oregon State Treasury said in a Dec. 11 news release that it was notified on Dec. 1 of a cybersecurity incident at Vestwell Government Savings, LLC, the company that administers OregonSaves accounts, in which personal information was wrongfully obtained. A Vestwell spokesperson said an unauthorized party obtained personal information and that Vestwell worked to contain the incident.",
-    "affected": "More than 650,000 people who enrolled in OregonSaves since it launched in 2017, including inactive accounts and people who later opted out, per a Treasury spokesperson. About 164,944 people had funded accounts as of Nov. 30.",
-    "confirmed": "The Oregon State Treasury, through its news release and State Treasurer Elizabeth Steiner, confirmed the incident. Treasury said its own technology was not affected, and that Vestwell told it the OregonSaves platform is secure and no money was withdrawn. Vestwell said it is notifying affected parties and offering free credit monitoring and identity theft recovery services through TransUnion. These are statements from Treasury and Vestwell. DAL-X reviewed them through Oregon Capital Chronicle reporting, not the release itself.",
-    "unknown": "The data types involved, how the unauthorized party gained access, who was responsible, and when the intrusion occurred are not public. Neither Treasury nor Vestwell has said whether other retirement programs Vestwell administers are affected.",
+    "title": "Vestwell breach exposes personal information of state retirement program enrollees, including more than 650,000 in Oregon",
+    "evidence": "Confirmed compromise · Third-party administrator · Multiple state programs · State systems not affected",
+    "happened": "The Oregon State Treasury said in a Dec. 11 news release that it was notified on Dec. 1 of a cybersecurity incident at Vestwell Government Savings, LLC, the company that administers OregonSaves accounts, in which personal information was wrongfully obtained. A Vestwell spokesperson said an unauthorized party obtained personal information and that Vestwell worked to contain the incident. Illinois’s Treasurer said Vestwell discovered on Nov. 30 that an outside party gained unauthorized access and obtained personal information about customers on its platform, and is investigating with a third-party forensics firm.",
+    "affected": "More than 650,000 people who enrolled in OregonSaves since it launched in 2017, including inactive accounts and people who later opted out, per a Treasury spokesperson. About 164,944 people had funded accounts as of Nov. 30. Illinois’s Treasurer’s Office says Vestwell is notifying affected My Illinois Savings participants and reports no employer information was affected and that Able UP is not affected. Illinois did not give a count.",
+    "confirmed": "The Oregon State Treasury, through its news release and State Treasurer Elizabeth Steiner, confirmed the incident. Treasury said its own technology was not affected, and that Vestwell told it the OregonSaves platform is secure and no money was withdrawn. Vestwell said it is notifying affected parties and offering free credit monitoring and identity theft recovery services through TransUnion. These are statements from Treasury and Vestwell. DAL-X reviewed them through Oregon Capital Chronicle reporting, not the release itself. The Illinois State Treasurer’s Office confirmed the incident in its own Dec. 11 release, which calls it a multi-state incident. Illinois says Vestwell reports the incident was isolated to Vestwell’s systems with no breach of the Illinois Treasury’s IT or financial systems.",
+    "unknown": "The data types involved, how the unauthorized party gained access, who was responsible, and how many people are affected outside Oregon are not public in the sources reviewed. Which other state programs Vestwell runs are affected has not been confirmed here beyond Oregon and Illinois.",
     "sources": [
       {
         "label": "Oregon Capital Chronicle, Third-party breach compromises data of 650K people tied to OregonSaves program (Dec. 11, 2026), reporting an Oregon State Treasury news release and statements",
         "url": "https://oregoncapitalchronicle.com/2026/12/11/third-party-breach-compromises-data-of-650k-people-tied-to-oregonsaves-program/"
+      },
+      {
+        "label": "Illinois State Treasurer’s Office, Statement About Vestwell Multi-State Data Incident (Dec. 11, 2026)",
+        "url": "https://illinoistreasurer.gov/news/statement-about-vestwell-multi-state-data-incident/"
       }
     ],
     "timeline": [
+      {
+        "date": "2026-11-30",
+        "kind": "Vestwell discovery",
+        "fact": "Illinois’s Treasurer said Vestwell reported discovering on this date that an outside party gained unauthorized access and obtained personal information about customers on its platform.",
+        "source": {
+          "label": "Illinois State Treasurer’s Office, Statement About Vestwell Multi-State Data Incident (Dec. 11, 2026)",
+          "url": "https://illinoistreasurer.gov/news/statement-about-vestwell-multi-state-data-incident/"
+        }
+      },
       {
         "date": "2026-12-01",
         "kind": "Treasury notified",
@@ -33,6 +46,15 @@
         "source": {
           "label": "Oregon Capital Chronicle, Third-party breach compromises data of 650K people tied to OregonSaves program (Dec. 11, 2026), reporting an Oregon State Treasury news release and statements",
           "url": "https://oregoncapitalchronicle.com/2026/12/11/third-party-breach-compromises-data-of-650k-people-tied-to-oregonsaves-program/"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Second state notice",
+        "fact": "Illinois’s Treasurer issued a statement on a Vestwell multi-state data incident affecting My Illinois Savings, with credit monitoring through TransUnion offered to affected individuals.",
+        "source": {
+          "label": "Illinois State Treasurer’s Office, Statement About Vestwell Multi-State Data Incident (Dec. 11, 2026)",
+          "url": "https://illinoistreasurer.gov/news/statement-about-vestwell-multi-state-data-incident/"
         }
       }
     ]
