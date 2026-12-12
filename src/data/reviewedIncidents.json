@@ -1,5 +1,60 @@
 [
   {
+    "id": "state-health-insurance-marketplaces-offline-shared-vendor-unusual-activity-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-11",
+    "topic": "national-cyber",
+    "title": "State health insurance marketplaces go offline after their enrollment software vendor reports unusual activity",
+    "evidence": "Disruption (precautionary shutdown) · Cause under investigation · No customer data impact confirmed by Illinois only",
+    "happened": "Get Covered Illinois said its enrollment software vendor notified it on Dec. 10 of a potential system issue affecting multiple states, and it took its enrollment platform offline as a precaution. Georgia’s insurance office said it learned late Thursday that some state technology systems were experiencing unusual activity and took its portal offline for unscheduled maintenance to add security measures.",
+    "affected": "Illinois and Georgia confirm their own marketplaces are offline. Illinois extended its enrollment deadline to Dec. 31 and Georgia moved its deadline from Dec. 15 to Dec. 22. The Wall Street Journal, as relayed by Investing.com, reported that marketplaces in nine states (Oregon, Nevada, Illinois, Pennsylvania, New Jersey, Virginia, Minnesota, New Mexico and Georgia) are down and that the shared platform is supplied by a vendor named Vimo. DAL-X has confirmed only the Illinois and Georgia notices from the states themselves.",
+    "confirmed": "Get Covered Illinois said it has confirmed that no personal customer information has been affected. Georgia did not say whether data was affected. Neither state says the cause was an attack; Georgia calls it unusual activity and Illinois a potential system issue. The nine-state list, the vendor name and the description of a suspected coordinated cyberattack come from press reporting, not a state or vendor release DAL-X has read.",
+    "unknown": "The cause, how many states are affected, whether any data was accessed, who was responsible, and when marketplaces will return are not confirmed. Georgia’s notice does not link its action to a specific vendor. Federal marketplaces were reported to be operating.",
+    "sources": [
+      {
+        "label": "Get Covered Illinois, Get Covered Illinois Announces Enrollment Extension (Dec. 11, 2026)",
+        "url": "https://getcovered.illinois.gov/latest-news/release-1211202611.html"
+      },
+      {
+        "label": "Georgia Access (Georgia Office of Commissioner of Insurance and Safety Fire), Enrollment Extension and System Maintenance (Dec. 11, 2026)",
+        "url": "https://georgiaaccess.gov/press_release/georgia-access-announces-enrollment-extension-and-system-maintenance/"
+      },
+      {
+        "label": "Investing.com, Suspected cyberattack disrupts health insurance in nine U.S. states, relaying a Wall Street Journal report (Dec. 11, 2026)",
+        "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "Vendor notice",
+        "fact": "Get Covered Illinois said its enrollment software vendor notified it of a potential multi-state system issue, and it took its platform offline.",
+        "source": {
+          "label": "Get Covered Illinois, Get Covered Illinois Announces Enrollment Extension (Dec. 11, 2026)",
+          "url": "https://getcovered.illinois.gov/latest-news/release-1211202611.html"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "State notices",
+        "fact": "Illinois extended its enrollment deadline to Dec. 31 and said no personal customer information had been affected. Georgia said it took its portal offline for security maintenance and extended its deadline to Dec. 22.",
+        "source": {
+          "label": "Georgia Access (Georgia Office of Commissioner of Insurance and Safety Fire), Enrollment Extension and System Maintenance (Dec. 11, 2026)",
+          "url": "https://georgiaaccess.gov/press_release/georgia-access-announces-enrollment-extension-and-system-maintenance/"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Press report",
+        "fact": "The Wall Street Journal, relayed by Investing.com, reported nine state marketplaces offline on a shared vendor platform. This is a press report and is not confirmed by the vendor or states in the sources DAL-X read.",
+        "source": {
+          "label": "Investing.com, Suspected cyberattack disrupts health insurance in nine U.S. states, relaying a Wall Street Journal report (Dec. 11, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184"
+        }
+      }
+    ]
+  },
+  {
     "id": "abbott-cancer-diagnostics-exact-sciences-unauthorized-access-june-2026-notification",
     "date": "2026-06-19",
     "lastUpdated": "2026-12-11",
