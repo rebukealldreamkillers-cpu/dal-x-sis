@@ -1,5 +1,52 @@
 [
   {
+    "id": "abbott-cancer-diagnostics-exact-sciences-unauthorized-access-june-2026-notification",
+    "date": "2026-06-19",
+    "lastUpdated": "2026-12-11",
+    "topic": "national-cyber",
+    "title": "Abbott’s Cancer Diagnostics business, formerly Exact Sciences, notifies people of a June intrusion that reached Social Security and medical information",
+    "evidence": "Confirmed compromise (regulator filing and company notice) · Health and financial data · Count not disclosed",
+    "happened": "Abbott’s notice, filed with the California Attorney General, says its Cancer Diagnostics business, formerly Exact Sciences, discovered on July 8, 2026 that an unauthorized third party gained access to certain systems beginning on or about June 19, 2026. It contained the affected systems, investigated and notified law enforcement. A data review finished on Nov. 23, 2026, after which notifications began.",
+    "affected": "The notice says the information varied by person and included name and Social Security number, and may have included contact information, date of birth, tax ID number, financial information, and medical information such as health insurance and claims information, diagnoses, conditions and treatment information. The notice offers 24 months of identity monitoring through Kroll. Abbott has not said how many people are affected.",
+    "confirmed": "Abbott’s Cancer Diagnostics business confirmed the incident in its own template notice filed with the California Attorney General. These are company statements.",
+    "unknown": "The number of people affected, who was responsible, how access was gained, and whether the intrusion involved extortion are not stated in the notice.",
+    "sources": [
+      {
+        "label": "California Attorney General, Abbott Cancer Diagnostics (formerly Exact Sciences) breach notification and template notice (Dec. 2026)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-06-19",
+        "kind": "Access began",
+        "fact": "The notice says an unauthorized third party gained access on or about this date.",
+        "source": {
+          "label": "California Attorney General, Abbott Cancer Diagnostics (formerly Exact Sciences) breach notification and template notice (Dec. 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+        }
+      },
+      {
+        "date": "2026-07-08",
+        "kind": "Discovery",
+        "fact": "The business discovered the unauthorized access, contained the systems and notified law enforcement.",
+        "source": {
+          "label": "California Attorney General, Abbott Cancer Diagnostics (formerly Exact Sciences) breach notification and template notice (Dec. 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "Review completed",
+        "fact": "A review of the affected data was completed and the business began notifying individuals.",
+        "source": {
+          "label": "California Attorney General, Abbott Cancer Diagnostics (formerly Exact Sciences) breach notification and template notice (Dec. 2026)",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+        }
+      }
+    ]
+  },
+  {
     "id": "oregonsaves-vestwell-third-party-breach-650000-december-2026",
     "date": "2026-12-01",
     "lastUpdated": "2026-12-11",
@@ -112,12 +159,16 @@
     "lastUpdated": "2026-12-11",
     "topic": "national-cyber",
     "title": "Deloitte tells US staff an unauthorized party accessed payroll records in September",
-    "evidence": "Confirmed compromise (company statement as reported) · Scope not disclosed",
-    "happened": "Bloomberg News reported on Dec. 11, from an internal email, that Deloitte told US personnel an unauthorized third party accessed internal data relating to certain US firm payroll records on Sept. 21. Deloitte determined in November that some employees’ personal information was compromised.",
-    "affected": "US firm personnel payroll records, including some employees’ personal information. Deloitte has not said how many people or which data fields.",
-    "confirmed": "A Deloitte managing director, Jonathan Gandal, acknowledged the incident in a statement to Bloomberg, saying no clients or client systems were affected and that the firm reported the incident to law enforcement and is notifying regulators and affected personnel. The email said there is no evidence the data was made public. These are Deloitte statements; DAL-X reviewed them through press relays, not a Deloitte release.",
-    "unknown": "The number of people affected, the data fields taken, who was responsible, and how access was gained are not public. An unverified separate claim by an actor using the alias \"303\" about Deloitte source code is not confirmed by Deloitte and is not part of this card.",
+    "evidence": "Confirmed compromise (regulator filing and company notice) · Payroll records · Count not disclosed",
+    "happened": "Deloitte’s consumer notice, filed with the California Attorney General on Dec. 11, says it identified an incident on Sept. 21, 2026 in which an unauthorized third party gained access to certain internal data relating to personnel payroll records. Deloitte says it blocked the access, investigated with outside cybersecurity experts and notified law enforcement. It determined on Nov. 12 that individuals’ personal information may have been affected.",
+    "affected": "Deloitte’s notice says the information may have included name, Social Security number, date of birth, financial account and bank routing numbers, a corporate credit card number (without expiration date or security code), and compensation information. Deloitte has not said how many people are affected.",
+    "confirmed": "Deloitte confirmed the incident in its own notice, filed Dec. 11 with the California Attorney General, and earlier in a statement from managing director Jonathan Gandal to Bloomberg News that no clients or client systems were affected. The notice says there is no evidence the information was published or misused. These are Deloitte statements.",
+    "unknown": "The number of people affected, who was responsible, and how access was gained are not public. An unverified separate claim by an actor using the alias \"303\" about Deloitte source code is not confirmed by Deloitte and is not part of this card.",
     "sources": [
+      {
+        "label": "California Attorney General, Deloitte LLP breach notification and sample consumer notice dated Dec. 11, 2026",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634281"
+      },
       {
         "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
         "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
@@ -134,12 +185,21 @@
         }
       },
       {
-        "date": "2026-11-30",
-        "kind": "Compromise determined",
-        "fact": "Deloitte said it determined in November that some employees’ personal information was compromised. The exact date was not given.",
+        "date": "2026-11-12",
+        "kind": "Personal information identified",
+        "fact": "Deloitte’s notice says it determined on this date that certain individuals’ personal information may have been affected.",
         "source": {
-          "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
-          "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+          "label": "California Attorney General, Deloitte LLP breach notification and sample consumer notice dated Dec. 11, 2026",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634281"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Regulator filing",
+        "fact": "Deloitte filed a breach notification and sample consumer notice with the California Attorney General listing the data types that may have been involved.",
+        "source": {
+          "label": "California Attorney General, Deloitte LLP breach notification and sample consumer notice dated Dec. 11, 2026",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634281"
         }
       },
       {
