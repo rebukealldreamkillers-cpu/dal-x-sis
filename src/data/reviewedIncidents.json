@@ -1269,18 +1269,22 @@
   {
     "id": "avant-customer-data-unauthorized-access-december-2026",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-12",
     "topic": "national-cyber",
     "title": "Avant discloses unauthorized access to personal information",
     "evidence": "Confirmed unauthorized access to personal information",
     "happened": "Avant said an unauthorized party accessed data it stored using a third-party vendor’s credentials. It identified an alert on Oct. 27 and believes the earliest unauthorized access was April 8.",
-    "affected": "Avant said its investigation determined on Nov. 7 that personal information was involved. The public California sample does not specify which data fields were affected for each recipient.",
+    "affected": "Avant said its investigation determined on Nov. 7 that personal information was involved. The S.C. Department of Consumer Affairs said Avant reported a breach affecting 228,213 South Carolina residents on Dec. 7. Avant’s notice says exposed information varies by person and could include Social Security numbers, dates of birth, contact details, government ID, and bank account and routing numbers, and for a smaller group, Avant-branded credit card information. Avant is offering 24 months of TransUnion credit monitoring.",
     "confirmed": "Avant confirmed the unauthorized access in a consumer notice filed with the California Attorney General. It said it contained the incident, revoked the credentials and notified law enforcement.",
-    "unknown": "The California sample does not give a nationwide total. It does not establish that the same data fields were affected for all people notified.",
+    "unknown": "No nationwide total has been confirmed by Avant or a state regulator DAL-X has read directly. The South Carolina figure covers only that state. Higher national totals reported by some outlets are not published here until a filing is read.",
     "sources": [
       {
         "label": "Avant consumer notice, California Attorney General",
         "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634041"
+      },
+      {
+        "label": "WLTX, Data breach at Avant reportedly affects more than 228,000 South Carolinians (Dec. 12, 2026), citing the S.C. Department of Consumer Affairs and Avant’s notice",
+        "url": "https://www.wltx.com/article/money/consumer/data-breach-financial-tech-company-avant-228000-south-carolinians/101-c863e454-a616-4f9d-88bd-255d125e209e"
       }
     ],
     "timeline": [
@@ -1291,6 +1295,15 @@
         "source": {
           "label": "Avant consumer notice, California Attorney General",
           "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634041"
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "State filing",
+        "fact": "Avant reported the breach to the S.C. Department of Consumer Affairs, covering 228,213 South Carolina residents, as relayed by WLTX.",
+        "source": {
+          "label": "WLTX, Data breach at Avant reportedly affects more than 228,000 South Carolinians (Dec. 12, 2026), citing the S.C. Department of Consumer Affairs and Avant’s notice",
+          "url": "https://www.wltx.com/article/money/consumer/data-breach-financial-tech-company-avant-228000-south-carolinians/101-c863e454-a616-4f9d-88bd-255d125e209e"
         }
       }
     ]
