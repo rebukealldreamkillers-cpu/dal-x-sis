@@ -1,5 +1,56 @@
 [
   {
+    "id": "south-carolina-employment-workforce-suits-unauthorized-access-2400-workers-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-13",
+    "topic": "national-cyber",
+    "title": "South Carolina Employment and Workforce says an unauthorized user downloaded wage records on about 2,400 workers",
+    "evidence": "Confirmed compromise (about 2,400 workers) · Employer tax system taken offline twice · Benefits system not involved, per agency",
+    "happened": "The South Carolina Department of Employment and Workforce said an unauthorized user accessed its State Unemployment Insurance Tax System (SUITS), which employers use to report wages and pay unemployment insurance taxes. The agency took SUITS offline through Monday, Dec. 7, while its vendor fixed a previously unknown vulnerability, and the system returned that night. After the vendor found a new vulnerability being exploited in another state, the agency took SUITS offline again on Wednesday morning, Dec. 9, for a patch and restored it that evening.",
+    "affected": "The agency said the unauthorized user downloaded documents covering about 2,400 workers, out of a workforce of 2.7 million. The documents held each worker’s full name, wages earned in a single quarter and the last four digits of the Social Security number. The agency said it will notify those workers and offer free credit report monitoring.",
+    "confirmed": "The agency confirmed the unauthorized download, the data types listed above, and that no full Social Security numbers were accessed. It said its separate unemployment benefits system was not involved, that there is no evidence of unauthorized access there, and that claims and eligible payments continued without issue.",
+    "unknown": "The agency did not name the SUITS vendor, say who was responsible, or say how the unauthorized user got in beyond a previously unknown vulnerability in the vendor system. It did not say whether the second vulnerability touched South Carolina data. DAL-X has not linked this to other states’ unemployment outages, because the agency does not.",
+    "sources": [
+      {
+        "label": "South Carolina Department of Employment and Workforce, news release (as distributed Dec. 11, 2026)",
+        "url": "https://www.einpresswire.com/article/961942478/south-carolina-department-of-employment-and-workforce-responds-to-recent-cyber-incident"
+      },
+      {
+        "label": "The Associated Press via WYFF, Cyberattack exposed data on about 2,400 South Carolina workers (Dec. 11, 2026)",
+        "url": "https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "Systems offline",
+        "fact": "SUITS was offline through Monday, Dec. 7 to stop further unauthorized access. The vendor fixed a previously unknown vulnerability and the system returned that night.",
+        "source": {
+          "label": "South Carolina Department of Employment and Workforce, news release (as distributed Dec. 11, 2026)",
+          "url": "https://www.einpresswire.com/article/961942478/south-carolina-department-of-employment-and-workforce-responds-to-recent-cyber-incident"
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "Systems offline",
+        "fact": "The agency took SUITS offline the morning of Dec. 9 so the vendor could patch a new vulnerability identified Dec. 8 as exploited in another state, and restored it that evening.",
+        "source": {
+          "label": "South Carolina Department of Employment and Workforce, news release (as distributed Dec. 11, 2026)",
+          "url": "https://www.einpresswire.com/article/961942478/south-carolina-department-of-employment-and-workforce-responds-to-recent-cyber-incident"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Agency statement",
+        "fact": "The agency said about 2,400 workers had name, one quarter of wages and the last four Social Security digits downloaded, and that it will notify them and offer credit monitoring.",
+        "source": {
+          "label": "The Associated Press via WYFF, Cyberattack exposed data on about 2,400 South Carolina workers (Dec. 11, 2026)",
+          "url": "https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273"
+        }
+      }
+    ]
+  },
+  {
     "id": "new-jersey-department-of-labor-cybersecurity-incident-112-notified-december-2026",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-12",
