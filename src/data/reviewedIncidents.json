@@ -1615,14 +1615,14 @@
   {
     "id": "principal-financial-group-suspicious-activity-systems-offline",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "topic": "national-cyber",
     "title": "Principal Financial Group says suspicious activity led it to take all systems offline",
     "evidence": "Confirmed disruption · Company statement",
     "happened": "Principal Financial Group said it detected suspicious activity late on Dec. 2 and took certain back-end systems offline. On Dec. 3 it took its customer-facing systems offline out of caution to protect customer data and accounts. As of its Dec. 11 update, the company was still investigating with outside cybersecurity experts and testing systems before bringing them back.",
     "affected": "Principal said access to some services remains limited and it is working to be able to process retirement account transactions. It said retirement savings remain invested, insurance coverage is in place, claims are being processed with some potential for delay, and core trading and asset management are operating. CNBC reported that employers including American Express, McCormick, Casey’s General Stores and First Community Bankshares told employees their Principal-run 401(k) accounts were affected. Participants of some could not log in or change contributions. Principal said on Dec. 11 that automated ACH payments are restored across its annuity, defined benefit and Pension Risk Transfer businesses, that its custody business is processing ACH and wire transactions, and that pension and annuity payments needing physical checks remain delayed because it cannot print and mail checks. In its Dec. 12 update Principal said payroll contribution processing is available for clients who submit files through its GoAnywhere FTP connection, that some disability payments were temporarily interrupted but claims are being processed and paid, and that payments needing physical checks remain delayed.",
-    "confirmed": "Principal confirmed the disruption on its customer update page, updated Dec. 10. On Dec. 6 it said its investigation had found no impact to customer data or accounts. Its Dec. 10 update instead says the investigation into the nature and scope of the incident, including what information was involved, is ongoing, and that it will contact individuals as appropriate if personal information is found to be affected.",
-    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. Its Dec. 11 update says it has no confirmed date for full restoration. It has not confirmed a data breach. Principal has not said how many plans are affected. Employer notices describe retirement plan blackouts, not data theft. As of its Dec. 12 update Principal still had no confirmed date for full restoration and said the investigation into what information was involved is ongoing.",
+    "confirmed": "Principal confirmed the disruption on its customer update page, updated Dec. 10. On Dec. 6 it said its investigation had found no impact to customer data or accounts. Its Dec. 10 update instead says the investigation into the nature and scope of the incident, including what information was involved, is ongoing, and that it will contact individuals as appropriate if personal information is found to be affected. CNN reported that the U.S. Labor Department said on Dec. 11 that there is an open investigation into the incident. Alex Nicoll, chief of staff in the department’s Office of Public Affairs, said, “This is currently an open investigation,” and referred further questions to the Inspector General’s office. The department did not say what it is examining. CNN also quoted a Dec. 11 statement from Principal CEO Deanna Strable acknowledging the disruption.",
+    "unknown": "Principal has not disclosed the nature of the suspicious activity, who was responsible, what information was involved, how many customers are affected or when services will be fully restored. Its Dec. 11 update says it has no confirmed date for full restoration. It has not confirmed a data breach. Principal has not said how many plans are affected. Employer notices describe retirement plan blackouts, not data theft. As of its Dec. 12 update Principal still had no confirmed date for full restoration and said the investigation into what information was involved is ongoing. The Labor Department has not said what its investigation covers or whether it alleges any wrongdoing. CNN’s figure that Principal serves 42,000 retirement plans covering more than 11 million eligible participants describes its size, not how many people are affected by the outage.",
     "sources": [
       {
         "label": "Principal Financial Group customer update (Dec. 8, 2026)",
@@ -1647,6 +1647,10 @@
       {
         "label": "Principal Financial Group, Form 8-K, Item 8.01 (SEC EDGAR, filed Dec. 11, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm"
+      },
+      {
+        "label": "CNN, Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider (Dec. 11, 2026), quoting the Labor Department and Principal",
+        "url": "https://krdo.com/money/cnn-business-consumer/2026/12/12/customers-locked-out-of-their-retirement-accounts-for-more-than-a-week-after-cyber-incident-at-major-401k-provider/"
       }
     ],
     "timeline": [
@@ -1738,6 +1742,15 @@
         "source": {
           "label": "Principal Financial Group customer update (Dec. 12, 2026)",
           "url": "https://www.principal.com/service-update"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Federal inquiry",
+        "fact": "The Labor Department told CNN there is an open investigation into the incident and referred further questions to its Inspector General.",
+        "source": {
+          "label": "CNN, Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider (Dec. 11, 2026), quoting the Labor Department and Principal",
+          "url": "https://krdo.com/money/cnn-business-consumer/2026/12/12/customers-locked-out-of-their-retirement-accounts-for-more-than-a-week-after-cyber-incident-at-major-401k-provider/"
         }
       }
     ]
