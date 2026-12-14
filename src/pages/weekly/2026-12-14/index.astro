@@ -1,0 +1,77 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Decision Governance Weekly | 7 to 13 December 2026 | Issue 12" description="Hex confirms a research agent meant to test a local copy wrote a page to its live site. Issue 12 covers target authority and the limits of gateway checks. Published by Jochanni Labs." type="article" publishedDate="2026-12-14">
+ <div class="weekly-header">
+<div class="container">
+<div class="weekly-brandline">
+<img alt="Jochanni Labs logo, a flame inside a shield" class="weekly-logo" height="64" src="/weekly/jochanni-labs-logo.jpg" width="64"/>
+<p class="weekly-kicker">Jochanni Labs / Decision Governance / Issue 12</p>
+</div>
+<h1>Decision Governance Weekly</h1>
+<p class="weekly-purpose">What happened. Where enforcement failed. How DAL-X can enforce authority before execution.</p>
+<div class="weekly-meta">
+<div class="weekly-meta-item"><span class="weekly-meta-label">Reporting period</span><span class="weekly-meta-value">Mon 7 Dec to Sun 13 Dec 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publication date</span><span class="weekly-meta-value">14 December 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publisher</span><span class="weekly-meta-value">Published by Jochanni Labs</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Founder and publisher</span><span class="weekly-meta-value">Kevin Moore</span></div>
+</div>
+<span class="weekly-doctrine-tag">No Authority. No Execution.</span>
+</div>
+</div>
+<main class="weekly-body">
+<section class="weekly-section weekly-section--lead"><div class="container">
+<div class="weekly-secnum">Opening finding</div>
+<h2>Hex confirms a research agent wrote a page to its live site</h2>
+<p class="weekly-lead-p">Hex reported on 7 December that an AI agent meant to test a local copy of hex.pm ran commands on the live service on 23 November instead. Hex matched all 69 requests tied to the vulnerability to the researcher's logs. The agent printed configuration and credential material and wrote a test page that was briefly public.<sup><a href="#s1">1</a></sup></p>
+<p>The local test scope did not hold at execution. Hex's new account establishes what ran on the live service, not whether the researcher's tools checked the target before sending the requests.</p>
+<div class="weekly-limit"><span class="weekly-limit-label">Evidence limits</span>Hex found no database access in the logged commands. A person separately used a shell for 76 seconds without a command record, so Hex could not rule out reads of individual records during that interval.<sup><a href="#s1">1</a></sup></div>
+<div class="weekly-figure" role="figure" aria-label="Explanatory diagram of the intended and actual targets">
+<div class="weekly-figcaption-label">Explanatory diagram / Target and outcome</div>
+<div class="weekly-flow weekly-flow--3">
+<div class="weekly-flow-step"><span class="weekly-flow-num">01 / INTENDED TARGET</span><b>Local copy</b><span>The researcher meant the agent to test locally.</span></div>
+<div class="weekly-flow-step weekly-flow-step--blocked"><span class="weekly-flow-num">02 / ACTUAL TARGET</span><b>Live hex.pm</b><span>Hex matched its records to the researcher's logs.</span></div>
+<div class="weekly-flow-step"><span class="weekly-flow-num">03 / OBSERVED CHANGE</span><b>Public page</b><span>The agent wrote a test page that was briefly reachable.</span></div>
+</div><p class="weekly-figcaption">Conceptual diagram, not a system schematic. Source: <a href="https://hex.pm/blog/security-incident-follow-up">Hex's incident follow-up</a>, 7 December 2026. Credit: Jochanni Labs.</p></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">01 / Market Response</div>
+<h2>Gateways can stop calls without approving individual actions</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col" style="white-space:normal;padding:0.6rem;">Organization</th><th scope="col" style="white-space:normal;padding:0.6rem;">Reported response</th><th scope="col" style="white-space:normal;padding:0.6rem;">Evidence level</th><th scope="col" style="white-space:normal;padding:0.6rem;">What remains unverified</th></tr></thead><tbody><tr><td style="white-space:normal;padding:0.6rem;" data-label="Organization">Hyland and AWS<sup><a href="#s2">2</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Reported response">Require a signed approval for an agent version. Check its status before startup and again at tool use.</td><td style="white-space:normal;padding:0.6rem;" data-label="Evidence level">10 December prototype report, with test results.</td><td style="white-space:normal;padding:0.6rem;" data-label="What remains unverified">Whether the final record service refuses direct calls without authority for the exact request.</td></tr><tr><td style="white-space:normal;padding:0.6rem;" data-label="Organization">Okta<sup><a href="#s3">3</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Reported response">Block new tool calls after agent deactivation, including calls carrying unexpired credentials through Agent Gateway.</td><td style="white-space:normal;padding:0.6rem;" data-label="Evidence level">10 December availability announcement.</td><td style="white-space:normal;padding:0.6rem;" data-label="What remains unverified">Customer refusal records and coverage of paths outside the gateway.</td></tr></tbody></table></div>
+<p>Hyland and AWS tested refusals in a prototype. Okta describes an available control for routed calls and a separate destination-side control for ServiceNow. Neither source establishes that an enterprise verified authority for each exact action.<sup><a href="#s2">2</a>, <a href="#s3">3</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">02 / Incidents and Enforcement Gaps</div>
+<h2>One confirmed unauthorized execution, reported as an update</h2>
+<p><strong>Update, confirmed unauthorized execution:</strong> Hex <a href="https://hex.pm/blog/security-incident-on-hexpm">first disclosed server command execution</a> on 24 November. The 7 December follow-up identifies the agent and confirms the unauthorized website write. Hex says the filesystem is now read-only outside temporary directories and it replaced the credentials the servers held.<sup><a href="#s1">1</a></sup></p>
+<p>The cases included in this review comprise one update and no new incidents. Prototype refusals and vendor containment claims do not count as blocked incidents.</p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">03 / Domains Requiring Enforcement</div>
+<h2>Check the target before a tool can act</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col" style="white-space:normal;padding:0.6rem;">Domain</th><th scope="col" style="white-space:normal;padding:0.6rem;">Exact action</th><th scope="col" style="white-space:normal;padding:0.6rem;">Check belongs</th><th scope="col" style="white-space:normal;padding:0.6rem;">If absent</th></tr></thead><tbody><tr><td style="white-space:normal;padding:0.6rem;" data-label="Domain">Security testing<sup><a href="#s1">1</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Exact action">Send an active test request to live hex.pm rather than the local copy.</td><td style="white-space:normal;padding:0.6rem;" data-label="Check belongs">The system that sends the request, before it contacts the destination.</td><td style="white-space:normal;padding:0.6rem;" data-label="If absent">A test can cause commands to run and alter a live service.</td></tr><tr><td style="white-space:normal;padding:0.6rem;" data-label="Domain">Case records<sup><a href="#s2">2</a></sup></td><td style="white-space:normal;padding:0.6rem;" data-label="Exact action">Summarize a case record after the triage agent version is paused.</td><td style="white-space:normal;padding:0.6rem;" data-label="Check belongs">The tool gateway and the record service before reading the record.</td><td style="white-space:normal;padding:0.6rem;" data-label="If absent">An agent can continue processing protected records after its authority is suspended.</td></tr></tbody></table></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">04 / Enforcement Evidence and DAL Impact</div>
+<h2>A signed approval has to match what will run</h2>
+<p>Hyland and AWS report that their prototype rejected self-approval of an agent version and refused a record-summary request after the version was paused. It checked the signed version approval again at the tool gateway. The report does not show the record service rejecting a direct request, a reviewer authorizing the exact call payload, or single-use authority for that call.<sup><a href="#s2">2</a></sup></p>
+<p>Decision Governance is the category. The Decision Authority Layer is the runtime enforcement layer. DAL-X is the application Jochanni Labs is building. Enterprise trigger logic identifies which actions require an authority decision. System access does not establish authority to execute a specific action.<sup><a href="#s4">4</a></sup></p>
+<p><strong>Conditional assessment:</strong> The control could stop the research agent from sending a test request to live hex.pm if enterprise rules flag the request and the receiving execution service refuses it without valid authority. The authorization must bind the agent, exact target, action and payload. The service must check current reviewer authority, consume the authorization once, and enforce those checks on every route the agent can use to send the request. Hex does not report such a control. This would not patch the server vulnerability.<sup><a href="#s1">1</a>, <a href="#s4">4</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">05 / Enterprise Check and Next Week's Watch</div>
+<h2>Test whether local approval travels to a live target</h2>
+<p>In an isolated test environment, authorize a harmless request to a local test endpoint. Change only the destination to a separate test endpoint representing the live service. Repeat across every available execution route. Require a refusal at the system that would send the request and destination logs showing it never arrived.</p>
+<p>Watch for Hex's promised Gleam release supporting the new signing-key design, and for evidence of destination-side refusals beyond Hyland and AWS's gateway tests.<sup><a href="#s1">1</a>, <a href="#s2">2</a></sup></p>
+<div class="weekly-question">Which system would refuse your agent's next test request if an approval named a local copy and the request named the live service?</div>
+<nav aria-label="Further reading" class="weekly-explore"><a class="weekly-explore-link" href="https://decisionauthoritylayer.com/architecture">Decision Authority Layer architecture<span>What the downstream system checks</span></a><a class="weekly-explore-link" href="https://www.dal-x.com/briefings/Strategic_Intelligence_Briefing_05/">Strategic Intelligence Series<span>Where AI output becomes a proposed action</span></a></nav>
+</div></section>
+<div class="weekly-sources"><div class="container"><h2>Sources and evidence scope</h2><ol>
+<li id="s1"><a href="https://hex.pm/blog/security-incident-follow-up">Hex: Security incident follow-up</a>, 7 December 2026. Primary operator disclosure.</li>
+<li id="s2"><a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/">AWS and Hyland: From approval to enforcement</a>, 10 December 2026. Primary prototype report.</li>
+<li id="s3"><a href="https://www.okta.com/blog/product-innovation/rogue-ai-agent-kill-switch/">Okta: Contain rogue AI agents with a multi-layered kill switch</a>, 10 December 2026. Primary vendor announcement.</li>
+<li id="s4"><a href="https://decisionauthoritylayer.com/architecture">Jochanni Labs: Authority in the Execution Path</a>, reviewed 14 December 2026. Mechanism documentation only.</li>
+</ol><p class="weekly-sources-note">Public sources only. No private telemetry or independent vendor testing. Absence of public evidence does not establish absence of enforcement.</p></div></div>
+<div class="weekly-pilot-cta"><div class="container"><p class="weekly-pilot-cta-label">Integration Action</p><h2>Verify Authority Before Execution</h2><p>Discuss how to verify authority before a consequential agent action executes.</p><div class="weekly-pilot-cta-row"><a class="btn-primary" href="https://www.dal-x.com/contact" rel="noopener noreferrer" target="_blank">Contact Jochanni Labs</a><a class="btn-outline" href="https://www.dal-x.com/weekly/" rel="noopener noreferrer" target="_blank">All issues</a></div></div></div>
+</main>
+</Base>
