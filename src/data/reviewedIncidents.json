@@ -1,5 +1,60 @@
 [
   {
+    "id": "microsoft-iis-vulnerability-us-government-agencies-intrusions-december-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "topic": "national-cyber",
+    "title": "U.S. agencies confirm activity tied to a Microsoft web server flaw, as reports say dozens of government bodies were hit",
+    "evidence": "Agency-confirmed intrusions at the Patent Office and Kentucky (as reported) · Energy Department assessing · Wider victim list and attribution unconfirmed",
+    "happened": "Reuters reported on Dec. 15 that hackers used a recently disclosed weakness in Microsoft’s Internet Information Services (IIS) web server software against federal, state and local government systems. Microsoft released a fix on Dec. 8. The U.S. Patent and Trademark Office said it detected a “deliberate intrusion” on Dec. 10. A Kentucky state government representative said the state “did detect malicious activity this week and acted quickly to place the server in isolation.”",
+    "affected": "The Patent Office said the impact was “very limited.” Kentucky said it isolated an affected server. The Department of Energy did not directly address questions about whether it was hit. The San Diego Superior Court separately reported disruptions to public services tied to the same flaw.",
+    "confirmed": "Confirmed by the agencies themselves, as reported by Reuters: the Patent Office detected a deliberate intrusion on Dec. 10 and said it had no evidence that sensitive data was compromised; Kentucky detected malicious activity and isolated a server; the Energy Department said it is aware of the Microsoft vulnerability, that its cybersecurity teams are “actively assessing the reported activity” and that it has secured DOE systems. These are the agencies’ own statements and are not independently verified. DAL-X read them through Reuters syndication, not on agency pages.",
+    "unknown": "Reuters said it could not immediately ascertain how severe the intrusions are. Counts of nearly 80 affected agencies, the names of other victims, what data was taken, and who is behind the activity come from security firm blog posts and logs reviewed by Reuters. Most agencies have not commented, and DAL-X is not publishing unconfirmed victim names or attacker claims.",
+    "sources": [
+      {
+        "label": "Reuters via The Hindu, U.S. space, energy and patent agencies hit by new AI hacking wave (Dec. 15, 2026), quoting a Patent Office statement, the Energy Department and a Kentucky state representative",
+        "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece"
+      },
+      {
+        "label": "Reuters via Korea JoongAng Daily, NASA, Energy Department hit in AI-powered Microsoft IIS hacking wave (Dec. 15, 2026)",
+        "url": "https://www.koreajoongangdaily.com/world/ai-hacking-wave-hits-nasa-energy-department-us-patent-office/13023836"
+      },
+      {
+        "label": "FOX 5 San Diego, San Diego court computers face disruptions over cybersecurity incident (Dec. 14, 2026), reporting Microsoft’s Dec. 8 fix",
+        "url": "https://fox5sandiego.com/news/tech/san-diego-court-nemesisii-vulnerability/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Vendor fix",
+        "fact": "Microsoft released a security update for the IIS vulnerability, according to reporting of Microsoft’s advisory.",
+        "source": {
+          "label": "FOX 5 San Diego, San Diego court computers face disruptions over cybersecurity incident (Dec. 14, 2026), reporting Microsoft’s Dec. 8 fix",
+          "url": "https://fox5sandiego.com/news/tech/san-diego-court-nemesisii-vulnerability/"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Agency statement",
+        "fact": "The Patent Office said it detected a deliberate intrusion, with very limited impact and no evidence that sensitive data was compromised.",
+        "source": {
+          "label": "Reuters via The Hindu, U.S. space, energy and patent agencies hit by new AI hacking wave (Dec. 15, 2026), quoting a Patent Office statement, the Energy Department and a Kentucky state representative",
+          "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Agency statement",
+        "fact": "Kentucky said it detected malicious activity this week and isolated a server. The Energy Department said it is assessing reported activity and has secured its systems.",
+        "source": {
+          "label": "Reuters via The Hindu, U.S. space, energy and patent agencies hit by new AI hacking wave (Dec. 15, 2026), quoting a Patent Office statement, the Energy Department and a Kentucky state representative",
+          "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece"
+        }
+      }
+    ]
+  },
+  {
     "id": "san-diego-superior-court-web-server-vulnerability-public-services-disrupted-december-2026",
     "date": "2026-12-14",
     "lastUpdated": "2026-12-14",
