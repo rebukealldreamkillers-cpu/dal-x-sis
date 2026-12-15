@@ -1,5 +1,89 @@
 [
   {
+    "id": "san-diego-superior-court-web-server-vulnerability-public-services-disrupted-december-2026",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "topic": "national-cyber",
+    "title": "San Diego Superior Court says a Microsoft web server vulnerability disrupted some public services",
+    "evidence": "Court-confirmed disruption tied to an exploited software vulnerability · No confirmed compromise of sensitive data so far · Investigation ongoing",
+    "happened": "The San Diego Superior Court said on Dec. 14 that portions of its public-facing services were temporarily disrupted because of a recent Microsoft web server vulnerability it named NemesIIs. Court spokesperson Emily Cox said court IT staff were able to quickly stop the vulnerability and have restored several affected servers. Parts of the court website showed a maintenance notice, including the court calendar.",
+    "affected": "Court users may see temporary outages of some applications while remediation continues. The court said it remains open, that court hearings and calendars are not affected, and that video hearing links and conference numbers were still available on its website.",
+    "confirmed": "The court confirmed the disruption and that the cause is the Microsoft web server vulnerability. It said it has not confirmed any compromise to sensitive or confidential data, and that the investigation is ongoing. That is the court’s own statement and is not independently verified. Reports say Microsoft released a fix for the vulnerability on Dec. 8. DAL-X read the court’s statements through news outlets, not on a court page.",
+    "unknown": "The court has not said when the servers were first affected, whether any data was accessed, who is responsible, or when all services will be fully restored. Reports that this court is one of dozens of agencies hit, and any claims about who is behind the campaign, come from outside reporting and security firms and are not confirmed by the court.",
+    "sources": [
+      {
+        "label": "Times of San Diego, San Diego Superior Court one of dozens of public agencies hacked in cyberattack (Dec. 14, 2026), quoting court spokesperson Emily Cox",
+        "url": "https://timesofsandiego.com/crime/2026/12/14/san-diego-superior-court-one-of-dozens-public-agencies-hacked-in-cyberattack/"
+      },
+      {
+        "label": "FOX 5 San Diego, San Diego court computers face disruptions over cybersecurity incident (Dec. 14, 2026), reporting a San Diego Superior Court news release",
+        "url": "https://fox5sandiego.com/news/tech/san-diego-court-nemesisii-vulnerability/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "kind": "Court statement",
+        "fact": "The court said some public-facing services were temporarily disrupted by a Microsoft web server vulnerability, that IT staff stopped it and restored several servers, and that no compromise of sensitive data has been confirmed.",
+        "source": {
+          "label": "Times of San Diego, San Diego Superior Court one of dozens of public agencies hacked in cyberattack (Dec. 14, 2026), quoting court spokesperson Emily Cox",
+          "url": "https://timesofsandiego.com/crime/2026/12/14/san-diego-superior-court-one-of-dozens-public-agencies-hacked-in-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "Court statement",
+        "fact": "A court news release, as reported, said hearings and calendars are unaffected and the investigation is ongoing.",
+        "source": {
+          "label": "FOX 5 San Diego, San Diego court computers face disruptions over cybersecurity incident (Dec. 14, 2026), reporting a San Diego Superior Court news release",
+          "url": "https://fox5sandiego.com/news/tech/san-diego-court-nemesisii-vulnerability/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "oxnard-union-high-school-district-student-information-system-incident-december-2026",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-14",
+    "topic": "national-cyber",
+    "title": "Oxnard Union High School District investigates a cybersecurity incident on its student information system",
+    "evidence": "District-confirmed unauthorized activity and disruption · Reports that data was accessed and downloaded are being verified by the district · Scope unknown",
+    "happened": "Oxnard Union High School District in Ventura County, California, said on Dec. 8 that it detected unauthorized activity on its Student Information System and took parts of its network offline. Superintendent Virginia Kelsen said the district hired third-party forensic experts and is investigating the scope. Schools remained open and classes continued.",
+    "affected": "The district said some IT systems may not be fully available. The district collects information on current and former employees, students and parents or guardians, so sensitive personal data could be at risk. The district said it is arranging one year of free credit monitoring for people who may be affected and will share enrollment details.",
+    "confirmed": "The district confirmed the unauthorized activity, the network shutdowns and the outside forensic review. It said it is aware of reports that data was accessed and downloaded from the Student Information System and is working to verify them. On Dec. 14 it said it had notified federal and local law enforcement and will notify individuals if personal information is confirmed affected. It said a party claiming responsibility has contacted some students and staff and urged people not to respond or click links. DAL-X read the district notices through news outlets, not on the district site.",
+    "unknown": "The district has not said when the incident began, how it happened, how many people are affected, what types of data were involved, who is responsible, or when all systems will be restored. The claim that data was downloaded is not confirmed.",
+    "sources": [
+      {
+        "label": "Ventura County Star, Oxnard Union cyber attack takes out systems, possibly exposes data (Dec. 8, 2026), quoting Superintendent Virginia Kelsen",
+        "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/08/oxnard-union-cyber-attack-takes-out-systems-possibly-exposes-data/93146399007/"
+      },
+      {
+        "label": "Camarillo Review, Oxnard Union district reports cyber incident on student system (Dec. 14, 2026), reporting district notices of Dec. 8 and Dec. 14",
+        "url": "https://camarilloreview.com/articles/oxnard-union-district-reports-cyber-incident-on-student-system-mxnz6znb"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "District statement",
+        "fact": "Superintendent Virginia Kelsen said the district detected unauthorized activity related to its Student Information System, took parts of its network offline, hired outside forensic experts, and was verifying reports that data was accessed and downloaded.",
+        "source": {
+          "label": "Ventura County Star, Oxnard Union cyber attack takes out systems, possibly exposes data (Dec. 8, 2026), quoting Superintendent Virginia Kelsen",
+          "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/08/oxnard-union-cyber-attack-takes-out-systems-possibly-exposes-data/93146399007/"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "District update",
+        "fact": "The district said it had notified federal and local law enforcement, would notify individuals if personal information is confirmed affected, and is arranging one year of free credit monitoring.",
+        "source": {
+          "label": "Camarillo Review, Oxnard Union district reports cyber incident on student system (Dec. 14, 2026), reporting district notices of Dec. 8 and Dec. 14",
+          "url": "https://camarilloreview.com/articles/oxnard-union-district-reports-cyber-incident-on-student-system-mxnz6znb"
+        }
+      }
+    ]
+  },
+  {
     "id": "new-jersey-hesaa-cybersecurity-incident-student-aid-loan-portals-offline-december-2026",
     "date": "2026-12-14",
     "lastUpdated": "2026-12-14",
