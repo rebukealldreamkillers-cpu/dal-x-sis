@@ -1,5 +1,47 @@
 [
   {
+    "id": "mri-software-ctm-econtracts-securesign-servers-quarantined-december-2026",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-15",
+    "topic": "national-cyber",
+    "title": "MRI Software quarantines servers after detecting suspicious activity while patching the Microsoft NemesIIS flaw, locking real estate clients out of CTM eContracts",
+    "evidence": "Company-confirmed suspicious activity and quarantine · Service disruption for some products · Whether client data was accessed is not stated",
+    "happened": "MRI Software, a real estate software provider, said on its status page that while deploying Microsoft's security patches for the recently announced NemesIIS vulnerabilities across its servers, its security monitoring detected suspicious activity on servers supporting several products. It quarantined the affected systems as a precaution and brought in outside forensic specialists. Its notices name Jenark servers on Dec. 14, then CTM eContracts and SecureSign.",
+    "affected": "MRI said the disruption directly affects clients' day-to-day work. 9News reported that real estate agents and brokers in Denver were locked out of CTM eContracts, with closings and signatures at risk of delay, and that the CTM eContracts site was returning an error. MRI's status page shows some products, including a Jenark service and SecureSign, marked back up, while CTM systems are described as remaining quarantined.",
+    "confirmed": "MRI confirmed suspicious activity on the servers, that it contained the identified issues and quarantined the affected systems, that outside forensic specialists are investigating, and that the systems will stay quarantined until it is confident they can be restored safely. These are the company's own statements, read on its status page and through 9News.",
+    "unknown": "MRI has not said what the suspicious activity was, whether client data was accessed or taken, how many clients are affected, who is responsible, or when CTM eContracts will return. Its statement links the timing to the NemesIIS patching but does not say the flaw was the entry point.",
+    "sources": [
+      {
+        "label": "MRI Software, service status page, incident notices for Jenark, CTM, SecureSign and WinTen2 (read Dec. 15, 2026)",
+        "url": "https://status.mrisoftware.com/"
+      },
+      {
+        "label": "9News Denver, Companies hit hard by ransomware groups exploiting Microsoft vulnerability (Dec. 15, 2026), quoting MRI Software's statement",
+        "url": "https://www.9news.com/article/news/national/companies-hit-hard-ransomware-groups-exploiting-microsoft-vulnerability-nemesiis/73-fc655298-0203-4461-aaf1-17426a05a408"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "kind": "Company statement",
+        "fact": "MRI Software said that while deploying Microsoft patches its monitoring detected activity affecting its Jenark servers, which it quarantined as a precaution, and engaged outside forensic specialists.",
+        "source": {
+          "label": "MRI Software, service status page, incident notices for Jenark, CTM, SecureSign and WinTen2 (read Dec. 15, 2026)",
+          "url": "https://status.mrisoftware.com/"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Company statement",
+        "fact": "MRI Software said suspicious activity was detected on servers supporting CTM eContracts and SecureSign, that the affected systems were quarantined and will stay so until it is confident they can be safely restored.",
+        "source": {
+          "label": "9News Denver, Companies hit hard by ransomware groups exploiting Microsoft vulnerability (Dec. 15, 2026), quoting MRI Software's statement",
+          "url": "https://www.9news.com/article/news/national/companies-hit-hard-ransomware-groups-exploiting-microsoft-vulnerability-nemesiis/73-fc655298-0203-4461-aaf1-17426a05a408"
+        }
+      }
+    ]
+  },
+  {
     "id": "empower-retirement-unauthorized-access-subset-customer-data-december-2026",
     "date": "2026-12-15",
     "lastUpdated": "2026-12-15",
