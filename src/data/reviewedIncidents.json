@@ -1,5 +1,47 @@
 [
   {
+    "id": "trend-micro-partner-portal-data-leak-nemesiis-iis-server-december-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-16",
+    "topic": "national-cyber",
+    "title": "Trend Micro confirms partner portal data leaked from one server hit through the Microsoft NemesIIS flaw",
+    "evidence": "Company-confirmed data exposure · Partner portal credentials affected · Count of people and whether US customers are included not stated",
+    "happened": "Trend Micro, the security software company headquartered in Tokyo, said in a notice on its Japanese website on Dec. 15 that it was affected by attacks exploiting the Microsoft IIS flaw known as NemesIIS and that some customer information leaked. It said the flaw was disclosed Dec. 8 and that it identified more than 50,000 assets across the group that could be affected and put defenses in place. It said it detected and contained attack attempts early, but that information leaked from one affected IIS server.",
+    "affected": "The exposed information relates to Trend Micro's partner portal: first and last names, company names, email addresses, usernames and partner portal login passwords. Trend Micro said it reset all affected passwords, has not seen unauthorized logins using the leaked information, and that its products, services and contracts were not affected. It asked affected people to change any reused password and to watch for phishing emails posing as Trend Micro.",
+    "confirmed": "Trend Micro confirmed the leak, that it is notifying affected customers individually, and that it is reporting to the relevant authorities. A spokesperson told BleepingComputer that the affected server was a resource server for Japan and that the problem was found while patching and mitigating the NemesIIS flaw. The 50,000 figure is the number of assets it reviewed, not the number breached. DAL-X read the notice in Japanese on Trend Micro's site.",
+    "unknown": "Trend Micro has not said how many people are affected, when the leak happened, how the passwords were stored, or whether customers outside Japan, including in the United States, are among those affected. No responsible party has been named.",
+    "sources": [
+      {
+        "label": "Trend Micro, notice about leaked customer information, in Japanese (Dec. 15, 2026)",
+        "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+      },
+      {
+        "label": "BleepingComputer, Trend Micro discloses data breach after NemesIIS attacks (Dec. 15, 2026), quoting a Trend Micro spokesperson",
+        "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Vendor disclosure",
+        "fact": "Microsoft's NemesIIS flaw was publicly disclosed, and attacks began worldwide soon after, according to Trend Micro.",
+        "source": {
+          "label": "Trend Micro, notice about leaked customer information, in Japanese (Dec. 15, 2026)",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Company statement",
+        "fact": "Trend Micro published a notice that partner portal data leaked from one IIS server, that all affected passwords were reset, and that it is notifying affected customers and reporting to authorities. A spokesperson said the server was a resource server for Japan.",
+        "source": {
+          "label": "BleepingComputer, Trend Micro discloses data breach after NemesIIS attacks (Dec. 15, 2026), quoting a Trend Micro spokesperson",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        }
+      }
+    ]
+  },
+  {
     "id": "mri-software-ctm-econtracts-securesign-servers-quarantined-december-2026",
     "date": "2026-12-14",
     "lastUpdated": "2026-12-16",
@@ -666,14 +708,14 @@
   {
     "id": "mississippi-department-of-transportation-cybersecurity-incident-december-2026",
     "date": "2026-12-13",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-16",
     "topic": "national-cyber",
     "title": "Mississippi Department of Transportation says it is investigating a cybersecurity incident",
     "evidence": "Agency-confirmed incident (as reported) · Executive director says some HR records were obtained · Extent of personal information under assessment · Systems operational",
     "happened": "The Mississippi Department of Transportation said in a statement on Dec. 13 that a cybersecurity incident had an impact on its systems and a potential breach of data. It said its defenses detected the attack quickly and that it activated security measures to limit the threat.",
     "affected": "MDOT said its transportation systems remain operational and did not announce any disruption to highways or transportation services. It said investigators are still working to determine whether any data was accessed or stolen.",
-    "confirmed": "MDOT confirmed the incident and said it is working with the Mississippi Department of Information Technology Services, the Mississippi Office of Homeland Security and the FBI. Executive Director Brad White said, “we will not allow these bad actors to disrupt Mississippi’s transportation system.” WLBT and WMC each reported MDOT’s statement that the incident involves a potential breach of data. MDOT has called it potential, not a confirmed breach. On Dec. 14 Brad White said, as reported by WLBT, “They did get some HR records, but in that, most social securities had already been scrubbed and things like that. So far, unless something else is uncovered, they’ve not brought anything to me that really is a major concern as far as the data that they got.” That is the agency’s own characterization and is not independently verified.",
-    "unknown": "MDOT has not said who was responsible, how the attackers entered its systems, when the incident began, how many records or people are involved, or whether any personal information was exposed beyond what Mr. White described. It said it will provide updates as more information becomes available. DAL-X has read MDOT’s statements through news outlets and has not yet read MDOT’s own release.",
+    "confirmed": "MDOT confirmed the incident and said it is working with the Mississippi Department of Information Technology Services, the Mississippi Office of Homeland Security and the FBI. Executive Director Brad White said, “we will not allow these bad actors to disrupt Mississippi’s transportation system.” WLBT and WMC each reported MDOT’s statement that the incident involves a potential breach of data. MDOT has called it potential, not a confirmed breach. On Dec. 14 Brad White said, as reported by WLBT, “They did get some HR records, but in that, most social securities had already been scrubbed and things like that. So far, unless something else is uncovered, they’ve not brought anything to me that really is a major concern as far as the data that they got.” That is the agency’s own characterization and is not independently verified. In a Dec. 14 interview with the Mississippi Free Press, MDOT Central District Public Information Officer Michael Flood said most of the information accessed was already public record, that there also may have been some HR records, that Social Security and other sensitive information had already been scrubbed, that nothing of major concern had been identified, and that no MDOT systems had outages. These are the agency's own characterizations and are not independently verified.",
+    "unknown": "MDOT has not said who was responsible, how the attackers entered its systems, when the incident began, how many records or people are involved, or whether any personal information was exposed beyond what Mr. White described. It said it will provide updates as more information becomes available. DAL-X has read MDOT’s statements through news outlets and has not yet read MDOT’s own release. Flood said MDOT had not been told which actors attacked its systems.",
     "sources": [
       {
         "label": "Tippah News, MDOT Confirms Cybersecurity Incident, Says Transportation Systems Remain Operational (Dec. 13, 2026), quoting MDOT and Executive Director Brad White",
@@ -690,6 +732,10 @@
       {
         "label": "WLBT, State agencies targeted with cyberattacks (Dec. 14, 2026), quoting MDOT Executive Director Brad White",
         "url": "https://www.wlbt.com/2026/12/15/state-agencies-targeted-with-cyber-attacks/"
+      },
+      {
+        "label": "Mississippi Free Press, Cyberattacks Force Mississippi Employment Services to Take Unemployment Systems Offline (Dec. 15, 2026), quoting MDOT public information officer Michael Flood",
+        "url": "https://www.mississippifreepress.org/cyberattacks-force-mississippi-employment-services-to-take-unemployment-systems-offline/"
       }
     ],
     "timeline": [
@@ -718,6 +764,15 @@
         "source": {
           "label": "WLBT, State agencies targeted with cyberattacks (Dec. 14, 2026), quoting MDOT Executive Director Brad White",
           "url": "https://www.wlbt.com/2026/12/15/state-agencies-targeted-with-cyber-attacks/"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "Agency statement",
+        "fact": "MDOT's Michael Flood said most accessed information was already public record, there may have been some HR records with sensitive data already scrubbed, no systems had outages, and MDOT had not been told who attacked it.",
+        "source": {
+          "label": "Mississippi Free Press, Cyberattacks Force Mississippi Employment Services to Take Unemployment Systems Offline (Dec. 15, 2026), quoting MDOT public information officer Michael Flood",
+          "url": "https://www.mississippifreepress.org/cyberattacks-force-mississippi-employment-services-to-take-unemployment-systems-offline/"
         }
       }
     ]
