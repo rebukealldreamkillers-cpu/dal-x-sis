@@ -1,0 +1,69 @@
+---
+import Base from '../../../layouts/Base.astro';
+import CyberWeeklySignup from '../../../components/CyberWeeklySignup.astro';
+import reviewed from '../../../data/reviewedIncidents.json';
+
+export function getStaticPaths() {
+  return reviewed.map((c) => ({ params: { id: c.id }, props: { c } }));
+}
+
+const { c } = Astro.props;
+const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost\.com|bloomberg\.com|ft\.com|reuters\.com|forbes\.com)$/.test(new URL(url).hostname) ? ' (may require subscription)' : '';
+const category = 'coverage' in c && c.coverage === 'cross-border' ? 'Cross-border cyber incident' : c.topic === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident';
+const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.lastIndexOf(' ', 152))}…` : c.happened;
+---
+<Base title={c.title} description={description} type="article" publishedDate={c.date}>
+  <main class="container incident-page">
+    <a class="incident-back" href={`/cybersecurity#${c.id}`}>← U.S. Cybersecurity Updates</a>
+    <article>
+      <header>
+        <p class="incident-eyebrow">{category} · First disclosed <time datetime={c.date}>{fmt(c.date)}</time>{c.lastUpdated !== c.date && <> · Updated <time datetime={c.lastUpdated}>{fmt(c.lastUpdated)}</time></>}</p>
+        <h1>{c.title}</h1>
+        <p class="incident-evidence">{c.evidence}</p>
+      </header>
+      <dl class="incident-brief">
+        <div><dt>What happened</dt><dd>{c.happened}</dd></div>
+        <div><dt>What was affected</dt><dd>{c.affected}</dd></div>
+        <div><dt>Who confirmed it</dt><dd>{c.confirmed}</dd></div>
+        <div><dt>What is still unknown</dt><dd>{c.unknown}</dd></div>
+      </dl>
+      <section aria-labelledby="timeline-title">
+        <h2 id="timeline-title">How this story developed</h2>
+        <ol class="incident-timeline">
+          {[...c.timeline].reverse().map((t) => (
+            <li><time datetime={t.date}>{fmt(t.date)}</time><div><b>{t.kind}.</b> {t.fact} <span class="incident-by">Established by <a href={t.source.url} target="_blank" rel="noopener noreferrer">{t.source.label}{accessLabel(t.source.url)}</a></span></div></li>
+          ))}
+        </ol>
+      </section>
+      <section aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <ul class="incident-sources">
+          {c.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}{accessLabel(s.url)}</a></li>)}
+        </ul>
+        <p class="incident-note">This page reports public disclosures, each linked to its original source. It is not live attack telemetry.</p>
+      </section>
+    </article>
+    <CyberWeeklySignup id="signup" showSample />
+  </main>
+</Base>
+<style>
+  .incident-page{max-width:820px;padding-top:2rem;padding-bottom:3rem}
+  .incident-back{display:inline-block;margin-bottom:1.25rem}
+  .incident-eyebrow{font-size:.85rem;color:#c9b9ae;margin:0 0 .5rem}
+  .incident-page h1{margin:0 0 .75rem;line-height:1.2}
+  .incident-evidence{font-weight:600;color:#f4b88f;margin:0 0 1.5rem}
+  .incident-brief{margin:0 0 2rem}
+  .incident-brief div{padding:.9rem 0;border-top:1px solid #3a2e27}
+  .incident-brief dt{font-weight:700;margin-bottom:.3rem}
+  .incident-brief dd{margin:0;line-height:1.6}
+  .incident-page h2{font-size:1.25rem;margin:2rem 0 .75rem}
+  .incident-timeline{list-style:none;padding:0;margin:0}
+  .incident-timeline li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:.75rem 0;border-top:1px solid #3a2e27;line-height:1.55}
+  .incident-timeline time{color:#c9b9ae;font-size:.9rem}
+  .incident-by{display:block;font-size:.88rem;margin-top:.3rem}
+  .incident-sources{padding-left:1.1rem;line-height:1.55}
+  .incident-sources li{margin-bottom:.4rem;overflow-wrap:anywhere}
+  .incident-note{font-size:.85rem;color:#c9b9ae}
+  @media (max-width:640px){.incident-timeline li{grid-template-columns:1fr;gap:.25rem}}
+</style>

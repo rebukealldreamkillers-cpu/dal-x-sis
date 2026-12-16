@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import CyberWeeklySignup from '../components/CyberWeeklySignup.astro';
 import { BRIEFINGS } from '../data/briefings';
 
 const featuredBriefings = BRIEFINGS.slice(0, 3);
@@ -183,5 +184,6 @@ const seriesTopics = [
       </div>
     </section>
 
+    <div class="container"><CyberWeeklySignup id="home-signup" showSample /></div>
   </main>
 </Base>
