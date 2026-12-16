@@ -1,5 +1,47 @@
 [
   {
+    "id": "empower-retirement-unauthorized-access-subset-customer-data-december-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "topic": "national-cyber",
+    "title": "Empower says unauthorized access reached a subset of customer data; services keep running",
+    "evidence": "Company-confirmed unauthorized access to customer data · No service disruption reported · Data types and counts not disclosed",
+    "happened": "Empower, a Colorado-based retirement plan recordkeeper, said in a written statement that its teams recently discovered unauthorized access to a subset of customer data. CNBC reported that Empower notified customers of the investigation on Monday, Dec. 14, and CBS Colorado quoted the written statement on Tuesday, Dec. 15.",
+    "affected": "Empower said its business continues to operate normally, its systems remain fully operational, and it has seen no interruption to customer services. CNBC reported that the company serves more than 22 million participants and investors across its businesses.",
+    "confirmed": "Empower confirmed unauthorized access to a subset of customer data. It said it contacted law enforcement, is working with Palo Alto Networks' Unit 42, believes the unauthorized access is contained, has put measures in place to prevent further access, and that no customer funds were taken. It said it will give customers guidance and, when its investigation ends, notify affected people and offer credit monitoring at no cost. Containment is the company's own statement and is not independently verified. DAL-X read the statement through news outlets, not on an Empower page.",
+    "unknown": "Empower did not say which customer information was accessed, how many people are affected, when the access began or ended, how the intruders got in, or who is responsible.",
+    "sources": [
+      {
+        "label": "CBS Colorado, Colorado-based Empower retirement firm confirms data breach accessed customer information (Dec. 15, 2026), quoting a written Empower statement",
+        "url": "https://www.cbsnews.com/colorado/news/colorado-empower-retirement-data-breach-accessed-customer-information/"
+      },
+      {
+        "label": "CNBC, Principal 401(k) outage: What to check now that access is restored (Dec. 15, 2026), reporting an Empower emailed statement",
+        "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "kind": "Company statement",
+        "fact": "Empower notified customers it was investigating unauthorized access to some customer data and said no customer funds were taken and services continued to operate normally, per CNBC.",
+        "source": {
+          "label": "CNBC, Principal 401(k) outage: What to check now that access is restored (Dec. 15, 2026), reporting an Empower emailed statement",
+          "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Company statement",
+        "fact": "In a written statement, Empower said unauthorized access to a subset of customer data was recently discovered, law enforcement was contacted, Unit 42 is assisting, the access is contained, and affected people will be notified with credit monitoring after the investigation.",
+        "source": {
+          "label": "CBS Colorado, Colorado-based Empower retirement firm confirms data breach accessed customer information (Dec. 15, 2026), quoting a written Empower statement",
+          "url": "https://www.cbsnews.com/colorado/news/colorado-empower-retirement-data-breach-accessed-customer-information/"
+        }
+      }
+    ]
+  },
+  {
     "id": "allstate-ai-driven-cyberattacks-customer-service-disrupted-sec-8k-december-2026",
     "date": "2026-12-15",
     "lastUpdated": "2026-12-15",
