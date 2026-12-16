@@ -99,18 +99,22 @@
   {
     "id": "allstate-ai-driven-cyberattacks-customer-service-disrupted-sec-8k-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "topic": "national-cyber",
     "title": "Allstate tells the SEC it believes suspicious activity since Nov. 18 was AI-driven cyberattacks that disrupted customer service and sales",
     "evidence": "Company-confirmed cyberattacks in an SEC filing · Service disruption · Whether customer data was taken is not stated",
     "happened": "In a Form 8-K filed Dec. 15, The Allstate Corporation said that beginning Nov. 18, 2026 it identified periods of suspicious activity in its technology environment, which it now believes were artificial intelligence-driven cyberattacks. It activated its incident response process, engaged external forensic and other outside experts, took applications offline and suspended access to certain systems.",
     "affected": "Allstate said the measures temporarily disrupted customer service, agent support and new business sales. It said it used backup and resilience plans to handle claims, deliver roadside assistance and limit the impact on property-liability and protection services customers, and that customers hit by the service interruptions would not lose coverage or incur late fees. It said it will remediate losses if any customers were further affected.",
-    "confirmed": "Allstate confirmed the cyberattacks and the disruption in its own SEC filing. It said it has notified law enforcement and is responding to inquiries from regulators, and that based on current information it does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results of operations. That is the company's own assessment.",
-    "unknown": "Allstate said the full scope, nature and impact are not yet known and the investigation is ongoing. The filing does not say whether customer or employee data was accessed or taken, how many people are affected, who is responsible, or whether systems are fully restored. It said it will make notifications to regulators and affected parties as appropriate.",
+    "confirmed": "Allstate confirmed the cyberattacks and the disruption in its own SEC filing. It said it has notified law enforcement and is responding to inquiries from regulators, and that based on current information it does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results of operations. That is the company's own assessment. In a Dec. 15 letter on its service update page, CEO Tom Wilson said Allstate had been attacked almost continuously over several weeks by AI tools designed to break into or disable systems, that defending against them required rolling outages of operating systems including some that support customer service, and that it reversed late fees and reinstated expired policies. Its FAQ says that if it determines sensitive information was accessed, it will help protect those people, and that it expects increased threats and will keep protecting its systems.",
+    "unknown": "Allstate said the full scope, nature and impact are not yet known and the investigation is ongoing. The filing does not say whether customer or employee data was accessed or taken, how many people are affected, who is responsible, or whether systems are fully restored. It said it will make notifications to regulators and affected parties as appropriate. The service update page does not say whether any information was accessed.",
     "sources": [
       {
         "label": "Allstate Corporation, Form 8-K, Item 8.01 Other Events (Dec. 15, 2026), filed with the SEC",
         "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
+      },
+      {
+        "label": "Allstate, Service Update: Protecting Allstate's Customers, letter from CEO Tom Wilson (Dec. 15, 2026)",
+        "url": "https://www.allstate.com/serviceupdate"
       }
     ],
     "timeline": [
@@ -130,6 +134,15 @@
         "source": {
           "label": "Allstate Corporation, Form 8-K, Item 8.01 Other Events (Dec. 15, 2026), filed with the SEC",
           "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Company statement",
+        "fact": "CEO Tom Wilson's letter on Allstate's service update page said the company was attacked almost continuously by AI tools for several weeks, that defenses required rolling outages, and that late fees were reversed and expired policies reinstated.",
+        "source": {
+          "label": "Allstate, Service Update: Protecting Allstate's Customers, letter from CEO Tom Wilson (Dec. 15, 2026)",
+          "url": "https://www.allstate.com/serviceupdate"
         }
       }
     ]
