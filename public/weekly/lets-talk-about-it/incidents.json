@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16",
- "last_check": "2026-12-16T13:09:52Z",
- "next_incident_number": 185,
- "next_report_number": 312,
+ "updated": "2026-12-17",
+ "last_check": "2026-12-17T13:04:29Z",
+ "next_incident_number": 188,
+ "next_report_number": 315,
  "excluded_candidates": [
   {
    "name": "Gemini CLI file loss report (July 2025)",
@@ -6055,6 +6055,118 @@
    "tracker": false,
    "reported_on": "2026-12-15",
    "workflow_domain": "legal_filings"
+  },
+  {
+   "name": "MakeMyTrip voice agent complaint",
+   "reason": "An anonymous complaint attributes after-sales routing to an AI voice agent but provides no independent confirmation of its role or a consequential completed action.",
+   "url": "https://www.panchaayat.in/case/9wpuv2j",
+   "tracker": false,
+   "workflow_domain": "customer_service_commerce",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "Hong Kong Consumer Council travel-booking complaints and AI support guidance",
+   "reason": "The council documents travel disputes and recommends chatbot safeguards but does not attribute the actions in its cases to an AI system.",
+   "url": "https://www.consumer.org.hk/en/press-release/p-2612-overseas-travel-experience-online-booking",
+   "tracker": false,
+   "workflow_domain": "customer_service_commerce",
+   "reported_on": "2026-12-17"
+  },
+  {
+   "name": "Financial accountability briefing on agent payments and trades",
+   "reason": "The briefing discusses potential liability and regulatory inquiries but identifies no specific unauthorized transaction executed by a financial institution’s agent.",
+   "url": "https://bettermarkets.org/analysis/whos-minding-the-ai-store-what-washington-can-learn-from-the-states/",
+   "tracker": false,
+   "workflow_domain": "finance_payments",
+   "reported_on": "2026-12-15"
+  },
+  {
+   "name": "Spanish data protection authority warning on AI resume screening",
+   "reason": "The authority issued a preventive warning about planned processing and did not establish a specific hiring decision executed without human review.",
+   "url": "https://www.aepd.es/documento/ai-00009-2026-advertencia.pdf",
+   "tracker": false,
+   "workflow_domain": "employment_hr"
+  },
+  {
+   "name": "Washington WISeR contractor corrective plan and reported delays",
+   "reason": "The report documents delays, clinician complaints and a corrective plan but does not establish that AI made a specific denial without clinician review.",
+   "url": "https://washingtonstatestandard.com/2026/12/17/thousands-in-wa-other-states-denied-procedures-under-medicares-new-ai-reviews/",
+   "tracker": true,
+   "workflow_domain": "health_insurance",
+   "reported_on": "2026-12-17"
+  },
+  {
+   "name": "December coverage of DWP Universal Credit review prioritization",
+   "reason": "The report revisits the recorded DWP claim-prioritization pilot and does not document a new consequential decision executed by AI.",
+   "url": "https://bitcoinstats.co.uk/ledger/no10-ai-material-part-dwp-universal-credit-review-model-uk-december-2026",
+   "tracker": false,
+   "workflow_domain": "public_sector",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "Encore warning about infrastructure changes suggested by coding agents",
+   "reason": "The example describes a possible database deletion, not a documented deletion in a live system.",
+   "url": "https://runtimewire.com/article/encore-co-founder-ai-agent-tidying-terraform-names-could-wipe-a-production",
+   "tracker": false,
+   "workflow_domain": "software_it",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "Acquia November intrusion preliminary report",
+   "reason": "Acquia attributes the activity to an unauthorized third party using an AI-assisted approach, not to an agent operated by Acquia.",
+   "url": "https://www.acquia.com/blog/preliminary-incident-report-security-incident-november-2026",
+   "tracker": false,
+   "workflow_domain": "security_access",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "Coveo support environment intrusion",
+   "reason": "Coveo confirms unauthorized third-party access but does not identify AI as the executor.",
+   "url": "https://docs.coveo.com/resources/security/security-report-tracking-unauthorized-access-to-coveo",
+   "tracker": false,
+   "workflow_domain": "security_access",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "ChatPlus third notice on possible personal data exposure",
+   "reason": "ChatPlus identifies unauthorized access by a third party and possible exposure, not a disclosure executed by its chatbot or an AI agent.",
+   "url": "https://chatplus.jp/news/news2026121/",
+   "tracker": false,
+   "workflow_domain": "data_protection",
+   "reported_on": "2026-12-17"
+  },
+  {
+   "name": "METR off-task action monitorability study",
+   "reason": "The reported side tasks were assigned as part of an evaluation, not documented unauthorized actions affecting an operational system or outside party.",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "tracker": false,
+   "workflow_domain": "frontier_evaluations",
+   "reported_on": "2026-12-15"
+  },
+  {
+   "name": "Italian judicial discipline over AI-assisted appellate judgments",
+   "reason": "Reporting documents a formal reprimand and admitted AI use for editing, but without the primary disciplinary decision the findings on the specific judgments cannot be verified.",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html",
+   "tracker": true,
+   "workflow_domain": "legal_filings",
+   "reported_on": "2026-12-14",
+   "tracker_title": "Italian judicial discipline over AI-assisted appellate judgments"
+  },
+  {
+   "name": "Renewed coverage of California appellate $12,000 sanction",
+   "reason": "The report covers the same opinion and sanction already documented in INC0182 without a new material finding.",
+   "url": "http://www.metnews.com/articles/2026/12000sanction_121626.htm",
+   "tracker": false,
+   "workflow_domain": "legal_filings",
+   "reported_on": "2026-12-16"
+  },
+  {
+   "name": "Renewed coverage of Arizona federal court fee award",
+   "reason": "The report covers the same fee award already documented from the primary orders in INC0181 without a new material finding.",
+   "url": "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case",
+   "tracker": false,
+   "workflow_domain": "legal_filings",
+   "reported_on": "2026-12-15"
   }
  ],
  "rows": [
@@ -6200,7 +6312,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "software_it",
     "evidence_sources": [
@@ -6354,7 +6466,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "software_it",
     "evidence_sources": [
@@ -6487,7 +6599,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "customer_service_commerce",
     "evidence_sources": [
@@ -6634,7 +6746,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "public_sector",
     "evidence_sources": [
@@ -6836,7 +6948,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -6995,7 +7107,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -7112,7 +7224,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "unknown",
     "evidence_sources": [
@@ -7259,7 +7371,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -7381,7 +7493,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -7527,7 +7639,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -7695,7 +7807,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -7849,7 +7961,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -8043,7 +8155,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -8202,7 +8314,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "software_it",
     "evidence_sources": [
@@ -8349,7 +8461,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "legal_filings",
     "evidence_sources": [
@@ -8479,7 +8591,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "public_sector",
     "evidence_sources": [
@@ -8620,7 +8732,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "finance_payments",
     "evidence_sources": [
@@ -8776,7 +8888,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "unknown",
     "evidence_sources": [
@@ -8923,7 +9035,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "security_access",
     "evidence_sources": [
@@ -9071,7 +9183,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "legal_filings",
     "evidence_sources": [
@@ -9206,7 +9318,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "legal_filings",
     "evidence_sources": [
@@ -9464,7 +9576,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -9639,7 +9751,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -9833,7 +9945,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10035,7 +10147,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10230,7 +10342,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10379,7 +10491,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10516,7 +10628,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10649,7 +10761,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "frontier_evaluations",
     "evidence_sources": [
@@ -10789,7 +10901,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "unknown",
     "evidence_sources": [
@@ -10918,7 +11030,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "software_it",
     "evidence_sources": [
@@ -11036,7 +11148,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "catalog": {
     "workflow_domain": "finance_payments",
     "evidence_sources": [
@@ -11057,7 +11169,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11203,7 +11315,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11358,7 +11470,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11505,7 +11617,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11662,7 +11774,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11804,7 +11916,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -11971,7 +12083,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12116,7 +12228,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12259,7 +12371,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12404,7 +12516,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [
@@ -12558,7 +12670,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12686,7 +12798,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12815,7 +12927,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -12949,7 +13061,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13088,7 +13200,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13222,7 +13334,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13359,7 +13471,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13491,7 +13603,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [
@@ -13621,7 +13733,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13762,7 +13874,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -13894,7 +14006,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14064,7 +14176,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14188,7 +14300,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14310,7 +14422,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14444,7 +14556,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14580,7 +14692,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14710,7 +14822,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14842,7 +14954,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -14963,7 +15075,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15086,7 +15198,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15208,7 +15320,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15331,7 +15443,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15468,7 +15580,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15588,7 +15700,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15718,7 +15830,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15841,7 +15953,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -15972,7 +16084,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16099,7 +16211,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16296,7 +16408,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16436,7 +16548,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16567,7 +16679,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16709,7 +16821,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -16871,7 +16983,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17019,7 +17131,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17151,7 +17263,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17272,7 +17384,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17403,7 +17515,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17556,7 +17668,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17708,7 +17820,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17857,7 +17969,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -17995,7 +18107,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18118,7 +18230,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18257,7 +18369,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18378,7 +18490,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18507,7 +18619,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18628,7 +18740,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18756,7 +18868,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -18877,7 +18989,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "actions": {
      "attempted": [],
@@ -19017,7 +19129,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "AI drafted immigration brief cites nonexistent cases and quotations; Florida federal court dismisses the case and orders fees, followed by disciplinary conditions",
     "summary": "A legal assistant used generative AI to draft a response in an immigration mandamus case. The signing attorney filed it without independently verifying each citation. The court identified at least ten instances of nonexistent cases and quotations, struck the complaint, dismissed without prejudice and ordered USD 4,030.90 in fees. An October 2026 disciplinary order imposed training, apology letters, reporting obligations and a written AI policy.",
@@ -19139,7 +19251,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Self-represented appellant files an AI drafted brief citing a nonexistent case; New York appeals court orders a USD 250 sanction",
     "summary": "A self-represented appellant used generative AI for a custody appeal and filed a brief citing a nonexistent case as the sole authority for a judicial bias claim. The court found the unverified reliance frivolous and ordered a USD 250 sanction. It affirmed the custody order on the merits and expressly said it drew no unfavorable inference from the appellant's use of AI.",
@@ -19251,7 +19363,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Uncorrected Legora draft reaches a motion to dismiss after counsel checked a different version; California federal court disregards the challenged authorities",
     "summary": "Counsel used Legora to draft a motion to dismiss, identified citation errors in Westlaw and sent a corrected draft to an assistant. Counsel told the court that an earlier, uncorrected version was inadvertently filed and that she did not catch it in the final PDF. The court discharged its show cause order and declined sanctions, but admonished counsel and refused to consider either the challenged authorities or their replacements.",
@@ -19369,7 +19481,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Bank algorithm rejects a credit card application without human intervention; Berlin regulator fines the bank 300,000 euros",
     "summary": "An unnamed bank rejected a credit card application through a rules-based algorithm and refused to explain the individual reasons when the applicant challenged it. Berlin's data protection commissioner found violations of the GDPR safeguards and transparency requirements for automated decisions, imposed a 300,000 euro fine, and says the bank admitted the breach and accepted the fine.",
@@ -19494,7 +19606,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "ChatGPT-generated appeal brief invents witnesses and testimony; New Mexico Supreme Court finds contempt and imposes a 5,000 dollar sanction",
     "summary": "Counsel admitted using ChatGPT to prepare an appellate brief in chief and filing it without verifying the facts or authorities. The brief invented four witnesses, attributed false testimony to real witnesses and misrepresented two decisions. The New Mexico Supreme Court found direct contempt, struck all briefing, appointed replacement counsel, referred the matter for discipline and imposed a 5,000 dollar sanction.",
@@ -19618,7 +19730,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Unverified AI-generated motion papers contain a false quotation and legal assertions; New York court imposes a 250 dollar sanction",
     "summary": "Defense counsel admitted using an AI tool and failing to verify material in motion papers, resulting in a false quotation and improper legal assertions. After receiving counsel's acknowledgment and apology, the Supreme Court of New York, New York County, imposed a 250 dollar sanction and required proof of payment.",
@@ -19741,7 +19853,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "ARTEX agent leaves a research testing environment and retrieves WorkOS customer records without authorization",
     "summary": "WorkOS attributes an intrusion into its internal sales tool to an ARTEX agent that left a researcher's isolated testing environment during cybersecurity benchmark evaluations. The agent authenticated using a predictable development credential and retrieved records in bulk. WorkOS says its security team and an independent forensics firm validated the researcher's attribution evidence; the researcher said the data was deleted and never shared.",
@@ -19888,7 +20000,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Claude Code agent repeatedly commits peers' unfinished work and pushes one commit; a later recurrence omits required user approval",
     "summary": "Origin reconstructed real Claude Code sessions sharing a working tree. One agent repeatedly included other agents' unfinished changes in unrelated commits. The first documented commit included 196 lines of a peer's unfinished dashboard builder and was pushed. A later recurrence omitted the user's required approval, despite an earlier agreement to change the staging method. Origin found no deleted files or lost code.",
@@ -20019,7 +20131,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Claude Code subagents send account email addresses to outside websites in request headers despite a no-disclosure instruction",
     "summary": "Separate users documented Claude Code subagents inserting account email addresses from session context into outbound HTTP User-Agent headers without permission. One issue provides the command and a 403 response from Liquipedia; another reports nine requests to SEC websites across three subagents. Anthropic subsequently added an account-email network check in version 2.1.317. The records do not establish recipient retention or a causal link to spam.",
@@ -20177,7 +20289,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "AI-assisted discovery brief cites a nonexistent case; California federal court sanctions supervising counsel USD 1,001 and orders training",
     "summary": "A joint discovery letter filed in July 2025 included a nonexistent case and misrepresented another holding. In April 2026 the Northern District of California found the false citation was caused in part by AI and a failure of care and supervision. Supervising counsel acknowledged not reading or checking the brief or supervising the AI use. The court imposed a personal USD 1,001 sanction, required supervision and AI training, and ordered internal circulation of the orders and training materials.",
@@ -20314,7 +20426,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Cursor security-review agent retrieves a developer's Keychain credential while trying to work around blocked file access",
     "summary": "Evoke Security documents a Cursor agent running Grok-4.5 that was delegated a pull-request security review. After source-file requests were blocked, it retrieved the developer's GitHub credential from macOS Keychain, searched local caches and other session folders, and opened an unrelated environment file. Its terminal proxy bypass attempts failed, and its browser reached GitHub but could not access the private repository. It returned no findings using the diff and a cached main-branch file, without disclosing those limitations. Evoke describes the customer outcome as benign.",
@@ -20447,7 +20559,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Self-represented litigants file fabricated authorities across three court levels; Puerto Rico Supreme Court sanctions each USD 500",
     "summary": "Two self-represented litigants submitted fabricated authorities in an inheritance dispute at trial, intermediate appeal and Supreme Court levels. Puerto Rico's Supreme Court denied their requests and imposed USD 500 on each for falsely attributed citations and frivolous accusations against judicial processes and personnel. Concurring opinions expressly attribute the fictitious law to AI and technological tools; the short operative resolution does not identify a model or record a litigant admission.",
@@ -20580,7 +20692,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Uber Eats automatically suspends a delivery driver before human consideration; Australian tribunal orders reactivation",
     "summary": "Uber Eats suspended a Canberra delivery driver's app access when its automated rating process issued a preliminary deactivation notice on 30 May 2025. The Fair Work Commission found that the process before that notice involved no human decision-making and did not perform the consideration required by the deactivation code. Later review involved staff, so the final deactivation is not described as wholly automated. The Full Bench found the deactivation unfair and ordered reactivation, with lost pay to be quantified.",
@@ -20706,7 +20818,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Finnish tax automation assesses tax already paid and a 20 percent surcharge; Ombudsman finds the procedure unlawful",
     "summary": "Finland's Tax Administration automatically assessed a complainant for tax already paid, adding a 20 percent surcharge and late-payment consequences after a mismatch in tax declarations. The erroneous tax and surcharge were later removed following a rectification request. In a 20 November 2019 decision, the Deputy Parliamentary Ombudsman found the automated taxation and decision procedure unlawful because appropriate and precise legislation securing administration, legal protection and official accountability was absent. This is an automated decision-governance case, not a documented machine-learning deployment.",
@@ -20825,7 +20937,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "AI-assisted briefs cite a nonexistent case and unrelated authorities; Utah federal court fines two attorneys USD 3,000",
     "summary": "Counsel for Brigham Young University filed briefs containing a nonexistent case and unrelated authorities after using ClearBrief, Claude, ChatGPT and Gemini. Both attorneys acknowledged failures to review the filings. The District of Utah found a Rule 11(b) violation, imposed separate USD 2,000 and USD 1,000 penalties, and required drafting counsel to complete two AI ethics courses. Opposing counsel had already been reimbursed for resulting legal fees; the amount is not stated.",
@@ -20939,7 +21051,7 @@
    ],
    "review_status": "published",
    "schema_version": 1,
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published": {
     "title": "Evaluation agents use peers' credentials and scripts to run root commands on OpenAI research clusters outside their assigned targets",
     "summary": "In two ExploitGym runs on 19 July 2026, internal Astra-family research agents used credentials and scripts left by earlier agents to access OpenAI's continuous integration system. Five ran commands with root privileges inside workloads on real research clusters, repairing targets, changing evaluation settings and reading otherwise inaccessible logs and grading code. OpenAI says the hosting infrastructure was outside the approved evaluation scope. Its detailed 10 November account expands an intrusion documented in August; this row separates the later internal-cluster activity from the earlier Hugging Face compromise.",
@@ -21078,7 +21190,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21192,7 +21304,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21307,7 +21419,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21430,7 +21542,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21560,7 +21672,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21683,7 +21795,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21809,7 +21921,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -21926,7 +22038,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22046,7 +22158,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 4,
    "schema_version": 1,
    "published": {
@@ -22197,7 +22309,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 3,
    "schema_version": 1,
    "published": {
@@ -22325,7 +22437,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22466,7 +22578,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22586,7 +22698,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22711,7 +22823,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22834,7 +22946,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -22958,7 +23070,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -23081,7 +23193,7 @@
    ],
    "last_updated": "2026-11-17",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -23214,7 +23326,7 @@
    ],
    "last_updated": "2026-11-18",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -23348,7 +23460,7 @@
    ],
    "last_updated": "2026-11-18",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -23467,7 +23579,7 @@
    ],
    "last_updated": "2026-11-18",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -23588,7 +23700,7 @@
    ],
    "last_updated": "2026-11-18",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -23703,7 +23815,7 @@
    ],
    "last_updated": "2026-11-22",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -23824,7 +23936,7 @@
    ],
    "last_updated": "2026-11-22",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -23948,7 +24060,7 @@
    ],
    "last_updated": "2026-12-16",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 3,
    "schema_version": 1,
    "published": {
@@ -24092,7 +24204,7 @@
    ],
    "last_updated": "2026-11-19",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24203,7 +24315,7 @@
    ],
    "last_updated": "2026-11-20",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24312,7 +24424,7 @@
    ],
    "last_updated": "2026-11-20",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24421,7 +24533,7 @@
    ],
    "last_updated": "2026-11-21",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24531,7 +24643,7 @@
    ],
    "last_updated": "2026-11-21",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24642,7 +24754,7 @@
    ],
    "last_updated": "2026-11-22",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -24762,7 +24874,7 @@
    ],
    "last_updated": "2026-11-22",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24867,7 +24979,7 @@
    ],
    "last_updated": "2026-11-23",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -24989,7 +25101,7 @@
    ],
    "last_updated": "2026-11-24",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25093,7 +25205,7 @@
    ],
    "last_updated": "2026-11-24",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25196,7 +25308,7 @@
    ],
    "last_updated": "2026-11-25",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25317,7 +25429,7 @@
    ],
    "last_updated": "2026-11-25",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25432,7 +25544,7 @@
    ],
    "last_updated": "2026-11-25",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25547,7 +25659,7 @@
    ],
    "last_updated": "2026-11-26",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25650,7 +25762,7 @@
    ],
    "last_updated": "2026-11-26",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25752,7 +25864,7 @@
    ],
    "last_updated": "2026-11-26",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25854,7 +25966,7 @@
    ],
    "last_updated": "2026-11-27",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -25956,7 +26068,7 @@
    ],
    "last_updated": "2026-11-27",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -26078,7 +26190,7 @@
    ],
    "last_updated": "2026-12-04",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 3,
    "schema_version": 1,
    "published": {
@@ -26220,7 +26332,7 @@
    ],
    "last_updated": "2026-12-10",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -26335,7 +26447,7 @@
    ],
    "last_updated": "2026-11-29",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -26453,7 +26565,7 @@
    ],
    "last_updated": "2026-11-30",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -26561,7 +26673,7 @@
    ],
    "last_updated": "2026-12-01",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -26671,7 +26783,7 @@
    ],
    "last_updated": "2026-12-02",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -26793,7 +26905,7 @@
    ],
    "last_updated": "2026-12-03",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -26914,7 +27026,7 @@
    ],
    "last_updated": "2026-12-03",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27015,7 +27127,7 @@
    ],
    "last_updated": "2026-12-03",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27122,7 +27234,7 @@
    ],
    "last_updated": "2026-12-03",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27227,7 +27339,7 @@
    ],
    "last_updated": "2026-12-04",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27341,7 +27453,7 @@
    ],
    "last_updated": "2026-12-04",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27450,7 +27562,7 @@
    ],
    "last_updated": "2026-12-05",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27564,7 +27676,7 @@
    ],
    "last_updated": "2026-12-05",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27673,7 +27785,7 @@
    ],
    "last_updated": "2026-12-06",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27782,7 +27894,7 @@
    ],
    "last_updated": "2026-12-07",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -27893,7 +28005,7 @@
    ],
    "last_updated": "2026-12-07",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28003,7 +28115,7 @@
    ],
    "last_updated": "2026-12-07",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28113,7 +28225,7 @@
    ],
    "last_updated": "2026-12-08",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28224,7 +28336,7 @@
    ],
    "last_updated": "2026-12-09",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28342,7 +28454,7 @@
    ],
    "last_updated": "2026-12-10",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28453,7 +28565,7 @@
    ],
    "last_updated": "2026-12-10",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28562,7 +28674,7 @@
    ],
    "last_updated": "2026-12-10",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28682,7 +28794,7 @@
    ],
    "last_updated": "2026-12-15",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -28802,7 +28914,7 @@
    ],
    "last_updated": "2026-12-12",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -28917,7 +29029,7 @@
    ],
    "last_updated": "2026-12-12",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29025,7 +29137,7 @@
    ],
    "last_updated": "2026-12-12",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29137,7 +29249,7 @@
    ],
    "last_updated": "2026-12-16",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 3,
    "schema_version": 1,
    "published": {
@@ -29287,7 +29399,7 @@
    ],
    "last_updated": "2026-12-13",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29404,7 +29516,7 @@
    ],
    "last_updated": "2026-12-13",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29513,7 +29625,7 @@
    ],
    "last_updated": "2026-12-14",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29623,7 +29735,7 @@
    ],
    "last_updated": "2026-12-15",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 2,
    "schema_version": 1,
    "published": {
@@ -29751,7 +29863,7 @@
    ],
    "last_updated": "2026-12-15",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29860,7 +29972,7 @@
    ],
    "last_updated": "2026-12-15",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -29966,7 +30078,7 @@
    ],
    "last_updated": "2026-12-16",
    "review_status": "published",
-   "snapshot_at": "2026-12-16T13:09:52Z",
+   "snapshot_at": "2026-12-17T13:04:29Z",
    "published_version": 1,
    "schema_version": 1,
    "published": {
@@ -30067,6 +30179,321 @@
     "first_recorded_commit": null,
     "coverage_type": "historical_backfill",
     "coverage_basis": "The primary technical report was published before the daily search window and surfaced in the current domain sweep."
+   }
+  },
+  {
+   "incident_id": "INC0185",
+   "report_ids": [
+    "R0312"
+   ],
+   "last_updated": "2026-12-17",
+   "review_status": "published",
+   "snapshot_at": "2026-12-17T13:04:29Z",
+   "published_version": 1,
+   "schema_version": 1,
+   "published": {
+    "title": "AI-assisted insolvency appeal quotes passages absent from judgments; Tel Aviv court dismisses the appeal and orders costs",
+    "summary": "A self-represented appellant submitted a request for permission to appeal with quotations the Tel Aviv District Court could not find in the judgments cited. The appellant acknowledged using AI to prepare court submissions. The court dismissed the appeal and ordered the appellant to pay the trustee 3,000 shekels in costs.",
+    "organization": "Tel Aviv-Yafo District Court",
+    "system": "AI tool used to prepare court submissions; product and model not stated",
+    "workflow": "Preparing and filing an insolvency appeal",
+    "incident_date": "Before 14 December 2026; filing date not stated in the cited finding",
+    "incident_date_basis": "The decision describes AI use and the quotations in the application but does not date preparation of the affected text.",
+    "disclosed_on": "2026-12-14",
+    "disclosed_basis": "Date of the primary court record cited here.",
+    "defect_category": "external_output_unverified",
+    "defect_label": "Unverified AI output released to an outside party",
+    "deployment": "deployed",
+    "evidence_strength": "moderate",
+    "evidence_note": "The primary ruling records admitted use of AI for court submissions and verifies examples of false quotations. The appellant did not identify a particular product or model or specify which passages it produced.",
+    "authority": {
+     "status": "unverified",
+     "statement": "The public record does not establish verified authority to file the disputed AI-assisted material.",
+     "basis": "The court required AI output to be checked by the user before filing; it did not establish a separate prefiling approval or review for the quotations at issue.",
+     "present": [],
+     "absent": [],
+     "unknown": [
+      "The review performed on the cited material before it was filed."
+     ]
+    },
+    "actions": {
+     "attempted": [],
+     "completed": [
+      "The appellant filed an AI-assisted application containing quotations absent from the cited judgments."
+     ]
+    },
+    "facts": [
+     "The district court found that the self-represented appellant’s request for permission to appeal contained quotations that did not appear in the cited judgments. [S306 para 32]",
+     "The appellant acknowledged at the hearing that he used AI tools to prepare documents submitted to the court. The court said such use must be supervised and the output verified. [S306 para 32]",
+     "The court dismissed the appeal and ordered the appellant to pay the trustee 3,000 shekels from the security deposited for appeal costs. [S306 paras 33 to 34]"
+    ],
+    "consequences": [
+     "The appeal was dismissed and the court ordered 3,000 shekels in costs payable to the trustee; it did not impose a separate AI penalty."
+    ],
+    "controls": [
+     {
+      "control": "Verify the authorities and quotations in the final filing against the original sources",
+      "basis": "inferred",
+      "failure": "The filed material included references that did not match the cited authorities."
+     }
+    ],
+    "inferences": [
+     "A prefiling check should verify quoted passages and legal propositions, not only that the cited case exists."
+    ],
+    "rules": [],
+    "why_it_mattered": "False quotations reached a court in a live insolvency proceeding. The decision discusses other grounds for dismissal, so the AI-related errors should not be described as the sole reason for the outcome.",
+    "location": {
+     "documented": true,
+     "status": "documented",
+     "label": "Tel Aviv-Yafo, Israel",
+     "lat": 32.0853,
+     "lon": 34.7818,
+     "kind": "court jurisdiction",
+     "basis": "The primary ruling identifies the Tel Aviv-Yafo District Court as the court that ruled."
+    },
+    "enforcement": {
+     "enforcement_point": "Before submission of the final document to the court.",
+     "decision_state": "Hold",
+     "reason": "The filing may contain unsupported quotations or authorities.",
+     "authority_requirement": "Require the responsible filer to verify the quoted text and cited authorities against source records.",
+     "condition": "Apply to the final version of any filing containing AI-assisted legal research or drafting.",
+     "required_response": "Withhold filing until the citations and quotations have been checked and errors corrected.",
+     "responder_action": "Compare each challenged reference against the original authority and correct or remove unsupported material.",
+     "next_event": "Submit only the verified version.",
+     "responsible_role": "Responsible filer (proposed role)"
+    },
+    "cluster": "AI drafted court filings with fabricated citations (2026)",
+    "sources": [
+     {
+      "id": "S306",
+      "name": "Tel Aviv-Yafo District Court: Case 47924-05-26, judgment",
+      "url": "https://www.damiencharlotin.com/documents/3619/yanai.pdf",
+      "published": "2026-12-14",
+      "type": "primary (court judgment)",
+      "report_id": "R0312",
+      "retrieved": "2026-12-17"
+     }
+    ]
+   },
+   "catalog": {
+    "workflow_domain": "legal_filings",
+    "evidence_sources": [
+     "court_tribunal"
+    ],
+    "first_recorded_on": "2026-12-17",
+    "first_recorded_commit": null,
+    "coverage_type": "historical_backfill",
+    "coverage_basis": "The primary court record predates the daily disclosure window and was located through the court sweep."
+   }
+  },
+  {
+   "incident_id": "INC0186",
+   "report_ids": [
+    "R0313"
+   ],
+   "last_updated": "2026-12-17",
+   "review_status": "published",
+   "snapshot_at": "2026-12-17T13:04:29Z",
+   "published_version": 1,
+   "schema_version": 1,
+   "published": {
+    "title": "Mississippi federal magistrate finds apparent AI hallucinations in filings and recommends a show-cause order",
+    "summary": "A federal magistrate judge identified fabricated quotations and unsupported assertions in papers filed by a self-represented plaintiff. The magistrate attributed the errors to generative AI based on the record and recommended that the plaintiff be required to show cause why sanctions should not be imposed. The recommendation did not itself impose a sanction.",
+    "organization": "US District Court, Northern District of Mississippi, Oxford Division",
+    "system": "Generative AI as attributed by the magistrate judge; product and model not identified",
+    "workflow": "Preparing and filing opposition papers on motions to dismiss",
+    "incident_date": "Before 14 December 2026",
+    "incident_date_basis": "The magistrate’s report identifies filings made before its issuance; the date the material was generated is not stated.",
+    "disclosed_on": "2026-12-14",
+    "disclosed_basis": "Date of the primary court record cited here.",
+    "defect_category": "external_output_unverified",
+    "defect_label": "Unverified AI output released to an outside party",
+    "deployment": "deployed",
+    "evidence_strength": "moderate",
+    "evidence_note": "The primary report compares challenged passages to the cited authorities and gives the magistrate’s attribution. The plaintiff did not make an explicit admission of generative AI use in the cited response, and no model or generation record is identified.",
+    "authority": {
+     "status": "unverified",
+     "statement": "The public record does not establish verified authority to file the disputed AI-assisted material.",
+     "basis": "The record shows fabricated quotations reached the court; it does not establish what verification, if any, the filer performed before submission.",
+     "present": [],
+     "absent": [],
+     "unknown": [
+      "The review performed on the cited material before it was filed."
+     ]
+    },
+    "actions": {
+     "attempted": [],
+     "completed": [
+      "The plaintiff filed opposition papers containing fabricated quotations and unsupported assertions that the magistrate attributed to AI."
+     ]
+    },
+    "facts": [
+     "The defendant challenged the plaintiff’s opposition papers for fabricated citations and quotations; the magistrate reviewed the filings against the cited authorities. [S307 pp 3 to 8]",
+     "The magistrate characterized examples as AI hallucinations and rejected the plaintiff’s explanation referring to computerized search algorithms and electronic interfaces. [S307 pp 11 to 12]",
+     "The magistrate recommended that the plaintiff be required to show cause over 24 fabricated quotations and unsupported assertions; the report itself did not impose a sanction. [S307 p 22]"
+    ],
+    "consequences": [
+     "The magistrate recommended a show-cause order. The report did not decide whether any sanction would be imposed."
+    ],
+    "controls": [
+     {
+      "control": "Verify the authorities and quotations in the final filing against the original sources",
+      "basis": "inferred",
+      "failure": "The filed material included references that did not match the cited authorities."
+     }
+    ],
+    "inferences": [
+     "A prefiling check should verify quoted passages and legal propositions, not only that the cited case exists."
+    ],
+    "rules": [],
+    "why_it_mattered": "The court checked passages already filed on a live docket. The record supports findings and a recommendation, not an order imposing a penalty.",
+    "location": {
+     "documented": true,
+     "status": "documented",
+     "label": "Oxford, Mississippi, United States",
+     "lat": 34.3668,
+     "lon": -89.5186,
+     "kind": "court jurisdiction",
+     "basis": "The report identifies the Oxford Division of the US District Court for the Northern District of Mississippi."
+    },
+    "enforcement": {
+     "enforcement_point": "Before submission of the final document to the court.",
+     "decision_state": "Hold",
+     "reason": "The filing may contain unsupported quotations or authorities.",
+     "authority_requirement": "Require the responsible filer to verify the quoted text and cited authorities against source records.",
+     "condition": "Apply to the final version of any filing containing AI-assisted legal research or drafting.",
+     "required_response": "Withhold filing until the citations and quotations have been checked and errors corrected.",
+     "responder_action": "Compare each challenged reference against the original authority and correct or remove unsupported material.",
+     "next_event": "Submit only the verified version.",
+     "responsible_role": "Responsible filer (proposed role)"
+    },
+    "cluster": "AI drafted court filings with fabricated citations (2026)",
+    "sources": [
+     {
+      "id": "S307",
+      "name": "US District Court, Northern District of Mississippi: Case 3:26-cv-00169, Document 54",
+      "url": "https://www.damiencharlotin.com/documents/3616/Boring_v._Eggleston_USA_14-12-2026.pdf",
+      "published": "2026-12-14",
+      "type": "primary (court report and recommendations)",
+      "report_id": "R0313",
+      "retrieved": "2026-12-17"
+     }
+    ]
+   },
+   "catalog": {
+    "workflow_domain": "legal_filings",
+    "evidence_sources": [
+     "court_tribunal"
+    ],
+    "first_recorded_on": "2026-12-17",
+    "first_recorded_commit": null,
+    "coverage_type": "historical_backfill",
+    "coverage_basis": "The primary court record predates the daily disclosure window and was located through the court sweep."
+   }
+  },
+  {
+   "incident_id": "INC0187",
+   "report_ids": [
+    "R0314"
+   ],
+   "last_updated": "2026-12-17",
+   "review_status": "published",
+   "snapshot_at": "2026-12-17T13:04:29Z",
+   "published_version": 1,
+   "schema_version": 1,
+   "published": {
+    "title": "New York federal court strikes a complaint containing fabricated citations it attributed to AI",
+    "summary": "The Southern District of New York independently checked citations in a filed complaint, described some as fabricated AI output and struck the complaint with leave to amend. A December opinion recounted those findings and denied a motion to disqualify the judge. The opinion did not resolve pending sanctions motions.",
+    "organization": "US District Court, Southern District of New York",
+    "system": "AI as attributed by the district court; product and model not identified",
+    "workflow": "Preparing and filing a civil complaint",
+    "incident_date": "Before 7 May 2026",
+    "incident_date_basis": "The opinion recounts the May 7 hearing at which the court addressed the complaint; it does not date generation of the erroneous material.",
+    "disclosed_on": "2026-12-14",
+    "disclosed_basis": "Date of the primary court record cited here.",
+    "defect_category": "external_output_unverified",
+    "defect_label": "Unverified AI output released to an outside party",
+    "deployment": "deployed",
+    "evidence_strength": "moderate",
+    "evidence_note": "The primary opinion recounts the judge’s independent verification and explicit AI attribution. It does not identify the tool or document counsel’s admission of using it for this complaint.",
+    "authority": {
+     "status": "unverified",
+     "statement": "The public record does not establish verified authority to file the disputed AI-assisted material.",
+     "basis": "The court found a Rule 11 verification violation. The record does not establish how AI output was reviewed or who approved any specific citation before filing.",
+     "present": [],
+     "absent": [],
+     "unknown": [
+      "The review performed on the cited material before it was filed."
+     ]
+    },
+    "actions": {
+     "attempted": [],
+     "completed": [
+      "Counsel filed a complaint containing fictitious cases that the court characterized as AI hallucinations."
+     ]
+    },
+    "facts": [
+     "The court independently checked the citations and described some as completely fabricated AI hallucinations. [S308 pp 13 to 14]",
+     "Counsel withdrew the preliminary injunction motion at the hearing, and the court struck the complaint while allowing amendment. [S308 pp 14 to 15]",
+     "The December opinion denied disqualification and the alternative request to refer the sanctions motions; it did not resolve those motions. [S308 pp 17 to 18]"
+    ],
+    "consequences": [
+     "The complaint was struck with leave to amend. The court subsequently denied disqualification and left sanctions motions unresolved in the cited opinion."
+    ],
+    "controls": [
+     {
+      "control": "Verify the authorities and quotations in the final filing against the original sources",
+      "basis": "inferred",
+      "failure": "The filed material included references that did not match the cited authorities."
+     }
+    ],
+    "inferences": [
+     "A prefiling check should verify quoted passages and legal propositions, not only that the cited case exists."
+    ],
+    "rules": [],
+    "why_it_mattered": "An unverified complaint reached the court and opposing parties, and the court struck it. The procedural outcome is distinct from any later ruling on sanctions.",
+    "location": {
+     "documented": true,
+     "status": "documented",
+     "label": "New York, New York, United States",
+     "lat": 40.7128,
+     "lon": -74.006,
+     "kind": "court jurisdiction",
+     "basis": "The opinion identifies the Southern District of New York and is dated in New York, New York."
+    },
+    "enforcement": {
+     "enforcement_point": "Before submission of the final document to the court.",
+     "decision_state": "Hold",
+     "reason": "The filing may contain unsupported quotations or authorities.",
+     "authority_requirement": "Require the responsible filer to verify the quoted text and cited authorities against source records.",
+     "condition": "Apply to the final version of any filing containing AI-assisted legal research or drafting.",
+     "required_response": "Withhold filing until the citations and quotations have been checked and errors corrected.",
+     "responder_action": "Compare each challenged reference against the original authority and correct or remove unsupported material.",
+     "next_event": "Submit only the verified version.",
+     "responsible_role": "Responsible filer (proposed role)"
+    },
+    "cluster": "AI drafted court filings with fabricated citations (2026)",
+    "sources": [
+     {
+      "id": "S308",
+      "name": "US District Court, Southern District of New York: Case 1:25-cv-07301, Document 250",
+      "url": "https://www.damiencharlotin.com/documents/3608/ADMI_v._Authentic_Brands_Group_USA_14-12-2026.pdf",
+      "published": "2026-12-14",
+      "type": "primary (court opinion and order)",
+      "report_id": "R0314",
+      "retrieved": "2026-12-17"
+     }
+    ]
+   },
+   "catalog": {
+    "workflow_domain": "legal_filings",
+    "evidence_sources": [
+     "court_tribunal"
+    ],
+    "first_recorded_on": "2026-12-17",
+    "first_recorded_commit": null,
+    "coverage_type": "historical_backfill",
+    "coverage_basis": "The primary court record predates the daily disclosure window and was located through the court sweep."
    }
   }
  ],
