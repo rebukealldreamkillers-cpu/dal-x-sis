@@ -1,5 +1,89 @@
 [
   {
+    "id": "hazel-health-student-telehealth-vendor-data-incident-school-divisions-december-2026",
+    "date": "2026-12-11",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "Hazel Health, a school telehealth vendor, tells districts student data was exposed in a security incident",
+    "evidence": "Vendor data security incident confirmed to school divisions · Student and parent contact data exposed · Cause not disclosed · DAL-X has not found a Hazel Health statement",
+    "happened": "Hazel Health, a company that provides virtual health services to school districts, told school divisions that student data was exposed in a nationwide security incident. Fredericksburg City Public Schools said Hazel Health notified it on Dec. 8 and that the company said it became aware of the incident Sept. 14. Prince William County and Alexandria City schools told families on Dec. 14 and 15 that their students' data was exposed. Arlington Public Schools told Patch it was also told its students' data was exposed.",
+    "affected": "Fredericksburg said 4,421 current and former students were affected. Prince William said exposed data included student names, dates of birth, student ID numbers, state test ID numbers, and parent names, addresses and email addresses. Alexandria said data on most, if not all, of its students was exposed. Henrico County, per WTVR as relayed by the Alexandria Brief, said about 42,500 current and former students were affected. Patch reports Hazel Health serves more than 200 districts nationwide and that Kent School District (Washington) said in a Sept. 26 announcement that Hazel Health had notified districts nationwide of unauthorized access; DAL-X has not counted how many districts are affected.",
+    "confirmed": "The school divisions above said Social Security numbers and financial information were not involved. Alexandria's acting superintendent relayed Hazel Health's statement that the company was impacted in a nationwide cybersecurity incident in which student data was exposed due to a security vulnerability, that it believes the incident is contained, and that it will notify families directly in early January. Fredericksburg said Hazel Health, working with TransUnion, will send individual notices. DAL-X read these statements through Patch and the Alexandria Brief, not on division sites or a Hazel Health page.",
+    "unknown": "Hazel Health's own statement was not found. The cause, who was responsible, how many districts and students are affected in total, and why districts were told months after the company said it learned of the incident are not confirmed.",
+    "sources": [
+      {
+        "label": "Patch, Data Security Incident Affects 4,421 Current, Former Fredericksburg Students (Dec. 16, 2026), citing the school division's announcement",
+        "url": "https://patch.com/virginia/fredericksburg/data-security-incident-affects-4-421-current-former-fredericksburg-students"
+      },
+      {
+        "label": "Patch, Prince William County Public Schools notified families of Hazel Health data breach (Dec. 15, 2026), citing the division's email to families",
+        "url": "https://patch.com/virginia/manassas/major-data-breach-exposes-prince-william-county-students-information"
+      },
+      {
+        "label": "Alexandria Brief, Hazel Health breach exposed data on most ACPS students, division says (Dec. 16, 2026), quoting Acting Superintendent Grace Taylor's notice",
+        "url": "https://www.alexandriabrief.com/hazel-health-breach-exposed-data-on-most-acps-students-division-says/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Vendor notice",
+        "fact": "Hazel Health notified Fredericksburg City Public Schools of a data security incident that the company said it became aware of on Sept. 14.",
+        "source": {
+          "label": "Patch, Data Security Incident Affects 4,421 Current, Former Fredericksburg Students (Dec. 16, 2026), citing the school division's announcement",
+          "url": "https://patch.com/virginia/fredericksburg/data-security-incident-affects-4-421-current-former-fredericksburg-students"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "School division notice",
+        "fact": "Prince William County and Alexandria City Public Schools told families student data was exposed in the Hazel Health incident.",
+        "source": {
+          "label": "Patch, Prince William County Public Schools notified families of Hazel Health data breach (Dec. 15, 2026), citing the division's email to families",
+          "url": "https://patch.com/virginia/manassas/major-data-breach-exposes-prince-william-county-students-information"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "School division notice",
+        "fact": "Fredericksburg said 4,421 current and former students were affected; Alexandria said data on most, if not all, students was exposed and that Hazel Health will contact families in early January.",
+        "source": {
+          "label": "Alexandria Brief, Hazel Health breach exposed data on most ACPS students, division says (Dec. 16, 2026), quoting Acting Superintendent Grace Taylor's notice",
+          "url": "https://www.alexandriabrief.com/hazel-health-breach-exposed-data-on-most-acps-students-division-says/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rapides-parish-sheriffs-office-la-inmate-inquiry-server-quarantined-iis-vulnerability-december-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "Rapides Parish Sheriff's Office (Louisiana) quarantines its public inmate inquiry server after the IIS vulnerability targeted it",
+    "evidence": "Agency-reported targeting through a software vulnerability · One server quarantined · Agency says no spread and no data loss · Not independently verified",
+    "happened": "The Rapides Parish Sheriff's Office in Louisiana said in a statement distributed to local media on Dec. 15 that Louisiana State Police's Cyber Crime Unit had warned on Dec. 8 of a critical flaw in Microsoft Windows Server and IIS, that the unit identified multiple Louisiana organizations being targeted including the sheriff's office, and that the office shut down its Public Inmate Inquiry website immediately.",
+    "affected": "The public inmate bookings website has been offline for several days with no restoration timeline. The sheriff's office said mugshots are available only during business hours because remote access is not available.",
+    "confirmed": "The sheriff's office said the inmate inquiry server was quarantined, that there was no lateral movement to other servers, that its IT staff acted quickly to prevent unauthorized access, data theft or ransomware, that additional Microsoft patches have been installed and other servers are being certified, and that a new inquiry server is being configured. DAL-X read the statement as reproduced by the Rapides Parish Journal.",
+    "unknown": "The office did not say whether the server was actually accessed before it was shut down, and its claim that damage was prevented has not been independently verified. It has not said when the new server will be live.",
+    "sources": [
+      {
+        "label": "Rapides Parish Journal, RPSO internet access issues continue, no access to arrest summary (Dec. 17, 2026), reproducing the sheriff's office statement",
+        "url": "https://rapidesparishjournal.com/2026/12/17/rpso-internet-access-issues-continue-no-access-to-arrest-summary/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "kind": "Agency statement",
+        "fact": "The sheriff's office said it quarantined its public inmate inquiry server after a state police warning about the IIS flaw, and that there was no lateral movement.",
+        "source": {
+          "label": "Rapides Parish Journal, RPSO internet access issues continue, no access to arrest summary (Dec. 17, 2026), reproducing the sheriff's office statement",
+          "url": "https://rapidesparishjournal.com/2026/12/17/rpso-internet-access-issues-continue-no-access-to-arrest-summary/"
+        }
+      }
+    ]
+  },
+  {
     "id": "kirkland-ellis-impersonation-network-files-accessed-breach-notice-december-2026",
     "date": "2026-12-11",
     "lastUpdated": "2026-12-17",
