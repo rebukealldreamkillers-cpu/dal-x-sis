@@ -1,5 +1,101 @@
 [
   {
+    "id": "ellucian-banner-vulnerability-us-campuses-self-service-offline-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "US colleges restrict or take offline Ellucian Banner self-service after the vendor flags severe vulnerabilities",
+    "evidence": "Vendor-identified vulnerabilities · Precautionary shutdowns and access restrictions · No exploitation reported by the campuses cited · Not a confirmed breach",
+    "happened": "Starting Dec. 10 and 11, several US colleges and universities restricted or took offline Banner, the student and administrative records system from Ellucian, after the vendor told customers that severe security vulnerabilities needed immediate fixes. Campuses blocked internet access or switched off Banner self-service until patches were installed.",
+    "affected": "Student and employee self-service such as course registration, grades, transcripts, financial aid views and leave reporting at the campuses cited, including the University of Alabama, Notre Dame, Temple, Brown and SUNY Old Westbury. The University of Alabama said the issue affects Banner systems at all universities. DAL-X has not counted how many institutions are affected.",
+    "confirmed": "The University of Alabama said testing and installation of all patches finished the night of Dec. 12 and online services were no longer restricted. Notre Dame's OIT told The Observer it had no reason to believe the vulnerabilities were exploited or that university data was affected. Temple scheduled Banner maintenance for Dec. 13 at Ellucian's request. SUNY Old Westbury hoped to restore self-service early the week of Dec. 14. DAL-X read the Notre Dame statement through The Observer and the Brown notice through a status page mirror, and has not found an Ellucian statement.",
+    "unknown": "Ellucian's own notice and the technical details of the flaws were not found. It is not known whether any campus was compromised, how many institutions are affected, or whether every campus has restored service. This is a precaution against a vulnerability, not a confirmed breach.",
+    "sources": [
+      {
+        "label": "University of Alabama Office of Information Technology, Online Campus Services Related to Banner Temporarily Restricted (Dec. 11, 2026, updated Dec. 12)",
+        "url": "https://oit.ua.edu/2026/12/11/online-campus-services-related-to-banner-temporarily-restricted/"
+      },
+      {
+        "label": "The Observer (Notre Dame and Saint Mary's), OIT announces temporary Banner access restrictions (Dec. 11 to 12, 2026), quoting OIT's Krista Moats",
+        "url": "https://www.ndsmcobserver.com/article/oit-announces-temporary-banner-access-restrictions-20261211"
+      },
+      {
+        "label": "Temple University, Banner to experience intermittent outage Sunday (Dec. 11, 2026)",
+        "url": "https://now.temple.edu/announcements/2026-12-11/banner-experience-intermittent-outage-sunday"
+      },
+      {
+        "label": "SUNY Old Westbury, Banner Self-Service is Offline (Dec. 11, 2026)",
+        "url": "https://www.oldwestbury.edu/alerts/banner-self-service-offline"
+      },
+      {
+        "label": "Brown University OIT status page, Blocking internet access to Banner student information services (Dec. 10 to 11, 2026)",
+        "url": "https://statusstack.com/service/brownuniversity/incidents/01a26234-0c5e-7375-9b41-ee2356774cd8"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "University notice",
+        "fact": "Brown OIT said that, based on a high-severity vulnerability, it was blocking internet access to Banner Self-Service and Banner Admin until patches were available.",
+        "source": {
+          "label": "Brown University OIT status page, Blocking internet access to Banner student information services (Dec. 10 to 11, 2026)",
+          "url": "https://statusstack.com/service/brownuniversity/incidents/01a26234-0c5e-7375-9b41-ee2356774cd8"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "University notice",
+        "fact": "The University of Alabama, Notre Dame and SUNY Old Westbury restricted or took offline Banner self-service on Ellucian's recommendation; Temple scheduled maintenance for Dec. 13.",
+        "source": {
+          "label": "University of Alabama Office of Information Technology, Online Campus Services Related to Banner Temporarily Restricted (Dec. 11, 2026, updated Dec. 12)",
+          "url": "https://oit.ua.edu/2026/12/11/online-campus-services-related-to-banner-temporarily-restricted/"
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "University notice",
+        "fact": "The University of Alabama said patch installation was complete and services were no longer restricted; Notre Dame said it had no reason to believe the flaws were exploited.",
+        "source": {
+          "label": "The Observer (Notre Dame and Saint Mary's), OIT announces temporary Banner access restrictions (Dec. 11 to 12, 2026), quoting OIT's Krista Moats",
+          "url": "https://www.ndsmcobserver.com/article/oit-announces-temporary-banner-access-restrictions-20261211"
+        }
+      }
+    ]
+  },
+  {
+    "id": "suny-statement-recent-cyberattacks-affected-campus-community-information-december-2026",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "SUNY says recent cyberattacks, including on vendors, affected information about its campus community",
+    "evidence": "System-confirmed attacks affecting community information · Vendor attacks included · Scope not disclosed",
+    "happened": "On Dec. 14 the State University of New York issued a statement saying recent cyberattacks, including attacks on its vendors, affected information about members of the SUNY community. SUNY said it is working with its campuses and vendors to respond.",
+    "affected": "SUNY did not say which campuses, vendors or how many people are affected. SUNY has 64 campuses. Separately, at least one SUNY campus took Banner self-service offline on Dec. 11 over a vendor vulnerability (see the Ellucian Banner card); SUNY has not said the two are linked.",
+    "confirmed": "SUNY's chief communications officer, Gary Ginsburg, said the attacks affected information about SUNY community members, that SUNY will notify individuals and offer identity protection tools where appropriate when personal data is compromised, and that SUNY may proactively interrupt digital services to protect them.",
+    "unknown": "The statement names no vendor, no date, no data types and no count. It is not known which incidents SUNY means, whether any involve the incidents already on this page, or when notices will go out.",
+    "sources": [
+      {
+        "label": "SUNY, Statement from SUNY Chief Communications Officer Gary Ginsburg on the Impact of the Recent Data Breaches at Higher Education Institutions (Dec. 14, 2026)",
+        "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-14-26-1/data-breach.html"
+      },
+      {
+        "label": "The Bee, SUNY reports data tied to campus community affected by recent cyberattacks (Dec. 15, 2026)",
+        "url": "https://www.beenews.com/amherst_bee/news/suny-reports-data-tied-to-campus-community-affected-by-recent-cyberattacks/article_7d853298-ebba-440b-9cae-32417c429ec6.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "kind": "System statement",
+        "fact": "SUNY said recent cyberattacks, including on vendors, affected information about SUNY community members and that it would notify individuals where personal data is compromised.",
+        "source": {
+          "label": "SUNY, Statement from SUNY Chief Communications Officer Gary Ginsburg on the Impact of the Recent Data Breaches at Higher Education Institutions (Dec. 14, 2026)",
+          "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-14-26-1/data-breach.html"
+        }
+      }
+    ]
+  },
+  {
     "id": "jackson-madison-county-schools-tn-cybersecurity-incident-network-disruption-december-2026",
     "date": "2026-12-02",
     "lastUpdated": "2026-12-16",
