@@ -1,5 +1,47 @@
 [
   {
+    "id": "charles-schwab-thinkorswim-desktop-offline-suspicious-activity-security-review-december-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "Charles Schwab takes thinkorswim Desktop offline after routine security monitoring flags activity",
+    "evidence": "Company-confirmed precautionary shutdown · Suspicious activity under review · Cause not stated · Not confirmed as a breach",
+    "happened": "Charles Schwab said that during routine security monitoring it identified activity that warranted further review, and made a deliberate decision to temporarily take its thinkorswim Desktop trading platform offline on Dec. 16 while its teams performed a thorough assessment. The platform stayed disrupted into Dec. 17.",
+    "affected": "Desktop users of thinkorswim. Schwab said clients could keep trading through thinkorswim Mobile, thinkorswim Web, Schwab.com and the Schwab mobile app, and that client assets are safe.",
+    "confirmed": "Schwab confirmed the review and the shutdown, said it was done out of an abundance of caution, and said it expects to begin restoring thinkorswim Desktop in phases as early as Dec. 17 with a deliberate, measured approach. DAL-X read the quotes through CNBC and the company's update page listing.",
+    "unknown": "Schwab has not said what the activity was, whether it was an attack, whether any account or personal data was accessed, or how long full restoration will take. CNBC reported Schwab had not explained whether the cause was software, infrastructure or a cybersecurity incident.",
+    "sources": [
+      {
+        "label": "Charles Schwab, Update on thinkorswim Desktop (Dec. 17, 2026)",
+        "url": "https://www.schwab.com/node/49736"
+      },
+      {
+        "label": "CNBC, Schwab says Thinkorswim outage is due to suspicious activity found during cybersecurity review (Dec. 17, 2026), quoting Schwab's statement",
+        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "kind": "Company action",
+        "fact": "Schwab took thinkorswim Desktop offline after routine monitoring identified activity that warranted review, per its Dec. 17 statement.",
+        "source": {
+          "label": "CNBC, Schwab says Thinkorswim outage is due to suspicious activity found during cybersecurity review (Dec. 17, 2026), quoting Schwab's statement",
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Company statement",
+        "fact": "Schwab said client assets are safe and it expected to begin phased restoration of thinkorswim Desktop as early as Dec. 17.",
+        "source": {
+          "label": "Charles Schwab, Update on thinkorswim Desktop (Dec. 17, 2026)",
+          "url": "https://www.schwab.com/node/49736"
+        }
+      }
+    ]
+  },
+  {
     "id": "hazel-health-student-telehealth-vendor-data-incident-school-divisions-december-2026",
     "date": "2026-12-11",
     "lastUpdated": "2026-12-17",
@@ -657,13 +699,13 @@
   {
     "id": "allstate-ai-driven-cyberattacks-customer-service-disrupted-sec-8k-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "topic": "national-cyber",
     "title": "Allstate tells the SEC it believes suspicious activity since Nov. 18 was AI-driven cyberattacks that disrupted customer service and sales",
     "evidence": "Company-confirmed cyberattacks in an SEC filing · Service disruption · Whether customer data was taken is not stated",
     "happened": "In a Form 8-K filed Dec. 15, The Allstate Corporation said that beginning Nov. 18, 2026 it identified periods of suspicious activity in its technology environment, which it now believes were artificial intelligence-driven cyberattacks. It activated its incident response process, engaged external forensic and other outside experts, took applications offline and suspended access to certain systems.",
     "affected": "Allstate said the measures temporarily disrupted customer service, agent support and new business sales. It said it used backup and resilience plans to handle claims, deliver roadside assistance and limit the impact on property-liability and protection services customers, and that customers hit by the service interruptions would not lose coverage or incur late fees. It said it will remediate losses if any customers were further affected.",
-    "confirmed": "Allstate confirmed the cyberattacks and the disruption in its own SEC filing. It said it has notified law enforcement and is responding to inquiries from regulators, and that based on current information it does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results of operations. That is the company's own assessment. In a Dec. 15 letter on its service update page, CEO Tom Wilson said Allstate had been attacked almost continuously over several weeks by AI tools designed to break into or disable systems, that defending against them required rolling outages of operating systems including some that support customer service, and that it reversed late fees and reinstated expired policies. Its FAQ says that if it determines sensitive information was accessed, it will help protect those people, and that it expects increased threats and will keep protecting its systems.",
+    "confirmed": "Allstate confirmed the cyberattacks and the disruption in its own SEC filing. It said it has notified law enforcement and is responding to inquiries from regulators, and that based on current information it does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results of operations. That is the company's own assessment. In a Dec. 15 letter on its service update page, CEO Tom Wilson said Allstate had been attacked almost continuously over several weeks by AI tools designed to break into or disable systems, that defending against them required rolling outages of operating systems including some that support customer service, and that it reversed late fees and reinstated expired policies. Its FAQ says that if it determines sensitive information was accessed, it will help protect those people, and that it expects increased threats and will keep protecting its systems. On Dec. 17 Delaware Insurance Commissioner Trinidad Navarro said his department is monitoring the disruptions, is confirming Allstate's representation that the activity was contained as of Nov. 25 while noting conflicting statements from the carrier that its investigation remains ongoing, expects Allstate to determine whether a cybersecurity event occurred and comply with the Delaware Insurance Data Security Act, and is exploring whether to open an investigation.",
     "unknown": "Allstate said the full scope, nature and impact are not yet known and the investigation is ongoing. The filing does not say whether customer or employee data was accessed or taken, how many people are affected, who is responsible, or whether systems are fully restored. It said it will make notifications to regulators and affected parties as appropriate. The service update page does not say whether any information was accessed.",
     "sources": [
       {
@@ -673,6 +715,10 @@
       {
         "label": "Allstate, Service Update: Protecting Allstate's Customers, letter from CEO Tom Wilson (Dec. 15, 2026)",
         "url": "https://www.allstate.com/serviceupdate"
+      },
+      {
+        "label": "Delaware Department of Insurance, Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance (Dec. 17, 2026)",
+        "url": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/"
       }
     ],
     "timeline": [
@@ -701,6 +747,15 @@
         "source": {
           "label": "Allstate, Service Update: Protecting Allstate's Customers, letter from CEO Tom Wilson (Dec. 15, 2026)",
           "url": "https://www.allstate.com/serviceupdate"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "State regulator",
+        "fact": "Delaware's insurance commissioner said the department is monitoring Allstate's disruptions, is confirming Allstate's containment claim, and may open an investigation under its Insurance Data Security Act.",
+        "source": {
+          "label": "Delaware Department of Insurance, Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance (Dec. 17, 2026)",
+          "url": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/"
         }
       }
     ]
