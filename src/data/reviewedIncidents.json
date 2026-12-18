@@ -1,5 +1,56 @@
 [
   {
+    "id": "au10tix-identity-verification-vendor-incident-coinbase-customers-december-2026",
+    "date": "2026-11-25",
+    "lastUpdated": "2026-12-18",
+    "topic": "national-cyber",
+    "title": "AU10TIX identity verification breach: Coinbase says a small group of its customers was notified",
+    "evidence": "Vendor-confirmed unauthorized access · Customer data involved · Count not disclosed · Vendor third party",
+    "happened": "AU10TIX, an identity verification provider, said it identified unauthorized access to identity verification data on Nov. 25, 2026. It said the attacker used legitimate verification links issued through one customer account, then exploited a platform vulnerability to reach information of a limited number of other customer organizations. On Dec. 18 Coinbase said it had notified a small group of its customers about the incident.",
+    "affected": "AU10TIX said the information involved varies by verification and that it is sharing findings with each affected organization. Coinbase said the incident involved some Coinbase customer data, as well as data associated with other AU10TIX clients, and that notices went directly to potentially affected customers.",
+    "confirmed": "AU10TIX confirmed the access, said it fixed the vulnerability within hours, and said an independent firm completed a forensic review and validated the fix. Coinbase said its own systems and customer funds remain secure, that no Social Security numbers, payment or bank information or login credentials were accessed, and that it stopped providing data to AU10TIX and moved to another provider. DAL-X read the Coinbase statement through Protos, which embeds the Coinbase Support post.",
+    "unknown": "Neither company has said how many people or organizations were affected or which data types were taken. AU10TIX has not named affected customers. Reports linking other firms to this incident are not confirmed by those firms or by AU10TIX and are not included here.",
+    "sources": [
+      {
+        "label": "AU10TIX, Security Incident Update (Dec. 5, 2026)",
+        "url": "https://www.au10tix.com/blog/security-incident-update/"
+      },
+      {
+        "label": "Protos, Coinbase claims no SSNs were accessed in Au10tix breach (Dec. 18, 2026), embedding a Coinbase Support post",
+        "url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "kind": "Vendor statement",
+        "fact": "AU10TIX identified unauthorized access to identity verification data and fixed the vulnerability within hours.",
+        "source": {
+          "label": "AU10TIX, Security Incident Update (Dec. 5, 2026)",
+          "url": "https://www.au10tix.com/blog/security-incident-update/"
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "Vendor statement",
+        "fact": "AU10TIX published a security incident update saying a limited number of customer organizations were affected and that an independent forensic review was complete.",
+        "source": {
+          "label": "AU10TIX, Security Incident Update (Dec. 5, 2026)",
+          "url": "https://www.au10tix.com/blog/security-incident-update/"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Customer statement",
+        "fact": "Coinbase said it notified a small group of customers and stopped using AU10TIX. It said no SSNs, payment or bank information or login credentials were accessed.",
+        "source": {
+          "label": "Protos, Coinbase claims no SSNs were accessed in Au10tix breach (Dec. 18, 2026), embedding a Coinbase Support post",
+          "url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
+        }
+      }
+    ]
+  },
+  {
     "id": "ohiohealth-data-security-incident-about-three-million-notified-december-2026",
     "date": "2026-12-18",
     "lastUpdated": "2026-12-18",
