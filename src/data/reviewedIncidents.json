@@ -458,14 +458,14 @@
   {
     "id": "resy-reservation-service-offline-suspicious-activity-december-2026",
     "date": "2026-12-16",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "topic": "national-cyber",
     "title": "Resy takes its reservation apps offline after detecting suspicious activity on its systems",
     "evidence": "Company-confirmed suspicious activity · Service outage of more than seven hours · Cause and data exposure not stated",
     "happened": "Resy, the restaurant reservation service, said in a 1:16 p.m. ET status update on Dec. 16 that it detected suspicious activity on its systems early that morning, began investigating immediately and took proactive steps to protect customers. An earlier 5:56 a.m. ET update had described only an unexpected service interruption affecting login, account management and booking.",
     "affected": "Resy said the Resy app, resy.com and ResyOS, the tool restaurants use, were temporarily unavailable, and that Tock services continued to be available. BleepingComputer reported the outage lasted more than seven hours as of its report.",
-    "confirmed": "Resy confirmed the suspicious activity, the investigation and the precautionary outage. DAL-X read these status updates through BleepingComputer, not on Resy's page. The company's first update did not mention suspicious activity, and the card keeps that timing. NBC News reported Resy's outage history page shows the problems began about 2:31 a.m. ET, that about 27 services showed degraded performance as of about 4 p.m. ET, and that Resy is owned by American Express. Resy said it will provide updates as more information becomes available.",
-    "unknown": "Resy has not said what the suspicious activity was, whether any customer or restaurant data was accessed, who is responsible, or when service will return. No link to other incidents is established.",
+    "confirmed": "Resy confirmed the suspicious activity, the investigation and the precautionary outage. DAL-X read these status updates through BleepingComputer, not on Resy's page. The company's first update did not mention suspicious activity, and the card keeps that timing. NBC News reported Resy's outage history page shows the problems began about 2:31 a.m. ET, that about 27 services showed degraded performance as of about 4 p.m. ET, and that Resy is owned by American Express. Resy said it will provide updates as more information becomes available. On Dec. 17 Resy said in its newsroom that, following an unexpected service disruption on Dec. 16, services have been restored: restaurants regained access to ResyOS and diners can again search, book and manage reservations. The post does not mention suspicious activity or give a cause.",
+    "unknown": "Resy has not said what the suspicious activity was, whether any customer or restaurant data was accessed, who is responsible, or when service will return. No link to other incidents is established. Resy's restoration notice does not say whether any data was accessed or what caused the disruption.",
     "sources": [
       {
         "label": "BleepingComputer, Resy dining reservation service taken offline after security incident (Dec. 16, 2026), quoting Resy's status updates",
@@ -474,6 +474,10 @@
       {
         "label": "NBC News, Resy reports major outage of computer systems due to 'suspicious activity' (Dec. 16, 2026)",
         "url": "https://www.nbcnews.com/tech/security/resy-reports-major-outage-computer-systems-due-suspicious-activity-rcna615045"
+      },
+      {
+        "label": "Resy, Resy Service Update (Dec. 17, 2026)",
+        "url": "https://blog.resy.com/newsroom/resy-service-update/"
       }
     ],
     "timeline": [
@@ -493,6 +497,15 @@
         "source": {
           "label": "NBC News, Resy reports major outage of computer systems due to 'suspicious activity' (Dec. 16, 2026)",
           "url": "https://www.nbcnews.com/tech/security/resy-reports-major-outage-computer-systems-due-suspicious-activity-rcna615045"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Company statement",
+        "fact": "Resy said services were restored, with restaurants regaining access to ResyOS and diners able to book again.",
+        "source": {
+          "label": "Resy, Resy Service Update (Dec. 17, 2026)",
+          "url": "https://blog.resy.com/newsroom/resy-service-update/"
         }
       }
     ]
