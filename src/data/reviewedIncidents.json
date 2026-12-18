@@ -4537,14 +4537,14 @@
   {
     "id": "college-board-account-and-css-profile-cyber-incident",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-18",
     "topic": "national-cyber",
     "evidence": "Confirmed compromise; AI involvement provisional",
     "title": "College Board confirms account compromise and takes CSS Profile offline",
-    "happened": "College Board confirmed unauthorized access to account creation and CSS Profile financial aid systems. On Nov. 30, it said existing accounts remained accessible with reduced functionality, but registration and CSS Profile were still unavailable.",
+    "happened": "College Board confirmed unauthorized access to account creation and CSS Profile financial aid systems. On Dec. 15 it said account creation and account functionality are restored for students and education professionals. CSS Profile and the Institutional Document Service (IDOC) were still being restored.",
     "affected": "Basic account information for a subset of users was accessed, and password resets were initiated in some cases. College Board said it had no evidence that test scores or test content were accessed.",
-    "confirmed": "College Board confirmed the compromise, said it notified federal law enforcement, and described possible use of sophisticated AI tools as a preliminary assessment. A spokesperson told NPR the incident showed signs of a specific tool, but its role was not confirmed.",
-    "unknown": "College Board has not disclosed the affected count, the full scope of financial aid data exposure, the attribution, or a restoration date.",
+    "confirmed": "College Board confirmed the compromise, said it notified federal law enforcement, and described possible use of sophisticated AI tools as a preliminary assessment. A spokesperson told NPR the incident showed signs of a specific tool, but its role was not confirmed. On Dec. 15 College Board said all account functionality affected by the incident is available again, and that it is targeting the coming weeks to restore certain functions for institutional partners, including viewing submitted applications. It said its investigation, including any impact on personal information, is ongoing and that it will contact affected organizations and individuals directly.",
+    "unknown": "College Board has not disclosed the affected count, the full scope of financial aid data exposure, the attribution, or a date for restoring CSS Profile and IDOC.",
     "sources": [
       {
         "label": "College Board security incident updates",
@@ -4586,6 +4586,33 @@
         "date": "2026-11-30",
         "kind": "Organization update",
         "fact": "College Board publicly described AI involvement as a preliminary assessment and said it notified federal law enforcement. Existing accounts remained accessible with reduced functionality, while new registration and CSS Profile remained unavailable.",
+        "source": {
+          "label": "College Board security incident updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Organization update",
+        "fact": "College Board said it was targeting the next several weeks to restore some CSS Profile and IDOC functionality, and that an updated account creation process was available for education professionals.",
+        "source": {
+          "label": "College Board security incident updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Organization update",
+        "fact": "College Board said students could create new accounts on all College Board sites again.",
+        "source": {
+          "label": "College Board security incident updates",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Organization update",
+        "fact": "College Board said student and professional accounts were fully restored. CSS Profile and IDOC work was still underway.",
         "source": {
           "label": "College Board security incident updates",
           "url": "https://newsroom.collegeboard.org/securityupdate"
