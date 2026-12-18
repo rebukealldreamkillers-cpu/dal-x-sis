@@ -1,5 +1,34 @@
 [
   {
+    "id": "greensboro-nc-water-bill-mailing-vendor-csg-cybersecurity-incident-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-18",
+    "topic": "national-cyber",
+    "title": "Greensboro, NC says its water bill printing vendor CSG had a cybersecurity incident",
+    "evidence": "Vendor incident disclosed by a city · Service disruption · Data exposure not determined",
+    "happened": "The City of Greensboro, North Carolina said its water bill printing and mailing vendor, CSG, recently identified a cybersecurity incident. Because CSG is working to secure its systems, it is unable to print and mail the city's water bills.",
+    "affected": "Water bills cannot currently be mailed. Customers can view bills and pay online through GSO WaterWise, and paperless customers are not interrupted. The city said it may adjust billing and due dates once mailing resumes.",
+    "confirmed": "The city said customer banking information, credit or debit card information and passwords are not shared with CSG and are not involved. It said CSG has engaged cybersecurity experts to investigate, assess scope and support recovery. DAL-X read the city's release as distributed by Public Technologies.",
+    "unknown": "CSG has not determined whether customer information used to print bills, including names, addresses and water account numbers, was exposed. The city did not say how many customers or other CSG clients are affected, when mailing will resume, or what the cause was.",
+    "sources": [
+      {
+        "label": "City of Greensboro, Cybersecurity Incident Affects City Water Bill Mailing Services (press release, Dec. 18, 2026)",
+        "url": "https://www.publicnow.com/view/2F37BCE2F92F6648B9D9D0F8F8FCB701F1A880D2"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "City statement",
+        "fact": "The City of Greensboro said CSG identified a cybersecurity incident, cannot print and mail water bills, and has not determined whether customer names, addresses and account numbers were exposed.",
+        "source": {
+          "label": "City of Greensboro, Cybersecurity Incident Affects City Water Bill Mailing Services (press release, Dec. 18, 2026)",
+          "url": "https://www.publicnow.com/view/2F37BCE2F92F6648B9D9D0F8F8FCB701F1A880D2"
+        }
+      }
+    ]
+  },
+  {
     "id": "au10tix-identity-verification-vendor-incident-coinbase-customers-december-2026",
     "date": "2026-11-25",
     "lastUpdated": "2026-12-18",
@@ -4809,10 +4838,10 @@
     "topic": "national-cyber",
     "title": "Cook County Circuit Court Clerk shifts to paper filings after cyber incident",
     "evidence": "Confirmed disruption",
-    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. On Dec. 1 the clerk said the FBI determined it was a “ransomware issue.” The clerk’s office is operating on paper while it restores services. On Dec. 4 CBS Chicago reported the court would restore the Enterprise Justice (Odyssey) case management system at 8 a.m. Saturday, Dec. 5, with the public CCC Portal staying offline until further notice.",
+    "happened": "A cybersecurity incident disrupted Cook County court systems on Nov. 26. On Dec. 1 the clerk said the FBI determined it was a “ransomware issue.” The clerk's spokesperson said Dec. 14 that Enterprise Justice (Odyssey) was fully operational at all court locations. On Dec. 18 CBS Chicago reported the clerk's office restored e-Filing and the CCC Portal, with filings made in person during the outage.",
     "affected": "The CCC Portal and Enterprise Justice (Odyssey) platforms were unavailable. Cook County’s separate GIS mapping server also went down, and the Bureau of Technology called that a cyberattack. Hearings proceed as scheduled and filings are made in person.",
-    "confirmed": "The clerk said the FBI determined the court incident was ransomware, as reported by WTTW and CBS Chicago. County officials confirmed the GIS outage was a cyberattack. The FBI said it is aware and in communication with the appropriate parties.",
-    "unknown": "Whether the court and GIS incidents are related, how the attackers got in, who is responsible, whether any data was accessed beyond the clerk's statement that there is no indication personal information was compromised, and when the public CCC Portal returns are not disclosed.",
+    "confirmed": "The clerk said the FBI determined the court incident was ransomware, as reported by WTTW and CBS Chicago. County officials confirmed the GIS outage was a cyberattack. The FBI said it is aware and in communication with the appropriate parties. CBS Chicago reported on Dec. 18 that the clerk's office has restored its e-Filing services and CCC Portal. Officials have said there is no indication that personal information was compromised. DAL-X read these statements through news outlets, not on a clerk page.",
+    "unknown": "How the attackers got in, who is responsible, whether the court and GIS incidents are related, and the full scope of any data access are not disclosed. The Chicago Sun-Times reported Dec. 17 that the clerk's office said it restored public access that day, but a remote search of the Odyssey system still showed an error, so outlets differ on how complete the restoration is.",
     "sources": [
       {
         "label": "Cook County Circuit Court Clerk, service notice",
@@ -4837,6 +4866,18 @@
       {
         "label": "CBS Chicago, court to restore case management system Saturday (Dec. 4, 2026)",
         "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-restoring-odyssey-online-platform-cyberattack/"
+      },
+      {
+        "label": "CBS Chicago, Cook County Circuit Court clerk's case management system restored (Dec. 18, 2026), quoting Clerk Mariyana Spyropoulos",
+        "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerks-case-management-system-restored-cyberattack/"
+      },
+      {
+        "label": "Chronicle Media, Cook court system back online (Dec. 14, 2026), quoting clerk's press secretary Carly Luque",
+        "url": "https://chronicleillinois.com/government/cook-court-system-back-online/"
+      },
+      {
+        "label": "Chicago Sun-Times, Hackers are holding Illinois institutions hostage (Dec. 17, 2026)",
+        "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/17/ransomware-hackers-ari-redbord-allstate-walgreens-peter-stokes-bouquet-scattered-spider-university-chicago"
       }
     ],
     "timeline": [
@@ -4884,9 +4925,27 @@
           "label": "CBS Chicago, court to restore case management system Saturday (Dec. 4, 2026)",
           "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerk-restoring-odyssey-online-platform-cyberattack/"
         }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "Clerk update",
+        "fact": "The clerk's press secretary said Enterprise Justice (Odyssey) was fully operational at all Cook County court locations, while the CCC Portal and e-Files stayed offline.",
+        "source": {
+          "label": "Chronicle Media, Cook court system back online (Dec. 14, 2026), quoting clerk's press secretary Carly Luque",
+          "url": "https://chronicleillinois.com/government/cook-court-system-back-online/"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Clerk update",
+        "fact": "CBS Chicago reported the clerk's office restored e-Filing and the CCC Portal. The Sun-Times reported on Dec. 17 that a remote Odyssey search still returned an error.",
+        "source": {
+          "label": "CBS Chicago, Cook County Circuit Court clerk's case management system restored (Dec. 18, 2026), quoting Clerk Mariyana Spyropoulos",
+          "url": "https://www.cbsnews.com/chicago/news/cook-county-circuit-court-clerks-case-management-system-restored-cyberattack/"
+        }
       }
     ],
-    "lastUpdated": "2026-12-04"
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": "peninsula-energy-lance-wyoming-cyber-incident",
