@@ -1939,13 +1939,13 @@
   {
     "id": "deloitte-us-payroll-records-unauthorized-access-september-2026",
     "date": "2026-09-21",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-18",
     "topic": "national-cyber",
     "title": "Deloitte tells US staff an unauthorized party accessed payroll records in September",
     "evidence": "Confirmed compromise (regulator filing and company notice) · Payroll records · Count not disclosed",
     "happened": "Deloitte’s consumer notice, filed with the California Attorney General on Dec. 11, says it identified an incident on Sept. 21, 2026 in which an unauthorized third party gained access to certain internal data relating to personnel payroll records. Deloitte says it blocked the access, investigated with outside cybersecurity experts and notified law enforcement. It determined on Nov. 12 that individuals’ personal information may have been affected.",
-    "affected": "Deloitte’s notice says the information may have included name, Social Security number, date of birth, financial account and bank routing numbers, a corporate credit card number (without expiration date or security code), and compensation information. Deloitte has not said how many people are affected.",
-    "confirmed": "Deloitte confirmed the incident in its own notice, filed Dec. 11 with the California Attorney General, and earlier in a statement from managing director Jonathan Gandal to Bloomberg News that no clients or client systems were affected. The notice says there is no evidence the information was published or misused. These are Deloitte statements.",
+    "affected": "Deloitte’s notice says the information may have included name, Social Security number, date of birth, financial account and bank routing numbers, a corporate credit card number (without expiration date or security code), and compensation information. BleepingComputer reported on Dec. 18 that a filing with the Texas Attorney General lists 389,450 affected people, including 37,296 Texans. DAL-X read the filing only through that report. Deloitte's own notice does not give a total.",
+    "confirmed": "Deloitte confirmed the incident in its own notice, filed Dec. 11 with the California Attorney General, and earlier in a statement from managing director Jonathan Gandal to Bloomberg News that no clients or client systems were affected. The notice says there is no evidence the information was published or misused. These are Deloitte statements. Deloitte managing director Jonathan Gandal told BleepingComputer that the breach affects only internal payroll records of Deloitte's US arm and that no clients or client systems were affected.",
     "unknown": "The number of people affected, who was responsible, and how access was gained are not public. An unverified separate claim by an actor using the alias \"303\" about Deloitte source code is not confirmed by Deloitte and is not part of this card.",
     "sources": [
       {
@@ -1955,6 +1955,10 @@
       {
         "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
         "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+      },
+      {
+        "label": "BleepingComputer, Deloitte data breach exposed info of nearly 390,000 employees (Dec. 18, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
       }
     ],
     "timeline": [
@@ -1992,6 +1996,15 @@
         "source": {
           "label": "Anadolu Agency, Deloitte US payroll data compromised in September cyberattack (Dec. 11, 2026), reporting Bloomberg News and a Deloitte statement",
           "url": "https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Regulator filing, as reported",
+        "fact": "BleepingComputer reported a Texas Attorney General filing listing 389,450 affected people, including 37,296 Texans; Deloitte has not attributed the breach and no group has claimed it.",
+        "source": {
+          "label": "BleepingComputer, Deloitte data breach exposed info of nearly 390,000 employees (Dec. 18, 2026)",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
         }
       }
     ]
