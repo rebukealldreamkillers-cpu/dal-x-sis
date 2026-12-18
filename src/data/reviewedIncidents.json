@@ -1,5 +1,43 @@
 [
   {
+    "id": "orange-county-fire-authority-ca-website-unauthorized-activity-december-2026",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "Orange County Fire Authority (California) confirms unauthorized activity on its public website",
+    "evidence": "Agency-confirmed unauthorized activity · Public website replaced with temporary site · Dispatch and emergency response not affected · Not publicly disclosed for about nine days",
+    "happened": "Orange County Fire Authority spokesman Captain Sean Doran confirmed to Voice of OC that unauthorized activity involving the authority's public-facing website was identified on Dec. 8. The main site was replaced with a backup page saying it was under maintenance. The authority did not publicly acknowledge the incident until asked.",
+    "affected": "The public website. Doran said there was no impact to 911 dispatch or emergency response operations. A temporary site briefly blocked some outside users on Dec. 17 because of added security measures, and the authority said that was resolved.",
+    "confirmed": "Doran said no personal information for staff was accessed, no personal information was compromised, and no action is required by the public. He said the IT team acted immediately and is working with the Orange County Intelligence Assessment Center on the investigation. DAL-X read the statements through Voice of OC, not an authority release.",
+    "unknown": "The authority has not said what the unauthorized activity was, whether the site was defaced or data was copied, who was responsible, or when the main website will return. The no-compromise statements are the authority's own and have not been independently verified.",
+    "sources": [
+      {
+        "label": "Voice of OC, OC Fire Authority Hacked, Officials Say Emergency Response Not Impacted (Dec. 17, 2026), quoting Captain Sean Doran",
+        "url": "https://voiceofoc.org/2026/12/oc-fire-authority-hacked-officials-say-emergency-response-not-impacted/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Agency statement",
+        "fact": "Per Capt. Sean Doran, unauthorized activity involving the public website was identified on Dec. 8.",
+        "source": {
+          "label": "Voice of OC, OC Fire Authority Hacked, Officials Say Emergency Response Not Impacted (Dec. 17, 2026), quoting Captain Sean Doran",
+          "url": "https://voiceofoc.org/2026/12/oc-fire-authority-hacked-officials-say-emergency-response-not-impacted/"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Agency statement",
+        "fact": "Doran said dispatch and emergency response were not affected, no personal information was compromised, and the authority is working with the Orange County Intelligence Assessment Center.",
+        "source": {
+          "label": "Voice of OC, OC Fire Authority Hacked, Officials Say Emergency Response Not Impacted (Dec. 17, 2026), quoting Captain Sean Doran",
+          "url": "https://voiceofoc.org/2026/12/oc-fire-authority-hacked-officials-say-emergency-response-not-impacted/"
+        }
+      }
+    ]
+  },
+  {
     "id": "mayo-clinic-blood-donor-program-vendor-it-synergistics-security-incident-december-2026",
     "date": "2026-12-17",
     "lastUpdated": "2026-12-17",
@@ -831,8 +869,8 @@
     "evidence": "Officials confirmed a cyberattack and a criminal investigation · Prolonged outage of city and county services · Scope, data theft and responsible party not disclosed",
     "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office.",
     "affected": "DOTComm provides IT infrastructure for about 70 city and county entities, including the Omaha Police Department and the Mayor’s Office. Phones at city and county offices remain unavailable. The Douglas County Health Department office was closed Monday and Tuesday. Council and board meetings went ahead without livestreams, and city and county websites are online but not being updated. Police Chief Todd Schmaderer said 911 and emergency services remain fully operational and that reports are being written by hand. Payroll is expected to run as normal on Friday. On Dec. 17 WOWT reported the Douglas County Health Department was scheduled to reopen with limited services, with WIC and vital statistics first, then environmental health. The impound lot and county General Assistance were also set to reopen. The Election Commission and Veterans Service Office stayed closed, and the Treasurer's Office could not process payments online or in person. Officials said 911 was last reported operational, though nonemergency responses could be delayed.",
-    "confirmed": "Officials confirmed that a cyberattack caused the outage, that it is a criminal investigation, and that restoration could take days or weeks for some services and will be staggered. Kruse said some entities are more affected than others because each uses different systems. DAL-X read these statements through news outlets reporting the news conference, not a city, county or DOTComm release. Health Director Dr. Lindsay Huse said the department hopes services will return to normal within a week. Kruse said a staggered return of services is planned and some may have to be taken down again depending on how repairs go. Officials said the outage began Sunday and a criminal investigation is underway (read through WOWT).",
-    "unknown": "Kruse declined to say what type of attack it was, whether there was a ransom demand, whether data was taken, whether it is linked to other outages nationally, or whether artificial intelligence was involved. No responsible party has been named by officials.",
+    "confirmed": "Officials confirmed that a cyberattack caused the outage, that it is a criminal investigation, and that restoration could take days or weeks for some services and will be staggered. Kruse said some entities are more affected than others because each uses different systems. DAL-X read these statements through news outlets reporting the news conference, not a city, county or DOTComm release. Health Director Dr. Lindsay Huse said the department hopes services will return to normal within a week. Kruse said a staggered return of services is planned and some may have to be taken down again depending on how repairs go. Officials said the outage began Sunday and a criminal investigation is underway (read through WOWT). On Dec. 17 DOTComm, through Kruse, said the attackers used the critical Microsoft vulnerability known as NemesIIS to enter the shared city-county IT network, and that some systems are coming back online, including the mayor's hotline and online vehicle registrations. This updates his earlier decline to describe the attack type. Mayor John Ewing called it an unprecedented outage.",
+    "unknown": "As of Dec. 15 Kruse declined to say what type of attack it was; on Dec. 17 he named the Microsoft NemesIIS vulnerability as the entry point. Officials have not said whether there was a ransom demand, whether data was taken, whether it is linked to other outages nationally, or whether artificial intelligence was involved. No responsible party has been named by officials.",
     "sources": [
       {
         "label": "Nebraska Public Media, FBI investigating cyberattack on Omaha, Douglas County IT systems (Dec. 15, 2026), quoting DOTComm CIO Derek Kruse and Omaha Police Chief Todd Schmaderer",
@@ -849,6 +887,10 @@
       {
         "label": "WOWT, Omaha cyberattack: Some services set to reopen as recovery continues (Dec. 17, 2026), quoting Douglas County Health Department Director Dr. Lindsay Huse and DOTComm CIO Derek Kruse",
         "url": "https://www.wowt.com/2026/12/17/omaha-cyberattack-some-services-set-reopen-recovery-continues/"
+      },
+      {
+        "label": "Nebraska Examiner via States Newsroom, Omaha cyberattack linked to others targeting state and local governments (Dec. 17, 2026), quoting DOTComm spokesperson Derek Kruse and Mayor John Ewing",
+        "url": "https://www.newsfromthestates.com/article/omaha-cyberattack-linked-others-targeting-state-and-local-governments"
       }
     ],
     "timeline": [
@@ -877,6 +919,15 @@
         "source": {
           "label": "WOWT, Omaha cyberattack: Some services set to reopen as recovery continues (Dec. 17, 2026), quoting Douglas County Health Department Director Dr. Lindsay Huse and DOTComm CIO Derek Kruse",
           "url": "https://www.wowt.com/2026/12/17/omaha-cyberattack-some-services-set-reopen-recovery-continues/"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Official statement",
+        "fact": "DOTComm said attackers entered through the Microsoft NemesIIS vulnerability and that the mayor's hotline and online vehicle registrations were returning.",
+        "source": {
+          "label": "Nebraska Examiner via States Newsroom, Omaha cyberattack linked to others targeting state and local governments (Dec. 17, 2026), quoting DOTComm spokesperson Derek Kruse and Mayor John Ewing",
+          "url": "https://www.newsfromthestates.com/article/omaha-cyberattack-linked-others-targeting-state-and-local-governments"
         }
       }
     ]
