@@ -1,5 +1,69 @@
 [
   {
+    "id": "trellix-hx-appliances-zero-day-exploited-university-of-california-december-2026",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-17",
+    "topic": "national-cyber",
+    "title": "Trellix says a zero-day in its HX security appliances was exploited; University of California investigates",
+    "evidence": "Vendor-confirmed exploitation of a zero-day · Small number of customers · Customer impact under investigation · No confirmed data compromise at cited campuses",
+    "happened": "Trellix said it confirmed on Dec. 5 that a vulnerability in its HX endpoint security appliances was being exploited after reports from a small number of customers. It released a fix Dec. 7, pushed automatic updates from Dec. 12, and issued three CVE numbers on Dec. 14. The University of California said Trellix told it of the vulnerability last week and that it has applied emergency security updates.",
+    "affected": "Trellix said the issue is limited to the HX platform and that internet-facing HX controllers face the most exposure. Trellix did not say how many customers were exploited. UC said Trellix HX is used at some UC locations; UC Irvine said it has no evidence its computers or user data were compromised.",
+    "confirmed": "Trellix confirmed exploitation, said an unauthenticated user could gain control of an internet-facing appliance, and said it patched its own internal HX infrastructure. UC said it is working with Trellix and outside experts to determine scope and will notify people if personal information was compromised.",
+    "unknown": "Trellix has not named affected customers, said what attackers did after gaining control, or attributed the activity. UC has not said whether any UC system or data was affected. This is kept separate from the Microsoft IIS campaign; no link has been reported.",
+    "sources": [
+      {
+        "label": "Trellix, Security Update for Trellix HX Appliances (posted Dec. 14, 2026; updated Dec. 16, 2026)",
+        "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+      },
+      {
+        "label": "University of California UCnet, Trellix cybersecurity incident under investigation (Dec. 17, 2026)",
+        "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/"
+      },
+      {
+        "label": "UC Irvine Office of Information Technology, Cybersecurity Update: Trellix Endpoint Protection (Dec. 16, 2026)",
+        "url": "https://www.oit.uci.edu/2026/12/16/cybersecurity-update-trellix-endpoint-protection/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "kind": "Vendor statement",
+        "fact": "Trellix Threat Research confirmed exploitation of a vulnerability in HX appliances after reports from a small number of customers.",
+        "source": {
+          "label": "Trellix, Security Update for Trellix HX Appliances (posted Dec. 14, 2026; updated Dec. 16, 2026)",
+          "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "Vendor statement",
+        "fact": "Trellix began automatically deploying a fix to online HX appliances and notified HX customers.",
+        "source": {
+          "label": "Trellix, Security Update for Trellix HX Appliances (posted Dec. 14, 2026; updated Dec. 16, 2026)",
+          "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "University notice",
+        "fact": "UC Irvine said it had no evidence its computers or user data were compromised.",
+        "source": {
+          "label": "UC Irvine Office of Information Technology, Cybersecurity Update: Trellix Endpoint Protection (Dec. 16, 2026)",
+          "url": "https://www.oit.uci.edu/2026/12/16/cybersecurity-update-trellix-endpoint-protection/"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "University notice",
+        "fact": "The University of California said it applied emergency updates and is assessing scope with Trellix and outside experts.",
+        "source": {
+          "label": "University of California UCnet, Trellix cybersecurity incident under investigation (Dec. 17, 2026)",
+          "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/"
+        }
+      }
+    ]
+  },
+  {
     "id": "orange-county-fire-authority-ca-website-unauthorized-activity-december-2026",
     "date": "2026-12-08",
     "lastUpdated": "2026-12-17",
