@@ -1,5 +1,98 @@
 [
   {
+    "id": "wellsky-home-health-hospice-personal-care-offline-suspicious-activity-december-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-19",
+    "topic": "national-cyber",
+    "title": "WellSky takes home health, hospice and personal care software offline after detecting suspicious activity",
+    "evidence": "Vendor-confirmed suspicious activity · Service disruption · Cause and data exposure not disclosed",
+    "happened": "WellSky, a Kansas-based healthcare software company, posted on its status page at about 8:53 p.m. Central on Dec. 17 that it had identified an issue requiring maintenance and was taking its Home Health & Hospice and Personal Care systems offline. By Dec. 18 it said it detected suspicious activity on Dec. 17 that required immediate attention and, out of an abundance of caution, took the systems offline to protect customers and their data. As of its Dec. 19 updates the systems remained unavailable.",
+    "affected": "WellSky Home Health, Home Health POC, Hospice and Personal Care US customers, which are agencies that schedule visits, document care and bill for home-based care. Business Insider reported WellSky serves more than 20,000 client sites, including hospital systems and government agencies. DAL-X has not seen a count of agencies or patients affected by this outage.",
+    "confirmed": "WellSky confirmed on its status page that it detected suspicious activity on Dec. 17, took the systems offline as a precaution, and expected them to stay down through the weekend while it made 'significant progress' toward restoring them. It said Personal Care will require multi-factor authentication when it returns and told users to set it up through a legitimate email titled 'Welcome to WellSky Identity! Account Verification Setup.' Its first notices on Dec. 17 and 18 called the work 'maintenance' without mentioning suspicious activity.",
+    "unknown": "WellSky has not said what the suspicious activity was, whether it was an attack, whether customer or patient data was accessed, who is responsible, or exactly when service will return. Its next update was due at 6 p.m. Central on Dec. 19.",
+    "sources": [
+      {
+        "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
+        "url": "https://status.home.wellsky.com"
+      },
+      {
+        "label": "Business Insider, WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' (Dec. 19, 2026)",
+        "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "kind": "Vendor statement",
+        "fact": "WellSky announced urgent maintenance that took Home Health & Hospice and Personal Care offline, with no estimated completion time.",
+        "source": {
+          "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
+          "url": "https://status.home.wellsky.com"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Vendor statement",
+        "fact": "WellSky said it detected suspicious activity on Dec. 17, took the systems offline as a precaution, and expected them to stay unavailable through the weekend.",
+        "source": {
+          "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
+          "url": "https://status.home.wellsky.com"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "Vendor statement",
+        "fact": "WellSky said it was making significant progress toward bringing the systems back this weekend, and that Personal Care will require multi-factor authentication on return.",
+        "source": {
+          "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
+          "url": "https://status.home.wellsky.com"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kansas-department-of-labor-unemployment-system-offline-ai-driven-cyberattack-december-2026",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-19",
+    "topic": "national-cyber",
+    "title": "Kansas Department of Labor keeps its unemployment system offline after what it calls an AI driven cyberattack",
+    "evidence": "Agency-confirmed cyberattack · System offline since Dec. 8 · Personal information access not determined",
+    "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully.",
+    "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline.",
+    "confirmed": "KDOL confirmed the cyberattack, the Dec. 8 shutdown and an active investigation. It said there are no indications that claim records were changed or accounts were taken over, and that it does not appear fraudulent claims were filed. DAL-X read the release as published by the Salina Post and confirmed the alternative path notice on the KDOL home page.",
+    "unknown": "KDOL said it is still determining the full extent of the intrusion and has not said whether personal information was accessed. It said it will contact affected people if it was. It has not said who is responsible, how access was gained, or when the full system will return. DAL-X has not linked this incident to others, because the release does not.",
+    "sources": [
+      {
+        "label": "Kansas Department of Labor, KDOL offers new way to file unemployment claims (Dec. 19, 2026, as published by the Salina Post)",
+        "url": "https://salinapost.com/posts/047b762d-a1f3-488c-854b-85088d0ca443"
+      },
+      {
+        "label": "Kansas Department of Labor, dol.ks.gov home page notice (Dec. 19, 2026)",
+        "url": "https://dol.ks.gov"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Agency statement",
+        "fact": "KDOL said its unemployment system went offline on Dec. 8 to protect claimant and employer information.",
+        "source": {
+          "label": "Kansas Department of Labor, KDOL offers new way to file unemployment claims (Dec. 19, 2026, as published by the Salina Post)",
+          "url": "https://salinapost.com/posts/047b762d-a1f3-488c-854b-85088d0ca443"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "Agency statement",
+        "fact": "KDOL launched an alternative weekly certification path, said a forensic investigation reconstructed what it called an AI driven cyberattack, and said there were no indications claim records were changed or accounts taken over.",
+        "source": {
+          "label": "Kansas Department of Labor, KDOL offers new way to file unemployment claims (Dec. 19, 2026, as published by the Salina Post)",
+          "url": "https://salinapost.com/posts/047b762d-a1f3-488c-854b-85088d0ca443"
+        }
+      }
+    ]
+  },
+  {
     "id": "csg-systems-offline-ai-assisted-cyberattack-billing-payment-services-december-2026",
     "date": "2026-12-18",
     "lastUpdated": "2026-12-19",
