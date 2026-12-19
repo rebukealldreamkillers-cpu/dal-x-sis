@@ -3369,15 +3369,19 @@
   {
     "id": "1password-backend-systems-unauthorized-access-november-2026",
     "date": "2026-11-25",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-19",
     "topic": "national-cyber",
     "title": "1Password says an attacker copied limited account data from its backend systems",
     "evidence": "Confirmed compromise · Company statement · Vaults not affected per company",
-    "happened": "1Password said it began investigating on Nov. 19, 2026 after indications that an attacker gained access to an employee's corporate GitHub account. The company said the attacker used it to reach source code, push malicious code to backend services and download administrative data about a subset of customers. 1Password said it contained the activity, restored clean versions of the affected service and rotated internal credentials.",
-    "affected": "1Password said the copied records include names, email addresses, account identifiers, sign-in times, public keys and tokens in some emailed invitation and recovery links. It also said source code from private repositories was copied and its CI/CD system was accessed. The company said customer vault contents were not accessed and that it finished notifying affected customers on Dec. 1.",
-    "confirmed": "1Password published the account on its own blog on Nov. 25 and updated it on Nov. 26 and Dec. 1. These statements are the company’s own and are not independently verified.",
-    "unknown": "1Password has not said how many customers were affected or who was responsible. It promised a root cause analysis once its investigation is complete, and none had been published at last check.",
+    "happened": "1Password said it began investigating on Nov. 19, 2026 after indications that an attacker gained access to an employee's corporate GitHub account. The company said the attacker used it to reach source code, push malicious code to backend services and download administrative data about a subset of customers. 1Password said it contained the activity, restored clean versions of the affected service and rotated internal credentials. On Dec. 17 1Password published its root cause report. It said a developer completed a fake recruiter's coding challenge on a personal computer on Nov. 14, which led to a stolen GitHub token, a source code download on Nov. 17, and malicious code deployed to one production backend service on Nov. 19. It said it rolled the service back after 24 minutes and saw the last unauthorized access attempt on Nov. 26.",
+    "affected": "1Password said the copied records include names, email addresses, account identifiers, sign-in times, public keys and tokens in some emailed invitation and recovery links. It also said source code from private repositories was copied and its CI/CD system was accessed. The company said customer vault contents were not accessed and that it finished notifying affected customers on Dec. 1. The company said the downloaded rows came from its U.S. environment (1Password.com), that the Canadian, European and other regions were not affected, and that not all user records were downloaded. It listed names, email addresses, account identifiers, user metadata, SRP verifiers, verification tokens and file references.",
+    "confirmed": "1Password published the account on its own blog on Nov. 25, updated it Nov. 26 and Dec. 1, and published the root cause report on Dec. 17. It said it found no evidence that vault data was accessed, that the downloaded data cannot give access to an account or vault, and that CrowdStrike is validating its work, which is ongoing. These statements are the company's own and are not independently verified.",
+    "unknown": "1Password has not said how many customers were affected or who was responsible. CrowdStrike's validation was still ongoing as of the Dec. 17 report, and the company said it will update the report if its conclusions change.",
     "sources": [
+      {
+        "label": "1Password, November 2026 security incident: Root cause and remediation (Dec. 17, 2026)",
+        "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+      },
       {
         "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
         "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
@@ -3409,6 +3413,15 @@
         "source": {
           "label": "1Password, Update on a security incident involving 1Password’s backend systems (Nov. 25, 2026, updated Dec. 1)",
           "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Company report",
+        "fact": "1Password published its root cause report: a fake recruiter's coding challenge led to a stolen GitHub token and malicious code in one production service, which downloaded account records for a subset of U.S. users. It said vaults were not taken and added tighter release and access controls.",
+        "source": {
+          "label": "1Password, November 2026 security incident: Root cause and remediation (Dec. 17, 2026)",
+          "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
         }
       }
     ]
