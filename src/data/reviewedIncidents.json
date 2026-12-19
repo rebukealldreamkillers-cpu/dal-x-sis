@@ -1,5 +1,85 @@
 [
   {
+    "id": "csg-systems-offline-ai-assisted-cyberattack-billing-payment-services-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-19",
+    "topic": "national-cyber",
+    "title": "CSG takes its systems offline after what it calls an AI-assisted cyberattack",
+    "evidence": "Company-confirmed cyberattack · Systems offline · Data impact not determined",
+    "happened": "CSG, a billing and payment technology provider, said on its service update page on Dec. 18 that it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack. It said that, given the nature and speed of the attack, it immediately took its systems offline to protect its customers and their customers.",
+    "affected": "CSG said the disruption affects its customers and the businesses and consumers they serve. Two utilities have separately said CSG's incident stopped their billing: DC Water and the City of Greensboro, each with its own DAL-X card.",
+    "confirmed": "CSG confirmed the attack as it describes it, said a round-the-clock recovery effort is under way, and said multiple third-party cybersecurity professionals are supporting it. The 'AI-assisted' description is CSG's own belief and has not been independently verified.",
+    "unknown": "CSG said it is still assessing the nature, scope and potential impact and is not in a position to draw conclusions about impact on data. It has not said how attackers got in, who is responsible, which of its customers are affected, or when service will return. It said it will post updates twice daily.",
+    "sources": [
+      {
+        "label": "CSG, CSG Service Update (Dec. 18, 2026, 6:00 PM EST)",
+        "url": "https://www.csgi.com/csg-service-update"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "Company statement",
+        "fact": "CSG said it took systems offline after a sophisticated, AI-assisted cyberattack, engaged outside specialists, and was still assessing the impact on data.",
+        "source": {
+          "label": "CSG, CSG Service Update (Dec. 18, 2026, 6:00 PM EST)",
+          "url": "https://www.csgi.com/csg-service-update"
+        }
+      }
+    ]
+  },
+  {
+    "id": "santiam-hospital-clinics-or-unauthorized-access-social-engineering-104707-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-19",
+    "topic": "national-cyber",
+    "title": "Santiam Hospital & Clinics in Oregon reports a data breach after unauthorized access",
+    "evidence": "Confirmed unauthorized access · Social engineering · Count listed in Oregon filing, scope unclear",
+    "happened": "Salem Health said on Oct. 30 that a bad actor used deceptive social engineering tactics that resulted in unauthorized access to data controlled by Santiam Hospital & Clinics in Stayton, Oregon. It said it secured the system, was working with cybersecurity experts, and that all known risks had been contained. On Dec. 18 Santiam Hospital & Clinics appeared on the Oregon Department of Justice breach list.",
+    "affected": "The Oregon Department of Justice list shows 104,707 under 'Number Affected', a breach date of Oct. 9, 2026 and a notice sent Dec. 18. The list does not say whether the count is a national total or Oregon residents only, and does not list data types. Salem Health said the incident was limited to Santiam's data and did not involve Salem Hospital, West Valley Hospital or Salem Health Clinics. It said patient care continued without interruption.",
+    "confirmed": "Salem Health confirmed unauthorized access through social engineering on Oct. 30. The Oregon list confirms a breach report filed Dec. 18. These are the organization's and the state list's own statements. The list notes that it reflects each entity's initial report to the state.",
+    "unknown": "Neither source says what data types were involved, how many people in total were affected, who was responsible, or how access was gained beyond social engineering. Salem Health described identifying the activity in late October while the Oregon list gives Oct. 9 as the breach and discovery date.",
+    "sources": [
+      {
+        "label": "Oregon Department of Justice, Data Security Breaches list (entries reported Dec. 18, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "Salem Health, Important update for Santiam patients, employees and community regarding a cyber security incident (Oct. 30, 2026)",
+        "url": "https://salemhealth.org/you-matter/post/important-update-for-santiam-patients--employees-and-community-regarding-a-cyber-security-incident"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-09",
+        "kind": "State filing",
+        "fact": "The Oregon Department of Justice list gives Oct. 9, 2026 as the breach and discovery date for Santiam Hospital & Clinics.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (entries reported Dec. 18, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Organization statement",
+        "fact": "Salem Health said social engineering led to unauthorized access to data controlled by Santiam Hospital & Clinics, and that known risks had been contained.",
+        "source": {
+          "label": "Salem Health, Important update for Santiam patients, employees and community regarding a cyber security incident (Oct. 30, 2026)",
+          "url": "https://salemhealth.org/you-matter/post/important-update-for-santiam-patients--employees-and-community-regarding-a-cyber-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "Santiam Hospital & Clinics was listed on the Oregon Department of Justice breach list, reported Dec. 18, with 104,707 under 'Number Affected' and a notice sent Dec. 18.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (entries reported Dec. 18, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      }
+    ]
+  },
+  {
     "id": "advancedmd-healthcare-software-offline-security-concern-december-2026",
     "date": "2026-12-17",
     "lastUpdated": "2026-12-18",
@@ -158,18 +238,22 @@
   {
     "id": "leafwell-metabase-vulnerability-data-security-incident-december-2026",
     "date": "2026-12-18",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "topic": "national-cyber",
     "title": "Leafwell notifies individuals after an unauthorized actor exploited a Metabase vulnerability",
-    "evidence": "Confirmed compromise · Data acquired · Notification under way · Count not disclosed",
+    "evidence": "Confirmed compromise · Data acquired · Notification under way · Count listed in Oregon filing, scope unclear",
     "happened": "Leafwell, Inc., which provides administrative and technology services to affiliated medical practices, said it discovered on Sept. 10 that an unauthorized actor had exploited a vulnerability in Metabase, a third-party analytics application it uses. It said the actor acquired data from that environment on Aug. 10, and notices began going out Dec. 17.",
-    "affected": "Leafwell said the information varied by person and may include names, dates of birth, Social Security numbers, driver's license numbers, medical information, email addresses and account passwords. It did not say how many people are affected.",
+    "affected": "Leafwell said the information varied by person and may include names, dates of birth, Social Security numbers, driver's license numbers, medical information, email addresses and account passwords. It did not say how many people are affected. The Oregon Department of Justice breach list shows an entry for Leafwell reported Dec. 18 with 441,079 under 'Number Affected'. The list does not say whether that is a national total or Oregon residents only, and Leafwell's own notice gives no count.",
     "confirmed": "Leafwell confirmed the acquisition of data, said it determined on Oct. 19 that the data held personal and health information, reported the incident to federal law enforcement, and is offering TransUnion credit monitoring to people whose Social Security or driver's license numbers were involved. It said it has no reason to believe the information was misused.",
-    "unknown": "Leafwell has not given a count, said who was responsible, or said whether the passwords were stored in readable form.",
+    "unknown": "Leafwell has not given a count in its own notice, said who was responsible, or said whether the passwords were stored in readable form. The Oregon list shows 441,079 under 'Number Affected' without saying whether that is a total or Oregon residents only.",
     "sources": [
       {
         "label": "Leafwell, Inc., Leafwell, Inc. Notifies Individuals of Data Security Incident (PR Newswire, Dec. 18, 2026)",
         "url": "https://www.prnewswire.com/news-releases/leafwell-inc-notifies-individuals-of-data-security-incident-302972065.html"
+      },
+      {
+        "label": "Oregon Department of Justice, Data Security Breaches list (entries reported Dec. 18, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
       }
     ],
     "timeline": [
@@ -198,6 +282,15 @@
         "source": {
           "label": "Leafwell, Inc., Leafwell, Inc. Notifies Individuals of Data Security Incident (PR Newswire, Dec. 18, 2026)",
           "url": "https://www.prnewswire.com/news-releases/leafwell-inc-notifies-individuals-of-data-security-incident-302972065.html"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "The Oregon Department of Justice breach list showed a Leafwell entry reported Dec. 18 with a breach date of Aug. 10 to 11, discovery Oct. 19, notice sent Dec. 17 and 441,079 under 'Number Affected'.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (entries reported Dec. 18, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
         }
       }
     ]
