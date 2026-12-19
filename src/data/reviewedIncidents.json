@@ -1617,15 +1617,23 @@
   {
     "id": "oxnard-union-high-school-district-student-information-system-incident-december-2026",
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-19",
     "topic": "national-cyber",
-    "title": "Oxnard Union High School District investigates a cybersecurity incident on its student information system",
-    "evidence": "District-confirmed unauthorized activity and disruption · Reports that data was accessed and downloaded are being verified by the district · Scope unknown",
-    "happened": "Oxnard Union High School District in Ventura County, California, said on Dec. 8 that it detected unauthorized activity on its Student Information System and took parts of its network offline. Superintendent Virginia Kelsen said the district hired third-party forensic experts and is investigating the scope. Schools remained open and classes continued.",
-    "affected": "The district said some IT systems may not be fully available. The district collects information on current and former employees, students and parents or guardians, so sensitive personal data could be at risk. The district said it is arranging one year of free credit monitoring for people who may be affected and will share enrollment details.",
-    "confirmed": "The district confirmed the unauthorized activity, the network shutdowns and the outside forensic review. It said it is aware of reports that data was accessed and downloaded from the Student Information System and is working to verify them. On Dec. 14 it said it had notified federal and local law enforcement and will notify individuals if personal information is confirmed affected. It said a party claiming responsibility has contacted some students and staff and urged people not to respond or click links. DAL-X read the district notices through news outlets, not on the district site.",
-    "unknown": "The district has not said when the incident began, how it happened, how many people are affected, what types of data were involved, who is responsible, or when all systems will be restored. The claim that data was downloaded is not confirmed.",
+    "title": "Oxnard Union High School District confirms personal data was accessed in a cyber incident on its student information system",
+    "evidence": "District-confirmed unauthorized access to personal data · Investigation ongoing · Scope and count not disclosed",
+    "happened": "Oxnard Union High School District in Ventura County, California, said on Dec. 8 that it detected unauthorized activity on its Student Information System and took parts of its network offline. Superintendent Virginia Kelsen said the district hired third-party forensic experts and is investigating the scope. Schools remained open and classes continued. On Dec. 14 the district said functionality had been restored to all platforms. On Dec. 18 Kelsen sent employees and families a Notice of Data Breach saying personal information of a number of students and staff was accessed and acquired by an unauthorized party.",
+    "affected": "The district said some IT systems may not be fully available. The district collects information on current and former employees, students and parents or guardians, so sensitive personal data could be at risk. The district said it is arranging one year of free credit monitoring for people who may be affected and will share enrollment details. The Dec. 18 notice said that, based on the review so far, affected information may include first and last name plus one or more of: Social Security number, driver's license or other government ID number, medical information, and user login and password information. The district offered one year of free credit monitoring to people whose data was in the impacted system.",
+    "confirmed": "The district confirmed the unauthorized activity, the network shutdowns and the outside forensic review. On Dec. 18 it confirmed that personal information of students and staff was accessed and acquired, and that the investigation is still ongoing. DAL-X read the Dec. 18 notice through the Ventura County Star, which obtained it from multiple sources, and the Dec. 14 update on the district's site. The district said on Dec. 14 that a party claiming responsibility had contacted some students and staff and urged people not to respond or click links.",
+    "unknown": "The district has not said how the incident happened, how many students and staff are affected, who is responsible, or exactly which data types apply to each person. It has said its investigation is ongoing.",
     "sources": [
+      {
+        "label": "Ventura County Star, Oxnard Union confirms data breach two weeks after cyberattack (Dec. 19, 2026), quoting the district's Dec. 18 Notice of Data Breach",
+        "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/93304429007/"
+      },
+      {
+        "label": "Oxnard Union High School District, Cyber Incident Update (Dec. 14, 2026)",
+        "url": "https://www.oxnardunion.org/about-us/cyber-incident-2026/cyber-incident-update"
+      },
       {
         "label": "Ventura County Star, Oxnard Union cyber attack takes out systems, possibly exposes data (Dec. 8, 2026), quoting Superintendent Virginia Kelsen",
         "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/08/oxnard-union-cyber-attack-takes-out-systems-possibly-exposes-data/93146399007/"
@@ -1652,6 +1660,15 @@
         "source": {
           "label": "Camarillo Review, Oxnard Union district reports cyber incident on student system (Dec. 14, 2026), reporting district notices of Dec. 8 and Dec. 14",
           "url": "https://camarilloreview.com/articles/oxnard-union-district-reports-cyber-incident-on-student-system-mxnz6znb"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "District notice",
+        "fact": "The district sent a Notice of Data Breach confirming that personal information of students and staff was accessed and acquired by an unauthorized party, and offered one year of credit monitoring.",
+        "source": {
+          "label": "Ventura County Star, Oxnard Union confirms data breach two weeks after cyberattack (Dec. 19, 2026), quoting the district's Dec. 18 Notice of Data Breach",
+          "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/93304429007/"
         }
       }
     ]
