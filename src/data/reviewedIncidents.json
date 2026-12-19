@@ -1983,15 +1983,19 @@
   {
     "id": "new-jersey-department-of-labor-cybersecurity-incident-112-notified-december-2026",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-19",
     "topic": "national-cyber",
     "title": "New Jersey Labor Department says a cybersecurity incident compromised information on 112 people",
     "evidence": "Confirmed compromise (112 individuals) · Systems taken offline · Investigation ongoing",
-    "happened": "New Jersey’s Department of Labor and Workforce Development said it was told of unusual activity on its systems by the state Office of Homeland Security and Preparedness. It took its Unemployment Insurance, Temporary Disability Insurance, Family Leave Insurance and Workers’ Compensation systems offline on the evening of Dec. 2. The department said its security measures prevented several attempts by threat actors to export claimant data before the systems were taken offline.",
-    "affected": "The department said it has notified 112 individuals whose personal information was compromised and told them how to freeze and monitor their credit reports. It handles more than 500,000 unemployment claims a year. The unemployment online adjudication system was restored on Dec. 9. Claims continue by phone, weekly certification stays available online, temporary disability and family leave applications are on paper, and the Workers’ Compensation courts’ online case system remains unavailable.",
+    "happened": "New Jersey’s Department of Labor and Workforce Development said it was told of unusual activity on its systems by the state Office of Homeland Security and Preparedness. It took its Unemployment Insurance, Temporary Disability Insurance, Family Leave Insurance and Workers’ Compensation systems offline on the evening of Dec. 2. The department said its security measures prevented several attempts by threat actors to export claimant data before the systems were taken offline. On Dec. 18 NJDOL announced that its Unemployment Insurance online platform is fully restored. Access returned to existing users on Dec. 15 and to all users on the evening of Dec. 17.",
+    "affected": "The department said it has notified 112 individuals whose personal information was compromised and told them how to freeze and monitor their credit reports. It handles more than 500,000 unemployment claims a year. The unemployment online adjudication system was restored on Dec. 9. Claims continue by phone, weekly certification stays available online, temporary disability and family leave applications are on paper, and the Workers’ Compensation courts’ online case system remains unavailable. NJDOL said the temporary disability and family leave insurance online platforms are still being restored, with paper applications accepted by mail or fax in the meantime, and that the Workers' Compensation Courts' external online case management system remains unavailable while court staff have regained access to internal systems.",
     "confirmed": "The department confirmed the compromise of personal information for 112 people and said it confirmed that no bank account information was exposed. It said more than a dozen state labor departments across the country have been targeted by threat actors. Cause and attribution are not stated.",
-    "unknown": "The department did not say what types of personal information were compromised for the 112 people, who was responsible, or when the remaining systems will be restored. The investigation is ongoing. DAL-X has not linked this incident to other states’ unemployment outages, because the release does not.",
+    "unknown": "The department did not say what types of personal information were compromised for the 112 people, who was responsible, or when the remaining systems will be restored. The investigation is ongoing. DAL-X has not linked this incident to other states' unemployment outages, because the release does not.",
     "sources": [
+      {
+        "label": "New Jersey Department of Labor and Workforce Development, New Jersey Department of Labor Restores UI Platform for All Garden State Workers and Families (Dec. 18, 2026)",
+        "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml"
+      },
       {
         "label": "New Jersey Department of Labor and Workforce Development, press release (Dec. 10, 2026)",
         "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml"
@@ -2023,6 +2027,33 @@
         "source": {
           "label": "New Jersey Department of Labor and Workforce Development, press release (Dec. 10, 2026)",
           "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "Service restored",
+        "fact": "NJDOL restored online unemployment access for existing users who had an account in the past 12 months.",
+        "source": {
+          "label": "New Jersey Department of Labor and Workforce Development, New Jersey Department of Labor Restores UI Platform for All Garden State Workers and Families (Dec. 18, 2026)",
+          "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Service restored",
+        "fact": "NJDOL restored the entire Unemployment Insurance online platform for all users.",
+        "source": {
+          "label": "New Jersey Department of Labor and Workforce Development, New Jersey Department of Labor Restores UI Platform for All Garden State Workers and Families (Dec. 18, 2026)",
+          "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Agency update",
+        "fact": "NJDOL announced the UI platform is fully restored, said temporary disability, family leave and workers' compensation online systems are still being restored, and said the investigation continues.",
+        "source": {
+          "label": "New Jersey Department of Labor and Workforce Development, New Jersey Department of Labor Restores UI Platform for All Garden State Workers and Families (Dec. 18, 2026)",
+          "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml"
         }
       }
     ]
