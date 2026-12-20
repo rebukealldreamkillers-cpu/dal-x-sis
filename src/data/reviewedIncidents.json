@@ -1,5 +1,61 @@
 [
   {
+    "id": "redis-development-systems-unauthorized-access-customer-backups-december-2026",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-20",
+    "topic": "national-cyber",
+    "title": "Redis says an attacker reached its development systems and took backups of 26 customer databases",
+    "evidence": "Company-confirmed compromise · Limited customer data taken · Software releases reported unmodified",
+    "happened": "Redis, the database software company, said in a Dec. 16 post that an attacker gained access to a service it uses to manage software test results on Dec. 13, and on Dec. 14 used compromised credentials to run unauthorized code on its build and test systems. It said credentials were exposed to the attacker, that it revoked the compromised tokens the same day, isolated affected systems and disabled GitHub Actions across 208 repositories by Dec. 15.",
+    "affected": "Redis said the attacker retrieved 8.4 MB of backup data from 26 entry level Redis databases bought through third-party services and kept in Redis-managed storage, and that it has contacted all 26 owners directly. It said no other tier, no production Redis Cloud database and no service was affected. New Redis releases are paused while it rebuilds its build and release systems with new credentials and signing keys. Users of the packages.redis.io repositories must install a replacement signing key before their next install or update.",
+    "confirmed": "On Dec. 17 Redis said a completed review found the attacker did not modify, replace or publish any Redis software, including Redis Open Source, Redis Software, Redis Cloud, modules, container images and client libraries. These findings are Redis's own and have not been independently verified.",
+    "unknown": "Redis has not said who the attacker was, how the first access was obtained, what the 26 backups contained or whether they held personal information about consumers, or when releases will resume. It said some of its reviews were still in progress when it first posted.",
+    "sources": [
+      {
+        "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "kind": "Company statement",
+        "fact": "Redis said the attacker gained access to a service it uses to manage software test results and read stored credentials.",
+        "source": {
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "Company statement",
+        "fact": "Redis said the attacker ran unauthorized code on its build and test systems; Redis revoked the compromised tokens the same day.",
+        "source": {
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "Company statement",
+        "fact": "Redis published its incident post, confirming backups of 26 entry level customer databases were retrieved, and replaced its package signing keys.",
+        "source": {
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Company statement",
+        "fact": "Redis said its review of releases was complete and found no Redis software was modified; releases remain paused.",
+        "source": {
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      }
+    ]
+  },
+  {
     "id": "yotpo-reviews-platform-breach-barnes-noble-paper-source-customers-december-2026",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-20",
