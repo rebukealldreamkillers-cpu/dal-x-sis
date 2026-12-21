@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { X_HANDLE, X_URL, REDDIT_URL } from '../data/social';
 ---
 
 <Base
@@ -27,6 +28,14 @@ import Base from '../layouts/Base.astro';
             <div class="km-role-row">
               <span class="km-role-title">Category</span>
               <span class="km-role-org">Decision Governance · Runtime Authority</span>
+            </div>
+            <div class="km-role-row">
+              <span class="km-role-title">Follow</span>
+              <span class="km-role-org">
+                <a class="km-role-link" href={X_URL} rel="me noopener noreferrer" target="_blank">X {X_HANDLE}</a>
+                <span class="km-role-sep">·</span>
+                <a class="km-role-link" href={REDDIT_URL} rel="me noopener noreferrer" target="_blank">Reddit u/jochannilabs</a>
+              </span>
             </div>
           </div>
         </div>

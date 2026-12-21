@@ -529,6 +529,14 @@ main { flex: 1; }
   position: relative;
 }
 
+.article-byline-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-subtle);
+  text-underline-offset: 0.2em;
+}
+.article-byline-link:hover { color: var(--silver-faint); }
+
 .article-byline-sep {
   color: var(--charcoal-6);
   user-select: none;
@@ -1111,6 +1119,21 @@ footer {
   transition: color 0.12s;
 }
 .footer-nav a:hover { color: var(--silver-faint); }
+
+.footer-social {
+  display: flex;
+  gap: 0 1.25rem;
+}
+
+.footer-social a {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-decoration: none;
+  transition: color 0.12s;
+}
+.footer-social a:hover { color: var(--silver-faint); }
 
 /* ═══════════════════════════════════════════════════════════════
    404
@@ -3209,6 +3232,19 @@ a.weekly-index-row:hover .weekly-index-title { color: var(--orange-bright); }
   font-weight: 600;
   color: var(--white-dim);
   letter-spacing: 0.01em;
+}
+
+.km-role-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-subtle);
+  text-underline-offset: 0.2em;
+}
+.km-role-link:hover { text-decoration-color: currentColor; }
+
+.km-role-sep {
+  margin: 0 0.5rem;
+  color: var(--silver-mid);
 }
 
 /* Focus card */

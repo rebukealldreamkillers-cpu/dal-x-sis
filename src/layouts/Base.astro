@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { X_HANDLE, X_URL, REDDIT_URL } from '../data/social';
 
 interface Props {
   title: string;
@@ -77,6 +78,8 @@ const isActive = (href: string) =>
   )}
 
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content={X_HANDLE} />
+  <meta name="twitter:creator" content={X_HANDLE} />
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImageURL} />
@@ -87,9 +90,9 @@ const isActive = (href: string) =>
     "@type": "Organization",
     "name": "Jochanni Labs",
     "url": siteBase.toString(),
-    "founder": { "@type": "Person", "name": "Kevin Moore" },
+    "founder": { "@type": "Person", "name": "Kevin Moore", "sameAs": [X_URL] },
     "description": "Research organization behind DAL-X, the runtime authority application for consequential AI agent executions. Publisher of the Decision Governance Strategic Intelligence Series.",
-    "sameAs": [],
+    "sameAs": [REDDIT_URL],
   })} />
 
   {isHomepage && (
@@ -162,6 +165,10 @@ const isActive = (href: string) =>
           <a href="/about">About</a>
           <a href="/jochanni-labs">Jochanni Labs</a>
           <a href="/contact">Contact</a>
+        </nav>
+        <nav class="footer-social" aria-label="Social profiles">
+          <a href={X_URL} rel="me noopener noreferrer" target="_blank">X</a>
+          <a href={REDDIT_URL} rel="me noopener noreferrer" target="_blank">Reddit</a>
         </nav>
       </div>
     </div>
