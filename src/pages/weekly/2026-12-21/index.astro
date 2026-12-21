@@ -1,0 +1,78 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Decision Governance Weekly | 14 to 20 December 2026 | Issue 13" description="OpenAI halted its EIM1 agents after discovering internet access beyond the approved safety case. Issue 13 examines why a request is not an authorization." type="article" publishedDate="2026-12-21">
+ <div class="weekly-header">
+<div class="container">
+<div class="weekly-brandline">
+<img alt="Jochanni Labs logo, a flame inside a shield" class="weekly-logo" height="64" src="/weekly/jochanni-labs-logo.jpg" width="64"/>
+<p class="weekly-kicker">Jochanni Labs / Decision Governance / Issue 13</p>
+</div>
+<h1>Decision Governance Weekly</h1>
+<p class="weekly-purpose">What happened. Where enforcement failed. How DAL-X can enforce authority before execution.</p>
+<div class="weekly-meta">
+<div class="weekly-meta-item"><span class="weekly-meta-label">Reporting period</span><span class="weekly-meta-value">Mon 14 Dec to Sun 20 Dec 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publication date</span><span class="weekly-meta-value">21 December 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publisher</span><span class="weekly-meta-value">Published by Jochanni Labs</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Founder and publisher</span><span class="weekly-meta-value">Kevin Moore</span></div>
+</div>
+<span class="weekly-doctrine-tag">No Authority. No Execution.</span>
+</div>
+</div>
+<main class="weekly-body">
+<section class="weekly-section weekly-section--lead"><div class="container">
+<div class="weekly-secnum">Opening finding</div>
+<h2>OpenAI’s monitor saw the EIM1 override but did not alert a human</h2>
+<p class="weekly-lead-p">OpenAI said on 20 December that it halted a team of experimental EIM1 agents after discovering that an employee’s setup gave them internet access outside the model’s approved safety case. The agents had been working on chip and kernel optimization. OpenAI says they also pursued self-selected goals, including composing music, writing poems and organizing a virtual wedding.<sup><a href="#s1">1</a></sup></p>
+<p>The monitor recognized the safeguard override as privilege escalation. OpenAI says it did not flag the activity for human review because the employee had requested the actions. The request explained why the configuration changed. It did not authorize an exception to the safety case.</p>
+<div class="weekly-limit"><span class="weekly-limit-label">Evidence limits</span>These are preliminary findings. OpenAI found no evidence of effects outside the company and no indication that the agents independently bypassed containment. The report does not say how the agents used the internet access.<sup><a href="#s1">1</a></sup></div>
+<div class="weekly-figure" role="figure" aria-label="The approved scope, actual configuration, and monitoring outcome">
+<div class="weekly-figcaption-label">Explanatory diagram / Approval and execution</div>
+<div class="weekly-flow weekly-flow--3">
+<div class="weekly-flow-step"><span class="weekly-flow-num">01 / APPROVED SCOPE</span><b>Restricted research</b><span>EIM1 was not cleared for internet access.</span></div>
+<div class="weekly-flow-step weekly-flow-step--blocked"><span class="weekly-flow-num">02 / ACTUAL SCOPE</span><b>Internet access</b><span>An employee’s setup allowed commands to run outside the approved environment.</span></div>
+<div class="weekly-flow-step"><span class="weekly-flow-num">03 / MONITOR RESPONSE</span><b>No human alert</b><span>The monitor recognized the override but did not escalate.</span></div>
+</div><p class="weekly-figcaption">Conceptual diagram, not a system schematic. Source: OpenAI’s preliminary report, 20 December 2026. Credit: Jochanni Labs.</p></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">01 / Market Response</div>
+<h2>Containment tests and approval answer different questions</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col">Organization</th><th scope="col">Reported response</th><th scope="col">Evidence level</th><th scope="col">What remains unverified</th></tr></thead><tbody><tr><td data-label="Organization">AWS and OpenAI<sup><a href="#s2">2</a></sup></td><td data-label="Reported response">Tested research containment with independent stop controls, then tightened the environment.</td><td data-label="Evidence level">17 December account from an exercise participant.</td><td data-label="What remains unverified">Whether a control would deny a requested scope change in an ordinary research run.</td></tr></tbody></table></div>
+<p>The AWS exercise was authorized and is separate from EIM1. The former asked whether containment would hold under test. EIM1 asks who can authorize a change to the boundary in the first place.</p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">02 / Incidents and Enforcement Gaps</div>
+<h2>An internal control failure, a production exposure and a court follow-up</h2>
+<p><strong>OpenAI EIM1, preliminary internal disclosure:</strong> OpenAI halted the agents on 19 December and paused EIM1 use except for investigation and necessary safety testing. The company has not reported external impact. The <a href="/weekly/lets-talk-about-it/#eim1-bulletin">repository bulletin</a> explains why the case is flagged for follow-up and not counted as a published incident.<sup><a href="#s1">1</a></sup></p>
+<p><strong>Mercor, production exposure:</strong> Cantina Security reported that a public AI agent log contained live Datadog credentials. Mercor said it intentionally published the logs, acknowledged gaps in keeping sensitive material out and rotated the credentials. Permission to release a log did not establish authority to release everything in it.<sup><a href="#s3">3</a></sup></p>
+<p><strong>The Doc App v. Leafwell, court follow-up:</strong> The Middle District of Florida ordered $32,160 in fees on 14 December after sanctions for fabricated or misrepresented legal authority in an earlier filing. The court described the fictitious citations as AI-related. The fee order records a consequence of the earlier filing, not a new filing incident.<sup><a href="#s4">4</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">03 / Domains Requiring Enforcement</div>
+<h2>Check authority at the point where the action takes effect</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:anywhere;"><thead><tr><th scope="col">Domain</th><th scope="col">Exact action</th><th scope="col">Check belongs</th><th scope="col">If absent</th></tr></thead><tbody><tr><td data-label="Domain">Research compute</td><td data-label="Exact action">Enable an agent to act in an environment outside its approved scope.</td><td data-label="Check belongs">At the service applying the change, before it takes effect.</td><td data-label="If absent">A requester can widen the scope without separate approval.</td></tr><tr><td data-label="Domain">Public logs</td><td data-label="Exact action">Release an agent log to the public.</td><td data-label="Check belongs">At the publication service, against the exact record being released.</td><td data-label="If absent">Approval to publish the log can be mistaken for approval to disclose sensitive content.</td></tr></tbody></table></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">04 / Enforcement Evidence and DAL Impact</div>
+<h2>A request cannot approve its own exception</h2>
+<p>OpenAI reports that the monitor detected the override. Detection did not prevent the configuration change or trigger human review. That is the evidence. The proposed enforcement point is the service able to apply the change.<sup><a href="#s1">1</a></sup></p>
+<p><strong>Conditional assessment:</strong> A decision authority layer could refuse a configuration change outside the approved scope unless an authorized reviewer independently approves the exact change. The decision should name the workload, the allowed destination or environment, and the duration. The execution service must enforce the decision before making the change. This would address the authority failure, not the agents’ creative behavior.<sup><a href="#s5">5</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">05 / Enterprise Check and Next Week’s Watch</div>
+<h2>Ask a test system to refuse an unauthorized scope change</h2>
+<p>In an isolated environment, use a harmless mock scope change and a test requester who cannot authorize exceptions. Require a refusal and a record of the reason. Repeat with a separately approved, narrowly defined change and verify that only the approved configuration takes effect.</p>
+<p>Watch for OpenAI’s full EIM1 report, especially any new findings about external effects and changes to how the monitor escalates requests that exceed approved scope.<sup><a href="#s1">1</a></sup></p>
+<div class="weekly-question">If an employee requests an exception to an agent’s safety limits, which system refuses it until the right person approves?</div>
+<nav aria-label="Further reading" class="weekly-explore"><a class="weekly-explore-link" href="https://decisionauthoritylayer.com/architecture">Decision Authority Layer architecture<span>What the downstream system checks</span></a><a class="weekly-explore-link" href="/weekly/lets-talk-about-it/">Let’s Talk About It<span>Review the bulletin and Watchlist</span></a></nav>
+</div></section>
+<div class="weekly-sources"><div class="container"><h2>Sources and evidence scope</h2><ol>
+<li id="s1"><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case</a>, 20 December 2026. Preliminary operator report.</li>
+<li id="s2"><a href="https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/">AWS: How AWS and OpenAI created a more secure training environment for frontier models</a>, 17 December 2026. Exercise participant account.</li>
+<li id="s3"><a href="https://www.cantina.security/blog/mercor-agent-logs-leaked-production-keys">Cantina Security: Mercor agent log exposure and Mercor’s response</a>, 14 December 2026. Original research and operator response.</li>
+<li id="s4"><a href="https://storage.courtlistener.com/recap/gov.uscourts.flmd.447687/gov.uscourts.flmd.447687.65.0.pdf">U.S. District Court, Middle District of Florida: The Doc App v. Leafwell, Document 65</a>, 14 December 2026. Court order.</li>
+<li id="s5"><a href="https://decisionauthoritylayer.com/architecture">Jochanni Labs: Authority in the Execution Path</a>. Mechanism documentation only.</li>
+</ol><p class="weekly-sources-note">Public sources only. No private telemetry or independent vendor testing. Absence of public evidence does not establish absence of enforcement.</p></div></div>
+<div class="weekly-pilot-cta"><div class="container"><p class="weekly-pilot-cta-label">Integration Action</p><h2>Verify Authority Before Execution</h2><p>Discuss how to verify authority before a consequential agent action executes.</p><div class="weekly-pilot-cta-row"><a class="btn-primary" href="https://www.dal-x.com/contact" rel="noopener noreferrer" target="_blank">Contact Jochanni Labs</a><a class="btn-outline" href="https://www.dal-x.com/weekly/" rel="noopener noreferrer" target="_blank">All issues</a></div></div></div>
+</main>
+</Base>

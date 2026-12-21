@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "last_check": "2026-12-20T13:04:01Z",
- "next_incident_number": 191,
- "next_report_number": 322,
+ "next_incident_number": 192,
+ "next_report_number": 324,
  "excluded_candidates": [
   {
    "name": "Gemini CLI file loss report (July 2025)",
@@ -6487,6 +6487,14 @@
    "tracker": false,
    "workflow_domain": "legal_filings",
    "reported_on": "2026-12-07"
+  },
+  {
+   "name": "OpenAI EIM1 agents run with internet access outside their approved safety case",
+   "reason": "OpenAI documents an internal research control failure: an employee configuration gave experimental agents unapproved internet access and the monitor did not alert a human. OpenAI found no evidence of outside impact. The preliminary report does not establish how the agents used the access. Reassess when the full report is published.",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "tracker": true,
+   "reported_on": "2026-12-20",
+   "workflow_domain": "frontier_evaluations"
   }
  ],
  "rows": [
@@ -31184,6 +31192,117 @@
     "first_recorded_commit": null,
     "coverage_type": "historical_backfill",
     "coverage_basis": "The case predates this run’s disclosure window and surfaced in the legal sweep."
+   }
+  },
+  {
+   "incident_id": "INC0191",
+   "report_ids": [
+    "R0322",
+    "R0323"
+   ],
+   "last_updated": "2026-12-21",
+   "review_status": "published",
+   "snapshot_at": "2026-12-21T11:32:19Z",
+   "published_version": 1,
+   "schema_version": 1,
+   "published": {
+    "title": "Florida federal court sanctions counsel over fictitious AI citations in The Doc App v. Leafwell",
+    "summary": "The Middle District of Florida found fabricated or misrepresented legal authorities in a filed motion for a temporary restraining order. Counsel acknowledged using AI tools for drafting and organization but did not confirm AI use in that motion in the show-cause response. In its 14 December 2026 order the court described the fictitious citations as AI-related and directed counsel to pay $32,160 in fees.",
+    "organization": "U.S. District Court for the Middle District of Florida, Fort Myers Division",
+    "system": "AI drafting tools; the orders do not identify a provider or model",
+    "workflow": "Prepare, verify and file a motion for a temporary restraining order",
+    "incident_date": "Before 6 November 2025",
+    "incident_date_basis": "The 26 November 2025 order dates the show-cause order to 6 November and identifies the earlier filing as Document 17.",
+    "disclosed_on": "2025-11-26",
+    "disclosed_basis": "Date of the original sanctions order; the final fee amount is reported in the 14 December 2026 order.",
+    "defect_category": "external_output_unverified",
+    "defect_label": "Unverified AI output released to an outside party",
+    "deployment": "deployed",
+    "evidence_strength": "strong",
+    "evidence_note": "The original order confirms the defects and describes counsel’s general admission about AI drafting. The later fee order explicitly attributes the fictitious citations to AI; it does not reproduce the underlying tool output.",
+    "authority": {
+     "status": "unverified",
+     "statement": "The filing reached the court with fictitious citations and unsupported legal propositions.",
+     "basis": "The court checked cited authorities and found that purported verification was not credible.",
+     "present": [
+      "Counsel filed the motion on behalf of the plaintiff."
+     ],
+     "absent": [
+      "Reliable verification of the authorities cited in the filing."
+     ],
+     "unknown": [
+      "Which AI system contributed to which passages."
+     ]
+    },
+    "actions": {
+     "attempted": [],
+     "completed": [
+      "Counsel submitted the motion to the court."
+     ]
+    },
+    "facts": [
+     "The court found that the filed motion contained fabricated citations, quotations missing from cited opinions and citations unrelated to the propositions. [S316 pp 7 to 12]",
+     "Counsel acknowledged general use of AI drafting tools in an email, but did not confirm AI use for the motion in the show-cause response. [S316 pp 10 to 11]",
+     "The court described the citations as fictitious AI citations, vacated the earlier fee order and directed counsel to pay $32,160 to the defendant. [S317 pp 12 to 15]"
+    ],
+    "consequences": [
+     "The court ordered legal-ethics training and referred counsel to the Florida Bar in the original order. The later order set the fee award at $32,160."
+    ],
+    "controls": [],
+    "inferences": [],
+    "rules": [],
+    "why_it_mattered": "The opposing party had to spend time verifying authorities that the filing presented as genuine. The court sanctioned the filing and compensated that verification work.",
+    "location": {
+     "documented": true,
+     "status": "documented",
+     "label": "Fort Myers, Florida, United States",
+     "lat": 26.6406,
+     "lon": -81.8723,
+     "kind": "court jurisdiction",
+     "basis": "The sanctions order identifies the Fort Myers Division."
+    },
+    "enforcement": {
+     "enforcement_point": "Before signing or submitting a motion that relies on AI-assisted research or drafting.",
+     "decision_state": "Hold",
+     "reason": "Fictitious citations can reach the court if the filing is released before verification.",
+     "authority_requirement": "Check each cited case, quotation and proposition against the primary authority.",
+     "condition": "Apply when a motion contains AI-assisted material or the origin of legal citations is unknown.",
+     "required_response": "Hold the filing until verification is complete.",
+     "responder_action": "Verify the authorities and correct any inaccuracies.",
+     "next_event": "Release the filing after the responsible filer records verification.",
+     "responsible_role": "Responsible filing counsel (proposed role)"
+    },
+    "cluster": "AI drafted court filings with fabricated citations (2026)",
+    "sources": [
+     {
+      "id": "S316",
+      "name": "Middle District of Florida, Fort Myers Division: The Doc App v. Leafwell, sanctions order (Document 37)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.447687/gov.uscourts.flmd.447687.37.0.pdf",
+      "published": "2025-11-26",
+      "type": "primary (court order)",
+      "report_id": "R0322",
+      "retrieved": "2026-12-21"
+     },
+     {
+      "id": "S317",
+      "name": "Middle District of Florida, Fort Myers Division: The Doc App v. Leafwell, fee order (Document 65)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.447687/gov.uscourts.flmd.447687.65.0.pdf",
+      "published": "2026-12-14",
+      "type": "primary (court order)",
+      "report_id": "R0323",
+      "retrieved": "2026-12-21"
+     }
+    ]
+   },
+   "catalog": {
+    "workflow_domain": "legal_filings",
+    "evidence_sources": [
+     "court_tribunal"
+    ],
+    "first_recorded_on": "2026-12-21",
+    "first_recorded_commit": null,
+    "coverage_type": "historical_backfill",
+    "coverage_basis": "The original sanctions order dates to 26 November 2025. The case was first recorded on 21 December 2026 after review of the 14 December fee order."
    }
   }
  ],

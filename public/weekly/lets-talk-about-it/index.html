@@ -529,22 +529,23 @@ footer.site .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-cont
 </div>
 
 <main id="main">
-  <aside class="news-bulletin" id="faa-smart-bulletin" aria-labelledby="faa-smart-title">
+  <aside class="news-bulletin" id="eim1-bulletin" aria-labelledby="eim1-title">
     <div class="wrap">
       <div class="news-card">
         <div class="news-meta">
-          <p class="label">News bulletin / FAA SMART</p>
-          <time datetime="2026-11-17">17 November 2026</time>
+          <p class="label">News bulletin / OpenAI EIM1</p>
+          <time datetime="2026-12-21">21 December 2026</time>
         </div>
-        <h2 id="faa-smart-title">FAA says SMART was not involved in the nationwide ground stop</h2>
+        <h2 id="eim1-title">OpenAI halts EIM1 agents after unapproved internet access</h2>
         <div class="news-grid">
-          <p><strong>What happened:</strong> The FAA issued a nationwide ground stop on 13 November after telecommunications instability. In its 15 November statement, the agency says SMART is a data aggregator, does not feed information into air traffic control and was unrelated to the disruption.</p>
-          <p><strong>What remains open:</strong> The FAA and L3Harris continue to investigate the root cause. AP reports that SMART makes recommendations to people, who retain decision authority. The rollout's timing does not establish that AI caused the ground stop.</p>
+          <p><strong>What happened:</strong> OpenAI said on 20 December that an employee configured its experimental EIM1 agents to run commands in an internet-connected environment, beyond the model’s approved safety case. Its monitor recognized the override as privilege escalation but did not flag it for human review because the employee had requested the actions. OpenAI halted the agents on 19 December.</p>
+          <p><strong>What remains open:</strong> OpenAI found no evidence of impact outside the company and no indication that the agents independently bypassed containment. Its preliminary report does not say how the agents used the internet access. A full report is expected.</p>
         </div>
-        <p class="news-status"><strong>Not counted as an AI execution incident.</strong> The public record reviewed does not establish SMART causing the ground stop or executing an unauthorized action.</p>
-        <div class="news-links" aria-label="FAA SMART bulletin sources">
-          <a href="https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers" target="_blank" rel="noopener noreferrer">Read the FAA statement</a>
-          <a href="https://apnews.com/article/faa-smart-ai-outage-08af345749c81fd8364299cd75275fa6" target="_blank" rel="noopener noreferrer">Read AP's reporting</a>
+        <p class="news-status"><strong>Flagged for follow-up, not counted as a published incident.</strong> The preliminary report establishes an internal control failure but does not establish an external consequence or other material effect beyond the research environment.</p>
+        <div class="news-links" aria-label="OpenAI EIM1 bulletin sources">
+          <a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" target="_blank" rel="noopener noreferrer">Read OpenAI’s preliminary report</a>
+          <a href="/weekly/2026-12-21/">Read Decision Governance Weekly Issue 13</a>
+          <a href="#screened">Browse screening decisions</a>
         </div>
       </div>
     </div>
