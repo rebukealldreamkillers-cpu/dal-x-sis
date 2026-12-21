@@ -1,0 +1,56 @@
+---
+import reviewed from '../data/reviewedIncidents.json';
+const DAYS = 14;
+const today = new Date().toISOString().slice(0, 10);
+const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const byDay = new Map<string, { id: string; title: string; kind: string; isNew: boolean }[]>();
+for (const c of reviewed) {
+  c.timeline.forEach((t, i) => {
+    if (t.date > today) return;
+    const rows = byDay.get(t.date) ?? [];
+    // One row per case per day; the first timeline entry marks a new case.
+    const existing = rows.find((r) => r.id === c.id);
+    if (existing) { existing.isNew ||= i === 0; return; }
+    rows.push({ id: c.id, title: c.title, kind: t.kind, isNew: i === 0 });
+    byDay.set(t.date, rows);
+  });
+}
+const days = [...byDay.keys()].sort().reverse().slice(0, DAYS).map((date) => {
+  const rows = byDay.get(date)!.sort((a, b) => Number(b.isNew) - Number(a.isNew) || a.title.localeCompare(b.title));
+  return { date, rows, added: rows.filter((r) => r.isNew).length, updated: rows.filter((r) => !r.isNew).length };
+});
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+---
+<section id="activity-log" class="cyber-activity" aria-labelledby="activity-title">
+  <p class="overline">Reviewed coverage</p>
+  <h2 id="activity-title">Activity log</h2>
+  <p class="cyber-activity-intro">Reviewed cases by the date of each development, newest first. The last {days.length} days with activity are shown. Each case keeps its full timeline on its own page.</p>
+  <ol class="cyber-activity-days">
+    {days.map((d, i) => (
+      <li>
+        <details open={i === 0}>
+          <summary><time datetime={d.date}>{fmt(d.date)}</time><span>{[d.added && `${plural(d.added, 'new case')}`, d.updated && `${plural(d.updated, 'update')}`].filter(Boolean).join(' · ')}</span></summary>
+          <ul>
+            {d.rows.map((r) => (
+              <li><span class={r.isNew ? 'cyber-activity-tag is-new' : 'cyber-activity-tag'}>{r.isNew ? 'New' : 'Update'}</span><a href={`/cybersecurity/incidents/${r.id}/`}>{r.title}</a> <span class="cyber-activity-kind">{r.kind}</span></li>
+            ))}
+          </ul>
+        </details>
+      </li>
+    ))}
+  </ol>
+</section>
+<style is:global>
+.cyber-activity{margin-block:clamp(2.5rem,6vw,5rem);scroll-margin-top:1rem;min-width:0;overflow-wrap:anywhere}
+.cyber-activity-intro{max-width:78ch;line-height:1.55}
+.cyber-activity-days{list-style:none;padding:0;margin:1rem 0 0;border-top:1px solid #453830}
+.cyber-activity-days>li{border-bottom:1px solid #453830}
+.cyber-activity summary{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;padding:.8rem 0;cursor:pointer;min-height:44px;align-items:center}
+.cyber-activity summary time{font-weight:600}
+.cyber-activity summary span{font:.76rem/1.5 ui-monospace,monospace;color:#d2c3b8}
+.cyber-activity details ul{list-style:none;padding:0 0 1rem;margin:0;display:grid;gap:.55rem}
+.cyber-activity details li{line-height:1.45}
+.cyber-activity-tag{display:inline-block;min-width:4.2rem;margin-right:.6rem;font:.68rem/1.6 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#d2c3b8}
+.cyber-activity-tag.is-new{color:#ef995f}
+.cyber-activity-kind{font-size:.85rem;color:#d2c3b8}
+</style>
