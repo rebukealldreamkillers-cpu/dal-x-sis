@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { X_URL } from '../../data/social';
 import { BRIEFINGS } from '../../data/briefings';
 import type { Briefing } from '../../data/briefings';
 import mammoth from 'mammoth';
@@ -98,7 +99,7 @@ function commaSep(n: number) {
       <p class="article-thesis">{briefing.purpose}</p>
 
       <div class="article-byline">
-        <span>Kevin Moore</span>
+        <a class="article-byline-link" href={X_URL} rel="noopener noreferrer" target="_blank">Kevin Moore</a>
         <span class="article-byline-sep">·</span>
         <span>Jochanni Labs</span>
         <span class="article-byline-sep">·</span>
