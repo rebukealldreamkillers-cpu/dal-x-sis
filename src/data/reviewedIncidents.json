@@ -1,5 +1,52 @@
 [
   {
+    "id": "scylladb-cloud-control-plane-unauthorized-access-credentials-read-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "ScyllaDB says an unauthorized party reached its cloud control plane and read stored customer cluster credentials",
+    "evidence": "Company-confirmed compromise · Credentials read · Data access not ruled out for some customers · Portal restored for existing customers",
+    "happened": "ScyllaDB, the database company, said on its Cloud status page that on Dec. 16 and 17 (UTC) an unauthorized party used credentials it should not have had to reach part of ScyllaDB's internal development and test environment and, from there, the ScyllaDB Cloud control plane. It said the party read credentials ScyllaDB stores to operate customer clusters, including database passwords, and for some clusters changed network settings. ScyllaDB said it detected the activity on Dec. 18, replaced the credentials involved, blocked the attacker's addresses and removed the network changes it had found. It took the control plane and user interface offline to rotate all secrets. By Dec. 20 it had restored the portal and API for existing customers, who must set a new password at first login.",
+    "affected": "ScyllaDB said on Dec. 18 that a small number of customers were affected and that it had contacted each directly, and that for some of them it cannot rule out access to data. It said customers it has not contacted directly were found to have no evidence of compromise to their environment or data. It said existing clusters kept serving traffic during the portal outage. It revoked personal API tokens and reset portal and ScyllaDB University account passwords as a precaution, and as of Dec. 20, 16:34 UTC it had replaced all host keys and was replacing customer nodes across the platform. New account creation remained unavailable.",
+    "confirmed": "ScyllaDB confirmed unauthorized access, the reading of stored cluster credentials, and that it notified the Israeli National Cyber Directorate and the FBI and engaged external forensic specialists. It said its independent incident partner, NebuSec, believed the measures taken had blocked further access through the known entry points and found no evidence of active persistence in the control plane, with host-level analysis still under way as of Dec. 19. These statements are ScyllaDB's own and have not been independently verified.",
+    "unknown": "ScyllaDB has not said how the attacker first obtained access, who is responsible, how many customers are affected, or what data, if any, was taken from customer clusters. It has not said when new account creation will reopen. Its status page listed the incident as unresolved as of Dec. 20.",
+    "sources": [
+      {
+        "label": "ScyllaDB Cloud Status, Security Incident (updates Dec. 18 to Dec. 20, 2026)",
+        "url": "https://status.cloud.scylladb.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "Company statement",
+        "fact": "ScyllaDB said an unauthorized party reached its cloud control plane on Dec. 16 and 17 and read stored cluster credentials, and that it detected the activity Dec. 18, notified the FBI, and contacted affected customers.",
+        "source": {
+          "label": "ScyllaDB Cloud Status, Security Incident (updates Dec. 18 to Dec. 20, 2026)",
+          "url": "https://status.cloud.scylladb.com/"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "Company statement",
+        "fact": "ScyllaDB said its incident partner NebuSec believed containment measures blocked further access through known entry points, while the portal stayed offline for credential rotation.",
+        "source": {
+          "label": "ScyllaDB Cloud Status, Security Incident (updates Dec. 18 to Dec. 20, 2026)",
+          "url": "https://status.cloud.scylladb.com/"
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "Company statement",
+        "fact": "ScyllaDB said the portal and API were restored for existing customers with a required password reset, all host keys were replaced, customer nodes were being replaced, and new account creation stayed closed.",
+        "source": {
+          "label": "ScyllaDB Cloud Status, Security Incident (updates Dec. 18 to Dec. 20, 2026)",
+          "url": "https://status.cloud.scylladb.com/"
+        }
+      }
+    ]
+  },
+  {
     "id": "akamai-guardicore-environment-limited-unauthorized-access-december-2026",
     "date": "2026-12-20",
     "lastUpdated": "2026-12-21",
