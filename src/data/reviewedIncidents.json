@@ -1,5 +1,262 @@
 [
   {
+    "id": "abrigo-sageworks-analyst-platform-unauthorized-access-bank-customer-data-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Abrigo says an intruder accessed a lending software platform used by banks and credit unions",
+    "evidence": "Company-confirmed unauthorized access · Personal data may have been accessed · No national count",
+    "happened": "Abrigo, which provides software to financial institutions, said it detected suspicious activity in its Sageworks Analyst platform on Oct. 30, 2026, and shut the platform down. Its investigation found an unauthorized actor accessed the platform and may have accessed customer information between Oct. 10 and Oct. 29.",
+    "affected": "Information varies by person and may include name, Social Security number, address, date of birth and financial account information. Abrigo's filing covers 835 Iowa residents. A Texas Attorney General report lists 11,489 Texans.",
+    "confirmed": "The company confirmed unauthorized access to its platform, said it notified federal law enforcement, and began mailing letters on Dec. 18 with two years of credit monitoring. It said it has no indication of fraudulent misuse.",
+    "unknown": "Abrigo gave no national count and did not name the affected institutions. It has not said who was responsible.",
+    "sources": [
+      {
+        "label": "Abrigo (Banker's Toolbox), notice of data event to the Iowa Attorney General (Dec. 18, 2026)",
+        "url": "https://www.iowaattorneygeneral.gov/media/cms/12182026_Bankers_Toolbox_Inc_4A31983BC7710.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "Abrigo detected suspicious activity and shut down the platform.",
+        "source": {
+          "label": "Abrigo (Banker's Toolbox), notice of data event to the Iowa Attorney General (Dec. 18, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/12182026_Bankers_Toolbox_Inc_4A31983BC7710.pdf"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Company notice",
+        "fact": "Abrigo filed notices and began mailing letters.",
+        "source": {
+          "label": "Abrigo (Banker's Toolbox), notice of data event to the Iowa Attorney General (Dec. 18, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/12182026_Bankers_Toolbox_Inc_4A31983BC7710.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iso-claims-services-iix-insurance-agency-incident-driver-license-data-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Verisk unit iiX says an incident at an insurance agency it serves may have exposed driver's license data",
+    "evidence": "Company notice · Incident at a client agency · Data may have been accessed or acquired",
+    "happened": "Insurance Information Exchange (iiX), a unit of ISO Claims Services, said it identified suspicious activity from the environment of AALL Insurance Group Southwest on Oct. 30, 2026. It said the incident was limited to the agency and did not compromise iiX or other Verisk systems.",
+    "affected": "The company said name, driver's license number and date of birth may have been involved. Its notice lists 1,267 Rhode Island residents. A Texas Attorney General report lists 40,747 Texans.",
+    "confirmed": "The company said access credentials were deactivated and reissued, it ended its relationship with the agency, and it is offering 24 months of credit monitoring. It said it has no evidence of misuse.",
+    "unknown": "The agency's investigation was still open. The company has not confirmed that data was taken and gave no national count.",
+    "sources": [
+      {
+        "label": "ISO Claims Services (Insurance Information Exchange), consumer notice filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/SAMPLE%20CONSUMER%20NOTIFICATION%20-%20GENERAL.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "iiX identified suspicious activity from the agency's environment.",
+        "source": {
+          "label": "ISO Claims Services (Insurance Information Exchange), consumer notice filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/SAMPLE%20CONSUMER%20NOTIFICATION%20-%20GENERAL.pdf"
+        }
+      },
+      {
+        "date": "2026-11-17",
+        "kind": "Company notice",
+        "fact": "The company determined personal data may have been accessed or acquired.",
+        "source": {
+          "label": "ISO Claims Services (Insurance Information Exchange), consumer notice filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/SAMPLE%20CONSUMER%20NOTIFICATION%20-%20GENERAL.pdf"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "State filing",
+        "fact": "The consumer notice was filed with California.",
+        "source": {
+          "label": "ISO Claims Services (Insurance Information Exchange), consumer notice filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/SAMPLE%20CONSUMER%20NOTIFICATION%20-%20GENERAL.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sound-inpatient-physicians-employee-email-account-access-june-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Sound Physicians says an intruder accessed an employee email account holding patient and employee data",
+    "evidence": "Company-confirmed unauthorized access · One email account · Data may be in affected files",
+    "happened": "Sound Inpatient Physicians said an unauthorized party had access to one employee email account for less than four hours on June 15, 2026, and accessed emails and files in it.",
+    "affected": "The company said affected files may have included patient names, contact details, date of birth, health insurance, provider, dates of service, medication, treatment and diagnostic information. It sent separate letters to employees.",
+    "confirmed": "The company confirmed access to the account and its contents and said it secured the account and brought in outside experts.",
+    "unknown": "The notice gives no total count. It does not say who was responsible or that data was misused.",
+    "sources": [
+      {
+        "label": "Sound Inpatient Physicians, notice letter filed with the California Attorney General (Dec. 15, 2026)",
+        "url": "https://oag.ca.gov/system/files/Sound%20-%20California%20Notification.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-06-15",
+        "kind": "Company notice",
+        "fact": "An unauthorized party accessed one employee email account.",
+        "source": {
+          "label": "Sound Inpatient Physicians, notice letter filed with the California Attorney General (Dec. 15, 2026)",
+          "url": "https://oag.ca.gov/system/files/Sound%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "State filing",
+        "fact": "Notice letters were filed with California.",
+        "source": {
+          "label": "Sound Inpatient Physicians, notice letter filed with the California Attorney General (Dec. 15, 2026)",
+          "url": "https://oag.ca.gov/system/files/Sound%20-%20California%20Notification.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "whiting-turner-rival-onboarding-vendor-personal-data-event-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Whiting-Turner says data held by its onboarding software vendor may have been viewed or taken",
+    "evidence": "Company notice · Third-party vendor · Data may have been viewed or taken",
+    "happened": "The Whiting-Turner Contracting Company, based in Baltimore, said its onboarding software vendor Rival alerted it on Nov. 20, 2026, to suspicious activity involving Whiting-Turner information.",
+    "affected": "The company is notifying people whose personal information was in the data. The public sample letter redacts the data types.",
+    "confirmed": "Whiting-Turner said Rival's investigation confirmed that certain information in its software may have been viewed or taken without authorization.",
+    "unknown": "The public notice gives no count and does not say who was responsible.",
+    "sources": [
+      {
+        "label": "Whiting-Turner, notice of data event filed with the California Attorney General (Dec. 18, 2026)",
+        "url": "https://oag.ca.gov/system/files/The%20Whiting-Turner%20Contracting%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-20",
+        "kind": "Company notice",
+        "fact": "Rival alerted Whiting-Turner to suspicious activity.",
+        "source": {
+          "label": "Whiting-Turner, notice of data event filed with the California Attorney General (Dec. 18, 2026)",
+          "url": "https://oag.ca.gov/system/files/The%20Whiting-Turner%20Contracting%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "Whiting-Turner sent and filed notice letters.",
+        "source": {
+          "label": "Whiting-Turner, notice of data event filed with the California Attorney General (Dec. 18, 2026)",
+          "url": "https://oag.ca.gov/system/files/The%20Whiting-Turner%20Contracting%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "logan-university-network-unauthorized-access-may-2025-notices-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Logan University sends notices about May 2025 network access to files",
+    "evidence": "University-confirmed unauthorized access · Files accessed or acquired · Notices sent Dec. 2026",
+    "happened": "Logan University said it became aware of suspicious activity on its network around May 16, 2025. Its investigation found unauthorized access that day and that certain files were accessed or acquired.",
+    "affected": "The university is notifying people whose information was in the affected files. The public sample letter leaves the data types blank.",
+    "confirmed": "The university confirmed unauthorized access, said it reported the event to law enforcement and regulators, and is offering credit monitoring. It said it knows of no identity theft or fraud.",
+    "unknown": "The public notice gives no count and does not say who was responsible.",
+    "sources": [
+      {
+        "label": "Logan University, notice of data event filed with the California Attorney General (Dec. 17, 2026)",
+        "url": "https://oag.ca.gov/system/files/Logan%20University%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-05-16",
+        "kind": "University notice",
+        "fact": "Unauthorized access to university systems occurred.",
+        "source": {
+          "label": "Logan University, notice of data event filed with the California Attorney General (Dec. 17, 2026)",
+          "url": "https://oag.ca.gov/system/files/Logan%20University%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "State filing",
+        "fact": "The university dated and filed its notice.",
+        "source": {
+          "label": "Logan University, notice of data event filed with the California Attorney General (Dec. 17, 2026)",
+          "url": "https://oag.ca.gov/system/files/Logan%20University%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shortcut-ai-spreadsheet-unauthorized-access-offline-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Shortcut restores Teams service after unauthorized access took the AI spreadsheet tool offline",
+    "evidence": "Company-confirmed unauthorized access · Multi-week outage · Partial restoration",
+    "happened": "Shortcut, an AI spreadsheet tool, said it identified limited unauthorized access to parts of its systems on Dec. 4, 2026, and took the service offline the same day. On Dec. 21 it said Teams accounts were available again.",
+    "affected": "The company said its preliminary investigation indicates a very small fraction of stored files were involved. Pro individual accounts were still offline on Dec. 21.",
+    "confirmed": "The company said its forensic firm confirmed the access was contained, that it rebuilt key infrastructure and rotated credentials, and that this does not appear to be ransomware. It advised users to revoke connected keys and app access.",
+    "unknown": "The company has not said whose files were involved, how access was gained or who was responsible. The investigation is ongoing.",
+    "sources": [
+      {
+        "label": "Shortcut, security incident update (Dec. 21, 2026)",
+        "url": "https://shortcut.ai/security-update"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "kind": "Company update",
+        "fact": "Shortcut identified unauthorized access and went offline.",
+        "source": {
+          "label": "Shortcut, security incident update (Dec. 21, 2026)",
+          "url": "https://shortcut.ai/security-update"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company update",
+        "fact": "Teams access was restored. Pro accounts stayed offline.",
+        "source": {
+          "label": "Shortcut, security incident update (Dec. 21, 2026)",
+          "url": "https://shortcut.ai/security-update"
+        }
+      }
+    ]
+  },
+  {
     "id": "700credit-web-application-unauthorized-server-access-october-2026-texas-report",
     "date": "2026-11-27",
     "lastUpdated": "2026-12-22",
