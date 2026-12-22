@@ -15,8 +15,23 @@ const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost
 const category = 'coverage' in c && c.coverage === 'cross-border' ? 'Cross-border cyber incident' : c.topic === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident';
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.lastIndexOf(' ', 152))}…` : c.happened;
+const site = 'https://www.dal-x.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: c.title.length > 110 ? `${c.title.slice(0, c.title.lastIndexOf(' ', 107))}…` : c.title,
+  description,
+  datePublished: c.date,
+  dateModified: c.lastUpdated,
+  image: [`${site}/share/incidents/${c.id}.png`],
+  author: { '@type': 'Person', name: 'Kevin Moore', url: `${site}/about` },
+  publisher: { '@type': 'Organization', name: 'Jochanni Labs', url: `${site}/jochanni-labs` },
+  mainEntityOfPage: `${site}/cybersecurity/incidents/${c.id}/`,
+  isPartOf: { '@type': 'WebPage', name: 'U.S. Cybersecurity Updates', url: `${site}/cybersecurity/` },
+  citation: c.sources.map((s) => s.url),
+};
 ---
-<Base title={c.title} description={description} type="article" publishedDate={c.date} ogImage={`/share/incidents/${c.id}.png`} ogImageAlt={c.title} ogImageHeight={675}>
+<Base title={c.title} description={description} type="article" publishedDate={c.date} ogImage={`/share/incidents/${c.id}.png`} ogImageAlt={c.title} ogImageHeight={675} articleLd={articleLd}>
   <main class="container incident-page">
     <a class="incident-back" href={`/cybersecurity#${c.id}`}>← U.S. Cybersecurity Updates</a>
     <article>

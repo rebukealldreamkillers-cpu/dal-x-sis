@@ -12,6 +12,8 @@ interface Props {
   publishedDate?: string;
   keywords?: string;
   noindex?: boolean;
+  /** Replaces the generic Article JSON-LD on article pages. */
+  articleLd?: Record<string, unknown>;
 }
 
 const {
@@ -23,6 +25,7 @@ const {
   ogImageHeight = 630,
   publishedDate,
   noindex = false,
+  articleLd,
   keywords = 'Decision Governance, DAL-X, runtime authority, AI governance, trigger logic, authority routing, execution gating, decision records, audit evidence, consequential AI agent executions, AI execution governance, Jochanni Labs',
 } = Astro.props;
 
@@ -113,7 +116,9 @@ const isActive = (href: string) =>
     })} />
   )}
 
-  {type === 'article' && publishedDate && (
+  {articleLd && <script type="application/ld+json" set:html={JSON.stringify(articleLd).replace(/</g, '\u003c')} />}
+
+  {!articleLd && type === 'article' && publishedDate && (
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Article",
