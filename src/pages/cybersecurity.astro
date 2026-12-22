@@ -7,6 +7,7 @@ import CyberNumbers from '../components/CyberNumbers.astro';
 import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
 import CyberExplorer from '../components/CyberExplorer.astro';
+import CyberPageNav from '../components/CyberPageNav.astro';
 import reviewed from '../data/reviewedIncidents.json';
 const dates = reviewed.map((c) => c.date).sort();
 const datasetLd = {
@@ -51,6 +52,7 @@ import CyberSeverityScale from '../components/CyberSeverityScale.astro';
       <p class="cyber-updates-note">This page reports public disclosures. It is not live attack telemetry. How we review: <a href="#cyber-source-bank">sources and inclusion rules</a> · <a href="#the-numbers">how counts work</a> · <a href="#severity-scale">severity scale</a> · <a href="#state-coverage">state notice coverage</a></p>
       <CyberWeeklySignup showSample />
     </header>
+    <CyberPageNav />
     <CyberTicker />
     <CyberDailyBrief />
     <CyberNumbers />
