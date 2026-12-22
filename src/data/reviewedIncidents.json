@@ -1,5 +1,157 @@
 [
   {
+    "id": "tiger-data-popsql-unauthorized-access-saved-credentials-december-2026",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Tiger Data says an intruder reached PopSQL's production environment and decrypted some saved customer credentials",
+    "evidence": "Company-confirmed compromise · Saved credentials and keys accessed · PopSQL offline · Under investigation",
+    "happened": "Tiger Data said that on Dec. 19, 2026 an unauthorized party signed in to PopSQL, escalated its privileges, gained access to PopSQL's production environment and obtained credentials that let it reach additional systems. It said it removed the access and took PopSQL offline on Dec. 20.",
+    "affected": "Tiger Data listed saved data source credentials and AI provider API keys (some decrypted), sign-in tokens for connected services, saved queries that may contain credentials, and customer-provided credentials for Tiger Cloud metrics and logs exporters. It said it contacted customers that may have been impacted and advised them to rotate credentials. PopSQL remained offline.",
+    "confirmed": "The company confirmed the unauthorized access and that some credentials were decrypted. It said it has seen attempts to use some exporter credentials but no evidence they succeeded. These statements are the company's own and have not been independently verified.",
+    "unknown": "Tiger Data has not given a number of affected customers or said who is responsible. Its investigation is ongoing and it says the information may change.",
+    "sources": [
+      {
+        "label": "Tiger Data, Security incident affecting PopSQL and Tiger Cloud Integrations (status page, updated Dec. 21, 2026)",
+        "url": "https://status.tigerdata.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "kind": "Company statement",
+        "fact": "Tiger Data said an unauthorized party created accounts and signed in to PopSQL, then reached its production environment.",
+        "source": {
+          "label": "Tiger Data, Security incident affecting PopSQL and Tiger Cloud Integrations (status page, updated Dec. 21, 2026)",
+          "url": "https://status.tigerdata.com/"
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "Company statement",
+        "fact": "Tiger Data said it removed the unauthorized party's access and took PopSQL offline.",
+        "source": {
+          "label": "Tiger Data, Security incident affecting PopSQL and Tiger Cloud Integrations (status page, updated Dec. 21, 2026)",
+          "url": "https://status.tigerdata.com/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company update",
+        "fact": "Tiger Data published the scope found so far and customer steps.",
+        "source": {
+          "label": "Tiger Data, Security incident affecting PopSQL and Tiger Cloud Integrations (status page, updated Dec. 21, 2026)",
+          "url": "https://status.tigerdata.com/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ivanti-itsm-cloud-environments-suspended-security-incident-december-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Ivanti suspends its cloud IT service management environments to contain a security incident",
+    "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Customer data impact limited so far, per company",
+    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident.",
+    "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments.",
+    "confirmed": "Ivanti confirmed the incident, the suspension and the database access. It said it is aware of only a handful of customers whose data may have been impacted and has been in contact with them. It described an automated attack using AI tooling and said it does not believe a zero-day vulnerability is involved. These statements are the company's own and have not been independently verified.",
+    "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Its investigation is ongoing.",
+    "sources": [
+      {
+        "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
+        "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "kind": "Company statement",
+        "fact": "Ivanti recorded the first suspicious activity in one ITSM cloud environment.",
+        "source": {
+          "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "Company statement",
+        "fact": "Ivanti said it saw activity in additional environments and suspended ITSM cloud service.",
+        "source": {
+          "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company advisory",
+        "fact": "Ivanti published its advisory and told customers to rotate relevant credentials.",
+        "source": {
+          "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cromwell-public-schools-cybersecurity-incident-systems-offline-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Cromwell, Connecticut schools take systems offline after a cybersecurity incident",
+    "evidence": "District-acknowledged incident as reported · Systems offline as a precaution · Data impact not stated",
+    "happened": "Cromwell Public Schools identified a cybersecurity incident affecting parts of the district's technology network, WFSB reported on Dec. 21, citing a letter to families from Superintendent Mike Lucas.",
+    "affected": "The district took affected systems offline and restricted network access as a precaution. Lucas said the outage may affect families' ability to communicate with schools and reach some district resources. Emergency systems are online and the school day was to operate as normal.",
+    "confirmed": "The district said it hired legal counsel and a forensics firm, notified law enforcement and connected with the state. DAL-X read the letter through WFSB, not a district page.",
+    "unknown": "The district has not said what kind of incident it was, whether data was accessed, who is responsible or when systems will return.",
+    "sources": [
+      {
+        "label": "WFSB, Cromwell Public Schools reports cybersecurity incident affecting district network (Dec. 21, 2026), quoting Superintendent Mike Lucas's letter",
+        "url": "https://www.wfsb.com/2026/12/22/cromwell-public-schools-reports-cybersecurity-incident-affecting-district-network/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "District statement",
+        "fact": "Cromwell Public Schools told families it had identified a cybersecurity incident and taken affected systems offline.",
+        "source": {
+          "label": "WFSB, Cromwell Public Schools reports cybersecurity incident affecting district network (Dec. 21, 2026), quoting Superintendent Mike Lucas's letter",
+          "url": "https://www.wfsb.com/2026/12/22/cromwell-public-schools-reports-cybersecurity-incident-affecting-district-network/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "click-clickdimensions-platform-offline-unusual-activity-application-secrets-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Click, formerly ClickDimensions, takes its marketing platform offline to investigate unusual activity",
+    "evidence": "Company alert as reported · Platform offline as a precaution · Secret abuse reported by a security vendor",
+    "happened": "Click, a marketing automation platform formerly called ClickDimensions, said in an alert that it temporarily took its platform offline as a precaution while it investigates unusual activity, The Hacker News reported.",
+    "affected": "Click asked online customers to remove the client secret tied to the Click application registration in Microsoft Entra ID and not to create a new one in Click for now. It asked on-premises customers to change the service account password for the application.",
+    "confirmed": "Click confirmed the unusual activity and the precautionary shutdown. Security company Huntress separately said it observed unauthorized abuse of Click customer application secrets across 18 Microsoft 365 or Google Workspace tenants it monitors. That is Huntress's finding, not Click's. DAL-X read both through The Hacker News.",
+    "unknown": "Click has not said how the secrets were obtained, whether its own systems were breached, what data was reached or when the platform will return.",
+    "sources": [
+      {
+        "label": "The Hacker News, ClickDimensions Takes Platform Offline (Dec. 22, 2026), quoting Click's alert and Huntress",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "Company alert",
+        "fact": "Click said it took its platform offline to investigate unusual activity and asked customers to remove or change related secrets.",
+        "source": {
+          "label": "The Hacker News, ClickDimensions Takes Platform Offline (Dec. 22, 2026), quoting Click's alert and Huntress",
+          "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+        }
+      }
+    ]
+  },
+  {
     "id": "point32health-salesforce-enrollment-tool-vulnerability-privacy-incident-december-2026",
     "date": "2026-12-21",
     "lastUpdated": "2026-12-21",
@@ -1110,15 +1262,19 @@
   {
     "id": "au10tix-identity-verification-vendor-incident-coinbase-customers-december-2026",
     "date": "2026-11-25",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-21",
     "topic": "national-cyber",
-    "title": "AU10TIX identity verification breach: Coinbase says a small group of its customers was notified",
+    "title": "AU10TIX identity verification breach: Coinbase letters say names, ID numbers, birth dates and links to ID images were accessed",
     "evidence": "Vendor-confirmed unauthorized access · Customer data involved · Count not disclosed · Vendor third party",
     "happened": "AU10TIX, an identity verification provider, said it identified unauthorized access to identity verification data on Nov. 25, 2026. It said the attacker used legitimate verification links issued through one customer account, then exploited a platform vulnerability to reach information of a limited number of other customer organizations. On Dec. 18 Coinbase said it had notified a small group of its customers about the incident.",
-    "affected": "AU10TIX said the information involved varies by verification and that it is sharing findings with each affected organization. Coinbase said the incident involved some Coinbase customer data, as well as data associated with other AU10TIX clients, and that notices went directly to potentially affected customers.",
+    "affected": "AU10TIX said the information involved varies by verification and that it is sharing findings with each affected organization. Coinbase said the incident involved some Coinbase customer data, as well as data associated with other AU10TIX clients, and that notices went directly to potentially affected customers. Coinbase's notification letters, as quoted by BleepingComputer on Dec. 21, say the accessed information includes names, government ID details such as ID numbers and dates of birth, and links to ID images and photos customers submitted. BleepingComputer also reported that Coinbase told the Texas Attorney General that 17,382 Texans had data accessed; TechTarget reported it is unconfirmed whether that filing relates to this incident.",
     "confirmed": "AU10TIX confirmed the access, said it fixed the vulnerability within hours, and said an independent firm completed a forensic review and validated the fix. Coinbase said its own systems and customer funds remain secure, that no Social Security numbers, payment or bank information or login credentials were accessed, and that it stopped providing data to AU10TIX and moved to another provider. DAL-X read the Coinbase statement through Protos, which embeds the Coinbase Support post.",
-    "unknown": "Neither company has said how many people or organizations were affected or which data types were taken. AU10TIX has not named affected customers. Reports linking other firms to this incident are not confirmed by those firms or by AU10TIX and are not included here.",
+    "unknown": "Neither company has said how many people or organizations were affected in total. AU10TIX has not named affected customers. Coinbase said it is not aware of any misuse. Reports linking other firms to this incident are not confirmed by those firms or by AU10TIX and are not included here.",
     "sources": [
+      {
+        "label": "BleepingComputer, Coinbase discloses vendor data breach exposing KYC verification info (Dec. 21, 2026), quoting Coinbase's notice letters",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+      },
       {
         "label": "AU10TIX, Security Incident Update (Dec. 5, 2026)",
         "url": "https://www.au10tix.com/blog/security-incident-update/"
@@ -1154,6 +1310,15 @@
         "source": {
           "label": "Protos, Coinbase claims no SSNs were accessed in Au10tix breach (Dec. 18, 2026), embedding a Coinbase Support post",
           "url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company notice, as reported",
+        "fact": "Coinbase notice letters quoted by BleepingComputer said names, ID numbers, dates of birth and links to ID images were accessed on AU10TIX systems.",
+        "source": {
+          "label": "BleepingComputer, Coinbase discloses vendor data breach exposing KYC verification info (Dec. 21, 2026), quoting Coinbase's notice letters",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
         }
       }
     ]
