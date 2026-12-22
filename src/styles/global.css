@@ -1135,6 +1135,25 @@ footer {
 }
 .footer-social a:hover { color: var(--silver-faint); }
 
+/* Severity badges (U.S. Cybersecurity Updates) */
+.severity-badge {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-decoration: none;
+  white-space: nowrap;
+}
+a.severity-badge:hover { text-decoration: underline; }
+.severity-critical { color: #ff8a80; }
+.severity-high { color: #ffb74d; }
+.severity-medium { color: #e6d38a; }
+.severity-low { color: #b7b0aa; }
+
 /* ═══════════════════════════════════════════════════════════════
    404
    ═══════════════════════════════════════════════════════════════ */

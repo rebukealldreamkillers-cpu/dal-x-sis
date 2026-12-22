@@ -1,0 +1,22 @@
+---
+import { SEVERITY_SCALE } from '../data/incidentTags';
+---
+<section id="severity-scale" class="cyber-severity" aria-labelledby="severity-title">
+  <p class="overline">Reviewed coverage</p>
+  <h2 id="severity-title">How severity is assessed</h2>
+  <p>Severity is an editorial judgement from public reporting, not an official rating. It reflects what has been disclosed so far and can change as a case develops. New cases may appear briefly without a rating.</p>
+  <dl>
+    {SEVERITY_SCALE.map((s) => (
+      <div><dt><span class={`severity-badge severity-${s.level.toLowerCase()}`}>{s.level}</span></dt><dd>{s.meaning}</dd></div>
+    ))}
+  </dl>
+</section>
+<style is:global>
+.cyber-severity{margin-block:clamp(2rem,5vw,4rem);scroll-margin-top:1rem;min-width:0}
+.cyber-severity h2{margin:.2rem 0 .75rem}
+.cyber-severity p{max-width:76ch;line-height:1.55;color:#cdc2b9}
+.cyber-severity dl{margin:1rem 0 0;display:grid;gap:.6rem}
+.cyber-severity dl div{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.5rem 1rem;align-items:baseline;padding:.6rem 0;border-top:1px solid #3a2e27}
+.cyber-severity dd{margin:0;line-height:1.5}
+@media (max-width:480px){.cyber-severity dl div{grid-template-columns:1fr}}
+</style>
