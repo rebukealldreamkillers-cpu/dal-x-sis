@@ -6,13 +6,13 @@ if (root) init(root);
 function init(root) {
   const { cases, states: STATE_NAMES, buckets: BUCKETS, levels: LEVELS } = JSON.parse(root.querySelector('[data-cx-data]').textContent);
   const form = root.querySelector('[data-cx-filters]');
-  const FIELDS = ['q', 'state', 'sector', 'severity', 'data', 'type', 'window'];
-  const LABELS = { state: 'State', sector: 'Sector', severity: 'Severity', data: 'Customer data', type: 'Type', window: 'Updated', q: 'Search' };
+  const FIELDS = ['q', 'state', 'sector', 'severity', 'data', 'type', 'window', 'week'];
+  const LABELS = { state: 'State', sector: 'Sector', severity: 'Severity', data: 'Customer data', type: 'Type', window: 'Updated', q: 'Search', week: 'Week of' };
   const DATA_LABELS = { yes: 'Confirmed exposed', 'no-evidence': 'No evidence', unknown: 'Not established' };
   const TYPE_LABELS = { national: 'National cyber incident', ai: 'AI agent security' };
   const SEV_COLOR = { Critical: '#ff8a80', High: '#ffb74d', Medium: '#e6d38a', Low: '#b7b0aa' };
   const PAGE = 25;
-  const f = { q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', sort: 'updated' };
+  const f = { q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', sort: 'updated' };
   let limit = PAGE;
 
   // ── helpers ──────────────────────────────────────────────────────
@@ -34,6 +34,9 @@ function init(root) {
   const caseUrl = (id) => `/cybersecurity/incidents/${id}/`;
   const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
   const sevRank = (s) => (s ? LEVELS.indexOf(s) : 9);
+  // Weeks start Monday; dates are YYYY-MM-DD strings read as UTC noon.
+  const weekStart = (d) => { const t = new Date(`${d}T12:00:00Z`); t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); return t.toISOString().slice(0, 10); };
+  const addDays = (d, n) => new Date(Date.parse(`${d}T12:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
 
   function matches(c, skip = []) {
     if (f.q && !skip.includes('q')) {
@@ -46,6 +49,7 @@ function init(root) {
     if (f.data && !skip.includes('data') && c.data !== f.data) return false;
     if (f.type && !skip.includes('type') && c.type !== f.type) return false;
     if (f.window && !skip.includes('window') && c.updated < daysAgo(Number(f.window))) return false;
+    if (f.week && !skip.includes('week') && weekStart(c.date) !== f.week) return false;
     return true;
   }
 
@@ -83,6 +87,7 @@ function init(root) {
     renderKpis(hits);
     renderMap();
     renderPanel();
+    renderWeeks();
     renderMatrix();
     renderResults(hits);
   }
@@ -92,7 +97,7 @@ function init(root) {
     const on = FIELDS.filter((k) => f[k]);
     el.hidden = !on.length;
     el.replaceChildren(...(on.length ? ['Filtered by: ', ...on.map((k) => {
-      const v = k === 'state' ? STATE_NAMES[f[k]] : k === 'data' ? DATA_LABELS[f[k]] : k === 'type' ? TYPE_LABELS[f[k]] : k === 'window' ? `last ${f[k]} days` : f[k];
+      const v = k === 'state' ? STATE_NAMES[f[k]] : k === 'data' ? DATA_LABELS[f[k]] : k === 'type' ? TYPE_LABELS[f[k]] : k === 'window' ? `last ${f[k]} days` : k === 'week' ? fmt(f[k]) : f[k];
       return h('button', { type: 'button', onclick: () => set({ [k]: '' }), 'aria-label': `Remove ${LABELS[k]} filter` }, `${LABELS[k]}: ${v} ✕`);
     })] : []));
   }
@@ -177,6 +182,40 @@ function init(root) {
         counts.length ? h('ol', {}, counts.slice(0, 8).map(([code, n]) => h('li', {}, h('button', { type: 'button', class: 'cx-linkish', onclick: () => set({ state: code }) }, STATE_NAMES[code]), ` ${n}`))) : h('p', {}, 'No cases match the current filters.'),
       );
     }
+  }
+
+  function renderWeeks() {
+    const box = root.querySelector('[data-cx-weeks]');
+    const NS = 'http://www.w3.org/2000/svg';
+    const s = (tag, attrs = {}, ...kids) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v); el.append(...kids.flat().filter((k) => k != null)); return el; };
+    const last = weekStart(today);
+    const weeks = Array.from({ length: 16 }, (_, i) => addDays(last, (i - 15) * 7));
+    const list = cases.filter((c) => matches(c, ['week']));
+    const byWeek = Object.fromEntries(weeks.map((w) => [w, LEVELS.map((l) => [l, 0]).concat([['Unrated', 0]])]));
+    for (const c of list) { const row = byWeek[weekStart(c.date)]; if (row) row.find(([l]) => l === (c.severity || 'Unrated'))[1]++; }
+    const totals = weeks.map((w) => byWeek[w].reduce((n, [, v]) => n + v, 0));
+    const max = Math.max(4, ...totals);
+    const W = 800, H = 230, L = 34, B = 30, T = 14, bw = (W - L) / weeks.length;
+    const y = (v) => H - B - ((H - B - T) * v) / max;
+    const ticks = [0, Math.round(max / 2), max];
+    const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': 'Reviewed cases by week of first disclosure' },
+      ticks.map((t) => s('g', {}, s('line', { x1: L, x2: W, y1: y(t), y2: y(t), stroke: '#3a2e27' }), s('text', { x: L - 6, y: y(t) + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#bfb2a8' }, String(t)))),
+      weeks.map((w, i) => {
+        const x = L + i * bw, segs = []; let acc = 0;
+        for (const [l, v] of byWeek[w]) { if (!v) continue; segs.push(s('rect', { x: x + bw * 0.18, width: bw * 0.64, y: y(acc + v), height: y(acc) - y(acc + v), fill: SEV_COLOR[l] ?? '#7d6a5f', rx: 2 })); acc += v; }
+        const g = s('g', { class: `cx-week${f.week === w ? ' is-on' : ''}`, tabindex: 0, role: 'button', 'aria-pressed': String(f.week === w), 'aria-label': `Week of ${fmt(w)}: ${plural(totals[i], 'case')}` },
+          s('rect', { class: 'cx-week-bg', x: x + 2, y: T - 6, width: bw - 4, height: H - B - T + 6, fill: 'transparent', rx: 4 }),
+          segs,
+          totals[i] ? s('text', { x: x + bw / 2, y: y(totals[i]) - 4, 'text-anchor': 'middle', 'font-size': 11, fill: '#f4f0ec' }, String(totals[i])) : null,
+          i % 2 === 1 || weeks.length < 10 ? s('text', { x: x + bw / 2, y: H - 10, 'text-anchor': 'middle', 'font-size': 11, fill: '#bfb2a8' }, fmt(w).replace(/, d{4}$/, '')) : null,
+          s('title', {}, `Week of ${fmt(w)}: ${byWeek[w].filter(([, v]) => v).map(([l, v]) => `${l} ${v}`).join(', ') || 'no cases'}`));
+        const pick = () => toggle('week', w);
+        g.addEventListener('click', pick);
+        g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+        return g;
+      }));
+    const older = list.filter((c) => weekStart(c.date) < weeks[0]).length;
+    box.replaceChildren(svg, h('p', { class: 'cx-note' }, older ? `${plural(older, 'matching case')} first disclosed before ${fmt(weeks[0])} ${older === 1 ? 'is' : 'are'} not shown in the chart but stay in the list below.` : ''));
   }
 
   function renderMatrix() {
@@ -288,7 +327,7 @@ function init(root) {
     else set({ [k]: e.target.value });
   });
   root.querySelector('[data-cx-sort]').addEventListener('change', (e) => set({ sort: e.target.value }));
-  root.querySelector('[data-cx-reset]').addEventListener('click', () => set({ q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', sort: 'updated' }));
+  root.querySelector('[data-cx-reset]').addEventListener('click', () => set({ q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', sort: 'updated' }));
   root.querySelector('[data-cx-csv]').addEventListener('click', downloadCsv);
   root.querySelector('[data-cx-copy]').addEventListener('click', async () => {
     const status = root.querySelector('[data-cx-status]');
