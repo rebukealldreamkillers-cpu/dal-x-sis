@@ -8,6 +8,7 @@ import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
 import CyberNationalList from '../components/CyberNationalList.astro';
 import CyberWeeklySignup from '../components/CyberWeeklySignup.astro';
+import CyberActivityLog from '../components/CyberActivityLog.astro';
 import CyberSeverityScale from '../components/CyberSeverityScale.astro';
 ---
 <Base title="U.S. Cybersecurity Updates" description="National cyber incident reporting and a searchable archive of public breach notices and federal advisories.">
@@ -37,6 +38,7 @@ import CyberSeverityScale from '../components/CyberSeverityScale.astro';
     <CyberDailyBrief />
     <CyberNumbers />
     <section class="national" aria-labelledby="national-title"><p class="overline">Reviewed coverage</p><h2 id="national-title">National incidents</h2><p>The 10 reviewed cases with the most recent material developments. New public reports appear in the ticker while verification is underway. This list refreshes as reviewed cases are published. Earlier cases remain in <a href="#cyber-archive-title">Browse the reports</a>.</p><div class="national-filter" role="group" aria-label="Filter reviewed incidents" data-national-filter hidden><button type="button" aria-pressed="true" data-topic="">All</button><button type="button" aria-pressed="false" data-topic="national-cyber">National cyber incidents</button><button type="button" aria-pressed="false" data-topic="ai-agent-security">AI agent security</button><button type="button" aria-pressed="false" data-recent="14">Updated in last 14 days</button></div><p data-national-freshness>Checking for newly reviewed cases.</p><CyberNationalList /></section>
+    <CyberActivityLog />
     <CyberArchive />
     <StateCoverage />
     <CyberSourceBank />
