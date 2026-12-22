@@ -14,7 +14,7 @@ const category = 'coverage' in c && c.coverage === 'cross-border' ? 'Cross-borde
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.lastIndexOf(' ', 152))}…` : c.happened;
 ---
-<Base title={c.title} description={description} type="article" publishedDate={c.date}>
+<Base title={c.title} description={description} type="article" publishedDate={c.date} ogImage={`/share/incidents/${c.id}.png`} ogImageAlt={c.title} ogImageHeight={675}>
   <main class="container incident-page">
     <a class="incident-back" href={`/cybersecurity#${c.id}`}>← U.S. Cybersecurity Updates</a>
     <article>
