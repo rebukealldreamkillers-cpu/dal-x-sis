@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import CyberWeeklySignup from '../../../components/CyberWeeklySignup.astro';
 import SeverityBadge from '../../../components/SeverityBadge.astro';
+import { getAuthorityLens, LENS_CONTROLS } from '../../../data/authorityLens';
 import reviewed from '../../../data/reviewedIncidents.json';
 
 export function getStaticPaths() {
@@ -9,6 +10,7 @@ export function getStaticPaths() {
 }
 
 const { c } = Astro.props;
+const lens = getAuthorityLens(c.id);
 const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost\.com|bloomberg\.com|ft\.com|reuters\.com|forbes\.com)$/.test(new URL(url).hostname) ? ' (may require subscription)' : '';
 const category = 'coverage' in c && c.coverage === 'cross-border' ? 'Cross-border cyber incident' : c.topic === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident';
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -30,6 +32,15 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
         <div><dt>Who confirmed it</dt><dd>{c.confirmed}</dd></div>
         <div><dt>What is still unknown</dt><dd>{c.unknown}</dd></div>
       </dl>
+      {lens && (
+        <section class="incident-lens" aria-labelledby="lens-title">
+          <p class="incident-lens-label">Jochanni Labs analysis</p>
+          <h2 id="lens-title">Where authority applies</h2>
+          <p>{lens.text}</p>
+          <p class="incident-lens-control">Control: <a href={`/dal-x#${lens.control}`}>{LENS_CONTROLS[lens.control]}</a> · <a href="/decision-governance">What is Decision Governance?</a></p>
+          <p class="incident-lens-note">This is analysis by Jochanni Labs, not a statement by the organization involved.</p>
+        </section>
+      )}
       <section aria-labelledby="timeline-title">
         <h2 id="timeline-title">How this story developed</h2>
         <ol class="incident-timeline">
@@ -58,6 +69,12 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
   .incident-severity{margin:0 0 1.5rem}
   .incident-severity:empty{display:none}
   .incident-brief{margin:0 0 2rem}
+  .incident-lens{margin:0 0 2rem;padding:1.1rem 1.25rem;border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;background:#201916}
+  .incident-lens h2{margin:.15rem 0 .5rem}
+  .incident-lens p{margin:.4rem 0;line-height:1.6}
+  .incident-lens-label{font:.72rem/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#f1a373}
+  .incident-lens-control{font-size:.9rem}
+  .incident-lens-note{font-size:.8rem;color:#c9b9ae}
   .incident-brief div{padding:.9rem 0;border-top:1px solid #3a2e27}
   .incident-brief dt{font-weight:700;margin-bottom:.3rem}
   .incident-brief dd{margin:0;line-height:1.6}
