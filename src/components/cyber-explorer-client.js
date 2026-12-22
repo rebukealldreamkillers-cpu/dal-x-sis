@@ -4,15 +4,15 @@ const root = document.querySelector('[data-cx]');
 if (root) init(root);
 
 function init(root) {
-  const { cases, states: STATE_NAMES, buckets: BUCKETS, levels: LEVELS } = JSON.parse(root.querySelector('[data-cx-data]').textContent);
+  const { cases, states: STATE_NAMES, buckets: BUCKETS, levels: LEVELS, groups: GROUPS } = JSON.parse(root.querySelector('[data-cx-data]').textContent);
   const form = root.querySelector('[data-cx-filters]');
-  const FIELDS = ['q', 'state', 'sector', 'severity', 'data', 'type', 'window', 'week'];
-  const LABELS = { state: 'State', sector: 'Sector', severity: 'Severity', data: 'Customer data', type: 'Type', window: 'Updated', q: 'Search', week: 'Week of' };
+  const FIELDS = ['q', 'state', 'sector', 'severity', 'data', 'type', 'window', 'week', 'group'];
+  const LABELS = { state: 'State', sector: 'Sector', severity: 'Severity', data: 'Customer data', type: 'Type', window: 'Updated', q: 'Search', week: 'Week of', group: 'Connection' };
   const DATA_LABELS = { yes: 'Confirmed exposed', 'no-evidence': 'No evidence', unknown: 'Not established' };
   const TYPE_LABELS = { national: 'National cyber incident', ai: 'AI agent security' };
   const SEV_COLOR = { Critical: '#ff8a80', High: '#ffb74d', Medium: '#e6d38a', Low: '#b7b0aa' };
   const PAGE = 25;
-  const f = { q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', sort: 'updated' };
+  const f = { q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', group: '', sort: 'updated' };
   let limit = PAGE;
 
   // ── helpers ──────────────────────────────────────────────────────
@@ -34,6 +34,9 @@ function init(root) {
   const caseUrl = (id) => `/cybersecurity/incidents/${id}/`;
   const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
   const sevRank = (s) => (s ? LEVELS.indexOf(s) : 9);
+  const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const groupBySlug = Object.fromEntries((GROUPS ?? []).map((g) => [slug(g.name), g]));
+  const byId = Object.fromEntries(cases.map((c) => [c.id, c]));
   // Weeks start Monday; dates are YYYY-MM-DD strings read as UTC noon.
   const weekStart = (d) => { const t = new Date(`${d}T12:00:00Z`); t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); return t.toISOString().slice(0, 10); };
   const addDays = (d, n) => new Date(Date.parse(`${d}T12:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
@@ -50,6 +53,7 @@ function init(root) {
     if (f.type && !skip.includes('type') && c.type !== f.type) return false;
     if (f.window && !skip.includes('window') && c.updated < daysAgo(Number(f.window))) return false;
     if (f.week && !skip.includes('week') && weekStart(c.date) !== f.week) return false;
+    if (f.group && !skip.includes('group') && !groupBySlug[f.group]?.ids.includes(c.id)) return false;
     return true;
   }
 
@@ -58,6 +62,7 @@ function init(root) {
     const p = new URLSearchParams(location.search);
     for (const k of [...FIELDS, 'sort']) if (p.has(k)) f[k] = p.get(k);
     if (f.state && !STATE_NAMES[f.state]) f.state = '';
+    if (f.group && !groupBySlug[f.group]) f.group = '';
   }
   function writeUrl() {
     const p = new URLSearchParams(location.search);
@@ -88,6 +93,7 @@ function init(root) {
     renderMap();
     renderPanel();
     renderWeeks();
+    renderGroups();
     renderMatrix();
     renderResults(hits);
   }
@@ -97,7 +103,7 @@ function init(root) {
     const on = FIELDS.filter((k) => f[k]);
     el.hidden = !on.length;
     el.replaceChildren(...(on.length ? ['Filtered by: ', ...on.map((k) => {
-      const v = k === 'state' ? STATE_NAMES[f[k]] : k === 'data' ? DATA_LABELS[f[k]] : k === 'type' ? TYPE_LABELS[f[k]] : k === 'window' ? `last ${f[k]} days` : k === 'week' ? fmt(f[k]) : f[k];
+      const v = k === 'state' ? STATE_NAMES[f[k]] : k === 'data' ? DATA_LABELS[f[k]] : k === 'type' ? TYPE_LABELS[f[k]] : k === 'window' ? `last ${f[k]} days` : k === 'week' ? fmt(f[k]) : k === 'group' ? (groupBySlug[f[k]]?.name ?? f[k]) : f[k];
       return h('button', { type: 'button', onclick: () => set({ [k]: '' }), 'aria-label': `Remove ${LABELS[k]} filter` }, `${LABELS[k]}: ${v} ✕`);
     })] : []));
   }
@@ -207,7 +213,7 @@ function init(root) {
           s('rect', { class: 'cx-week-bg', x: x + 2, y: T - 6, width: bw - 4, height: H - B - T + 6, fill: 'transparent', rx: 4 }),
           segs,
           totals[i] ? s('text', { x: x + bw / 2, y: y(totals[i]) - 4, 'text-anchor': 'middle', 'font-size': 11, fill: '#f4f0ec' }, String(totals[i])) : null,
-          i % 2 === 1 || weeks.length < 10 ? s('text', { x: x + bw / 2, y: H - 10, 'text-anchor': 'middle', 'font-size': 11, fill: '#bfb2a8' }, fmt(w).replace(/, d{4}$/, '')) : null,
+          i % 2 === 1 || weeks.length < 10 ? s('text', { x: x + bw / 2, y: H - 10, 'text-anchor': 'middle', 'font-size': 11, fill: '#bfb2a8' }, fmt(w).replace(/, \d{4}$/, '')) : null,
           s('title', {}, `Week of ${fmt(w)}: ${byWeek[w].filter(([, v]) => v).map(([l, v]) => `${l} ${v}`).join(', ') || 'no cases'}`));
         const pick = () => toggle('week', w);
         g.addEventListener('click', pick);
@@ -216,6 +222,68 @@ function init(root) {
       }));
     const older = list.filter((c) => weekStart(c.date) < weeks[0]).length;
     box.replaceChildren(svg, h('p', { class: 'cx-note' }, older ? `${plural(older, 'matching case')} first disclosed before ${fmt(weeks[0])} ${older === 1 ? 'is' : 'are'} not shown in the chart but stay in the list below.` : ''));
+  }
+
+  // Short organization label for a case node, taken from the start of its title.
+  function shortName(title) {
+    let t = title.replace(/\s*\([^)]*\)/g, '');
+    if (/^Reuters:/.test(t)) t = t.replace(/^Reuters:\s*/, '');
+    t = t.split(/:|;|,| says | reports | confirms | takes | tells | discloses | notifies | investigates | details | keeps | mails | suspends | acknowledges | restricts | quarantines | blocked | respond | hit /)[0].trim();
+    return t;
+  }
+  function wrapLabel(text, max = 15) {
+    const lines = []; let line = '';
+    for (const w of text.split(' ')) {
+      if ((line ? `${line} ${w}` : w).length <= max) { line = line ? `${line} ${w}` : w; continue; }
+      if (line) lines.push(line);
+      line = w;
+      if (lines.length === 2) break;
+    }
+    if (line && lines.length < 2) lines.push(line);
+    if (lines.join(' ').length < text.length) lines[lines.length - 1] = `${lines[lines.length - 1].replace(/[\s,.;:]+$/, '')}…`;
+    return lines;
+  }
+
+  function renderGroups() {
+    const box = root.querySelector('[data-cx-groups]');
+    if (!box || !GROUPS?.length) return;
+    const NS = 'http://www.w3.org/2000/svg';
+    const s = (tag, attrs = {}, ...kids) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v); el.append(...kids.flat().filter((k) => k != null)); return el; };
+    const W = 420, H = 270, cx = W / 2, cy = H / 2, R = 82;
+    box.replaceChildren(...GROUPS.map((g) => {
+      const key = slug(g.name), on = f.group === key;
+      const members = g.ids.map((id) => byId[id]).filter(Boolean);
+      const inView = members.filter((c) => matches(c, ['group']));
+      const pick = () => toggle('group', key);
+      const nodes = members.map((c, i) => {
+        const a = -Math.PI / 2 + (2 * Math.PI * i) / members.length;
+        const x = cx + R * Math.cos(a), y = cy + R * Math.sin(a);
+        const cos = Math.cos(a), sin = Math.sin(a);
+        const anchor = cos > 0.25 ? 'start' : cos < -0.25 ? 'end' : 'middle';
+        const lx = cx + (R + 15) * cos, lines = wrapLabel(shortName(c.title));
+        const ly = cy + (R + 15) * sin + (sin > 0.25 ? 10 : sin < -0.25 ? -4 - (lines.length - 1) * 16 : 5 - ((lines.length - 1) * 16) / 2);
+        return s('a', { href: caseUrl(c.id), class: inView.includes(c) ? null : 'is-out', 'aria-label': c.title },
+          s('line', { x1: cx, y1: cy, x2: x, y2: y, stroke: '#594031', 'stroke-width': 1.5 }),
+          s('circle', { cx: x, cy: y, r: 10, fill: SEV_COLOR[c.severity] ?? '#7d6a5f', stroke: '#1c1917', 'stroke-width': 2 }),
+          s('text', { x: lx, y: ly, 'text-anchor': anchor, 'font-size': 15, fill: '#e6dbd2' }, lines.map((l, j) => s('tspan', { x: lx, dy: j ? 16 : 0 }, l))),
+          s('title', {}, `${c.title}${c.severity ? ` (${c.severity})` : ''}`));
+      });
+      // Draw spokes under every node: lines first, then the hub, then circles and labels.
+      const spokes = nodes.map((n) => n.querySelector('line'));
+      spokes.forEach((l) => l.remove());
+      const hub = s('g', { role: 'button', tabindex: 0, 'aria-pressed': String(on), 'aria-label': `Filter to ${g.name}`, style: 'cursor:pointer' },
+        s('circle', { cx, cy, r: 30, fill: on ? '#f29a5f' : '#3a2a22', stroke: '#f29a5f', 'stroke-width': 2 }),
+        s('text', { x: cx, y: cy + 6, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: on ? '#1a120d' : '#f4f0ec' }, String(members.length)),
+        s('title', {}, `Filter to ${g.name}`));
+      hub.addEventListener('click', pick);
+      hub.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+      const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': `${g.name}: ${plural(members.length, 'case')}` }, spokes, nodes, hub);
+      return h('article', { class: `cx-group${on ? ' is-on' : ''}` },
+        h('p', { class: 'cx-group-kind' }, g.kind),
+        h('h4', {}, h('button', { type: 'button', onclick: pick, 'aria-pressed': String(on) }, g.name)),
+        svg,
+        h('p', { class: 'cx-group-count' }, `${plural(members.length, 'case')}${inView.length !== members.length ? ` · ${inView.length} match the current filters` : ''}`));
+    }));
   }
 
   function renderMatrix() {
@@ -327,7 +395,7 @@ function init(root) {
     else set({ [k]: e.target.value });
   });
   root.querySelector('[data-cx-sort]').addEventListener('change', (e) => set({ sort: e.target.value }));
-  root.querySelector('[data-cx-reset]').addEventListener('click', () => set({ q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', sort: 'updated' }));
+  root.querySelector('[data-cx-reset]').addEventListener('click', () => set({ q: '', state: '', sector: '', severity: '', data: '', type: '', window: '', week: '', group: '', sort: 'updated' }));
   root.querySelector('[data-cx-csv]').addEventListener('click', downloadCsv);
   root.querySelector('[data-cx-copy]').addEventListener('click', async () => {
     const status = root.querySelector('[data-cx-status]');

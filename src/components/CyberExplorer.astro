@@ -5,7 +5,7 @@
 import reviewed from '../data/reviewedIncidents.json';
 import { getIncidentTags, SECTORS, SEVERITY_SCALE } from '../data/incidentTags';
 import { getAuthorityLens } from '../data/authorityLens';
-import { getRelatedGroups } from '../data/relatedCases';
+import { getRelatedGroups, RELATED_GROUPS } from '../data/relatedCases';
 import { BUCKETS, STATE_NAMES } from '../data/stateCounts';
 import { STATE_SHAPES, CALLOUT_STATES, US_WIDTH, US_HEIGHT } from '../data/usMap';
 import { indexUrl } from '../data/caseIndex';
@@ -24,7 +24,7 @@ const cases = reviewed.map((c) => {
     related: getRelatedGroups(c.id).map((g) => ({ name: g.name, cases: g.ids.filter((id) => id !== c.id && titles[id]).map((id) => [id, titles[id]]) })),
   };
 });
-const payload = JSON.stringify({ cases, states: STATE_NAMES, buckets: BUCKETS, levels: SEVERITY_SCALE.map((s) => s.level) }).replace(/</g, '\\u003c');
+const payload = JSON.stringify({ cases, states: STATE_NAMES, buckets: BUCKETS, levels: SEVERITY_SCALE.map((s) => s.level), groups: RELATED_GROUPS.map((g) => ({ ...g, ids: g.ids.filter((id) => titles[id]) })).filter((g) => g.ids.length > 1) }).replace(/</g, '\\u003c');
 const LEVELS = SEVERITY_SCALE.map((s) => s.level);
 const sectorsPresent = SECTORS.filter((s) => cases.some((c) => c.sector === s));
 const statesPresent = Object.entries(STATE_NAMES).filter(([code]) => cases.some((c) => c.states.includes(code))).sort((a, b) => a[1].localeCompare(b[1]));
@@ -107,6 +107,10 @@ for (const code of [...CALLOUT_STATES].sort((a, b) => byCode[a].cy - byCode[b].c
   <h3 class="cx-h3">By sector and severity</h3>
   <p class="cx-note">Counts follow the current filters. Click a sector, a severity heading or a cell to filter by it. Severity follows the <a href="#severity-scale">published scale</a>.</p>
   <div class="cx-matrix-wrap"><table class="cx-matrix" data-cx-matrix></table></div>
+
+  <h3 class="cx-h3">Connections</h3>
+  <p class="cx-note">Cases linked by a shared vendor, flaw, campaign or organization. Click a group to filter everything to its cases, or a case to open it. Cases outside the current filters are faded.</p>
+  <div class="cx-groups" data-cx-groups></div>
 
   <div class="cx-results-head">
     <h3 class="cx-h3" data-cx-results-title>Cases</h3>
@@ -203,6 +207,18 @@ for (const code of [...CALLOUT_STATES].sort((a, b) => byCode[a].cy - byCode[b].c
 .cx-weeks .cx-week{cursor:pointer;outline:none}
 .cx-weeks .cx-week:hover .cx-week-bg,.cx-weeks .cx-week:focus-visible .cx-week-bg{fill:#2a221e}
 .cx-weeks .cx-week.is-on .cx-week-bg{fill:#3a2a22;stroke:#f4f0ec;stroke-width:1.5}
+.cx-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:.75rem;margin-top:.6rem}
+.cx-group{background:#1c1917;border:1px solid #463730;border-radius:.5rem;padding:.75rem .85rem;min-width:0}
+.cx-group.is-on{border-color:#f4f0ec;box-shadow:0 0 0 1px #f4f0ec inset}
+.cx-group-kind{font:.7rem/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#f1a373;margin:0}
+.cx-group h4{margin:.15rem 0 .3rem;font-size:1rem;line-height:1.3}
+.cx .cx-group h4 button{background:none;border:0;min-height:0;padding:0;color:#f4f0ec;font:inherit;text-align:left;text-decoration:underline;text-decoration-color:#594031;text-underline-offset:.2em;cursor:pointer}
+.cx-group svg{display:block;width:100%;height:auto;font-family:'Barlow',system-ui,sans-serif}
+.cx-group svg a{cursor:pointer}
+.cx-group svg a:hover circle,.cx-group svg a:focus circle{stroke:#f4f0ec;stroke-width:2}
+.cx-group svg a:hover text,.cx-group svg a:focus text{fill:#fff;text-decoration:underline}
+.cx-group .is-out{opacity:.25}
+.cx-group-count{font-size:.8rem;color:#cdc2b9;margin:.2rem 0 0}
 .cx-more{margin-top:.75rem}
 .cx button.severity-badge{min-height:0;background:transparent!important;border:1px solid currentColor;border-radius:999px;padding:0 .5rem;font:600 .7rem/1.6 var(--font-mono,ui-monospace),monospace}
 .cx button.severity-badge:hover{text-decoration:underline}
