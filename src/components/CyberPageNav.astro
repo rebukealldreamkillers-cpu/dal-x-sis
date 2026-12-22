@@ -1,0 +1,82 @@
+---
+// Navigation for the U.S. Cybersecurity Updates page: an overview of every section with what it holds,
+// and a bar that stays at the top while scrolling and marks the section in view.
+const SECTIONS = [
+  { href: '#cyber-ticker-title', short: 'Latest reports', label: 'Latest public reports', description: 'Breaking U.S. cyber incident headlines from news outlets, captured as they publish.' },
+  { href: '#daily-brief-title', short: 'Last 30 days', label: 'What changed in the last 30 days', description: 'A rolling briefing of the month’s notable disclosures and developments.' },
+  { href: '#the-numbers', short: 'Numbers', label: 'The numbers', description: 'Weekly volumes of reviewed cases and public records, with a downloadable table.' },
+  { href: '#national-title', short: 'Newest cases', label: 'Newest reviewed cases', description: 'The 10 reviewed cases with the latest developments, each with a full briefing.' },
+  { href: '#activity-log', short: 'Activity log', label: 'Activity log', description: 'Day by day: which cases were added or updated.' },
+  { href: '#cyber-archive-title', short: 'Search records', label: 'Browse the reports', description: 'Search breach notices, SEC filings, advisories and past breaking reports by date.' },
+  { href: '#explore', short: 'Explore cases', label: 'Explore reviewed cases', description: 'Filter all reviewed cases by state, sector, severity and week. Map, timeline and connections.' },
+  { href: '#state-coverage', short: 'State notices', label: 'State breach notice coverage', description: 'Official breach notice sources for all 50 states and DC, and how current each one is.' },
+  { href: '#cyber-source-bank', short: 'Sources', label: 'Sources and coverage', description: 'Where the reporting comes from and the rules for what counts as a reviewed case.' },
+  { href: '#severity-scale', short: 'Severity scale', label: 'How severity is assessed', description: 'The four severity levels and what each one means.' },
+];
+---
+<nav class="cpn-overview" aria-labelledby="cpn-title">
+  <h2 id="cpn-title">On this page</h2>
+  <ol>
+    {SECTIONS.map((s, i) => (
+      <li><a href={s.href}><span class="cpn-num">{String(i + 1).padStart(2, '0')}</span><strong>{s.label}</strong><span>{s.description}</span></a></li>
+    ))}
+  </ol>
+</nav>
+
+<nav class="cpn-bar" aria-label="Jump to a section" data-cpn-bar>
+  <ul>
+    <li><a href="#top" data-cpn-top>↑ Top</a></li>
+    {SECTIONS.map((s) => <li><a href={s.href} data-cpn-link>{s.short}</a></li>)}
+  </ul>
+</nav>
+
+<script>
+  // Mark the section currently in view and keep its link visible in the bar.
+  const bar = document.querySelector<HTMLElement>('[data-cpn-bar]');
+  if (bar) {
+    const links = [...bar.querySelectorAll<HTMLAnchorElement>('[data-cpn-link]')];
+    const targets = links.map((a) => document.querySelector<HTMLElement>(a.getAttribute('href')!));
+    let current: HTMLAnchorElement | null = null;
+    let queued = false;
+    const update = () => {
+      queued = false;
+      // Sections land about 84px from the top (scroll padding plus their own margin), so count anything within 120px.
+      const offset = bar.getBoundingClientRect().bottom + 72;
+      let active: HTMLAnchorElement | null = null;
+      targets.forEach((t, i) => { if (t && t.getBoundingClientRect().top <= offset) active = links[i]; });
+      if (active === current) return;
+      current?.removeAttribute('aria-current');
+      current = active;
+      if (current) {
+        current.setAttribute('aria-current', 'true');
+        const ul = bar.querySelector('ul')!;
+        const l = current.offsetLeft, r = l + current.offsetWidth;
+        if (l < ul.scrollLeft || r > ul.scrollLeft + ul.clientWidth) ul.scrollTo({ left: l - 40, behavior: 'smooth' });
+      }
+    };
+    addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('resize', update);
+    update();
+  }
+</script>
+
+<style is:global>
+html{scroll-padding-top:4.25rem}
+.cpn-overview{margin:2rem 0 1.25rem}
+.cpn-overview h2{font-size:1.25rem;margin:0 0 .75rem}
+.cpn-overview ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:.6rem}
+.cpn-overview a{display:grid;grid-template-columns:auto 1fr;gap:.15rem .6rem;height:100%;padding:.75rem .9rem;background:#1c1917;border:1px solid #463730;border-radius:.45rem;text-decoration:none;color:#f4f0ec;transition:border-color .12s,background .12s}
+.cpn-overview a:hover,.cpn-overview a:focus-visible{border-color:#f1a373;background:#221c19}
+.cpn-overview a:focus-visible{outline:2px solid #f1a373;outline-offset:2px}
+.cpn-num{grid-row:span 2;font:600 .78rem/1.6 ui-monospace,monospace;color:#f1a373}
+.cpn-overview strong{font-size:.95rem;line-height:1.35}
+.cpn-overview a span:last-child{font-size:.82rem;line-height:1.45;color:#cdc2b9}
+.cpn-bar{position:sticky;top:0;z-index:40;margin:0 calc(50% - 50vw);padding:0 max(16px,calc(50vw - 50%));background:rgba(15,13,12,.96);backdrop-filter:blur(6px);border-block:1px solid #3a2e27}
+.cpn-bar ul{list-style:none;margin:0 auto;padding:0;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#594031 transparent;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent)}
+.cpn-bar li{flex:none}
+.cpn-bar li:last-child{padding-right:2.5rem}
+.cpn-bar a{display:inline-flex;align-items:center;min-height:44px;padding:0 .7rem;font-size:.84rem;font-weight:600;color:#cdc2b9;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+.cpn-bar a:hover{color:#fff}
+.cpn-bar a[aria-current]{color:#fff;border-bottom-color:#ef995f}
+.cpn-bar a:focus-visible{outline:2px solid #f1a373;outline-offset:-2px}
+</style>
