@@ -7,12 +7,29 @@ import CyberNumbers from '../components/CyberNumbers.astro';
 import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
 import CyberStateMap from '../components/CyberStateMap.astro';
+import CyberSectorSummary from '../components/CyberSectorSummary.astro';
+import reviewed from '../data/reviewedIncidents.json';
+const dates = reviewed.map((c) => c.date).sort();
+const datasetLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'U.S. Cybersecurity Updates: reviewed incidents',
+  description: 'Reviewed U.S. cyber incidents and AI agent security cases from public disclosures, each with what happened, what was affected, who confirmed it, what is still unknown, a dated timeline and links to original sources.',
+  url: 'https://www.dal-x.com/cybersecurity/',
+  creator: { '@type': 'Organization', name: 'Jochanni Labs', url: 'https://www.dal-x.com/jochanni-labs' },
+  isAccessibleForFree: true,
+  spatialCoverage: 'United States',
+  temporalCoverage: `${dates[0]}/${dates[dates.length - 1]}`,
+  keywords: ['cybersecurity incidents', 'data breaches', 'AI agent security', 'SEC cyber disclosures', 'state breach notices'],
+  dateModified: reviewed.reduce((m, c) => (c.lastUpdated > m ? c.lastUpdated : m), ''),
+};
 import CyberNationalList from '../components/CyberNationalList.astro';
 import CyberWeeklySignup from '../components/CyberWeeklySignup.astro';
 import CyberActivityLog from '../components/CyberActivityLog.astro';
 import CyberSeverityScale from '../components/CyberSeverityScale.astro';
 ---
 <Base title="U.S. Cybersecurity Updates" description="National cyber incident reporting and a searchable archive of public breach notices and federal advisories.">
+  <script type="application/ld+json" set:html={JSON.stringify(datasetLd)} />
   <main class="container cyber-updates-page">
     <header class="cyber-updates-intro">
       <p class="overline">Public reporting · A free resource from Jochanni Labs</p>
@@ -32,7 +49,7 @@ import CyberSeverityScale from '../components/CyberSeverityScale.astro';
           <p>Jochanni Labs studies how organizations confirm an action is authorized before it runs, including actions taken by AI agents. Public incident records show where those controls hold and where they fail. We publish this so decision makers, risk teams, and technical teams can work from the same verified facts.</p>
         </div>
       </div>
-      <p class="cyber-updates-note">This page reports public disclosures. It is not live attack telemetry.</p>
+      <p class="cyber-updates-note">This page reports public disclosures. It is not live attack telemetry. How we review: <a href="#cyber-source-bank">sources and inclusion rules</a> · <a href="#the-numbers">how counts work</a> · <a href="#severity-scale">severity scale</a> · <a href="#state-coverage">state notice coverage</a></p>
       <CyberWeeklySignup showSample />
     </header>
     <CyberTicker />
@@ -41,6 +58,7 @@ import CyberSeverityScale from '../components/CyberSeverityScale.astro';
     <section class="national" aria-labelledby="national-title"><p class="overline">Reviewed coverage</p><h2 id="national-title">National incidents</h2><p>The 10 reviewed cases with the most recent material developments. New public reports appear in the ticker while verification is underway. This list refreshes as reviewed cases are published. Earlier cases remain in <a href="#cyber-archive-title">Browse the reports</a>.</p><div class="national-filter" role="group" aria-label="Filter reviewed incidents" data-national-filter hidden><button type="button" aria-pressed="true" data-topic="">All</button><button type="button" aria-pressed="false" data-topic="national-cyber">National cyber incidents</button><button type="button" aria-pressed="false" data-topic="ai-agent-security">AI agent security</button><button type="button" aria-pressed="false" data-recent="14">Updated in last 14 days</button></div><p data-national-freshness>Checking for newly reviewed cases.</p><CyberNationalList /></section>
     <CyberActivityLog />
     <CyberArchive />
+    <CyberSectorSummary />
     <CyberStateMap />
     <StateCoverage />
     <CyberSourceBank />

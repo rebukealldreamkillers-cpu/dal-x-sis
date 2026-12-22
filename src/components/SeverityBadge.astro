@@ -1,8 +1,9 @@
 ---
 import { getIncidentTags } from '../data/incidentTags';
+import { indexUrl } from '../data/caseIndex';
 const { id } = Astro.props as { id: string };
 const severity = getIncidentTags(id)?.severity;
 ---
 {severity && (
-  <a class={`severity-badge severity-${severity.toLowerCase()}`} href="/cybersecurity/#severity-scale" title="How severity is assessed">Severity: {severity}</a>
+  <a class={`severity-badge severity-${severity.toLowerCase()}`} href={indexUrl('severity', severity)} title={`All ${severity} cases`}>Severity: {severity}</a>
 )}

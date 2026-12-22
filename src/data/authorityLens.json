@@ -30,5 +30,21 @@
   "browser-use-cloud-ai-agent-customer-sessions": {
     "control": "trigger-logic",
     "text": "Connecting to a live customer browser session carries customer-level consequence. Trigger logic classifies that step as high consequence, so reaching a customer session requires authority beyond a working credential to an internal tool."
+  },
+  "kirkland-ellis-impersonation-network-files-accessed-breach-notice-december-2026": {
+    "control": "authority-routing",
+    "text": "The consequential step was firm staff granting access to someone who misrepresented their identity. Authority routing ties a request for network access to a verified requester and to the person entitled to approve it, so a convincing story alone does not open files."
+  },
+  "ultra-clean-holdings-california-notice-help-desk-impersonation": {
+    "control": "execution-gating",
+    "text": "Employees followed instructions from someone posing as the company's IT help desk. When account and access changes pass an execution gate that confirms the requester's authority through a separate channel, an impersonated help desk call does not turn into access."
+  },
+  "boston-scientific-cloud-data-breach-november-2026": {
+    "control": "trigger-logic",
+    "text": "Access gained over the phone led to downloads from cloud business applications across five days. Trigger logic treats bulk export of business data as a consequential action, so a download on that scale is held for review instead of being allowed on the strength of a session."
+  },
+  "binance-october-29-hot-wallet-theft-attributed-to-north-korea": {
+    "control": "execution-gating",
+    "text": "About $6.34 billion moved out of hot wallets in a single event. An execution gate requiring recorded sign-off from a named authority above a set transfer size places a human decision between compromised systems and the movement of funds."
   }
 }

@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import CyberWeeklySignup from '../../../components/CyberWeeklySignup.astro';
 import SeverityBadge from '../../../components/SeverityBadge.astro';
 import { getAuthorityLens, LENS_CONTROLS } from '../../../data/authorityLens';
+import { getRelatedGroups } from '../../../data/relatedCases';
 import reviewed from '../../../data/reviewedIncidents.json';
 
 export function getStaticPaths() {
@@ -11,12 +12,29 @@ export function getStaticPaths() {
 
 const { c } = Astro.props;
 const lens = getAuthorityLens(c.id);
+const titles = Object.fromEntries(reviewed.map((r) => [r.id, r.title]));
+const related = getRelatedGroups(c.id).map((g) => ({ name: g.name, others: g.ids.filter((id) => id !== c.id && titles[id]) })).filter((g) => g.others.length);
 const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost\.com|bloomberg\.com|ft\.com|reuters\.com|forbes\.com)$/.test(new URL(url).hostname) ? ' (may require subscription)' : '';
 const category = 'coverage' in c && c.coverage === 'cross-border' ? 'Cross-border cyber incident' : c.topic === 'ai-agent-security' ? 'AI agent security' : 'National cyber incident';
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.lastIndexOf(' ', 152))}…` : c.happened;
+const site = 'https://www.dal-x.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: c.title.length > 110 ? `${c.title.slice(0, c.title.lastIndexOf(' ', 107))}…` : c.title,
+  description,
+  datePublished: c.date,
+  dateModified: c.lastUpdated,
+  image: [`${site}/share/incidents/${c.id}.png`],
+  author: { '@type': 'Person', name: 'Kevin Moore', url: `${site}/about` },
+  publisher: { '@type': 'Organization', name: 'Jochanni Labs', url: `${site}/jochanni-labs` },
+  mainEntityOfPage: `${site}/cybersecurity/incidents/${c.id}/`,
+  isPartOf: { '@type': 'WebPage', name: 'U.S. Cybersecurity Updates', url: `${site}/cybersecurity/` },
+  citation: c.sources.map((s) => s.url),
+};
 ---
-<Base title={c.title} description={description} type="article" publishedDate={c.date} ogImage={`/share/incidents/${c.id}.png`} ogImageAlt={c.title} ogImageHeight={675}>
+<Base title={c.title} description={description} type="article" publishedDate={c.date} ogImage={`/share/incidents/${c.id}.png`} ogImageAlt={c.title} ogImageHeight={675} articleLd={articleLd}>
   <main class="container incident-page">
     <a class="incident-back" href={`/cybersecurity#${c.id}`}>← U.S. Cybersecurity Updates</a>
     <article>
@@ -49,6 +67,17 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
           ))}
         </ol>
       </section>
+      {related.length > 0 && (
+        <section aria-labelledby="related-title">
+          <h2 id="related-title">Related cases</h2>
+          {related.map((g) => (
+            <div class="incident-related">
+              <p class="incident-related-name">{g.name}</p>
+              <ul>{g.others.map((id) => <li><a href={`/cybersecurity/incidents/${id}/`}>{titles[id]}</a></li>)}</ul>
+            </div>
+          ))}
+        </section>
+      )}
       <section aria-labelledby="sources-title">
         <h2 id="sources-title">Sources</h2>
         <ul class="incident-sources">
@@ -69,6 +98,8 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
   .incident-severity{margin:0 0 1.5rem}
   .incident-severity:empty{display:none}
   .incident-brief{margin:0 0 2rem}
+  .incident-related-name{font:.78rem/1.5 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#f1a373;margin:.5rem 0 .25rem}
+  .incident-related ul{margin:0 0 1rem;padding-left:1.1rem;line-height:1.6}
   .incident-lens{margin:0 0 2rem;padding:1.1rem 1.25rem;border:1px solid #594031;border-inline-start:3px solid #e27539;border-radius:.45rem;background:#201916}
   .incident-lens h2{margin:.15rem 0 .5rem}
   .incident-lens p{margin:.4rem 0;line-height:1.6}
