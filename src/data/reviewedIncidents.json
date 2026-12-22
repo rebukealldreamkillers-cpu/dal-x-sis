@@ -1,5 +1,190 @@
 [
   {
+    "id": "point32health-salesforce-enrollment-tool-vulnerability-privacy-incident-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Point32Health says it cannot rule out that data was taken from its Salesforce enrollment tool",
+    "evidence": "Company notice · Signs of unauthorized access activity · Data access neither confirmed nor ruled out",
+    "happened": "Point32Health said in a Dec. 21 notice that on or about April 15, 2026 it became aware of a vulnerability in its Salesforce enrollment tool, which people use to apply for certain of its health plans. It said it took the tool offline, fixed the vulnerability and reviewed activity in the tool, and found signs of activity consistent with unauthorized access.",
+    "affected": "Point32Health said it determined on Oct. 22 that the vulnerability may have allowed outside users to access information about certain applicants to its Medicare Advantage and Medicare Supplement plans: names, dates of birth, addresses, phone numbers, email addresses, insurance ID or Medicare numbers, primary care provider names, diagnosis information and, for some people, Social Security numbers. It is notifying potentially affected people, and said Harvard Pilgrim is offering identity protection and credit monitoring to those whose Social Security number may have been exposed.",
+    "confirmed": "The company confirmed the vulnerability, the signs of unauthorized access activity and the notifications. It said it is unable to rule out, and also unable to confirm, that data was accessed, copied or taken. It said it is not aware of any misuse. These statements are the company's own and have not been independently verified.",
+    "unknown": "The notice does not say how many people are affected, whether any data was actually taken, or who was behind the activity.",
+    "sources": [
+      {
+        "label": "Point32Health, Point32Health Notifies Individuals of Privacy Incident (PR Newswire, Dec. 21, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/point32health-notifies-individuals-of-privacy-incident-302973058.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-04-15",
+        "kind": "Company statement",
+        "fact": "Point32Health said it became aware on or about this date of a vulnerability in its Salesforce enrollment tool.",
+        "source": {
+          "label": "Point32Health, Point32Health Notifies Individuals of Privacy Incident (PR Newswire, Dec. 21, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/point32health-notifies-individuals-of-privacy-incident-302973058.html"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Company statement",
+        "fact": "Point32Health said it determined the vulnerability may have allowed external users to access applicants' information.",
+        "source": {
+          "label": "Point32Health, Point32Health Notifies Individuals of Privacy Incident (PR Newswire, Dec. 21, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/point32health-notifies-individuals-of-privacy-incident-302973058.html"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company notice",
+        "fact": "Point32Health announced that it is notifying potentially affected individuals.",
+        "source": {
+          "label": "Point32Health, Point32Health Notifies Individuals of Privacy Incident (PR Newswire, Dec. 21, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/point32health-notifies-individuals-of-privacy-incident-302973058.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "brookdale-senior-living-unauthorized-access-files-personal-health-information-notice-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Brookdale Senior Living notifies people whose personal and health information was in files involved in an April intrusion",
+    "evidence": "Company notice · Unauthorized access · Personal and health information involved · No known misuse",
+    "happened": "Brookdale said in a Dec. 21 notice that on April 6, 2026 it became aware of brief unauthorized access to a limited portion of its systems. It said it notified law enforcement, stopped the activity and ended the access, and recently found that the incident involved files containing personal information.",
+    "affected": "Information varies by person and may include names, addresses, dates of birth, Social Security numbers, driver's license, passport and other government ID numbers, financial account information, employment information including Brookdale employee usernames and passwords, insurance information and medical or health information. Brookdale has begun notifying people and is offering complimentary identity monitoring through Kroll.",
+    "confirmed": "Brookdale confirmed the unauthorized access and that files containing personal information were involved. It said it has no indication any information has been misused, the incident had no material impact on its financial condition or results, and there was no impact on care and services to residents. These statements are the company's own and have not been independently verified.",
+    "unknown": "Brookdale has not said how many people are affected, how access was gained or who is responsible.",
+    "sources": [
+      {
+        "label": "Brookdale Senior Living, HIPAA substitute notice of cybersecurity incident",
+        "url": "https://www.brookdale.com/en/plp/announcements/cybernotice.html"
+      },
+      {
+        "label": "Brookdale Senior Living Inc. Provides Notice of Cybersecurity Incident (PR Newswire release of Dec. 21, 2026, as published by Morningstar)",
+        "url": "https://www.morningstar.com/news/pr-newswire/20261221ny25258/brookdale-senior-living-inc-provides-notice-of-cybersecurity-incident"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-04-06",
+        "kind": "Company statement",
+        "fact": "Brookdale said it became aware of brief unauthorized access to a limited portion of its systems.",
+        "source": {
+          "label": "Brookdale Senior Living, HIPAA substitute notice of cybersecurity incident",
+          "url": "https://www.brookdale.com/en/plp/announcements/cybernotice.html"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company notice",
+        "fact": "Brookdale announced the incident and said it has begun notifying people.",
+        "source": {
+          "label": "Brookdale Senior Living Inc. Provides Notice of Cybersecurity Incident (PR Newswire release of Dec. 21, 2026, as published by Morningstar)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261221ny25258/brookdale-senior-living-inc-provides-notice-of-cybersecurity-incident"
+        }
+      }
+    ]
+  },
+  {
+    "id": "erie-indemnity-information-security-event-data-accessed-exfiltrated-sec-8k-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Erie Indemnity says it believes information was accessed and taken from its network",
+    "evidence": "Company SEC filing · Unauthorized activity · Company believes data was exfiltrated · Scope under investigation",
+    "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement.",
+    "affected": "Erie said it believes certain information it maintains was accessed and exfiltrated by an unauthorized third party, including some information that may be private or confidential related to insurance policies and claims of Erie Insurance Exchange and its subsidiaries. It said it has had only minor interruptions to business operations from its protective measures.",
+    "confirmed": "The company confirmed unauthorized activity and containment steps. The exfiltration is stated as the company's belief based on information available so far. It has not finished assessing whether the incident is material. DAL-X has not independently verified these statements.",
+    "unknown": "Erie has not said how many people are affected, what specific information was taken, how access was gained or who is responsible.",
+    "sources": [
+      {
+        "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "kind": "SEC filing",
+        "fact": "The Form 8-K gives this as the date of the earliest event reported.",
+        "source": {
+          "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "SEC filing",
+        "fact": "Erie Indemnity disclosed unauthorized activity and said it believes information was accessed and exfiltrated.",
+        "source": {
+          "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "us-postal-service-cybersecurity-incident-investigate-contain-remediate-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "US Postal Service says it is containing a cybersecurity incident and has no indication of a widespread attack",
+    "evidence": "Agency-acknowledged incident · Spokesperson statement through Reuters · Data theft not confirmed",
+    "happened": "A US Postal Service spokesperson told Reuters on Monday, Dec. 21 that the Postal Service is aware of the incident and moved immediately to investigate, contain and remediate the activity.",
+    "affected": "The spokesperson said Postal Service systems remain available and operational through the holiday season. The agency did not say which systems or data are involved.",
+    "confirmed": "The Postal Service acknowledged an incident and its response. The spokesperson said the investigation to date shows no indication of a widespread attack against the Postal Service enterprise. DAL-X read the statement in Reuters reporting, not on a USPS page.",
+    "unknown": "The Postal Service has not said whether data was taken, when it learned of the incident, how it happened, who is responsible or whether it is connected to other government intrusions.",
+    "sources": [
+      {
+        "label": "Reuters report with a USPS spokesperson's statement, as published by The Straits Times (Dec. 22, 2026 Singapore time)",
+        "url": "https://www.straitstimes.com/world/united-states/us-postal-service-tackles-cyberincident-in-wake-of-hacking-group-claims"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "Agency statement",
+        "fact": "A USPS spokesperson said the agency moved to investigate, contain and remediate a cybersecurity incident and has no indication of a widespread attack.",
+        "source": {
+          "label": "Reuters report with a USPS spokesperson's statement, as published by The Straits Times (Dec. 22, 2026 Singapore time)",
+          "url": "https://www.straitstimes.com/world/united-states/us-postal-service-tackles-cyberincident-in-wake-of-hacking-group-claims"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iowa-state-university-unauthorized-access-websites-systems-offline-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "topic": "national-cyber",
+    "title": "Iowa State takes some systems and websites offline after unauthorized access to university sites",
+    "evidence": "University statement as reported · Unauthorized access to websites · No evidence sensitive data was accessed, per university",
+    "happened": "Iowa State University said on Monday, Dec. 21 that it is responding to unauthorized access to university websites, KCCI reported. A university spokesperson confirmed the details.",
+    "affected": "Some systems and websites are temporarily offline as a precaution. Students and staff can still use Canvas, Workday and Microsoft 365, KCCI reported.",
+    "confirmed": "The university said in an email that there is no evidence sensitive data was accessed. DAL-X read this through KCCI, not a university page, and has not independently verified it.",
+    "unknown": "The university has not said when the access happened, how it was gained, who is responsible or when the offline services will return.",
+    "sources": [
+      {
+        "label": "KCCI, Iowa State University responds to unauthorized access to websites (Dec. 21, 2026)",
+        "url": "https://www.kcci.com/article/iowa-state-university-responds-to-unauthorized-access-to-websites/74764443"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "University statement",
+        "fact": "Iowa State said it is responding to unauthorized access to university websites and has taken some systems and sites offline.",
+        "source": {
+          "label": "KCCI, Iowa State University responds to unauthorized access to websites (Dec. 21, 2026)",
+          "url": "https://www.kcci.com/article/iowa-state-university-responds-to-unauthorized-access-to-websites/74764443"
+        }
+      }
+    ]
+  },
+  {
     "id": "carnegie-mellon-university-ai-assisted-attack-remote-access-restricted-december-2026",
     "date": "2026-12-18",
     "lastUpdated": "2026-12-21",
@@ -233,15 +418,19 @@
   {
     "id": "duke-university-stores-fuqua-online-access-restricted-cyberattacks-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "topic": "national-cyber",
-    "title": "Duke restricts access to Duke Stores and Fuqua School of Business sites after weekend cyberattacks",
+    "title": "Duke speeds up network blocking after cyberattacks affecting Duke Stores, Fuqua, Trinity College and its GitLab instance",
     "evidence": "University-reported cyberattacks · Disruption to online services · Data impact not stated",
-    "happened": "Duke University said in a Dec. 20 post on Duke Today that online access to Duke Stores and the Fuqua School of Business was restricted following cyberattacks over the weekend. It said an email to the Duke community the previous Friday had warned that cyberattacks tend to increase during the holidays and that online access and services may be restricted to address emerging security issues.",
-    "affected": "Duke said the Duke Stores website remained inaccessible as of 10 p.m. Sunday, Dec. 20, with no estimated time to resolution. It said Fuqua-hosted websites and services, including sites normally open to the public, are limited to users on the Duke network or the Duke VPN, and that some Fuqua services may be unavailable or have sign-in problems even on the VPN.",
-    "confirmed": "Duke confirmed cyberattacks over the weekend and the access restrictions on Duke Stores and Fuqua. It said its IT Security teams continue to work on the issues and will restore access when it is safe to do so, and encouraged faculty, staff and students to use the security tools available at Duke.",
-    "unknown": "Duke's post does not say who is behind the attacks, how they began, whether any data was accessed, whether other Duke systems are affected, or when Duke Stores and Fuqua services will return. DAL-X has not seen Duke say the attacks are linked to incidents at other organizations.",
+    "happened": "Duke University said in a Dec. 20 post on Duke Today that online access to Duke Stores and the Fuqua School of Business was restricted following cyberattacks over the weekend. It said an email to the Duke community the previous Friday had warned that cyberattacks tend to increase during the holidays and that online access and services may be restricted to address emerging security issues. On Dec. 21, Duke said it is speeding up planned \"default deny\" protections, which block web traffic that has not been expressly approved, to take effect that Monday evening instead of early 2027.",
+    "affected": "Duke said the Duke Stores website remained inaccessible as of 10 p.m. Sunday, Dec. 20, with no estimated time to resolution. It said Fuqua-hosted websites and services, including sites normally open to the public, are limited to users on the Duke network or the Duke VPN, and that some Fuqua services may be unavailable or have sign-in problems even on the VPN. The Dec. 21 post said the recent incidents affected Duke Stores, Fuqua, Trinity College of Arts and Sciences and Duke's GitLab instance. Duke said the change will block thousands of devices and systems, some resources will need the VPN, and many services not yet upgraded are likely to stay down until after the holidays. It expects little to no impact on Duke University Health System and the schools of medicine and nursing.",
+    "confirmed": "Duke confirmed cyberattacks over the weekend and the access restrictions on Duke Stores and Fuqua. It said its IT Security teams continue to work on the issues and will restore access when it is safe to do so, and encouraged faculty, staff and students to use the security tools available at Duke. Duke's chief information security officer said the university has had as many incidents in the last week as in past years, and that attacks, increasingly powered by AI tools, are ongoing.",
+    "unknown": "Duke has not said who is behind the attacks, how they began, whether any data was accessed, or when affected services will return. DAL-X has not seen Duke say the attacks are linked to incidents at other organizations.",
     "sources": [
+      {
+        "label": "Duke Today, Duke Accelerates Planned IT Security Measures to Protect Research, Data, and Operations (Dec. 21, 2026)",
+        "url": "https://today.duke.edu/2026/12/duke-accelerates-planned-it-security-measures-protect-research-data-and-operations"
+      },
       {
         "label": "Duke Today, Access to Duke Online Resources Restricted Due to Cyberattacks (Dec. 20, 2026)",
         "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks"
@@ -255,6 +444,15 @@
         "source": {
           "label": "Duke Today, Access to Duke Online Resources Restricted Due to Cyberattacks (Dec. 20, 2026)",
           "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "University statement",
+        "fact": "Duke said recent incidents affected Duke Stores, Fuqua, Trinity College and its GitLab instance, and that it is moving up default deny protections to Monday evening.",
+        "source": {
+          "label": "Duke Today, Duke Accelerates Planned IT Security Measures to Protect Research, Data, and Operations (Dec. 21, 2026)",
+          "url": "https://today.duke.edu/2026/12/duke-accelerates-planned-it-security-measures-protect-research-data-and-operations"
         }
       }
     ]
@@ -440,15 +638,19 @@
   {
     "id": "kansas-department-of-labor-unemployment-system-offline-ai-driven-cyberattack-december-2026",
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-21",
     "topic": "national-cyber",
-    "title": "Kansas Department of Labor keeps its unemployment system offline after what it calls an AI driven cyberattack",
-    "evidence": "Agency-confirmed cyberattack · System offline since Dec. 8 · Personal information access not determined",
-    "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully.",
-    "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline.",
-    "confirmed": "KDOL confirmed the cyberattack, the Dec. 8 shutdown and an active investigation. It said there are no indications that claim records were changed or accounts were taken over, and that it does not appear fraudulent claims were filed. DAL-X read the release as published by the Salina Post and confirmed the alternative path notice on the KDOL home page. KSN reported that KDOL confirmed on Tuesday, Dec. 15 that artificial intelligence was used in the attack.",
-    "unknown": "KDOL said it is still determining the full extent of the intrusion and has not said whether personal information was accessed. It said it will contact affected people if it was. It has not said who is responsible, how access was gained, or when the full system will return. DAL-X has not linked this incident to others, because the release does not. Outlets and the agency differ on the shutdown date: KDOL's Dec. 19 release says the system went offline Dec. 8, while KSN reported KDOL shut down public access to its website on Dec. 6 after staff found suspicious activity.",
+    "title": "Kansas declares a disaster emergency over its unemployment cyberattack; department says an AI agent obtained some personal information",
+    "evidence": "Agency-confirmed cyberattack · Some personal information obtained · System offline since Dec. 8 · Governor's emergency declaration",
+    "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully. On Dec. 21, Gov. Laura Kelly proclaimed a state of disaster emergency and issued Executive Order 26-08, Government Technology reported.",
+    "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline. The order lets the state extend filing deadlines and accept backdated claims, and waives claimant response deadlines of Dec. 7 or later. Claimants who filed between July 1, 2018 and Dec. 9 may have had personal information exposed, and the state is starting a notification process, according to the same report.",
+    "confirmed": "KDOL confirmed the cyberattack, the Dec. 8 shutdown and an active investigation. It said there are no indications that claim records were changed or accounts were taken over, and that it does not appear fraudulent claims were filed. DAL-X read the release as published by the Salina Post and confirmed the alternative path notice on the KDOL home page. KSN reported that KDOL confirmed on Tuesday, Dec. 15 that artificial intelligence was used in the attack. The proclamation says the department confirmed that an AI agent accessed the system and obtained some degree of personal information from it. DAL-X read this through Government Technology, not a state page; KDOL's offline FAQ had not yet been updated to say so.",
+    "unknown": "The state has not said how many people are affected or what types of information were obtained. It has not said who is responsible, how access was gained, or when the full system will return. Outlets and the agency differ on the shutdown date: KDOL's Dec. 19 release says the system went offline Dec. 8, while KSN reported KDOL shut down public access to its website on Dec. 6 after staff found suspicious activity.",
     "sources": [
+      {
+        "label": "Government Technology, AI Cyber Attacks Prompt Kansas, Too, to Declare Emergency (Dec. 21, 2026), quoting Gov. Laura Kelly and the proclamation",
+        "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
+      },
       {
         "label": "Kansas Department of Labor, KDOL offers new way to file unemployment claims (Dec. 19, 2026, as published by the Salina Post)",
         "url": "https://salinapost.com/posts/047b762d-a1f3-488c-854b-85088d0ca443"
@@ -479,6 +681,15 @@
         "source": {
           "label": "Kansas Department of Labor, KDOL offers new way to file unemployment claims (Dec. 19, 2026, as published by the Salina Post)",
           "url": "https://salinapost.com/posts/047b762d-a1f3-488c-854b-85088d0ca443"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "State declaration",
+        "fact": "Gov. Kelly proclaimed a disaster emergency; the proclamation says the department confirmed an AI agent obtained some degree of personal information from the unemployment system.",
+        "source": {
+          "label": "Government Technology, AI Cyber Attacks Prompt Kansas, Too, to Declare Emergency (Dec. 21, 2026), quoting Gov. Laura Kelly and the proclamation",
+          "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
         }
       }
     ]
