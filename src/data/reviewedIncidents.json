@@ -1,5 +1,52 @@
 [
   {
+    "id": "university-hospitals-ohio-research-data-unauthorized-access-files-acquired-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "University Hospitals in Cleveland says an intruder took files with research participants' information",
+    "evidence": "Organization-confirmed compromise · Files acquired · Research systems · Electronic health records not accessed",
+    "happened": "University Hospitals said that on Oct. 22, 2026 it was alerted to unusual activity on a research, survey and project server. Its investigation found an unauthorized party accessed certain research data systems between Oct. 21 and Oct. 22 and acquired certain files. It began mailing notification letters on Dec. 21.",
+    "affected": "Files include information on certain research study participants: names and, varying by person, health and health insurance information, date of birth, contact and demographic details, and Social Security numbers for some. The review of the files is ongoing.",
+    "confirmed": "University Hospitals confirmed the unauthorized access and that files were acquired. It said its electronic health record systems, including Epic and MyChart, were not accessed, and that the incident did not significantly disrupt operations or patient care. These statements are the organization's own and have not been independently verified.",
+    "unknown": "University Hospitals has not said how many people are affected, how access was gained or who is responsible.",
+    "sources": [
+      {
+        "label": "University Hospitals, Notifies Individuals of Data Security Incident Involving Certain Patient Information (Dec. 21, 2026)",
+        "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-21",
+        "kind": "Organization statement",
+        "fact": "An unauthorized party accessed certain research data systems between Oct. 21 and Oct. 22 and acquired files.",
+        "source": {
+          "label": "University Hospitals, Notifies Individuals of Data Security Incident Involving Certain Patient Information (Dec. 21, 2026)",
+          "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Organization statement",
+        "fact": "University Hospitals was alerted to unusual activity and took systems offline.",
+        "source": {
+          "label": "University Hospitals, Notifies Individuals of Data Security Incident Involving Certain Patient Information (Dec. 21, 2026)",
+          "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Organization notice",
+        "fact": "University Hospitals began mailing notification letters.",
+        "source": {
+          "label": "University Hospitals, Notifies Individuals of Data Security Incident Involving Certain Patient Information (Dec. 21, 2026)",
+          "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information"
+        }
+      }
+    ]
+  },
+  {
     "id": "richmond-public-schools-va-cyber-incident-personal-information-posted-december-2026",
     "date": "2026-11-12",
     "lastUpdated": "2026-12-22",
@@ -1196,15 +1243,19 @@
   {
     "id": "georgia-department-of-labor-unemployment-system-offline-unauthorized-access-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
-    "title": "Georgia Department of Labor confirms unauthorized access to some claimants' information; unemployment payments paused",
-    "evidence": "Confirmed unauthorized access · Service disruption · Active federal law enforcement investigation · Count not disclosed",
-    "happened": "The Georgia Department of Labor said that, in response to recent cyberattacks on unemployment insurance systems nationwide, it took its unemployment insurance system offline on Dec. 15 for a review. On Dec. 18 it said the review detected unauthorized access to some claimants' personal information.",
-    "affected": "The MyUI Claimant Portal, Employer Portal, Child Labor Youth Work Permit Application and Minors in Entertainment Portal are unavailable, along with online claim filing and weekly payment requests. Unemployment payments are paused until the review is complete. New claims can be filed on paper at GDOL career centers.",
+    "title": "Georgia restores its unemployment system after confirming unauthorized access to some claimants' information",
+    "evidence": "Confirmed unauthorized access · System restored · Active federal law enforcement investigation · Count not disclosed",
+    "happened": "The Georgia Department of Labor said that, in response to recent cyberattacks on unemployment insurance systems nationwide, it took its unemployment insurance system offline on Dec. 15 for a review. On Dec. 18 it said the review detected unauthorized access to some claimants' personal information. On Dec. 21 the department said the system is back online after a security review and that it has resumed processing benefit payments.",
+    "affected": "The department said on Dec. 21 that the claimant and employer portals, the youth work permit and minors in entertainment portals, online claim filing and weekly payment requests are available again. Claimants must verify their identity through ID.me before payments are released. It said it is working to release payments this week to people already receiving benefits, and that no eligible claimant will lose benefits because of the outage. The system had been offline since Dec. 15.",
     "confirmed": "The department confirmed unauthorized access to some claimants' personal information and said it will notify affected people directly by mail. It said it is working with federal and state partners and warned that it will never ask for a password, PIN or full Social Security number by call, text or email.",
-    "unknown": "The department did not say how many claimants are affected, what information was accessed, how access occurred, who was responsible, or when the system will return. It said it cannot share more because this is an active federal law enforcement investigation. The department did not say whether this is linked to incidents in other states.",
+    "unknown": "The department has not said how many claimants are affected, what information was accessed, how access occurred or who was responsible. The Dec. 21 post did not give new details on the access. The department did not say whether this is linked to incidents in other states.",
     "sources": [
+      {
+        "label": "Georgia Department of Labor, Unemployment Insurance System Back Online (Dec. 21, 2026)",
+        "url": "https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online"
+      },
       {
         "label": "Georgia Department of Labor, Unemployment Insurance System Temporarily Offline (Dec. 18, 2026)",
         "url": "https://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline"
@@ -1227,6 +1278,15 @@
         "source": {
           "label": "Georgia Department of Labor, Unemployment Insurance System Temporarily Offline (Dec. 18, 2026)",
           "url": "https://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Agency statement",
+        "fact": "The department said the unemployment system is back online after a security review and payment processing has resumed, with ID.me verification required.",
+        "source": {
+          "label": "Georgia Department of Labor, Unemployment Insurance System Back Online (Dec. 21, 2026)",
+          "url": "https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online"
         }
       }
     ]
