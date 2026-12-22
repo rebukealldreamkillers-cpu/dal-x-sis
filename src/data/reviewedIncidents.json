@@ -1448,11 +1448,11 @@
   {
     "id": "erie-indemnity-information-security-event-data-accessed-exfiltrated-sec-8k-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Erie Indemnity says it believes information was accessed and taken from its network",
     "evidence": "Company SEC filing · Unauthorized activity · Company believes data was exfiltrated · Scope under investigation",
-    "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement.",
+    "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement. On Dec. 22, Insurance Journal reported that Erie Insurance was telling customers its online account services and mobile app were temporarily unavailable, that late payments would be accepted and that claims should be reported through an agent.",
     "affected": "Erie said it believes certain information it maintains was accessed and exfiltrated by an unauthorized third party, including some information that may be private or confidential related to insurance policies and claims of Erie Insurance Exchange and its subsidiaries. It said it has had only minor interruptions to business operations from its protective measures.",
     "confirmed": "The company confirmed unauthorized activity and containment steps. The exfiltration is stated as the company's belief based on information available so far. It has not finished assessing whether the incident is material. DAL-X has not independently verified these statements.",
     "unknown": "Erie has not said how many people are affected, what specific information was taken, how access was gained or who is responsible.",
@@ -1460,6 +1460,10 @@
       {
         "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+      },
+      {
+        "label": "Insurance Journal, Erie Insurance Discloses Data Breach, Shuts Down Online and App Services (Dec. 22, 2026), quoting Erie's website notice",
+        "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
       }
     ],
     "timeline": [
@@ -1479,6 +1483,15 @@
         "source": {
           "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
           "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "Erie Insurance's website notice said online account services and the mobile app were temporarily unavailable.",
+        "source": {
+          "label": "Insurance Journal, Erie Insurance Discloses Data Breach, Shuts Down Online and App Services (Dec. 22, 2026), quoting Erie's website notice",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
         }
       }
     ]
@@ -1915,11 +1928,11 @@
   {
     "id": "yotpo-reviews-platform-breach-barnes-noble-paper-source-customers-december-2026",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Barnes & Noble and Paper Source tell customers their review vendor Yotpo was breached",
     "evidence": "Vendor breach confirmed by a retailer · Contact and order details exposed · Payment data not included · Scope not disclosed",
-    "happened": "Barnes & Noble and Paper Source emailed customers that Yotpo, the service provider behind reviews and ratings on bn.com and papersource.com, told them it had suffered a data breach. The retailers said names, contact details and order details were in the affected data and warned customers to expect phishing emails or texts that mention an order.",
+    "happened": "Barnes & Noble and Paper Source emailed customers that Yotpo, the service provider behind reviews and ratings on bn.com and papersource.com, told them it had suffered a data breach. The retailers said names, contact details and order details were in the affected data and warned customers to expect phishing emails or texts that mention an order. On Dec. 22 Casio said the Yotpo incident affects online sales services it runs in the United States, Japan and the United Kingdom, that names, email addresses and phone numbers may be involved, and that card data was not affected.",
     "affected": "Barnes & Noble said it shares only first name, last name, email address and, in some cases, a phone number with Yotpo, and that payment data was not included. The Register, as carried by the Express Gazette, reported that the breach also reached merchants in Australia, Finland, Ireland, the UK and the US, including Liverpool FC and the Wimbledon shop, and that Yotpo serves about 35,000 merchants. DAL-X has not seen a count of people affected.",
     "confirmed": "Barnes & Noble and Paper Source confirmed the Yotpo breach and what they share with Yotpo, and said they are working with the provider to understand it. DAL-X read Yotpo's own statements only through The Register: that it first alerted customers on Dec. 10, that an investigation confirmed unauthorized access to its data, that the access was contained, and that some merchants received messages from the intruder.",
     "unknown": "Yotpo has not said how many shoppers or merchants are affected, how the intruder got in, or whether any ransom was demanded. It urged customers to rotate API keys without saying whether credentials were taken. Barnes & Noble said it will update customers when it learns more.",
@@ -1931,6 +1944,10 @@
       {
         "label": "The Express Gazette, Liverpool FC fans' personal data taken in Yotpo breach, club confirms (Dec. 20, 2026), based on reporting by The Register",
         "url": "https://www.express-gazette.com/technology-ai/liverpool-fc-fans-personal-data-taken-in-yotpo-breach-club-confirms-301611"
+      },
+      {
+        "label": "Casio, Important Information Regarding a Data Security Incident Involving Yotpo (Dec. 22, 2026)",
+        "url": "https://world.casio.com/news/2026/1222-yotpo/"
       }
     ],
     "timeline": [
@@ -1950,6 +1967,15 @@
         "source": {
           "label": "Barnes & Noble and Paper Source, Important Notification (customer email, December 2026)",
           "url": "https://x.e.barnesandnoble.com/ats/msg.aspx?pi=7lvaYnAWbeEhtInj_xYRNk3suZa6uY6zJ-C8Mz8bxFA&sg1=5712245fc9d36622e5fae1be5664d72313867fd4f26e306385be247358d6ed4b"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Company notice",
+        "fact": "Casio said customers of its U.S., Japan and U.K. online stores may be affected through Yotpo.",
+        "source": {
+          "label": "Casio, Important Information Regarding a Data Security Incident Involving Yotpo (Dec. 22, 2026)",
+          "url": "https://world.casio.com/news/2026/1222-yotpo/"
         }
       }
     ]
@@ -2084,7 +2110,7 @@
     "topic": "national-cyber",
     "title": "CSG takes its systems offline after what it calls an AI-assisted cyberattack",
     "evidence": "Company-confirmed cyberattack · Systems offline · Data impact not determined",
-    "happened": "CSG, a billing and payment technology provider, said on its service update page on Dec. 18 that it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack. It said that, given the nature and speed of the attack, it immediately took its systems offline to protect its customers and their customers. In its Dec. 19 6:30 p.m. Eastern update CSG said its teams and outside cybersecurity professionals continue to work around the clock to restore services securely, and that it is collaborating with the FBI and other federal authorities. CSG's Dec. 20 4:00 p.m. Eastern update repeated that recovery work and FBI collaboration continue, with no restoration time. In its Dec. 20 10:00 p.m. Eastern update CSG said it had reached an important milestone: as of Sunday afternoon its services are beginning to come back online in stages. In its Dec. 21 9:30 p.m. Eastern update CSG said services had been coming back online in stages since Sunday afternoon and that timing will vary by customer and platform.",
+    "happened": "CSG, a billing and payment technology provider, said on its service update page on Dec. 18 that it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack. It said that, given the nature and speed of the attack, it immediately took its systems offline to protect its customers and their customers. In its Dec. 19 6:30 p.m. Eastern update CSG said its teams and outside cybersecurity professionals continue to work around the clock to restore services securely, and that it is collaborating with the FBI and other federal authorities. CSG's Dec. 20 4:00 p.m. Eastern update repeated that recovery work and FBI collaboration continue, with no restoration time. In its Dec. 20 10:00 p.m. Eastern update CSG said it had reached an important milestone: as of Sunday afternoon its services are beginning to come back online in stages. In its Dec. 21 9:30 p.m. Eastern update CSG said services had been coming back online in stages since Sunday afternoon and that timing will vary by customer and platform. In Missouri, the Pettis and Howell county collectors said the outage at CSG's Forte payment unit left them unable to take card payments for property taxes, with the Dec. 31 deadline unchanged.",
     "affected": "CSG said the disruption affects its customers and the businesses and consumers they serve. Two utilities have separately said CSG's incident stopped their billing: DC Water and the City of Greensboro, each with its own DAL-X card. Local governments also report a nationwide outage at CSG Forte, CSG's electronic payment processing platform. Mecklenburg County, N.C., said on Dec. 17 and 18 that credit card and e-check payments for solid waste, air quality, code enforcement and development fees were unavailable. DAL-X has read these county statements; it has not seen CSG's own page name Forte, so the link between the Forte outage and CSG's statement rests on the county wording.",
     "confirmed": "CSG confirmed the attack as it describes it, said a round-the-clock recovery effort is under way, and said multiple third-party cybersecurity professionals are supporting it. The 'AI-assisted' description is CSG's own belief and has not been independently verified. CSG said on Dec. 19 that the FBI and other federal authorities are involved.",
     "unknown": "CSG said it is still assessing the nature, scope and potential impact and is not in a position to draw conclusions about impact on data. It has not said how attackers got in, who is responsible, which of its customers are affected, or when service will return. As of its Dec. 19 update it still gave no restoration time. It said it will post updates twice daily. It is not yet confirmed in CSG's own words which Forte services remain down or when card and e-check payments will resume. CSG said the timing of restoration will vary by customer and platform, and has not said which customers or services are back or when full service will return.",
@@ -2096,6 +2122,14 @@
       {
         "label": "Mecklenburg County, NC, Update: Electronic Payment Outage Continues to Affect Some Mecklenburg County Services (Dec. 17 and 18, 2026)",
         "url": "https://news.mecknc.gov/news/update-electronic-payment-outage-continues-affect-some-mecklenburg-county-services"
+      },
+      {
+        "label": "Sedalia Democrat, Pettis County tax payments disrupted by cybersecurity attack on payment processor (Dec. 20, 2026), quoting the county collector",
+        "url": "https://sedaliademocrat.com/2026/12/20/pettis-county-tax-payments-disrupted-by-cybersecurity-attack-on-payment-processor/"
+      },
+      {
+        "label": "Howell County News, Howell County Collector unable to take card payments (Dec. 20, 2026), quoting the collector's release",
+        "url": "https://www.howellcountynews.com/local/howell-county-collector-unable-take-card-payments"
       }
     ],
     "timeline": [
@@ -2151,6 +2185,15 @@
         "source": {
           "label": "CSG, CSG Service Update, Dec. 21, 9:30 PM EST customer update",
           "url": "https://www.csgi.com/csg-service-update"
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "Local government statement",
+        "fact": "Missouri county collectors said they could not take card payments because of the CSG Forte outage.",
+        "source": {
+          "label": "Sedalia Democrat, Pettis County tax payments disrupted by cybersecurity attack on payment processor (Dec. 20, 2026), quoting the county collector",
+          "url": "https://sedaliademocrat.com/2026/12/20/pettis-county-tax-payments-disrupted-by-cybersecurity-attack-on-payment-processor/"
         }
       }
     ]
@@ -3590,11 +3633,11 @@
   {
     "id": "omaha-douglas-county-dotcomm-cyberattack-services-offline-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Omaha and Douglas County officials confirm a cyberattack on their shared IT provider, with phones and services down",
     "evidence": "Officials confirmed a cyberattack and a criminal investigation · Prolonged outage of city and county services · Scope, data theft and responsible party not disclosed",
-    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office.",
+    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office. On Dec. 21, WOWT reported that Douglas County Treasurer offices had reopened with limited services, new vehicle registrations were still unavailable, and courts had begun emergency modified operations using paper backups.",
     "affected": "DOTComm provides IT infrastructure for about 70 city and county entities, including the Omaha Police Department and the Mayor’s Office. Phones at city and county offices remain unavailable. The Douglas County Health Department office was closed Monday and Tuesday. Council and board meetings went ahead without livestreams, and city and county websites are online but not being updated. Police Chief Todd Schmaderer said 911 and emergency services remain fully operational and that reports are being written by hand. Payroll is expected to run as normal on Friday. On Dec. 17 WOWT reported the Douglas County Health Department was scheduled to reopen with limited services, with WIC and vital statistics first, then environmental health. The impound lot and county General Assistance were also set to reopen. The Election Commission and Veterans Service Office stayed closed, and the Treasurer's Office could not process payments online or in person. Officials said 911 was last reported operational, though nonemergency responses could be delayed. The Nebraska Judicial Branch said Douglas County District Court and County Court issued administrative orders on Dec. 18 for modified emergency operations, in effect Dec. 21 through Jan. 4, 2027 unless vacated, extended or amended after secure network operations are restored and verified.",
     "confirmed": "Officials confirmed that a cyberattack caused the outage, that it is a criminal investigation, and that restoration could take days or weeks for some services and will be staggered. Kruse said some entities are more affected than others because each uses different systems. DAL-X read these statements through news outlets reporting the news conference, not a city, county or DOTComm release. Health Director Dr. Lindsay Huse said the department hopes services will return to normal within a week. Kruse said a staggered return of services is planned and some may have to be taken down again depending on how repairs go. Officials said the outage began Sunday and a criminal investigation is underway (read through WOWT). On Dec. 17 DOTComm, through Kruse, said the attackers used the critical Microsoft vulnerability known as NemesIIS to enter the shared city-county IT network, and that some systems are coming back online, including the mayor's hotline and online vehicle registrations. This updates his earlier decline to describe the attack type. Mayor John Ewing called it an unprecedented outage.",
     "unknown": "As of Dec. 15 Kruse declined to say what type of attack it was; on Dec. 17 he named the Microsoft NemesIIS vulnerability as the entry point. Officials have not said whether there was a ransom demand, whether data was taken, whether it is linked to other outages nationally, or whether artificial intelligence was involved. No responsible party has been named by officials.",
@@ -3622,6 +3665,10 @@
       {
         "label": "State of Nebraska Judicial Branch, Courts in Douglas County Issue Administrative Orders Regarding Emergency Modified Court Operations (Dec. 18, 2026, via EIN Presswire)",
         "url": "https://www.einpresswire.com/article/963700786/courts-in-douglas-county-issue-administrative-orders-regarding-emergency-modified-court-operations-following-cybersecurity-incident"
+      },
+      {
+        "label": "WOWT, Omaha, Douglas County services remain limited amid cyberattack recovery (Dec. 21, 2026), citing county and city updates",
+        "url": "https://www.wowt.com/2026/12/21/douglas-county-treasurer-offices-offer-limited-services-amid-cyberattack-recovery/"
       }
     ],
     "timeline": [
@@ -3668,6 +3715,15 @@
         "source": {
           "label": "State of Nebraska Judicial Branch, Courts in Douglas County Issue Administrative Orders Regarding Emergency Modified Court Operations (Dec. 18, 2026, via EIN Presswire)",
           "url": "https://www.einpresswire.com/article/963700786/courts-in-douglas-county-issue-administrative-orders-regarding-emergency-modified-court-operations-following-cybersecurity-incident"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Original reporting",
+        "fact": "County Treasurer offices reopened with limited services. New vehicle registrations and some court records remained unavailable.",
+        "source": {
+          "label": "WOWT, Omaha, Douglas County services remain limited amid cyberattack recovery (Dec. 21, 2026), citing county and city updates",
+          "url": "https://www.wowt.com/2026/12/21/douglas-county-treasurer-offices-offer-limited-services-amid-cyberattack-recovery/"
         }
       }
     ]
