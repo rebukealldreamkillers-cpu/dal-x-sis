@@ -1,5 +1,145 @@
 [
   {
+    "id": "700credit-web-application-unauthorized-server-access-october-2026-texas-report",
+    "date": "2026-11-27",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "700Credit says an intruder accessed its server; Texas lists 431,038 residents on a Dec. 21 report",
+    "evidence": "Company-confirmed unauthorized access · State filing · Data theft under investigation per company notice",
+    "happened": "700Credit, which serves auto dealerships, said it discovered unusual activity in its web application on Oct. 28, 2026. Its forensic team confirmed unauthorized access to its server and contained it on Oct. 30.",
+    "affected": "The company said information potentially taken varies by person and may include names, contact details, last four digits of Social Security numbers and in some cases full numbers, dates of birth, driver's license or state ID, credit reports and financial account numbers without access codes. A Texas Attorney General report published Dec. 21 lists 431,038 Texans affected by 700Credit.",
+    "confirmed": "The company confirmed unauthorized access to its server and said it is offering free credit monitoring. It said there is no evidence of identity theft or fraud. These statements are the company's own.",
+    "unknown": "The Texas list does not say which incident its Dec. 21 entry covers; DAL-X reads it as likely this one but has not confirmed that. 700Credit's notice gave no nationwide count. It has also disclosed a separate 2025 incident. The notice does not say who was responsible.",
+    "sources": [
+      {
+        "label": "700Credit, substitute notice of cyber incident (Nov. 27, 2026), filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-28",
+        "kind": "Company notice",
+        "fact": "700Credit discovered unusual activity in its web application.",
+        "source": {
+          "label": "700Credit, substitute notice of cyber incident (Nov. 27, 2026), filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "700Credit said it contained the access and restored its systems.",
+        "source": {
+          "label": "700Credit, substitute notice of cyber incident (Nov. 27, 2026), filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "kind": "Company notice",
+        "fact": "700Credit published its substitute notice.",
+        "source": {
+          "label": "700Credit, substitute notice of cyber incident (Nov. 27, 2026), filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "State filing",
+        "fact": "Texas published a 700Credit report listing 431,038 Texans.",
+        "source": {
+          "label": "Texas Attorney General, Data Security Breach Reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "centro-san-vicente-el-paso-network-unauthorized-access-data-viewed-copied-2026",
+    "date": "2026-11-16",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Centro San Vicente in El Paso says an intruder viewed or copied patient information",
+    "evidence": "Organization-confirmed compromise · Data viewed or copied · Review ongoing",
+    "happened": "Centro San Vicente, a community health center, said it became aware of suspicious network activity on Sept. 17, 2026. Its investigation found an unauthorized user was in its environment between Sept. 16 and Sept. 21 and that certain information was viewed or copied.",
+    "affected": "Information varies by person and may include names, diagnoses, lab results, medications and other treatment details, address, date of birth, driver's license and Social Security number. A Texas Attorney General report published Dec. 18 lists 34,062 Texans affected.",
+    "confirmed": "The organization confirmed the unauthorized access and that information was viewed or copied. It said it has no indication of actual or attempted fraud and that it reported the event to law enforcement.",
+    "unknown": "The organization has not said how access was gained or who was responsible. Its November notice said the review of affected data was still under way.",
+    "sources": [
+      {
+        "label": "Centro San Vicente, Notice of Data Event (Nov. 16, 2026)",
+        "url": "https://www.sanvicente.org/notice-of-data-event"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-17",
+        "kind": "Organization notice",
+        "fact": "Centro San Vicente became aware of suspicious network activity.",
+        "source": {
+          "label": "Centro San Vicente, Notice of Data Event (Nov. 16, 2026)",
+          "url": "https://www.sanvicente.org/notice-of-data-event"
+        }
+      },
+      {
+        "date": "2026-11-16",
+        "kind": "Organization notice",
+        "fact": "The center published its notice of a data event.",
+        "source": {
+          "label": "Centro San Vicente, Notice of Data Event (Nov. 16, 2026)",
+          "url": "https://www.sanvicente.org/notice-of-data-event"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "Texas published a report listing 34,062 Texans.",
+        "source": {
+          "label": "Texas Attorney General, Data Security Breach Reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "austin-independent-school-district-texas-ag-report-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Texas lists an Austin school district data security report covering 72,000 residents",
+    "evidence": "State filing · 72,000 Texans listed · No district explanation found",
+    "happened": "The Texas Attorney General's list shows a report from Austin Independent School District published on Dec. 21, 2026.",
+    "affected": "The entry lists 72,000 Texans affected, with addresses, government-issued ID numbers and other information among the types involved.",
+    "confirmed": "The state list confirms that a report was published, with that count and those data types. Entries can change as an investigation continues.",
+    "unknown": "The list does not say what happened, when, or how. It does not say whether this is related to the district's earlier report tied to the Frontline Education vendor incident. DAL-X did not find a district statement about this report.",
+    "sources": [
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "State filing",
+        "fact": "Texas published an Austin ISD report listing 72,000 Texans.",
+        "source": {
+          "label": "Texas Attorney General, Data Security Breach Reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
     "id": "guitar-center-data-security-incident-payment-card-information-state-filings-december-2026",
     "date": "2026-12-16",
     "lastUpdated": "2026-12-22",
