@@ -100,6 +100,10 @@ for (const code of [...CALLOUT_STATES].sort((a, b) => byCode[a].cy - byCode[b].c
     <aside class="cx-panel" data-cx-panel aria-live="polite"></aside>
   </div>
 
+  <h3 class="cx-h3">Disclosures by week</h3>
+  <p class="cx-note">Reviewed cases by the week they were first disclosed, for the last 16 weeks, stacked by severity. Counts follow the current filters. Click a week to see its cases.</p>
+  <div class="cx-weeks" data-cx-weeks></div>
+
   <h3 class="cx-h3">By sector and severity</h3>
   <p class="cx-note">Counts follow the current filters. Click a sector, a severity heading or a cell to filter by it. Severity follows the <a href="#severity-scale">published scale</a>.</p>
   <div class="cx-matrix-wrap"><table class="cx-matrix" data-cx-matrix></table></div>
@@ -195,6 +199,10 @@ for (const code of [...CALLOUT_STATES].sort((a, b) => byCode[a].cy - byCode[b].c
 .cx-detail ol,.cx-detail ul{margin:0;padding-left:1.1rem}
 .cx-detail .cx-lens{border-inline-start:3px solid #e27539;padding-left:.75rem}
 .cx-detail .cx-row{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center}
+.cx-weeks svg{display:block;width:100%;height:auto;max-height:280px;font-family:ui-monospace,monospace}
+.cx-weeks .cx-week{cursor:pointer;outline:none}
+.cx-weeks .cx-week:hover .cx-week-bg,.cx-weeks .cx-week:focus-visible .cx-week-bg{fill:#2a221e}
+.cx-weeks .cx-week.is-on .cx-week-bg{fill:#3a2a22;stroke:#f4f0ec;stroke-width:1.5}
 .cx-more{margin-top:.75rem}
 .cx button.severity-badge{min-height:0;background:transparent!important;border:1px solid currentColor;border-radius:999px;padding:0 .5rem;font:600 .7rem/1.6 var(--font-mono,ui-monospace),monospace}
 .cx button.severity-badge:hover{text-decoration:underline}
