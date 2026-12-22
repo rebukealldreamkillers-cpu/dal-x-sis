@@ -1,5 +1,282 @@
 [
   {
+    "id": "w3c-internal-infrastructure-unauthorized-access-member-records-password-hashes-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "W3C says an intruder copied account password hashes, member records and some mailboxes",
+    "evidence": "Organization statement · Confirmed unauthorized access · Data copied",
+    "happened": "The World Wide Web Consortium (W3C) said an attacker gained unauthorized access to part of its internal infrastructure on Dec. 19 and 20 through a flaw in one of its public web services. It said it detected the intrusion on Dec. 20 and cut off access the same day.",
+    "affected": "W3C said it treats as exposed its hashed account passwords, internal databases including member and participant records, a number of staff and board mailboxes, internal documents and source code. It reset all account passwords and took its validator services offline.",
+    "confirmed": "W3C confirmed the access and said it has no evidence the information has been misused, that the attacker sent email from its systems or that specifications were changed.",
+    "unknown": "W3C has not said how many people are affected or who was responsible. Its investigation is continuing.",
+    "sources": [
+      {
+        "label": "W3C, Security incident of 19-20 December 2026 (Dec. 21, 2026)",
+        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "kind": "Organization statement",
+        "fact": "An attacker gained access through a public web service.",
+        "source": {
+          "label": "W3C, Security incident of 19-20 December 2026 (Dec. 21, 2026)",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Organization statement",
+        "fact": "W3C described the incident and reset all account passwords.",
+        "source": {
+          "label": "W3C, Security incident of 19-20 December 2026 (Dec. 21, 2026)",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ernst-and-young-data-breach-state-filings-social-security-numbers-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Ernst & Young reports a data breach to state regulators involving Social Security and financial information",
+    "evidence": "State regulator listings · Personal information reported affected · Cause not stated",
+    "happened": "The Texas Attorney General's list shows Ernst & Young LLP in a report published Dec. 21, and Vermont's list shows a report dated Dec. 18.",
+    "affected": "Texas lists 5,370 Texans affected, with information types including names, addresses, Social Security numbers, government ID numbers and financial information. Vermont lists 107 residents.",
+    "confirmed": "The state listings confirm the firm reported a breach and the types of information involved.",
+    "unknown": "The listings do not say what happened, when it happened or how many people are affected nationwide.",
+    "sources": [
+      {
+        "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "State listing",
+        "fact": "Vermont listed a report covering 107 residents.",
+        "source": {
+          "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "State listing",
+        "fact": "Texas published a report listing 5,370 Texans.",
+        "source": {
+          "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vornado-realty-trust-data-security-incident-social-security-numbers-december-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Vornado Realty Trust notifies people that personal and financial information was involved in a data incident",
+    "evidence": "State filings and company notice · Personal information reported affected · Scope not stated",
+    "happened": "Vornado Realty Trust, a New York real estate company, sent notices about a data security incident. Vermont's list shows a Dec. 17 report under the spelling Vorando Realty Trust, and Bisnow reported a Dec. 18 letter filed with Massachusetts regulators.",
+    "affected": "Vermont lists 8 residents and Social Security numbers, financial account codes and card information. Bisnow reported that the Massachusetts filing covers 46 residents.",
+    "confirmed": "The filings confirm Vornado is notifying people. Bisnow reported that the company offers credit monitoring and said it reset credentials and strengthened access controls.",
+    "unknown": "The company has not publicly said when the incident happened, how it occurred or how many people are affected in total.",
+    "sources": [
+      {
+        "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      },
+      {
+        "label": "Bisnow, Vornado Hit With Data Breach, Offers Customers Credit Monitoring (Dec. 21, 2026)",
+        "url": "https://www.bisnow.com/news/national/commercial-real-estate/vornado-hit-with-data-breach-offers-customers-credit-monitoring"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "kind": "State listing",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Original reporting",
+        "fact": "Bisnow reported on the Massachusetts filing and customer letter.",
+        "source": {
+          "label": "Bisnow, Vornado Hit With Data Breach, Offers Customers Credit Monitoring (Dec. 21, 2026)",
+          "url": "https://www.bisnow.com/news/national/commercial-real-estate/vornado-hit-with-data-breach-offers-customers-credit-monitoring"
+        }
+      }
+    ]
+  },
+  {
+    "id": "donorperfect-softerware-security-incident-fundraising-platform-offline-november-2026",
+    "date": "2026-11-13",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "DonorPerfect took its nonprofit fundraising platform offline after unauthorized activity",
+    "evidence": "Company statement · Disruption to a nonprofit software platform · Findings under validation",
+    "happened": "DonorPerfect, owned by SofterWare, said it identified unauthorized activity involving some of its systems in November 2026 and temporarily restricted access to its platform and related services.",
+    "affected": "Nonprofits lost access during the restriction. In an update dated Dec. 11, the company said the vast majority of customers had regained access and could process online donations.",
+    "confirmed": "The company confirmed the unauthorized activity and said it has told customers whether their organizations were identified as potentially affected.",
+    "unknown": "It has not publicly said what data was involved or how many organizations are affected, and said its findings are still being validated by a forensics firm. Vermont's list shows a Dec. 17 SofterWare report involving Social Security numbers of 2 residents; neither source says it relates to this incident.",
+    "sources": [
+      {
+        "label": "DonorPerfect, Message from our President: security incident response and restoration (updated Dec. 11, 2026)",
+        "url": "https://www.donorperfect.com/message-from-our-president/"
+      },
+      {
+        "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-13",
+        "kind": "Company statement",
+        "fact": "DonorPerfect published its first statement about the incident.",
+        "source": {
+          "label": "DonorPerfect, Message from our President: security incident response and restoration (updated Dec. 11, 2026)",
+          "url": "https://www.donorperfect.com/message-from-our-president/"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Company statement",
+        "fact": "The company said most customers had regained access.",
+        "source": {
+          "label": "DonorPerfect, Message from our President: security incident response and restoration (updated Dec. 11, 2026)",
+          "url": "https://www.donorperfect.com/message-from-our-president/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "seminole-county-florida-clerk-court-intrusion-offices-closed-october-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Seminole County, Florida court clerk closed offices and shut down systems after an intrusion",
+    "evidence": "Clerk statement · Confirmed intrusion and disruption · Later state breach listing",
+    "happened": "Clerk of Court Grant Maloy said an intrusion into the office's system was discovered on Oct. 28, and the office turned off internet access and systems to assess it, Spectrum News 13 reported.",
+    "affected": "Clerk offices were closed to the public and deadlines and payment due dates were extended.",
+    "confirmed": "The clerk confirmed the intrusion and said the incident did not appear to involve ransomware.",
+    "unknown": "What information was accessed was not known in that report. Vermont's list shows the clerk reported a breach on Dec. 21 involving Social Security numbers and health records of 15 residents; the listing does not say it is the same incident.",
+    "sources": [
+      {
+        "label": "Spectrum News 13, Seminole County clerk offices close after system intrusion (Oct. 30, 2026), quoting the clerk",
+        "url": "https://mynews13.com/fl/orlando/news/2026/10/30/seminole-county-clerk-offices-close-after-system-intrusion"
+      },
+      {
+        "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-30",
+        "kind": "Original reporting",
+        "fact": "The clerk confirmed an intrusion and offices were closed.",
+        "source": {
+          "label": "Spectrum News 13, Seminole County clerk offices close after system intrusion (Oct. 30, 2026), quoting the clerk",
+          "url": "https://mynews13.com/fl/orlando/news/2026/10/30/seminole-county-clerk-offices-close-after-system-intrusion"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "State listing",
+        "fact": "Vermont listed a breach report from the clerk's office.",
+        "source": {
+          "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "now-forward-north-dallas-shared-ministries-network-data-copied-april-2026",
+    "date": "2026-10-12",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Now-Forward, a Dallas nonprofit, says information was accessed or copied from its network",
+    "evidence": "Organization notice · Data accessed or copied · Review ongoing",
+    "happened": "Now-Forward said it was alerted to suspicious activity in April 2026. It said it later received information indicating data was accessed or copied, and determined on Aug. 12 that information related to individuals was involved.",
+    "affected": "The information may include names, addresses, Social Security numbers, government ID, financial account, medical and health insurance information. A Texas Attorney General report published Dec. 18 lists 23,605 Texans affected.",
+    "confirmed": "The organization confirmed the event and that individuals' information was involved.",
+    "unknown": "It has not said how access was gained or who was responsible. Its notice said the review was still ongoing.",
+    "sources": [
+      {
+        "label": "Now-Forward, Notice of Data Event (Oct. 12, 2026)",
+        "url": "https://now-forward.org/notice-of-data-event/"
+      },
+      {
+        "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-12",
+        "kind": "Organization notice",
+        "fact": "Now-Forward posted its notice of the data event.",
+        "source": {
+          "label": "Now-Forward, Notice of Data Event (Oct. 12, 2026)",
+          "url": "https://now-forward.org/notice-of-data-event/"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State listing",
+        "fact": "Texas published a report listing 23,605 Texans.",
+        "source": {
+          "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "christ-clinic-katy-texas-data-breach-report-medical-information-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Christ Clinic in Texas reports a data breach involving medical information",
+    "evidence": "State regulator listing · Personal and medical information reported affected · Cause not stated",
+    "happened": "The Texas Attorney General's list shows a data security breach report from Christ Clinic of Katy, Texas, published Dec. 21.",
+    "affected": "The report lists 5,150 Texans, with information types including names, addresses, driver's license numbers, medical information and dates of birth.",
+    "confirmed": "The listing confirms the clinic reported a breach and the types of information involved.",
+    "unknown": "It does not say what happened or who was responsible. DAL-X did not find a public statement from the clinic.",
+    "sources": [
+      {
+        "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "State listing",
+        "fact": "Texas published the report.",
+        "source": {
+          "label": "Office of the Texas Attorney General, Data Security Breach Reports (read Dec. 22, 2026)",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
     "id": "container-store-cybersecurity-incident-online-ordering-suspended-november-2026",
     "date": "2026-11-20",
     "lastUpdated": "2026-12-22",
@@ -1532,11 +1809,11 @@
   {
     "id": "ivanti-itsm-cloud-environments-suspended-security-incident-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Ivanti suspends its cloud IT service management environments to contain a security incident",
     "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Customer data impact limited so far, per company",
-    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident.",
+    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised.",
     "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments.",
     "confirmed": "Ivanti confirmed the incident, the suspension and the database access. It said it is aware of only a handful of customers whose data may have been impacted and has been in contact with them. It described an automated attack using AI tooling and said it does not believe a zero-day vulnerability is involved. These statements are the company's own and have not been independently verified.",
     "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Its investigation is ongoing.",
@@ -1544,6 +1821,10 @@
       {
         "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
         "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+      },
+      {
+        "label": "TechTarget, Ivanti Cloud ITSM outage continues following security incident (Dec. 22, 2026)",
+        "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
       }
     ],
     "timeline": [
@@ -1572,6 +1853,15 @@
         "source": {
           "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
           "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "Ivanti's cloud services remained suspended.",
+        "source": {
+          "label": "TechTarget, Ivanti Cloud ITSM outage continues following security incident (Dec. 22, 2026)",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
         }
       }
     ]
@@ -2160,11 +2450,11 @@
   {
     "id": "wyoming-state-web-servers-unauthorized-activity-taken-offline-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Wyoming takes state web servers offline after detecting unauthorized activity",
     "evidence": "State-reported unauthorized activity · Disruption to state websites · No indication personal information was taken",
-    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution.",
+    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases.",
     "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it.",
     "confirmed": "The state confirmed unauthorized activity on state web servers and the precautionary shutdown. It said state teams are working around the clock with security partners to investigate and restore services safely, and that at this time there is no indication that personal information was taken.",
     "unknown": "Wyoming has not said how the activity began, who is responsible, how many servers or agencies are affected, whether the activity is linked to the attacks on other states' systems this month, or when services will return. The investigation is ongoing and the state said it will share updates as services return.",
@@ -2172,6 +2462,10 @@
       {
         "label": "Governor Mark Gordon's Dec. 20, 2026 news release on unauthorized activity on state web servers, as published in full by County 10",
         "url": "https://county10.com/gov-gordon-shares-release-following-cyberattack-that-impacted-state-government-servers/"
+      },
+      {
+        "label": "StateScoop, Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (Dec. 22, 2026)",
+        "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
       }
     ],
     "timeline": [
@@ -2182,6 +2476,15 @@
         "source": {
           "label": "Governor Mark Gordon's Dec. 20, 2026 news release on unauthorized activity on state web servers, as published in full by County 10",
           "url": "https://county10.com/gov-gordon-shares-release-following-cyberattack-that-impacted-state-government-servers/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "Wyoming said preliminary findings point to AI-assisted tools and services will return in phases.",
+        "source": {
+          "label": "StateScoop, Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (Dec. 22, 2026)",
+          "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
         }
       }
     ]
@@ -3997,7 +4300,7 @@
     "topic": "national-cyber",
     "title": "Omaha and Douglas County officials confirm a cyberattack on their shared IT provider, with phones and services down",
     "evidence": "Officials confirmed a cyberattack and a criminal investigation · Prolonged outage of city and county services · Scope, data theft and responsible party not disclosed",
-    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office. On Dec. 21, WOWT reported that Douglas County Treasurer offices had reopened with limited services, new vehicle registrations were still unavailable, and courts had begun emergency modified operations using paper backups.",
+    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office. On Dec. 21, WOWT reported that Douglas County Treasurer offices had reopened with limited services, new vehicle registrations were still unavailable, and courts had begun emergency modified operations using paper backups. On Dec. 22, WOWT reported that the Douglas County Sheriff's Office said title inspections, warrants, civil process, sex offender registration and records services were online again. The city said public buildings were open but services remained limited.",
     "affected": "DOTComm provides IT infrastructure for about 70 city and county entities, including the Omaha Police Department and the Mayor’s Office. Phones at city and county offices remain unavailable. The Douglas County Health Department office was closed Monday and Tuesday. Council and board meetings went ahead without livestreams, and city and county websites are online but not being updated. Police Chief Todd Schmaderer said 911 and emergency services remain fully operational and that reports are being written by hand. Payroll is expected to run as normal on Friday. On Dec. 17 WOWT reported the Douglas County Health Department was scheduled to reopen with limited services, with WIC and vital statistics first, then environmental health. The impound lot and county General Assistance were also set to reopen. The Election Commission and Veterans Service Office stayed closed, and the Treasurer's Office could not process payments online or in person. Officials said 911 was last reported operational, though nonemergency responses could be delayed. The Nebraska Judicial Branch said Douglas County District Court and County Court issued administrative orders on Dec. 18 for modified emergency operations, in effect Dec. 21 through Jan. 4, 2027 unless vacated, extended or amended after secure network operations are restored and verified.",
     "confirmed": "Officials confirmed that a cyberattack caused the outage, that it is a criminal investigation, and that restoration could take days or weeks for some services and will be staggered. Kruse said some entities are more affected than others because each uses different systems. DAL-X read these statements through news outlets reporting the news conference, not a city, county or DOTComm release. Health Director Dr. Lindsay Huse said the department hopes services will return to normal within a week. Kruse said a staggered return of services is planned and some may have to be taken down again depending on how repairs go. Officials said the outage began Sunday and a criminal investigation is underway (read through WOWT). On Dec. 17 DOTComm, through Kruse, said the attackers used the critical Microsoft vulnerability known as NemesIIS to enter the shared city-county IT network, and that some systems are coming back online, including the mayor's hotline and online vehicle registrations. This updates his earlier decline to describe the attack type. Mayor John Ewing called it an unprecedented outage.",
     "unknown": "As of Dec. 15 Kruse declined to say what type of attack it was; on Dec. 17 he named the Microsoft NemesIIS vulnerability as the entry point. Officials have not said whether there was a ransom demand, whether data was taken, whether it is linked to other outages nationally, or whether artificial intelligence was involved. No responsible party has been named by officials.",
@@ -4029,6 +4332,10 @@
       {
         "label": "WOWT, Omaha, Douglas County services remain limited amid cyberattack recovery (Dec. 21, 2026), citing county and city updates",
         "url": "https://www.wowt.com/2026/12/21/douglas-county-treasurer-offices-offer-limited-services-amid-cyberattack-recovery/"
+      },
+      {
+        "label": "WOWT, Douglas County sheriff's services back online (Dec. 22, 2026)",
+        "url": "https://www.wowt.com/2026/12/22/douglas-county-sheriffs-services-back-online-cyberattack-recovery-continues/"
       }
     ],
     "timeline": [
@@ -4084,6 +4391,15 @@
         "source": {
           "label": "WOWT, Omaha, Douglas County services remain limited amid cyberattack recovery (Dec. 21, 2026), citing county and city updates",
           "url": "https://www.wowt.com/2026/12/21/douglas-county-treasurer-offices-offer-limited-services-amid-cyberattack-recovery/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Official statement to media",
+        "fact": "The Sheriff's Office said several services were back online.",
+        "source": {
+          "label": "WOWT, Douglas County sheriff's services back online (Dec. 22, 2026)",
+          "url": "https://www.wowt.com/2026/12/22/douglas-county-sheriffs-services-back-online-cyberattack-recovery-continues/"
         }
       }
     ]
