@@ -1,5 +1,94 @@
 [
   {
+    "id": "guitar-center-data-security-incident-payment-card-information-state-filings-december-2026",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Guitar Center reports a data security incident to states, listing about 4.4 million people",
+    "evidence": "State filing · About 4.4 million people listed · Payment card information · Cause not disclosed",
+    "happened": "The Oregon Department of Justice list shows Guitar Center reported a data security incident on Dec. 16, 2026, with a discovery date of Nov. 27.",
+    "affected": "Oregon lists 4,372,397 people affected and a consumer notice date of Dec. 23. SecurityWeek reported that the Massachusetts filing covers roughly 120,000 residents and names payment card numbers, and that Vermont's covers more than 8,600 residents and lists financial account codes and credit and debit card information.",
+    "confirmed": "The Oregon entry confirms the filing, the count and the dates. Counts on that list reflect the initial report. SecurityWeek reported that Massachusetts showed no indication Social Security or driver's license numbers were compromised. The company's sample letter says personal information may have been affected. DAL-X read the Massachusetts and Vermont details through SecurityWeek.",
+    "unknown": "The filings do not say how or when access happened, how long it lasted, whether online or store purchases were involved, or who was responsible.",
+    "sources": [
+      {
+        "label": "Oregon Department of Justice, Data Security Breaches list (Guitar Center, Inc., reported Dec. 16, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "SecurityWeek, Guitar Center Data Breach Hits Nearly 4.4 Million People (Dec. 21, 2026), citing Oregon, Massachusetts and Vermont filings",
+        "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "kind": "State filing",
+        "fact": "Oregon's list gives this as the date the incident was discovered.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (Guitar Center, Inc., reported Dec. 16, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "State filing",
+        "fact": "Guitar Center reported the incident to Oregon, listing 4,372,397 people affected.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Security Breaches list (Guitar Center, Inc., reported Dec. 16, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "News report",
+        "fact": "SecurityWeek reported that the Massachusetts and Vermont filings name payment card information.",
+        "source": {
+          "label": "SecurityWeek, Guitar Center Data Breach Hits Nearly 4.4 Million People (Dec. 21, 2026), citing Oregon, Massachusetts and Vermont filings",
+          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "casa-subscription-management-system-unauthorized-access-customer-emails-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Casa says an unauthorized party accessed customer emails and subscription details",
+    "evidence": "Company-confirmed compromise · Customer emails and subscription details accessed · No wallet data exposed, per company",
+    "happened": "Casa, a Bitcoin self-custody company, said that on Dec. 13, 2026 an unauthorized third party accessed customer information from its subscription management system.",
+    "affected": "For a subset of subscriptions: email address, subscription tier, account creation date and expiration date, plus an optional self-chosen name field for some users. Casa warned customers to expect impersonation calls and phishing messages.",
+    "confirmed": "Casa confirmed the access. It said no vault details such as balances, keys or transaction history, and no legal names, addresses, phone numbers or government ID documents were included. These statements are the company's own and have not been independently verified.",
+    "unknown": "Casa has not said how many customers are affected, how access was gained or who was responsible.",
+    "sources": [
+      {
+        "label": "Casa, Details of data breach affecting a subset of Casa customer emails (Dec. 21, 2026)",
+        "url": "https://blog.casa.io/december-2026-data-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "kind": "Company statement",
+        "fact": "An unauthorized third party accessed customer information from Casa's subscription management system.",
+        "source": {
+          "label": "Casa, Details of data breach affecting a subset of Casa customer emails (Dec. 21, 2026)",
+          "url": "https://blog.casa.io/december-2026-data-incident/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Company notice",
+        "fact": "Casa published details of the incident.",
+        "source": {
+          "label": "Casa, Details of data breach affecting a subset of Casa customer emails (Dec. 21, 2026)",
+          "url": "https://blog.casa.io/december-2026-data-incident/"
+        }
+      }
+    ]
+  },
+  {
     "id": "university-hospitals-ohio-research-data-unauthorized-access-files-acquired-december-2026",
     "date": "2026-12-21",
     "lastUpdated": "2026-12-22",
