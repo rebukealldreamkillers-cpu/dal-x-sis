@@ -23,3 +23,12 @@ const untagged = reviewed.filter((c) => !tags[c.id]).map((c) => c.id);
 if (untagged.length) console.log(`${untagged.length} untagged incident(s):\n  ${untagged.join('\n  ')}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(`incident tags OK: ${Object.keys(tags).length} tagged`);
+
+// Related case groups must reference reviewed incidents and have at least two members.
+const related = read('../src/data/relatedCases.json');
+const groupErrors = related.flatMap((g) => [
+  ...(g.ids.length < 2 ? [`${g.name}: fewer than two cases`] : []),
+  ...g.ids.filter((id) => !ids.has(id)).map((id) => `${g.name}: ${id} is not a reviewed incident`),
+]);
+if (groupErrors.length) { console.error(groupErrors.join('\n')); process.exit(1); }
+console.log(`related groups OK: ${related.length}`);
