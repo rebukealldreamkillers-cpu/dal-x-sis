@@ -1,28 +1,51 @@
 ---
-import { GRID, GRID_COLS, GRID_ROWS, BUCKETS, bucket, STATE_NAMES as names, getStateCounts } from '../data/stateCounts';
+import { BUCKETS, bucket, STATE_NAMES as names, getStateCounts } from '../data/stateCounts';
+import { STATE_SHAPES, CALLOUT_STATES, US_WIDTH, US_HEIGHT } from '../data/usMap';
 
 const { counts, ranked, withState, total } = getStateCounts();
 const top = ranked.slice(0, 3).map(([code, n]) => `${names[code]} ${n}`).join(', ');
-
-const SIZE = 56, GAP = 4, STEP = SIZE + GAP;
-const width = GRID_COLS * STEP - GAP, height = GRID_ROWS * STEP - GAP;
+const byCode = Object.fromEntries(STATE_SHAPES.map((s) => [s.code, s]));
+const LABEL_X = US_WIDTH + 40, CALLOUT_GAP = 30;
+// Callout labels follow their states top to bottom, pushed apart only as needed, so leader lines don't cross.
+const callouts: { code: string; y: number }[] = [];
+for (const code of [...CALLOUT_STATES].sort((a, b) => byCode[a].cy - byCode[b].cy)) {
+  const prev = callouts.at(-1);
+  callouts.push({ code, y: Math.max(byCode[code].cy, prev ? prev.y + CALLOUT_GAP : 0) });
+}
 ---
 <section id="state-map" class="cyber-state-map" aria-labelledby="state-map-title">
   <p class="overline">Reviewed coverage</p>
   <h2 id="state-map-title">Reviewed cases by state</h2>
   <p>Where the affected organization is based or the incident happened. {withState} of {total} reviewed cases have a state; cross-border cases and multi-company campaigns are left off the map. A case can count in more than one state.</p>
-  <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`Map of reviewed cyber cases by state. Most cases: ${top}. Full counts in the table below.`}>
-    {Object.entries(GRID).map(([code, [col, row]]) => {
-      const n = counts[code], b = bucket(n), x = col * STEP, y = row * STEP;
-      return (
-        <g>
-          <title>{`${names[code]}: ${n} reviewed case${n === 1 ? '' : 's'}`}</title>
-          <rect x={x} y={y} width={SIZE} height={SIZE} rx="6" fill={b.fill} stroke="#493a32" stroke-width="1" />
-          <text x={x + SIZE / 2} y={y + 24} text-anchor="middle" font-size="14" font-weight="700" fill={b.ink}>{code}</text>
-          <text x={x + SIZE / 2} y={y + 42} text-anchor="middle" font-size="13" fill={b.ink}>{n || ''}</text>
-        </g>
-      );
-    })}
+  <svg viewBox={`-60 0 ${LABEL_X + 150} ${US_HEIGHT}`} role="img" aria-label={`Map of reviewed cyber cases by state. Most cases: ${top}. Full counts in the table below.`}>
+    <g stroke="#6b574b" stroke-width="0.8" stroke-linejoin="round">
+      {STATE_SHAPES.map((s) => (
+        <path d={s.d} fill={bucket(counts[s.code]).fill}><title>{`${names[s.code]}: ${counts[s.code]} reviewed case${counts[s.code] === 1 ? '' : 's'}`}</title></path>
+      ))}
+    </g>
+    <g text-anchor="middle" pointer-events="none">
+      {STATE_SHAPES.filter((s) => !CALLOUT_STATES.includes(s.code)).map((s) => {
+        const n = counts[s.code], ink = bucket(n).ink;
+        return (
+          <g>
+            <text x={s.cx} y={n ? s.cy - 2 : s.cy + 5} font-size="14" font-weight="700" fill={ink}>{s.code}</text>
+            {n > 0 && <text x={s.cx} y={s.cy + 14} font-size="13" fill={ink}>{n}</text>}
+          </g>
+        );
+      })}
+    </g>
+    <g font-size="14">
+      {callouts.map(({ code, y }) => {
+        const s = byCode[code], n = counts[code];
+        return (
+          <g>
+            <polyline points={`${s.cx},${s.cy} ${LABEL_X - 24},${y} ${LABEL_X - 6},${y}`} fill="none" stroke="#7d6a5f" stroke-width="1" />
+            <rect x={LABEL_X} y={y - 10} width="20" height="20" rx="3" fill={bucket(n).fill} stroke="#493a32" />
+            <text x={LABEL_X + 28} y={y + 5} fill="#f4f0ec"><tspan font-weight="700">{code}</tspan>{n > 0 && ` ${n}`}</text>
+          </g>
+        );
+      })}
+    </g>
   </svg>
   <ul class="cyber-state-legend" aria-label="Map legend">
     {BUCKETS.map((b) => <li><span style={`background:${b.fill}`}></span>{b.label}</li>)}
@@ -39,7 +62,8 @@ const width = GRID_COLS * STEP - GAP, height = GRID_ROWS * STEP - GAP;
 .cyber-state-map{margin-block:clamp(2rem,5vw,4rem);scroll-margin-top:1rem;min-width:0}
 .cyber-state-map h2{margin:.2rem 0 .75rem}
 .cyber-state-map>p{max-width:76ch;line-height:1.55;color:#cdc2b9}
-.cyber-state-map svg{display:block;width:100%;max-width:720px;height:auto;margin:1rem 0 .75rem;font-family:ui-monospace,monospace}
+.cyber-state-map svg{display:block;width:100%;max-width:960px;height:auto;margin:1rem 0 .75rem;font-family:'Barlow',system-ui,sans-serif}
+.cyber-state-map svg path:hover{stroke:#f4f0ec;stroke-width:1.5}
 .cyber-state-legend{list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font:.76rem/1.5 ui-monospace,monospace;color:#d2c3b8}
 .cyber-state-legend li{display:flex;align-items:center;gap:.4rem}
 .cyber-state-legend span{width:.9rem;height:.9rem;border:1px solid #493a32;border-radius:.2rem}

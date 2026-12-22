@@ -7,6 +7,8 @@ interface Props {
   description?: string;
   type?: 'website' | 'article';
   ogImage?: string;
+  ogImageAlt?: string;
+  ogImageHeight?: number;
   publishedDate?: string;
   keywords?: string;
   noindex?: boolean;
@@ -17,6 +19,8 @@ const {
   description = 'Decision Governance Strategic Intelligence Series. Decision Governance and Runtime Authority for AI-generated work.',
   type = 'website',
   ogImage,
+  ogImageAlt,
+  ogImageHeight = 630,
   publishedDate,
   noindex = false,
   keywords = 'Decision Governance, DAL-X, runtime authority, AI governance, trigger logic, authority routing, execution gating, decision records, audit evidence, consequential AI agent executions, AI execution governance, Jochanni Labs',
@@ -67,10 +71,10 @@ const isActive = (href: string) =>
   <meta property="og:description" content={description} />
   <meta property="og:site_name" content="DAL-X" />
   <meta property="og:image" content={ogImageURL} />
-  <meta property="og:image:alt" content="Decision Governance Strategic Intelligence Series: Decision Governance and Runtime Authority" />
+  <meta property="og:image:alt" content={ogImageAlt ?? 'Decision Governance Strategic Intelligence Series: Decision Governance and Runtime Authority'} />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:height" content={String(ogImageHeight)} />
 
   {type === 'article' && publishedDate && (
     <>
@@ -85,7 +89,7 @@ const isActive = (href: string) =>
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImageURL} />
-  <meta name="twitter:image:alt" content="Decision Governance Strategic Intelligence Series" />
+  <meta name="twitter:image:alt" content={ogImageAlt ?? 'Decision Governance Strategic Intelligence Series'} />
 
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",

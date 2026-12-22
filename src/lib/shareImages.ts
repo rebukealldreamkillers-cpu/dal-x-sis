@@ -4,7 +4,8 @@ import { Resvg } from '@resvg/resvg-js';
 import path from 'node:path';
 import reviewed from '../data/reviewedIncidents.json';
 import { getIncidentTags, type Severity } from '../data/incidentTags';
-import { GRID, GRID_ROWS, BUCKETS, bucket, STATE_NAMES, getStateCounts } from '../data/stateCounts';
+import { BUCKETS, bucket, STATE_NAMES, getStateCounts } from '../data/stateCounts';
+import { STATE_SHAPES, CALLOUT_STATES, US_WIDTH, US_HEIGHT } from '../data/usMap';
 
 type Incident = (typeof reviewed)[number];
 
@@ -98,14 +99,19 @@ export function stateMapSvg(square: boolean): string {
   const { counts, ranked, withState, total } = getStateCounts();
   const asOf = fmt(reviewed.reduce((m, c) => (c.lastUpdated > m ? c.lastUpdated : m), ''));
   const w = 1200, h = square ? 1200 : 675;
-  const step = square ? 96 : 54, size = step - (square ? 8 : 6);
-  const gx = 64, gy = square ? 250 : 120;
-  const tiles = Object.entries(GRID).map(([code, [col, row]]) => {
-    const n = counts[code], b = bucket(n), tx = gx + col * step, ty = gy + row * step;
-    return `<rect x="${tx}" y="${ty}" width="${size}" height="${size}" rx="${square ? 10 : 6}" fill="${b.fill}" stroke="#493a32" stroke-width="1.5"/>
-<text x="${tx + size / 2}" y="${ty + size * (n ? 0.44 : 0.58)}" text-anchor="middle" font-size="${square ? 26 : 17}" font-weight="700" fill="${b.ink}">${code}</text>
-${n ? `<text x="${tx + size / 2}" y="${ty + size * 0.78}" text-anchor="middle" font-size="${square ? 24 : 16}" font-weight="600" fill="${b.ink}">${n}</text>` : ''}`;
-  }).join('');
+  // Real state outlines, scaled into the image. Small eastern states go unlabelled here; the top-states list carries the numbers.
+  // The Aleutians extend about 58 units left of the atlas origin, so the map starts inset.
+  const scale = square ? 1.1 : 0.677, mx = square ? 92 : 64, my = square ? 240 : 128;
+  const label = (square ? 16 : 12.5) / scale;
+  const map = `<g transform="translate(${mx} ${my}) scale(${scale})">
+<g stroke="#6b574b" stroke-width="${0.9 / scale}" stroke-linejoin="round">${STATE_SHAPES.map((st) => `<path d="${st.d}" fill="${bucket(counts[st.code]).fill}"/>`).join('')}</g>
+<g text-anchor="middle" font-weight="700">${STATE_SHAPES.filter((st) => !CALLOUT_STATES.includes(st.code)).map((st) => {
+    const n = counts[st.code], ink = bucket(n).ink;
+    return n
+      ? `<text x="${st.cx}" y="${st.cy - label * 0.15}" font-size="${label}" fill="${ink}">${st.code}</text><text x="${st.cx}" y="${st.cy + label * 0.95}" font-size="${label * 0.92}" font-weight="600" fill="${ink}">${n}</text>`
+      : `<text x="${st.cx}" y="${st.cy + label * 0.35}" font-size="${label}" fill="${ink}">${st.code}</text>`;
+  }).join('')}</g>
+</g>`;
   const legend = (lx: number, ly: number) => BUCKETS.map((b, i) => {
     const ox = lx + i * 190;
     return `<rect x="${ox}" y="${ly}" width="26" height="26" rx="5" fill="${b.fill}" stroke="#493a32"/><text x="${ox + 38}" y="${ly + 21}" font-size="22" fill="${C.muted}">${b.label}</text>`;
@@ -118,15 +124,15 @@ ${n ? `<text x="${tx + size / 2}" y="${ty + size * 0.78}" text-anchor="middle" f
   if (square) {
     body = `<text x="64" y="150" font-size="56" font-weight="700" fill="${C.ink}">Reviewed U.S. cyber cases by state</text>
 <text x="64" y="200" font-size="26" fill="${C.muted}">As of ${esc(asOf)} · ${esc(note)}</text>
-${tiles}${legend(64, gy + GRID_ROWS * step + 24)}`;
+${map}${legend(64, my + US_HEIGHT * scale + 28)}`;
   } else {
     // Landscape: map on the left, title, top states and a two-row legend on the right.
-    const rx = gx + 11 * step + 40;
+    const rx = mx + US_WIDTH * scale + 40;
     const compactLegend = BUCKETS.map((b, i) => {
       const ox = rx + (i % 3) * 120, oy = 530 + Math.floor(i / 3) * 34;
       return `<rect x="${ox}" y="${oy - 20}" width="22" height="22" rx="4" fill="${b.fill}" stroke="#493a32"/><text x="${ox + 30}" y="${oy - 2}" font-size="18" fill="${C.muted}">${b.label}</text>`;
     }).join('');
-    body = `${tiles}
+    body = `${map}
 <text x="${rx}" y="170" font-size="40" font-weight="700" fill="${C.ink}">Reviewed cases</text>
 <text x="${rx}" y="216" font-size="40" font-weight="700" fill="${C.ink}">by state</text>
 <text x="${rx}" y="256" font-size="22" fill="${C.muted}">As of ${esc(asOf)}</text>
