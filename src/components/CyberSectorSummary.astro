@@ -2,6 +2,7 @@
 import reviewed from '../data/reviewedIncidents.json';
 import { getIncidentTags, SECTORS, SEVERITY_SCALE } from '../data/incidentTags';
 import { getStateCounts } from '../data/stateCounts';
+import { indexUrl } from '../data/caseIndex';
 
 const LEVELS = SEVERITY_SCALE.map((s) => s.level);
 type Row = { sector: string; total: number; data: number; bySeverity: Record<string, number> };
@@ -42,12 +43,12 @@ const kpis = [
   <div class="cyber-sector-scroll">
     <table>
       <thead>
-        <tr><th scope="col">Sector</th>{LEVELS.map((l) => <th scope="col" class="num">{l}</th>)}<th scope="col" class="num">Total</th><th scope="col" class="num">Customer data confirmed</th></tr>
+        <tr><th scope="col">Sector</th>{LEVELS.map((l) => <th scope="col" class="num"><a href={indexUrl('severity', l)}>{l}</a></th>)}<th scope="col" class="num">Total</th><th scope="col" class="num">Customer data confirmed</th></tr>
       </thead>
       <tbody>
         {sorted.map((r) => (
           <tr>
-            <th scope="row">{r.sector}</th>
+            <th scope="row"><a href={indexUrl('sector', r.sector)}>{r.sector}</a></th>
             {LEVELS.map((l) => <td class="num cell" style={`${shade(r.bySeverity[l])};color:${ink(r.bySeverity[l])}`}>{r.bySeverity[l] || ''}</td>)}
             <td class="num total">{r.total}</td>
             <td class="num">{r.data}</td>
@@ -71,6 +72,8 @@ const kpis = [
 .cyber-sector th,.cyber-sector td{padding:.45rem .6rem;font-weight:400;text-align:left;white-space:nowrap}
 .cyber-sector thead th{font:.72rem/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#d2c3b8;vertical-align:bottom}
 .cyber-sector tbody th{color:#f4f0ec}
+.cyber-sector th a{color:inherit;text-decoration-color:#594031;text-underline-offset:.2em}
+.cyber-sector th a:hover{text-decoration-color:currentColor}
 .cyber-sector .num{text-align:center;font-family:ui-monospace,monospace}
 .cyber-sector td.cell{border-radius:.25rem;min-width:3.5rem;font-weight:600}
 .cyber-sector td.total{font-weight:700;color:#f4af82}

@@ -1,5 +1,6 @@
 ---
 import { SEVERITY_SCALE } from '../data/incidentTags';
+import { indexUrl } from '../data/caseIndex';
 ---
 <section id="severity-scale" class="cyber-severity" aria-labelledby="severity-title">
   <p class="overline">Reviewed coverage</p>
@@ -7,7 +8,7 @@ import { SEVERITY_SCALE } from '../data/incidentTags';
   <p>Severity is an editorial judgement from public reporting, not an official rating. It reflects what has been disclosed so far and can change as a case develops. New cases may appear briefly without a rating.</p>
   <dl>
     {SEVERITY_SCALE.map((s) => (
-      <div><dt><span class={`severity-badge severity-${s.level.toLowerCase()}`}>{s.level}</span></dt><dd>{s.meaning}</dd></div>
+      <div><dt><a class={`severity-badge severity-${s.level.toLowerCase()}`} href={indexUrl('severity', s.level)}>{s.level}</a></dt><dd>{s.meaning}</dd></div>
     ))}
   </dl>
 </section>

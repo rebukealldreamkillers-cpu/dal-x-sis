@@ -1,0 +1,48 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SeverityBadge from '../../../components/SeverityBadge.astro';
+import { getIndexPages, type IndexPage } from '../../../data/caseIndex';
+import { SEVERITY_SCALE } from '../../../data/incidentTags';
+
+export function getStaticPaths() {
+  return getIndexPages().map((page) => ({ params: { kind: page.kind, slug: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: IndexPage };
+const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const count = `${page.cases.length} reviewed case${page.cases.length === 1 ? '' : 's'}`;
+const heading = page.kind === 'severity' ? `${page.label} cyber cases` : `Reviewed cyber cases: ${page.label}`;
+const intro = page.kind === 'severity'
+  ? SEVERITY_SCALE.find((s) => s.level === page.value)!.meaning
+  : page.kind === 'state'
+    ? `Cases where the affected organization is based in ${page.label} or the incident happened there.`
+    : `Cases where the affected organization is in ${page.label.toLowerCase()}.`;
+---
+<Base title={heading} description={`${count}. ${intro}`}>
+  <main class="container case-index">
+    <a class="case-index-back" href="/cybersecurity/">← U.S. Cybersecurity Updates</a>
+    <p class="overline">{page.kind === 'severity' ? 'Severity' : page.kind === 'sector' ? 'Sector' : 'State'} · {count}</p>
+    <h1>{heading}</h1>
+    <p class="case-index-intro">{intro}{page.kind === 'severity' && <> Severity is an editorial judgement from public reporting, not an official rating. <a href="/cybersecurity/#severity-scale">See the scale</a>.</>}</p>
+    <ol class="case-index-list">
+      {page.cases.map((c) => (
+        <li>
+          <p class="case-index-meta"><time datetime={c.lastUpdated}>{c.lastUpdated !== c.date ? `Updated ${fmt(c.lastUpdated)}` : fmt(c.date)}</time><SeverityBadge id={c.id} /></p>
+          <h2><a href={`/cybersecurity/incidents/${c.id}/`}>{c.title}</a></h2>
+          <p>{c.evidence}</p>
+        </li>
+      ))}
+    </ol>
+  </main>
+</Base>
+<style>
+  .case-index{max-width:860px;padding-block:2rem 3rem}
+  .case-index-back{display:inline-block;margin-bottom:1.25rem}
+  .case-index h1{margin:.2rem 0 .6rem;line-height:1.2}
+  .case-index-intro{max-width:72ch;line-height:1.6;color:#cdc2b9}
+  .case-index-list{list-style:none;padding:0;margin:1.5rem 0 0}
+  .case-index-list li{padding:1rem 0;border-top:1px solid #3a2e27}
+  .case-index-list h2{font-size:1.1rem;line-height:1.35;margin:.3rem 0}
+  .case-index-list p{margin:.2rem 0;color:#cdc2b9;font-size:.9rem;line-height:1.5}
+  .case-index-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .75rem;font:.78rem ui-monospace,monospace}
+</style>
