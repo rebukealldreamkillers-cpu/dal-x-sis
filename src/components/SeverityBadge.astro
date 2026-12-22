@@ -1,0 +1,8 @@
+---
+import { getIncidentTags } from '../data/incidentTags';
+const { id } = Astro.props as { id: string };
+const severity = getIncidentTags(id)?.severity;
+---
+{severity && (
+  <a class={`severity-badge severity-${severity.toLowerCase()}`} href="/cybersecurity/#severity-scale" title="How severity is assessed">Severity: {severity}</a>
+)}

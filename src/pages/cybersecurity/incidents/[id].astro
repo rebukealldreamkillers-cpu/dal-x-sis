@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import CyberWeeklySignup from '../../../components/CyberWeeklySignup.astro';
+import SeverityBadge from '../../../components/SeverityBadge.astro';
 import reviewed from '../../../data/reviewedIncidents.json';
 
 export function getStaticPaths() {
@@ -21,6 +22,7 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
         <p class="incident-eyebrow">{category} · First disclosed <time datetime={c.date}>{fmt(c.date)}</time>{c.lastUpdated !== c.date && <> · Updated <time datetime={c.lastUpdated}>{fmt(c.lastUpdated)}</time></>}</p>
         <h1>{c.title}</h1>
         <p class="incident-evidence">{c.evidence}</p>
+        <p class="incident-severity"><SeverityBadge id={c.id} /></p>
       </header>
       <dl class="incident-brief">
         <div><dt>What happened</dt><dd>{c.happened}</dd></div>
@@ -52,7 +54,9 @@ const description = c.happened.length > 155 ? `${c.happened.slice(0, c.happened.
   .incident-back{display:inline-block;margin-bottom:1.25rem}
   .incident-eyebrow{font-size:.85rem;color:#c9b9ae;margin:0 0 .5rem}
   .incident-page h1{margin:0 0 .75rem;line-height:1.2}
-  .incident-evidence{font-weight:600;color:#f4b88f;margin:0 0 1.5rem}
+  .incident-evidence{font-weight:600;color:#f4b88f;margin:0 0 .75rem}
+  .incident-severity{margin:0 0 1.5rem}
+  .incident-severity:empty{display:none}
   .incident-brief{margin:0 0 2rem}
   .incident-brief div{padding:.9rem 0;border-top:1px solid #3a2e27}
   .incident-brief dt{font-weight:700;margin-bottom:.3rem}
