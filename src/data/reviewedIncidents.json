@@ -1,5 +1,47 @@
 [
   {
+    "id": "container-store-cybersecurity-incident-online-ordering-suspended-november-2026",
+    "date": "2026-11-20",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "The Container Store suspended online ordering after a November cybersecurity incident",
+    "evidence": "Company announcement · Online ordering suspended, then restored · Data impact under investigation",
+    "happened": "Neighborhood Intelligence said on Nov. 20 that The Container Store detected suspicious activity the previous weekend and suspended online order-taking to protect customer information and systems.",
+    "affected": "Retail stores stayed open using alternative transaction procedures. The company said its other businesses were not affected.",
+    "confirmed": "The company confirmed the incident and said the website and systems had been restored. On Dec. 22 it referred to the incident's revenue impact in an SEC filing and said it still expects sequential revenue growth in the fourth quarter.",
+    "unknown": "The company said it does not believe customer financial data was affected because the retailer does not store it. It has not said whether other personal information was accessed or what caused the incident.",
+    "sources": [
+      {
+        "label": "Neighborhood Intelligence, The Container Store Announces Restoration of Its Systems Following Cybersecurity Incident (Nov. 20, 2026)",
+        "url": "https://ir.neighborhoodintelligence.com/news-releases/news-release-details/container-store-neighborhood-intelligence-company-announces"
+      },
+      {
+        "label": "Neighborhood Intelligence, Form 8-K Exhibit 99.1 filed with the SEC (Dec. 22, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/ef20088299_ex99-1.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-20",
+        "kind": "Company announcement",
+        "fact": "The company said the website and systems had been restored.",
+        "source": {
+          "label": "Neighborhood Intelligence, The Container Store Announces Restoration of Its Systems Following Cybersecurity Incident (Nov. 20, 2026)",
+          "url": "https://ir.neighborhoodintelligence.com/news-releases/news-release-details/container-store-neighborhood-intelligence-company-announces"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "SEC filing",
+        "fact": "The company referred to the revenue impact of the incident.",
+        "source": {
+          "label": "Neighborhood Intelligence, Form 8-K Exhibit 99.1 filed with the SEC (Dec. 22, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/ef20088299_ex99-1.htm"
+        }
+      }
+    ]
+  },
+  {
     "id": "plainville-ct-town-and-schools-shared-network-offline-cybersecurity-issue-december-2026",
     "date": "2026-12-22",
     "lastUpdated": "2026-12-22",
@@ -1941,14 +1983,14 @@
   {
     "id": "orlando-health-cyber-event-electronic-systems-phone-lines-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
-    "title": "Orlando Health cyber event disrupts systems and phone lines, including at its Baptist Health network in Alabama",
-    "evidence": "Organization-reported cyber event · Disruption to electronic systems and phone lines · Nature and data impact not stated",
-    "happened": "Orlando Health, a Florida health system, said in a Dec. 21 Facebook post that it experienced a cyber event and is working to restore affected systems. WESH 2 quoted the post: \"Orlando Health experienced a cyber event and is working diligently to restore affected systems. This outage is impacting several electronic systems and phone lines. Updates will be shared as available.\" WFTV reported the hospital described an outage overnight.",
-    "affected": "Orlando Health said the outage is affecting several electronic systems and phone lines. Neither outlet reported how many facilities or patients are affected or how care is being handled. DAL-X read the statement only through WESH and WFTV, because Orlando Health's own website blocked DAL-X's request and its Facebook post was not readable. WVTM reported that Baptist Health, Orlando Health's network in Alabama, said its parent company had fallen victim to a cyberattack that was disrupting electronic systems and phone lines.",
-    "confirmed": "Orlando Health confirmed a cyber event, disruption to several electronic systems and phone lines, and that restoration work is under way, as quoted by WESH. It did not describe the event further.",
-    "unknown": "Orlando Health's own statement calls it a cyber event; Baptist Health, as reported, calls it a cyberattack. Neither has said whether ransomware is involved, whether patient data was accessed, which facilities are affected, how patient care is being handled, or when systems and phones will return.",
+    "title": "Orlando Health cyber incident disrupts systems and phones, delaying some surgeries and visits",
+    "evidence": "Organization-reported cyber incident · Disruption to systems, phones and some patient care · Data impact not stated",
+    "happened": "Orlando Health, a Florida health system, said in a Dec. 21 Facebook post that it experienced a cyber event and is working to restore affected systems. WESH 2 quoted the post: \"Orlando Health experienced a cyber event and is working diligently to restore affected systems. This outage is impacting several electronic systems and phone lines. Updates will be shared as available.\" WFTV reported the hospital described an outage overnight. On Dec. 22, WFTV quoted an Orlando Health statement: \"A cyber incident has occurred at Orlando Health, and the organization is putting forth significant effort to bring impacted systems back online.\" WFTV reported that internal messaging, email, outside phone lines and the MyChart patient portal were offline, providers were using paper records, some surgical procedures were postponed and certain visits were moved to January.",
+    "affected": "WFTV reported that some surgical procedures were postponed and certain visits moved to January. It reported that regional emergency medical services and 911 call routing were operating, citing Orange County Fire Rescue. Patients with Dec. 22 appointments were told to attend unless contacted. WVTM reported that Baptist Health, Orlando Health's network in Alabama, was also affected. DAL-X read the statements only through news outlets.",
+    "confirmed": "Orlando Health confirmed a cyber incident and that it is working to bring affected systems back online. The effects on phones, the patient portal and care are as reported by WFTV.",
+    "unknown": "Orlando Health has not said whether ransomware is involved, whether patient data was accessed, how many facilities and patients are affected, or when systems will return.",
     "sources": [
       {
         "label": "WVTM, Orlando Health, Baptist Health report cyberattack affecting systems (Dec. 21, 2026)",
@@ -1961,6 +2003,10 @@
       {
         "label": "WFTV 9, Cyber event disrupts Orlando Health electronic systems (Dec. 21, 2026), reporting the hospital's statement",
         "url": "https://www.wftv.com/news/local/cyber-event-orlando-health-disrupted-electronic-systems-phones/5NFQGOAD4ZDGJCN25DBYTBBIAY/"
+      },
+      {
+        "label": "WFTV 9, Cyber incident disables Orlando Health network, forcing manual record keeping (Dec. 22, 2026), quoting an Orlando Health statement",
+        "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
       }
     ],
     "timeline": [
@@ -1980,6 +2026,15 @@
         "source": {
           "label": "WVTM, Orlando Health, Baptist Health report cyberattack affecting systems (Dec. 21, 2026)",
           "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Organization statement to media",
+        "fact": "Orlando Health called it a cyber incident and said it is working to bring affected systems back online.",
+        "source": {
+          "label": "WFTV 9, Cyber incident disables Orlando Health network, forcing manual record keeping (Dec. 22, 2026), quoting an Orlando Health statement",
+          "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
         }
       }
     ]
