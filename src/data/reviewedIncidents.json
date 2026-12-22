@@ -1,5 +1,81 @@
 [
   {
+    "id": "ridgewood-new-jersey-village-cyber-event-internal-network-shut-down-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Ridgewood, New Jersey shut down its internal network after a cyber event",
+    "evidence": "Village notice · Internal network shut down · Emergency services operating",
+    "happened": "The Village of Ridgewood said it experienced a cyber event on Dec. 20 and that law enforcement was notified.",
+    "affected": "As a precaution, the village shut down its internal computer network, including email and server files, and told residents to expect temporary disruptions to some services. Police, fire and central dispatch remained operational.",
+    "confirmed": "The village confirmed the cyber event and the shutdown and said outside cybersecurity specialists are assisting.",
+    "unknown": "The village has not said what happened, whether information was accessed or when systems will return.",
+    "sources": [
+      {
+        "label": "Village of Ridgewood, Cyber Event Notice (Dec. 21, 2026)",
+        "url": "https://www.ridgewoodnj.net/m/newsflash/Home/Detail/264"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Village notice",
+        "fact": "The village experienced a cyber event.",
+        "source": {
+          "label": "Village of Ridgewood, Cyber Event Notice (Dec. 21, 2026)",
+          "url": "https://www.ridgewoodnj.net/m/newsflash/Home/Detail/264"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Village notice",
+        "fact": "The village posted its notice.",
+        "source": {
+          "label": "Village of Ridgewood, Cyber Event Notice (Dec. 21, 2026)",
+          "url": "https://www.ridgewoodnj.net/m/newsflash/Home/Detail/264"
+        }
+      }
+    ]
+  },
+  {
+    "id": "brigantine-new-jersey-misdirected-wire-transfer-phishing-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-22",
+    "topic": "national-cyber",
+    "title": "Brigantine, New Jersey says a phishing effort led to a misdirected wire transfer",
+    "evidence": "City statement as reported · Confirmed misdirected payment · Investigation open",
+    "happened": "The City of Brigantine said it identified a financial system breach on Dec. 16 in which a wire transfer was misdirected as a result of a phishing effort, according to news accounts of its Dec. 21 statement.",
+    "affected": "City finances. The city did not say how much money was involved.",
+    "confirmed": "The city said police, county and federal law enforcement, banks and its IT provider are involved, and that criminal and financial investigations are ongoing.",
+    "unknown": "The amount, whether funds can be recovered and whether any personal information was affected have not been disclosed.",
+    "sources": [
+      {
+        "label": "NJ.com, N.J. towns keep getting scammed. This Jersey Shore community is the latest victim (Dec. 22, 2026), quoting a city statement",
+        "url": "https://www.nj.com/atlantic/2026/12/nj-towns-keep-getting-scammed-this-jersey-shore-community-is-the-latest-victim.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "kind": "City statement, as reported",
+        "fact": "The city identified the breach.",
+        "source": {
+          "label": "NJ.com, N.J. towns keep getting scammed. This Jersey Shore community is the latest victim (Dec. 22, 2026), quoting a city statement",
+          "url": "https://www.nj.com/atlantic/2026/12/nj-towns-keep-getting-scammed-this-jersey-shore-community-is-the-latest-victim.html"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "City statement, as reported",
+        "fact": "The city announced the misdirected transfer.",
+        "source": {
+          "label": "NJ.com, N.J. towns keep getting scammed. This Jersey Shore community is the latest victim (Dec. 22, 2026), quoting a city statement",
+          "url": "https://www.nj.com/atlantic/2026/12/nj-towns-keep-getting-scammed-this-jersey-shore-community-is-the-latest-victim.html"
+        }
+      }
+    ]
+  },
+  {
     "id": "benefitfocus-texas-data-breach-report-december-2026",
     "date": "2026-12-21",
     "lastUpdated": "2026-12-22",
@@ -2509,7 +2585,7 @@
     "topic": "national-cyber",
     "title": "Erie Indemnity says it believes information was accessed and taken from its network",
     "evidence": "Company SEC filing · Unauthorized activity · Company believes data was exfiltrated · Scope under investigation",
-    "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement. On Dec. 22, Insurance Journal reported that Erie Insurance was telling customers its online account services and mobile app were temporarily unavailable, that late payments would be accepted and that claims should be reported through an agent.",
+    "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement. On Dec. 22, Insurance Journal reported that Erie Insurance was telling customers its online account services and mobile app were temporarily unavailable, that late payments would be accepted and that claims should be reported through an agent. On Dec. 22, the Erie Times-News quoted Erie Insurance as saying it is investigating a data security event and responding to additional cyberattacks targeting certain internet-facing systems, that it has preliminarily confirmed an unauthorized actor accessed some Erie Insurance data, and that it temporarily disabled some online systems.",
     "affected": "Erie said it believes certain information it maintains was accessed and exfiltrated by an unauthorized third party, including some information that may be private or confidential related to insurance policies and claims of Erie Insurance Exchange and its subsidiaries. It said it has had only minor interruptions to business operations from its protective measures.",
     "confirmed": "The company confirmed unauthorized activity and containment steps. The exfiltration is stated as the company's belief based on information available so far. It has not finished assessing whether the incident is material. DAL-X has not independently verified these statements.",
     "unknown": "Erie has not said how many people are affected, what specific information was taken, how access was gained or who is responsible.",
@@ -2521,6 +2597,10 @@
       {
         "label": "Insurance Journal, Erie Insurance Discloses Data Breach, Shuts Down Online and App Services (Dec. 22, 2026), quoting Erie's website notice",
         "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
+      },
+      {
+        "label": "Erie Times-News, Erie Insurance works to recover from cyberattack that compromised data (Dec. 22, 2026), quoting a company statement",
+        "url": "https://www.goerie.com/story/news/local/2026/12/22/erie-insurance-cyberattack-data-access-online-services/93338718007/"
       }
     ],
     "timeline": [
@@ -2549,6 +2629,15 @@
         "source": {
           "label": "Insurance Journal, Erie Insurance Discloses Data Breach, Shuts Down Online and App Services (Dec. 22, 2026), quoting Erie's website notice",
           "url": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Company statement to media",
+        "fact": "Erie said it preliminarily confirmed that some data was accessed.",
+        "source": {
+          "label": "Erie Times-News, Erie Insurance works to recover from cyberattack that compromised data (Dec. 22, 2026), quoting a company statement",
+          "url": "https://www.goerie.com/story/news/local/2026/12/22/erie-insurance-cyberattack-data-access-online-services/93338718007/"
         }
       }
     ]
@@ -3147,7 +3236,7 @@
     "topic": "national-cyber",
     "title": "Kansas declares a disaster emergency over its unemployment cyberattack; department says an AI agent obtained some personal information",
     "evidence": "Agency-confirmed cyberattack · Some personal information obtained · System offline since Dec. 8 · Governor's emergency declaration",
-    "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully. On Dec. 21, Gov. Laura Kelly proclaimed a state of disaster emergency and issued Executive Order 26-08, Government Technology reported. The governor's office published a release on Dec. 21 in which KDOL confirmed that an AI agent accessed and obtained some degree of personal information. KDOL said people who filed an unemployment claim between July 1, 2018 and Dec. 9, 2026 may have had information accessed, including name, date of birth, phone number, email, address, Social Security number or banking information, and that it will mail letters and offer free credit and identity monitoring.",
+    "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully. On Dec. 21, Gov. Laura Kelly proclaimed a state of disaster emergency and issued Executive Order 26-08, Government Technology reported. The governor's office published a release on Dec. 21 in which KDOL confirmed that an AI agent accessed and obtained some degree of personal information. KDOL said people who filed an unemployment claim between July 1, 2018 and Dec. 9, 2026 may have had information accessed, including name, date of birth, phone number, email, address, Social Security number or banking information, and that it will mail letters and offer free credit and identity monitoring. On Dec. 22, WIBW reported that KDOL said it began issuing payments on Dec. 21 and had paid $2,577,396 to 2,930 claimants. The department hopes to resume new claim filing by phone on Dec. 23, a date it said could change, and has no date for restoring the public website.",
     "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline. The order lets the state extend filing deadlines and accept backdated claims, and waives claimant response deadlines of Dec. 7 or later. Claimants who filed between July 1, 2018 and Dec. 9 may have had personal information exposed, and the state is starting a notification process, according to the same report. KSNT reported that the information potentially accessed includes names, dates of birth, contact information, Social Security numbers and banking details, that people who may be affected will get a letter in the mail, and that the department will offer free credit and identity monitoring.",
     "confirmed": "KDOL confirmed an AI-driven cyberattack, that public access was disabled on Dec. 8 after suspicious activity on Dec. 7, and that personal information was obtained from the unemployment system. It said the attack has been contained and that findings to date show no signs that claim records were changed, accounts were taken over or fraudulent claims were filed.",
     "unknown": "The state has not said how many people are affected, who is responsible or when the full public website will return.",
@@ -3175,6 +3264,10 @@
       {
         "label": "Office of the Kansas Governor, Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack (Dec. 21, 2026)",
         "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616"
+      },
+      {
+        "label": "WIBW, KDOL resumes unemployment benefit payments after AI-driven cyberattack (Dec. 22, 2026), quoting a KDOL release",
+        "url": "https://www.wibw.com/2026/12/22/kdol-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack/"
       }
     ],
     "timeline": [
@@ -3221,6 +3314,15 @@
         "source": {
           "label": "Office of the Kansas Governor, Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack (Dec. 21, 2026)",
           "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Official release, as reported",
+        "fact": "KDOL said benefit payments had resumed.",
+        "source": {
+          "label": "WIBW, KDOL resumes unemployment benefit payments after AI-driven cyberattack (Dec. 22, 2026), quoting a KDOL release",
+          "url": "https://www.wibw.com/2026/12/22/kdol-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack/"
         }
       }
     ]
@@ -3408,7 +3510,7 @@
     "topic": "national-cyber",
     "title": "AdvancedMD takes its healthcare software offline after finding unauthorized activity",
     "evidence": "Vendor-confirmed unauthorized activity · Platform taken offline as a precaution · PHI and PII not believed involved, per vendor · Phased restoration targeted",
-    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion.",
+    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion. On Dec. 22, Behavioral Health Business reported that services were being phased back online but were not fully restored, and that LifeStance Health said it had put fallback procedures in place.",
     "affected": "AdvancedMD's status notices list outages across its electronic health records, practice management, e-prescribing, telehealth, patient portal, scheduling and claims connections. TechCrunch reported, from figures on the company's website, that the EHR is used by about 65,000 practitioners across more than 14,000 US practices. The News & Observer, citing the company's website, reported 65,000 practitioners across 13,000 practices and 850 independent billing companies, and said providers could not reach medication and allergy information or order prescriptions easily. TechCrunch's figure was more than 14,000 practices, so DAL-X shows both. AdvancedMD said the first phase will offer limited functions in Practice Manager, EHR and the Patient Portal, including patient records, scheduling, charting, orders and results, charge posting and claims through Change Healthcare and Availity. It said e-prescribing inside AdvancedMD, Waystar claims and remittance, card processing, eligibility checks, patient statements, third-party integrations, API connections, mobile and kiosk apps and patient texting are expected to stay unavailable at first, and that all users must create a new password before signing in. It is offering eligible prescribers temporary free e-prescribing through DrFirst's iPrescribe.",
     "confirmed": "AdvancedMD confirmed unauthorized activity within its environment, an ongoing investigation with external cybersecurity specialists, and that it took the platform offline as a precaution. It said that based on its investigation to date it does not currently believe customer or patient protected health information or personally identifiable information was involved, and that it will contact customers directly if that changes. These statements are the company's own and have not been independently verified. Earlier statements DAL-X read through TechCrunch described a 'technical security concern.'",
     "unknown": "AdvancedMD has not said how the unauthorized activity occurred, who is responsible, whether it was ransomware, how many practices are affected, or when the full platform will return. It said it has no confirmed timeline for full restoration. As of the evening of Dec. 21 the platform was still offline and the company had given no new restoration date. TechCrunch noted report-generation errors on Dec. 16 and the company has not linked them to the shutdown.",
@@ -3432,6 +3534,10 @@
       {
         "label": "TechCrunch, AdvancedMD takes healthcare software used by 65,000 providers offline over a 'security concern' (Dec. 18, 2026), quoting an AdvancedMD statement",
         "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+      },
+      {
+        "label": "Behavioral Health Business, AdvancedMD Outage Impacts Telehealth, EHR Services at LifeStance and Others (Dec. 22, 2026), quoting company spokespeople",
+        "url": "https://bhbusiness.com/2026/12/22/advancedmd-outage-impacts-telehealth-ehr-services-at-lifestance-and-others/"
       }
     ],
     "timeline": [
@@ -3496,6 +3602,15 @@
         "source": {
           "label": "AdvancedMD Status, updates of Dec. 21, 2026 (10:43 and 19:04 MST)",
           "url": "https://status.advancedmd.com"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "AdvancedMD services were being phased back but not fully restored.",
+        "source": {
+          "label": "Behavioral Health Business, AdvancedMD Outage Impacts Telehealth, EHR Services at LifeStance and Others (Dec. 22, 2026), quoting company spokespeople",
+          "url": "https://bhbusiness.com/2026/12/22/advancedmd-outage-impacts-telehealth-ehr-services-at-lifestance-and-others/"
         }
       }
     ]
