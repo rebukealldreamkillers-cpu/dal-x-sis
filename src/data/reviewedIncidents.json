@@ -463,13 +463,17 @@
     "date": "2026-12-21",
     "lastUpdated": "2026-12-21",
     "topic": "national-cyber",
-    "title": "Orlando Health reports a cyber event disrupting electronic systems and phone lines",
+    "title": "Orlando Health cyber event disrupts systems and phone lines, including at its Baptist Health network in Alabama",
     "evidence": "Organization-reported cyber event · Disruption to electronic systems and phone lines · Nature and data impact not stated",
     "happened": "Orlando Health, a Florida health system, said in a Dec. 21 Facebook post that it experienced a cyber event and is working to restore affected systems. WESH 2 quoted the post: \"Orlando Health experienced a cyber event and is working diligently to restore affected systems. This outage is impacting several electronic systems and phone lines. Updates will be shared as available.\" WFTV reported the hospital described an outage overnight.",
-    "affected": "Orlando Health said the outage is affecting several electronic systems and phone lines. Neither outlet reported how many facilities or patients are affected or how care is being handled. DAL-X read the statement only through WESH and WFTV, because Orlando Health's own website blocked DAL-X's request and its Facebook post was not readable.",
+    "affected": "Orlando Health said the outage is affecting several electronic systems and phone lines. Neither outlet reported how many facilities or patients are affected or how care is being handled. DAL-X read the statement only through WESH and WFTV, because Orlando Health's own website blocked DAL-X's request and its Facebook post was not readable. WVTM reported that Baptist Health, Orlando Health's network in Alabama, said its parent company had fallen victim to a cyberattack that was disrupting electronic systems and phone lines.",
     "confirmed": "Orlando Health confirmed a cyber event, disruption to several electronic systems and phone lines, and that restoration work is under way, as quoted by WESH. It did not describe the event further.",
-    "unknown": "Orlando Health has not said whether this is an attack, ransomware or another type of event, whether patient data was accessed, which facilities are affected, how patient care is being handled, or when systems and phones will return. WESH said it had asked Orlando Health for more information and was waiting to hear back.",
+    "unknown": "Orlando Health's own statement calls it a cyber event; Baptist Health, as reported, calls it a cyberattack. Neither has said whether ransomware is involved, whether patient data was accessed, which facilities are affected, how patient care is being handled, or when systems and phones will return.",
     "sources": [
+      {
+        "label": "WVTM, Orlando Health, Baptist Health report cyberattack affecting systems (Dec. 21, 2026)",
+        "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353"
+      },
       {
         "label": "WESH 2, Orlando Health reports 'cyber event' disrupting electronic systems, phone lines (Dec. 21, 2026), quoting an Orlando Health Facebook post",
         "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
@@ -487,6 +491,15 @@
         "source": {
           "label": "WESH 2, Orlando Health reports 'cyber event' disrupting electronic systems, phone lines (Dec. 21, 2026), quoting an Orlando Health Facebook post",
           "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Affiliate statement, as reported",
+        "fact": "Baptist Health in Alabama said parent company Orlando Health had fallen victim to a cyberattack disrupting systems and phone lines.",
+        "source": {
+          "label": "WVTM, Orlando Health, Baptist Health report cyberattack affecting systems (Dec. 21, 2026)",
+          "url": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353"
         }
       }
     ]
@@ -795,10 +808,14 @@
     "title": "Kansas declares a disaster emergency over its unemployment cyberattack; department says an AI agent obtained some personal information",
     "evidence": "Agency-confirmed cyberattack · Some personal information obtained · System offline since Dec. 8 · Governor's emergency declaration",
     "happened": "The Kansas Department of Labor (KDOL) said in a release on Dec. 19 that its Unemployment Insurance system went offline on Dec. 8 to protect claimant and employer personal information. It said KDOL and cybersecurity specialists have conducted a forensic investigation that reconstructed the 'AI driven cyberattack', and that teams are rebuilding parts of the system and working to restore it fully. On Dec. 21, Gov. Laura Kelly proclaimed a state of disaster emergency and issued Executive Order 26-08, Government Technology reported.",
-    "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline. The order lets the state extend filing deadlines and accept backdated claims, and waives claimant response deadlines of Dec. 7 or later. Claimants who filed between July 1, 2018 and Dec. 9 may have had personal information exposed, and the state is starting a notification process, according to the same report.",
+    "affected": "Kansans who file unemployment claims and weekly certifications. KDOL launched an alternative weekly certification path on Dec. 19 for people who were already filing before Dec. 8. It said the path is for weekly certifications only, not new or additional claims, and that claims can be backdated once claim filing returns. It said claimants will not lose benefits they are otherwise eligible for because the system was offline. The order lets the state extend filing deadlines and accept backdated claims, and waives claimant response deadlines of Dec. 7 or later. Claimants who filed between July 1, 2018 and Dec. 9 may have had personal information exposed, and the state is starting a notification process, according to the same report. KSNT reported that the information potentially accessed includes names, dates of birth, contact information, Social Security numbers and banking details, that people who may be affected will get a letter in the mail, and that the department will offer free credit and identity monitoring.",
     "confirmed": "KDOL confirmed the cyberattack, the Dec. 8 shutdown and an active investigation. It said there are no indications that claim records were changed or accounts were taken over, and that it does not appear fraudulent claims were filed. DAL-X read the release as published by the Salina Post and confirmed the alternative path notice on the KDOL home page. KSN reported that KDOL confirmed on Tuesday, Dec. 15 that artificial intelligence was used in the attack. The proclamation says the department confirmed that an AI agent accessed the system and obtained some degree of personal information from it. DAL-X read this through Government Technology, not a state page; KDOL's offline FAQ had not yet been updated to say so.",
-    "unknown": "The state has not said how many people are affected or what types of information were obtained. It has not said who is responsible, how access was gained, or when the full system will return. Outlets and the agency differ on the shutdown date: KDOL's Dec. 19 release says the system went offline Dec. 8, while KSN reported KDOL shut down public access to its website on Dec. 6 after staff found suspicious activity.",
+    "unknown": "The state has not said how many people are affected or whose information was actually obtained. It has not said who is responsible, how access was gained, or when the full system will return. Outlets and the agency differ on the shutdown date: KDOL's Dec. 19 release says the system went offline Dec. 8, while KSN reported KDOL shut down public access to its website on Dec. 6 after staff found suspicious activity.",
     "sources": [
+      {
+        "label": "KSNT, Kansas declares state of disaster emergency after cyberattack on Department of Labor (Dec. 21, 2026)",
+        "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/"
+      },
       {
         "label": "Government Technology, AI Cyber Attacks Prompt Kansas, Too, to Declare Emergency (Dec. 21, 2026), quoting Gov. Laura Kelly and the proclamation",
         "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
@@ -842,6 +859,15 @@
         "source": {
           "label": "Government Technology, AI Cyber Attacks Prompt Kansas, Too, to Declare Emergency (Dec. 21, 2026), quoting Gov. Laura Kelly and the proclamation",
           "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Agency statement, as reported",
+        "fact": "KSNT reported that names, dates of birth, contact details, Social Security numbers and banking details were potentially accessed, with letters and free monitoring to follow.",
+        "source": {
+          "label": "KSNT, Kansas declares state of disaster emergency after cyberattack on Department of Labor (Dec. 21, 2026)",
+          "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/"
         }
       }
     ]
@@ -1977,15 +2003,19 @@
   {
     "id": "alamogordo-nm-city-systems-ransomware-cyberattack-december-2026",
     "date": "2026-12-11",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-21",
     "topic": "national-cyber",
     "title": "City of Alamogordo, New Mexico says a ransomware cyberattack took its major systems offline and may have exposed personal information",
     "evidence": "City-reported ransomware attack · Major systems offline · Possible access to personal information · Emergency services restored",
     "happened": "The City of Alamogordo, New Mexico experienced what it called a sophisticated ransomware cyberattack on Friday, Dec. 11, which required it to take all major city systems offline, according to KOB 4, which reported the city's statement.",
-    "affected": "The city said utility systems were not affected and that access to emergency services, including police, fire and dispatch, was restored quickly. Its IT team has been rebuilding corrupted infrastructure to restore more function, and the city said a significant amount of work remains.",
+    "affected": "The city said utility systems were not affected and that access to emergency services, including police, fire and dispatch, was restored quickly. Its IT team has been rebuilding corrupted infrastructure to restore more function, and the city said a significant amount of work remains. KOAT reported on Dec. 21 that the city's IT provider, Better IT Services, said file encryption began Dec. 11, investigators found suspicious activity dating to Nov. 25 and identified 158 targeted devices, not all of them affected. The City Commission approved a $128,100 LifeLock purchase for potentially affected employees and residents.",
     "confirmed": "The city said its investigation determined the attackers may have accessed sensitive personal information, and that it is working with LifeLock to contact anyone affected and provide voluntary, no-cost identity and credit monitoring. This is the city's own characterization, read through one outlet, KOB 4, and not on a city page. The word ransomware is the city's, as reported.",
-    "unknown": "The city has not said, in the statement as reported, what kind of personal information may have been accessed, how many people are affected, who is responsible, whether a ransom was demanded or paid, or when all systems will be restored.",
+    "unknown": "The city has not said what kind of personal information may have been accessed or stolen, how many people are affected, how the attackers got in, who is responsible, whether a ransom was demanded or paid, or when all systems will be restored.",
     "sources": [
+      {
+        "label": "KOAT, Alamogordo ransomware attack prompts advice on protecting personal information (Dec. 21, 2026)",
+        "url": "https://www.koat.com/article/alamogordo-ransomware-attack-personal-information-protection/74765211"
+      },
       {
         "label": "KOB 4, City of Alamogordo hit with 'sophisticated' ransomware cyberattack (Dec. 16, 2026), reporting a city statement",
         "url": "https://www.kob.com/news/top-news/city-of-alamogordo-hit-with-sophisticated-ransomware-cyberattack/"
@@ -2008,6 +2038,15 @@
         "source": {
           "label": "KOB 4, City of Alamogordo hit with 'sophisticated' ransomware cyberattack (Dec. 16, 2026), reporting a city statement",
           "url": "https://www.kob.com/news/top-news/city-of-alamogordo-hit-with-sophisticated-ransomware-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "News report",
+        "fact": "KOAT reported investigators found suspicious activity dating to Nov. 25 and the city bought identity protection while it works out whether personal information was stolen.",
+        "source": {
+          "label": "KOAT, Alamogordo ransomware attack prompts advice on protecting personal information (Dec. 21, 2026)",
+          "url": "https://www.koat.com/article/alamogordo-ransomware-attack-personal-information-protection/74765211"
         }
       }
     ]
