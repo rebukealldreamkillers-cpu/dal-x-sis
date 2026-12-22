@@ -9,6 +9,7 @@ interface Props {
   ogImage?: string;
   publishedDate?: string;
   keywords?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -17,6 +18,7 @@ const {
   type = 'website',
   ogImage,
   publishedDate,
+  noindex = false,
   keywords = 'Decision Governance, DAL-X, runtime authority, AI governance, trigger logic, authority routing, execution gating, decision records, audit evidence, consequential AI agent executions, AI execution governance, Jochanni Labs',
 } = Astro.props;
 
@@ -57,7 +59,7 @@ const isActive = (href: string) =>
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <meta name="author" content="Kevin Moore" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
 
   <meta property="og:type" content={type} />
   <meta property="og:url" content={canonicalURL} />
