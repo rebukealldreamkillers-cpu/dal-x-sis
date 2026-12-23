@@ -15281,5 +15281,34 @@
       }
     ],
     "lastUpdated": "2026-12-03"
+  },
+  {
+    "id": "itch-io-old-database-copy-stolen-2015-accounts-december-2026",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-23",
+    "topic": "national-cyber",
+    "title": "itch.io says an attacker stole a 2015 copy of its database and used old keys on some current accounts",
+    "evidence": "Company-confirmed breach · Account and purchase data stolen · Old passwords disabled",
+    "happened": "itch.io, a game marketplace run by itch corp. of San Francisco, said that on Dec. 15, 2026 an attacker broke into one of its older servers and stole a copy of its database from April 2015 and a 2013 test copy of its website source code. It said some data in the old copy, such as API keys and login links, still worked and was used to reach some current accounts.",
+    "affected": "The copy held usernames, email addresses and password hashes for accounts that existed in April 2015, and email addresses and purchase history for some buyers without accounts. For some people it could also include IP addresses, names, addresses, partial card numbers, seller payout records, PayPal email addresses, bank names with the last four account digits, and developer keys.",
+    "confirmed": "itch.io said the attacker logged in to 10 accounts, claimed 575 old purchases, read some profile and earnings data, and read some customer and seller records held by its payment processor. It said it cancelled every key and login token in the copy and disabled the old password on about 43,000 accounts. Anyone who reused a 2015 itch.io password elsewhere should change it.",
+    "unknown": "itch.io has not said how many people are in the stolen copy, how the old server was broken into, or who is responsible. It said there is no evidence the attacker reached its current systems or database, and it is still confirming which payment records were read.",
+    "sources": [
+      {
+        "label": "itch.io, Notice of Security Incident (read Dec. 23, 2026)",
+        "url": "https://itch.io/docs/general/security-incident-2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "kind": "Company notice",
+        "fact": "itch.io said an attacker broke into an older server and stole a 2015 database copy.",
+        "source": {
+          "label": "itch.io, Notice of Security Incident (read Dec. 23, 2026)",
+          "url": "https://itch.io/docs/general/security-incident-2026"
+        }
+      }
+    ]
   }
 ]
