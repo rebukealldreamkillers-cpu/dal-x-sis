@@ -6683,18 +6683,26 @@
   {
     "id": "voya-financial-unauthorized-access-two-online-portals-financial-advisors-sec-8k-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
     "title": "Voya Financial says unauthorized access to two online portals exposed personal information of a significant number of financial advisors",
-    "evidence": "Company-confirmed compromise · Personal information of financial advisors obtained · Contained · SEC filing",
-    "happened": "Voya Financial said in a Dec. 21 Form 8-K filed with the SEC that on Oct. 29, 2026 it identified a cybersecurity incident involving unauthorized access to two online portals. It said the incident was promptly contained, with no evidence of further unauthorized activity.",
+    "evidence": "Company-confirmed compromise · Personal information of financial advisors obtained · Contained · SEC filing · State register filing",
+    "happened": "Voya Financial said in a Dec. 21 Form 8-K filed with the SEC that on Oct. 29, 2026 it identified a cybersecurity incident involving unauthorized access to two online portals. It said the incident was promptly contained, with no evidence of further unauthorized activity. A Texas Attorney General register entry for Voya, published Dec. 18, 2026, lists 6,356 Texans affected, with names and Social Security numbers involved. On Dec. 23, SecurityWeek reported that a South Carolina filing lists 1,340 residents and that state breach notices identify one of the two portals as Voya for Professionals.",
     "affected": "Voya said that although its investigation is not complete, it has identified a significant number of financial advisors whose personal information was obtained. It is notifying affected individuals directly, making required notifications to state authorities, and has offered complimentary credit monitoring and other support. It did not give a number or say which types of information were involved.",
     "confirmed": "Voya confirmed unauthorized access to two online portals and that personal information of financial advisors was obtained. It said customer funds were secure at all times, that operations and customer account access were not disrupted during regular business hours, that all of its systems have remained online, and that the incident has not had a material effect on the company and is not expected to. These statements are Voya's own and have not been independently verified.",
-    "unknown": "Voya has not said how many advisors are affected, what kinds of personal information were taken, which portals were involved, how access was gained, or who is responsible. It said its investigation, assisted by an outside forensics firm, is not yet complete. The filing was made about seven weeks after the Oct. 29 discovery.",
+    "unknown": "Voya has not published a total number of affected people. The state figures cover only those states. The second portal, how access was gained and who is responsible have not been disclosed. Voya said its investigation, assisted by an outside forensics firm, is not yet complete.",
     "sources": [
       {
         "label": "Voya Financial, Inc., Form 8-K, Item 8.01 (Dec. 21, 2026), SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm"
+      },
+      {
+        "label": "Texas Attorney General, Data Security Breach Reports (Voya entry)",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "label": "SecurityWeek, Voya Financial Discloses Data Breach Impacting Thousands (Dec. 23, 2026)",
+        "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
       }
     ],
     "timeline": [
@@ -6708,12 +6716,30 @@
         }
       },
       {
+        "date": "2026-12-18",
+        "kind": "State register",
+        "fact": "The Texas Attorney General register published Voya's report listing 6,356 Texans affected.",
+        "source": {
+          "label": "Texas Attorney General, Data Security Breach Reports (Voya entry)",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
         "date": "2026-12-21",
         "kind": "SEC filing",
         "fact": "Voya filed a Form 8-K saying a significant number of financial advisors had personal information obtained, individuals are being notified, and the incident is not expected to be material.",
         "source": {
           "label": "Voya Financial, Inc., Form 8-K, Item 8.01 (Dec. 21, 2026), SEC EDGAR",
           "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Original reporting",
+        "fact": "SecurityWeek reported a South Carolina figure of 1,340 residents.",
+        "source": {
+          "label": "SecurityWeek, Voya Financial Discloses Data Breach Impacting Thousands (Dec. 23, 2026)",
+          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
         }
       }
     ]
