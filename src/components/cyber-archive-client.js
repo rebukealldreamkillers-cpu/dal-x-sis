@@ -15,6 +15,7 @@ const archiveHosts = {
   mt:['dojmt.gov'], nh:['mm.nh.gov'], ri:['riag.ri.gov'], ne:['nebraska.gov'], il:['databreachnoticetoattorneygeneral.illinoisattorneygeneral.gov'],
   hhs:['ocrportal.hhs.gov'],ia:['www.iowaattorneygeneral.gov'],ma:['www.mass.gov'],sec:['www.sec.gov'],ic3:['www.ic3.gov'],doj:['www.justice.gov'],
 
+  cloudflare:['blog.cloudflare.com'],
   crowdstrike:['www.crowdstrike.com'],
   nsa:['www.nsa.gov'],
   breach:['oag.ca.gov'], wa:['www.atg.wa.gov','agportal-s3bucket.s3.amazonaws.com'],
@@ -29,6 +30,7 @@ function archiveLink(item) {
   try {
     const u = new URL(item.url);
     return u.protocol === 'https:' && !u.username && !u.password && !u.port &&
+      (item.sourceId !== 'cloudflare' || (item.kind === 'advisory' && u.href === 'https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/')) &&
       (u.hostname !== 'www.bloomberg.com' || u.href === 'https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident') &&
       (u.hostname !== 'www.forbes.com' || u.href === 'https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/') &&
       Object.hasOwn(archiveHosts,item.sourceId) && archiveHosts[item.sourceId].includes(u.hostname);

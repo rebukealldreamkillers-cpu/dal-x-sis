@@ -22,6 +22,7 @@ const endpoints = {
   ia:['breach',['www.iowaattorneygeneral.gov','/media/cms/']],
   ma:['breach',['www.mass.gov','/doc/data-breach-report-2026/']],
   sec:['filing',['www.sec.gov','/Archives/edgar/']],
+  cloudflare:['advisory',['blog.cloudflare.com','/defending-against-ai-powered-cyber-attacks/']],
   crowdstrike:['advisory',['www.crowdstrike.com','/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/']],
   nsa:['advisory',['www.nsa.gov','/Press-Room/Press-Releases-Statements/Press-Release-View/Article/']],
   ic3:['advisory',['www.ic3.gov','/CSA/'],['www.ic3.gov','/PSA/']],
@@ -64,6 +65,7 @@ function safeItem(item) {
     const u = new URL(item.url);
     const [kind, ...targets] = endpoints[item.sourceId];
     return item.kind === kind && u.protocol === 'https:' && !u.username && !u.password && !u.port &&
+      (item.sourceId !== 'cloudflare' || u.href === 'https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/') &&
       targets.some(([host, path]) => u.hostname === host && u.pathname.startsWith(path));
   } catch { return false; }
 }
