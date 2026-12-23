@@ -11276,14 +11276,14 @@
   {
     "id": "maryland-beacon-unemployment-portal-disruption-dec-2026",
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
     "title": "Maryland confirms outage of its BEACON unemployment portal",
     "evidence": "Confirmed disruption · State statements",
-    "happened": "Maryland took its BEACON unemployment insurance portal offline on Dec. 9. The state first described it as emergency maintenance. On Dec. 9 to 10 the Maryland Department of Labor said the system was temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system. Gov. Wes Moore declared a state of emergency. On Dec. 18 the state announced that people already approved for benefits can resume weekly certifications by online form, phone or in person. New claims remain unavailable.",
-    "affected": "The Maryland Department of Labor said it could not accept new unemployment claims or access employer account details while the system was offline. The department said payments may take longer than usual and that it is working with banking partners to issue them.",
-    "confirmed": "Gov. Wes Moore acknowledged the Maryland outage and said the state was taking precautions to secure its system. The Maryland Department of Labor confirmed the outage in a notice on the portal.",
-    "unknown": "Maryland has not announced when BEACON will be restored, and has not publicly confirmed data exposure. It said a process for new claims is more technically complex because of anti-fraud measures and state and federal requirements. DAL-X read the Dec. 18 announcement through the Baltimore Sun.",
+    "happened": "Maryland took its BEACON unemployment insurance portal offline on Dec. 9. The state first described it as emergency maintenance. On Dec. 9 to 10 the Maryland Department of Labor said the system was temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system. Gov. Wes Moore declared a state of emergency. On Dec. 18 the state announced that people already approved for benefits can resume weekly certifications by online form, phone or in person. New claims remain unavailable. The department's Dec. 22 update said BEACON remains offline while it investigates and makes security upgrades, and that existing claimants can certify for the week ending Dec. 19 at unemployment.maryland.gov, by phone or in person.",
+    "affected": "The Maryland Department of Labor said it could not accept new unemployment claims or access employer account details while the system was offline. The department said payments may take longer than usual and that it is working with banking partners to issue them. It said the weeks ending Dec. 5 and Dec. 12 will be added as soon as possible, that claimants must confirm their identity, and that phone and in-person support will be unavailable Dec. 24 and 25.",
+    "confirmed": "Gov. Wes Moore acknowledged the Maryland outage and said the state was taking precautions to secure its system. The Maryland Department of Labor confirmed the outage in a notice on the portal. The Department of Labor says on its own page that BEACON was taken offline in response to a cybersecurity incident.",
+    "unknown": "Maryland has not given a date for BEACON to return or for new claims to resume, and has not publicly confirmed data exposure.",
     "sources": [
       {
         "label": "Maryland Governor Wes Moore, Dec. 9 statement",
@@ -11300,6 +11300,10 @@
       {
         "label": "GovTech, In Maryland, Unemployment Filings Resume After Cyber Attack (Baltimore Sun, Dec. 18, 2026), reporting a Gov. Moore and Maryland Department of Labor announcement",
         "url": "https://www.govtech.com/security/in-maryland-unemployment-filings-resume-after-cyber-attack"
+      },
+      {
+        "label": "Maryland Department of Labor, BEACON Cybersecurity Incident: Frequently Asked Questions (updated Dec. 22, 2026)",
+        "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
       }
     ],
     "timeline": [
@@ -11337,6 +11341,15 @@
         "source": {
           "label": "GovTech, In Maryland, Unemployment Filings Resume After Cyber Attack (Baltimore Sun, Dec. 18, 2026), reporting a Gov. Moore and Maryland Department of Labor announcement",
           "url": "https://www.govtech.com/security/in-maryland-unemployment-filings-resume-after-cyber-attack"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "State update",
+        "fact": "Maryland Labor said existing claimants can certify for the week ending Dec. 19; new claims are still not accepted.",
+        "source": {
+          "label": "Maryland Department of Labor, BEACON Cybersecurity Incident: Frequently Asked Questions (updated Dec. 22, 2026)",
+          "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
         }
       }
     ]
