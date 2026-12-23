@@ -6239,7 +6239,7 @@
     "topic": "national-cyber",
     "title": "Ivanti cloud ITSM incident: Microsoft says stored credentials were used to access some customers' Microsoft tenants",
     "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Microsoft observed follow-on access to customer tenants",
-    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised. On Dec. 22, Microsoft said its experts had been investigating since Dec. 18 a campaign in which an attacker signed in to organizations' Microsoft Entra ID tenants using credentials for their Ivanti integrations. Microsoft said that in some tenants the attacker searched mailboxes and retrieved selected messages, added new credentials to other applications, or reached Azure resources.",
+    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised. On Dec. 22, Microsoft said its experts had been investigating since Dec. 18 a campaign in which an attacker signed in to organizations' Microsoft Entra ID tenants using credentials for their Ivanti integrations. Microsoft said that in some tenants the attacker searched mailboxes and retrieved selected messages, added new credentials to other applications, or reached Azure resources. SiliconANGLE reported on Dec. 23 that Ivanti had said hundreds of customers were targeted by attacks connected to the incident and that it had also temporarily disabled its Ivanti ITAM service, which runs on the same infrastructure.",
     "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments. Microsoft said the affected applications are registered in customers' own tenants, so Ivanti cannot disable them or change their credentials. Organizations that used the integrations should check for unauthorized access and remove it.",
     "confirmed": "Ivanti confirmed the incident, the suspension and the database access. It said it is aware of only a handful of customers whose data may have been impacted and has been in contact with them. It described an automated attack using AI tooling and said it does not believe a zero-day vulnerability is involved. These statements are the company's own and have not been independently verified.",
     "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Microsoft has not said how many organizations had mail or other data accessed. The investigations are ongoing.",
@@ -6255,6 +6255,10 @@
       {
         "label": "Microsoft Security Blog, Storm-3429 targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access (Dec. 22, 2026)",
         "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+      },
+      {
+        "label": "SiliconANGLE, Ivanti takes two cloud services offline after hackers steal customer credentials (Dec. 23, 2026)",
+        "url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
       }
     ],
     "timeline": [
@@ -6301,6 +6305,15 @@
         "source": {
           "label": "Microsoft Security Blog, Storm-3429 targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access (Dec. 22, 2026)",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Original reporting",
+        "fact": "Ivanti was reported to have also disabled its ITAM service and said hundreds of customers were targeted.",
+        "source": {
+          "label": "SiliconANGLE, Ivanti takes two cloud services offline after hackers steal customer credentials (Dec. 23, 2026)",
+          "url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
         }
       }
     ]
@@ -7273,7 +7286,7 @@
     "topic": "national-cyber",
     "title": "CSG takes its systems offline after what it calls an AI-assisted cyberattack",
     "evidence": "Company-confirmed cyberattack · Systems offline · Data impact not determined",
-    "happened": "CSG, a billing and payment technology provider, said on its service update page on Dec. 18 that it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack. It said that, given the nature and speed of the attack, it immediately took its systems offline to protect its customers and their customers. In its Dec. 19 6:30 p.m. Eastern update CSG said its teams and outside cybersecurity professionals continue to work around the clock to restore services securely, and that it is collaborating with the FBI and other federal authorities. CSG's Dec. 20 4:00 p.m. Eastern update repeated that recovery work and FBI collaboration continue, with no restoration time. In its Dec. 20 10:00 p.m. Eastern update CSG said it had reached an important milestone: as of Sunday afternoon its services are beginning to come back online in stages. In its Dec. 21 9:30 p.m. Eastern update CSG said services had been coming back online in stages since Sunday afternoon and that timing will vary by customer and platform. In Missouri, the Pettis and Howell county collectors said the outage at CSG's Forte payment unit left them unable to take card payments for property taxes, with the Dec. 31 deadline unchanged. On Dec. 22 the Tulsa County, Oklahoma, Treasurer's Office said it could not take card or online property tax payments while CSG Forte responds to the incident, and was accepting cash and checks. News 12 reported on Dec. 21 that the CSG Forte outage was affecting payments in Long Island towns including Huntington, Brookhaven, Riverhead, Southold, Southampton and Oyster Bay. On Dec. 22, KMIZ reported that the Boone County, Missouri, collector still could not take card or electronic check payments, with property taxes due Dec. 31. On Dec. 22, KTTN reported that the Grundy County, Missouri, collector was accepting only cash, checks and money orders while electronic payment service remained disrupted. On Dec. 22, Kannapolis, North Carolina, said in a release that CSG was still working to determine whether information used for water bill printing, such as names, addresses and account numbers, may have been exposed. The city said banking, card and password data are not shared with CSG. In its Dec. 22 5:15 p.m. Eastern update CSG said services were still coming back online in stages, that timing would vary by customer and platform, and that the incident did not affect all CSG customers. On Dec. 22, Omaha's Metropolitan Utilities District said the incident was delaying bills and affecting online and automatic payments, with no indication its customer information was compromised. On Dec. 23, the town of Smithfield, North Carolina, said some utility bills were delayed and extended deadlines. KY3 reported the same day that Greene County, Missouri, had online tax payments back, while in-person card and phone payments remained unavailable; the county said the vendor told it no evidence had been found that its system was breached or personal information retrieved. Also on Dec. 23, WTVG reported that Buckeye Broadband, an Ohio provider, said its online payment system was down because of the CSG incident, that customers can pay by phone and that its customers' personal information was not affected. Also on Dec. 23, WLOS reported that Buncombe County, North Carolina, had restored online payments for some departments while in-person card payments remained down, and The Texas Tribune reported that the Texas Health and Human Services Commission said a CSG related outage that began Dec. 17 affected some SNAP and Medicaid messages by text, email and mail, but not eligibility decisions or benefits.",
+    "happened": "CSG, a billing and payment technology provider, said on its service update page on Dec. 18 that it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack. It said that, given the nature and speed of the attack, it immediately took its systems offline to protect its customers and their customers. In its Dec. 19 6:30 p.m. Eastern update CSG said its teams and outside cybersecurity professionals continue to work around the clock to restore services securely, and that it is collaborating with the FBI and other federal authorities. CSG's Dec. 20 4:00 p.m. Eastern update repeated that recovery work and FBI collaboration continue, with no restoration time. In its Dec. 20 10:00 p.m. Eastern update CSG said it had reached an important milestone: as of Sunday afternoon its services are beginning to come back online in stages. In its Dec. 21 9:30 p.m. Eastern update CSG said services had been coming back online in stages since Sunday afternoon and that timing will vary by customer and platform. In Missouri, the Pettis and Howell county collectors said the outage at CSG's Forte payment unit left them unable to take card payments for property taxes, with the Dec. 31 deadline unchanged. On Dec. 22 the Tulsa County, Oklahoma, Treasurer's Office said it could not take card or online property tax payments while CSG Forte responds to the incident, and was accepting cash and checks. News 12 reported on Dec. 21 that the CSG Forte outage was affecting payments in Long Island towns including Huntington, Brookhaven, Riverhead, Southold, Southampton and Oyster Bay. On Dec. 22, KMIZ reported that the Boone County, Missouri, collector still could not take card or electronic check payments, with property taxes due Dec. 31. On Dec. 22, KTTN reported that the Grundy County, Missouri, collector was accepting only cash, checks and money orders while electronic payment service remained disrupted. On Dec. 22, Kannapolis, North Carolina, said in a release that CSG was still working to determine whether information used for water bill printing, such as names, addresses and account numbers, may have been exposed. The city said banking, card and password data are not shared with CSG. In its Dec. 22 5:15 p.m. Eastern update CSG said services were still coming back online in stages, that timing would vary by customer and platform, and that the incident did not affect all CSG customers. On Dec. 22, Omaha's Metropolitan Utilities District said the incident was delaying bills and affecting online and automatic payments, with no indication its customer information was compromised. On Dec. 23, the town of Smithfield, North Carolina, said some utility bills were delayed and extended deadlines. KY3 reported the same day that Greene County, Missouri, had online tax payments back, while in-person card and phone payments remained unavailable; the county said the vendor told it no evidence had been found that its system was breached or personal information retrieved. Also on Dec. 23, WTVG reported that Buckeye Broadband, an Ohio provider, said its online payment system was down because of the CSG incident, that customers can pay by phone and that its customers' personal information was not affected. Also on Dec. 23, WLOS reported that Buncombe County, North Carolina, had restored online payments for some departments while in-person card payments remained down, and The Texas Tribune reported that the Texas Health and Human Services Commission said a CSG related outage that began Dec. 17 affected some SNAP and Medicaid messages by text, email and mail, but not eligibility decisions or benefits. News 12 Long Island reported on Dec. 23 that the FBI is investigating, that Brookhaven, Southold, Southampton and East Hampton had restored online tax payments while Huntington, North Hempstead and Riverhead had not, and that North Hempstead officials said CSG told them with a high degree of certainty that no taxpayer data was compromised, pending the company's incident report.",
     "affected": "CSG said the disruption affects its customers and the businesses and consumers they serve. Two utilities have separately said CSG's incident stopped their billing: DC Water and the City of Greensboro, each with its own DAL-X card. Local governments also report a nationwide outage at CSG Forte, CSG's electronic payment processing platform. Mecklenburg County, N.C., said on Dec. 17 and 18 that credit card and e-check payments for solid waste, air quality, code enforcement and development fees were unavailable. DAL-X has read these county statements; it has not seen CSG's own page name Forte, so the link between the Forte outage and CSG's statement rests on the county wording.",
     "confirmed": "CSG confirmed the attack as it describes it, said a round-the-clock recovery effort is under way, and said multiple third-party cybersecurity professionals are supporting it. The 'AI-assisted' description is CSG's own belief and has not been independently verified. CSG said on Dec. 19 that the FBI and other federal authorities are involved.",
     "unknown": "CSG said it is still assessing the nature, scope and potential impact and is not in a position to draw conclusions about impact on data. It has not said how attackers got in, who is responsible, which of its customers are affected, or when service will return. As of its Dec. 19 update it still gave no restoration time. It said it will post updates twice daily. It is not yet confirmed in CSG's own words which Forte services remain down or when card and e-check payments will resume. CSG said the timing of restoration will vary by customer and platform, and has not said which customers or services are back or when full service will return.",
@@ -7337,6 +7350,10 @@
       {
         "label": "The Texas Tribune, Texas environmental agency, employee retirement system restoring some services (Dec. 23, 2026)",
         "url": "https://www.texastribune.org/2026/12/23/texas-cybersecurity-attacks-disruptions-health-environment-benefits/"
+      },
+      {
+        "label": "News 12 Long Island, FBI investigates cyberattack that disrupted online tax payments in numerous LI towns (Dec. 23, 2026)",
+        "url": "https://longisland.news12.com/2026/12/23/fbi-investigates-cyberattack-that-disrupted-online-tax-payments-in-numerous-li-towns/4h9FYheAQ7ufHWdEUAEuCb"
       }
     ],
     "timeline": [
@@ -9159,11 +9176,11 @@
   {
     "id": "spokane-colleges-network-security-incident-systems-offline-december-2026",
     "date": "2026-12-14",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
     "title": "Spokane Colleges takes all computer systems offline after a serious network security incident",
     "evidence": "College-confirmed network security incident and shutdown · Whether personal data was accessed is unknown · Outage expected to last several days",
-    "happened": "Spokane Colleges in Washington said on Dec. 14 that it had a serious network security incident and took its computer services offline, including all websites, phones and related technology resources. Chancellor Kevin Brockbank said leadership was advised by insurers and authorities to shut down all systems as a precaution while the scope of the intrusion is investigated. The colleges set up an Emergency Operations Center and a static landing page at ccs.spokane.edu.",
+    "happened": "Spokane Colleges in Washington said on Dec. 14 that it had a serious network security incident and took its computer services offline, including all websites, phones and related technology resources. Chancellor Kevin Brockbank said leadership was advised by insurers and authorities to shut down all systems as a precaution while the scope of the intrusion is investigated. The colleges set up an Emergency Operations Center and a static landing page at ccs.spokane.edu. On Dec. 23, KREM reported that Spokane Colleges moved the start of winter quarter classes for all students from the week of Jan. 4 to Monday, Jan. 11, 2027, with the quarter still ending March 25. Students can continue to register at its campuses.",
     "affected": "Students, faculty and staff will have trouble reaching websites and other resources for several days. The incident came during final exams, and the chancellor expects little interference with operations. Spokane Colleges said Canvas remains accessible, winter quarter registration remains open, and staff can still provide final grades this week.",
     "confirmed": "The colleges confirmed a network security incident, which a spokeswoman and the chancellor described as a breach, and confirmed the shutdown, the expected outage of several days, and the Emergency Operations Center. Spokesperson Melanie Rose said updates will be posted on the colleges’ website and that all systems should be fully operational by the time classes begin next quarter. That is the colleges’ own expectation and is not independently verified. DAL-X read the statements through local news outlets, not on a college page.",
     "unknown": "The colleges have not said when the intrusion began, how it happened, who is responsible, or whether any personal data was accessed. Chancellor Brockbank said the college is working to understand the extent of the breach and whether any personal data was accessed.",
@@ -9183,6 +9200,10 @@
       {
         "label": "KREM, Spokane Colleges expected to be offline ‘several days’ after network security incident (Dec. 14, 2026)",
         "url": "https://www.krem.com/article/news/local/spokane-colleges-offline-several-days-network-security-incident/293-32a9ac17-1ece-45d1-baa0-f0a8348d57d5"
+      },
+      {
+        "label": "KREM, Spokane Colleges delays start of winter quarter classes to Jan. 11, 2027 (Dec. 23, 2026)",
+        "url": "https://www.krem.com/article/news/local/spokane-colleges-delays-start-of-winter-quarter-classes-to-jan-11-2027/293-513079b9-9c4f-4fb8-8541-b8312f03153f"
       }
     ],
     "timeline": [
@@ -9202,6 +9223,15 @@
         "source": {
           "label": "The Spokesman-Review, Spokane Colleges take systems offline following Monday morning breach (Dec. 14, 2026), quoting Chancellor Kevin Brockbank and spokeswoman Melanie Rose",
           "url": "https://www.spokesman.com/stories/2026/dec/14/spokane-colleges-take-systems-offline-following-mo/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Original reporting",
+        "fact": "Spokane Colleges delayed the start of winter quarter to Jan. 11.",
+        "source": {
+          "label": "KREM, Spokane Colleges delays start of winter quarter classes to Jan. 11, 2027 (Dec. 23, 2026)",
+          "url": "https://www.krem.com/article/news/local/spokane-colleges-delays-start-of-winter-quarter-classes-to-jan-11-2027/293-513079b9-9c4f-4fb8-8541-b8312f03153f"
         }
       }
     ]
@@ -15611,6 +15641,73 @@
         "source": {
           "label": "Court News Ohio, Updated Dec. 23, 2026 statement on behalf of the Supreme Court of Ohio on cybersecurity incident",
           "url": "https://www.courtnewsohio.gov/happening/2026/DataInformation_122326.asp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "beta-bionics-unauthorized-access-files-exfiltrated-sec-8k-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2026-12-23",
+    "topic": "national-cyber",
+    "title": "Beta Bionics says files were taken from its systems; no effect on products or patient safety identified",
+    "evidence": "Company SEC filing · Unauthorized access confirmed · Files exfiltrated",
+    "happened": "Beta Bionics, an Irvine, California maker of insulin delivery devices, said in a Dec. 23 Form 8-K that on Nov. 4, 2026 it determined that unauthorized access to certain of its information technology systems had occurred. It said it took steps to contain the issue and engaged outside cybersecurity experts.",
+    "affected": "The company said certain files were taken from the affected systems and that it has begun notifying affected parties and regulators. To its knowledge the data has not been publicly released or used for fraud.",
+    "confirmed": "Beta Bionics said it has not identified any effect on its products, patient safety, customer connections, manufacturing and distribution or ability to meet patient needs, and does not expect a material financial impact. These are the company's own statements.",
+    "unknown": "The filing does not say what information was in the files, how many people are affected, how access was gained or who is responsible.",
+    "sources": [
+      {
+        "label": "Beta Bionics, Inc., Form 8-K, Item 8.01 (Dec. 23, 2026), SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1674632/000117184326008260/f8k_122326.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-04",
+        "kind": "SEC filing",
+        "fact": "Beta Bionics determined that unauthorized access had occurred.",
+        "source": {
+          "label": "Beta Bionics, Inc., Form 8-K, Item 8.01 (Dec. 23, 2026), SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674632/000117184326008260/f8k_122326.htm"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "SEC filing",
+        "fact": "The company reported that certain files were exfiltrated.",
+        "source": {
+          "label": "Beta Bionics, Inc., Form 8-K, Item 8.01 (Dec. 23, 2026), SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674632/000117184326008260/f8k_122326.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nash-county-north-carolina-unauthorized-access-county-banking-information-december-2026",
+    "date": "2026-12-22",
+    "lastUpdated": "2026-12-23",
+    "topic": "national-cyber",
+    "title": "Nash County, North Carolina reports unauthorized access to county banking information",
+    "evidence": "County statement as reported · Unauthorized access confirmed · No diverted funds indicated",
+    "happened": "The Nash County attorney said the county had a cybersecurity incident on Tuesday, Dec. 22, involving unauthorized access to the county's banking information, WITN reported on Dec. 23.",
+    "affected": "The county secured its accounts, took affected systems offline and acted to prevent further access. It said there is no indication that vendor or personal information was compromised or that county funds were diverted.",
+    "confirmed": "The county confirmed the incident, said it reported it to the North Carolina Department of Information Technology and added safeguards on the accounts.",
+    "unknown": "The county has not said how access was gained or who is responsible. DAL-X read the statement through WITN.",
+    "sources": [
+      {
+        "label": "WITN, Reported cybersecurity incident involving Nash County banking information (Dec. 23, 2026), quoting the county attorney",
+        "url": "https://www.witn.com/2026/12/23/reported-cybersecurity-incident-involving-nash-county-banking-information/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "kind": "County statement, as reported",
+        "fact": "Unauthorized access to county banking information occurred.",
+        "source": {
+          "label": "WITN, Reported cybersecurity incident involving Nash County banking information (Dec. 23, 2026), quoting the county attorney",
+          "url": "https://www.witn.com/2026/12/23/reported-cybersecurity-incident-involving-nash-county-banking-information/"
         }
       }
     ]
