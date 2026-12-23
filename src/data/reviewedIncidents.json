@@ -6843,14 +6843,14 @@
   {
     "id": "duke-university-stores-fuqua-online-access-restricted-cyberattacks-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "topic": "national-cyber",
     "title": "Duke speeds up network blocking after cyberattacks affecting Duke Stores, Fuqua, Trinity College and its GitLab instance",
-    "evidence": "University-reported cyberattacks · Disruption to online services · Data impact not stated",
-    "happened": "Duke University said in a Dec. 20 post on Duke Today that online access to Duke Stores and the Fuqua School of Business was restricted following cyberattacks over the weekend. It said an email to the Duke community the previous Friday had warned that cyberattacks tend to increase during the holidays and that online access and services may be restricted to address emerging security issues. On Dec. 21, Duke said it is speeding up planned \"default deny\" protections, which block web traffic that has not been expressly approved, to take effect that Monday evening instead of early 2027.",
+    "evidence": "University-reported cyberattacks · Disruption to online services · No evidence personal information was stolen, per university as reported",
+    "happened": "Duke University said in a Dec. 20 post on Duke Today that online access to Duke Stores and the Fuqua School of Business was restricted following cyberattacks over the weekend. It said an email to the Duke community the previous Friday had warned that cyberattacks tend to increase during the holidays and that online access and services may be restricted to address emerging security issues. On Dec. 21, Duke said it is speeding up planned \"default deny\" protections, which block web traffic that has not been expressly approved, to take effect that Monday evening instead of early 2027. On Dec. 22, WXII reported that Duke said the Duke Stores websites were back online, that there was no evidence personal information was stolen and that the default deny measures had been put in place.",
     "affected": "Duke said the Duke Stores website remained inaccessible as of 10 p.m. Sunday, Dec. 20, with no estimated time to resolution. It said Fuqua-hosted websites and services, including sites normally open to the public, are limited to users on the Duke network or the Duke VPN, and that some Fuqua services may be unavailable or have sign-in problems even on the VPN. The Dec. 21 post said the recent incidents affected Duke Stores, Fuqua, Trinity College of Arts and Sciences and Duke's GitLab instance. Duke said the change will block thousands of devices and systems, some resources will need the VPN, and many services not yet upgraded are likely to stay down until after the holidays. It expects little to no impact on Duke University Health System and the schools of medicine and nursing.",
     "confirmed": "Duke confirmed cyberattacks over the weekend and the access restrictions on Duke Stores and Fuqua. It said its IT Security teams continue to work on the issues and will restore access when it is safe to do so, and encouraged faculty, staff and students to use the security tools available at Duke. Duke's chief information security officer said the university has had as many incidents in the last week as in past years, and that attacks, increasingly powered by AI tools, are ongoing.",
-    "unknown": "Duke has not said who is behind the attacks, how they began, whether any data was accessed, or when affected services will return. DAL-X has not seen Duke say the attacks are linked to incidents at other organizations.",
+    "unknown": "Duke has not said who is behind the attacks or how they began. DAL-X has not seen Duke say the attacks are linked to incidents at other organizations.",
     "sources": [
       {
         "label": "Duke Today, Duke Accelerates Planned IT Security Measures to Protect Research, Data, and Operations (Dec. 21, 2026)",
@@ -6859,6 +6859,10 @@
       {
         "label": "Duke Today, Access to Duke Online Resources Restricted Due to Cyberattacks (Dec. 20, 2026)",
         "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks"
+      },
+      {
+        "label": "WXII, After Duke University was disrupted by cyberattack, school accelerates IT security enhancements (Dec. 22, 2026)",
+        "url": "https://www.wxii12.com/article/duke-university-cyberattack-security-enhancements/74776449"
       }
     ],
     "timeline": [
@@ -6878,6 +6882,15 @@
         "source": {
           "label": "Duke Today, Duke Accelerates Planned IT Security Measures to Protect Research, Data, and Operations (Dec. 21, 2026)",
           "url": "https://today.duke.edu/2026/12/duke-accelerates-planned-it-security-measures-protect-research-data-and-operations"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "University statement, as reported",
+        "fact": "Duke said there was no evidence personal information was stolen and store websites were back online.",
+        "source": {
+          "label": "WXII, After Duke University was disrupted by cyberattack, school accelerates IT security enhancements (Dec. 22, 2026)",
+          "url": "https://www.wxii12.com/article/duke-university-cyberattack-security-enhancements/74776449"
         }
       }
     ]
