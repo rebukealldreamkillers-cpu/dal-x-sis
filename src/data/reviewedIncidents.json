@@ -6231,14 +6231,14 @@
   {
     "id": "ivanti-itsm-cloud-environments-suspended-security-incident-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
-    "title": "Ivanti suspends its cloud IT service management environments to contain a security incident",
-    "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Customer data impact limited so far, per company",
-    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised.",
-    "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments.",
+    "title": "Ivanti cloud ITSM incident: Microsoft says stored credentials were used to access some customers' Microsoft tenants",
+    "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Microsoft observed follow-on access to customer tenants",
+    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised. On Dec. 22, Microsoft said its experts had been investigating since Dec. 18 a campaign in which an attacker signed in to organizations' Microsoft Entra ID tenants using credentials for their Ivanti integrations. Microsoft said that in some tenants the attacker searched mailboxes and retrieved selected messages, added new credentials to other applications, or reached Azure resources.",
+    "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments. Microsoft said the affected applications are registered in customers' own tenants, so Ivanti cannot disable them or change their credentials. Organizations that used the integrations should check for unauthorized access and remove it.",
     "confirmed": "Ivanti confirmed the incident, the suspension and the database access. It said it is aware of only a handful of customers whose data may have been impacted and has been in contact with them. It described an automated attack using AI tooling and said it does not believe a zero-day vulnerability is involved. These statements are the company's own and have not been independently verified.",
-    "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Its investigation is ongoing.",
+    "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Microsoft has not said how many organizations had mail or other data accessed. The investigations are ongoing.",
     "sources": [
       {
         "label": "Ivanti, Ivanti IT Service Management Security Incident (customer advisory, updated Dec. 21, 2026)",
@@ -6247,6 +6247,10 @@
       {
         "label": "TechTarget, Ivanti Cloud ITSM outage continues following security incident (Dec. 22, 2026)",
         "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+      },
+      {
+        "label": "Microsoft Security Blog, Storm-3429 targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access (Dec. 22, 2026)",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
       }
     ],
     "timeline": [
@@ -6284,6 +6288,15 @@
         "source": {
           "label": "TechTarget, Ivanti Cloud ITSM outage continues following security incident (Dec. 22, 2026)",
           "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Vendor research",
+        "fact": "Microsoft reported that Ivanti integration credentials were used to sign in to customer tenants, and that mail was retrieved in some.",
+        "source": {
+          "label": "Microsoft Security Blog, Storm-3429 targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access (Dec. 22, 2026)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
         }
       }
     ]
@@ -9085,14 +9098,14 @@
   {
     "id": "microsoft-iis-vulnerability-us-government-agencies-intrusions-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
-    "title": "U.S. agencies, including the Justice Department, respond to a Microsoft web server flaw, as reports say dozens of government bodies were targeted",
-    "evidence": "Patent Office reports limited impact (accounts differ on whether access attempts succeeded) · Kentucky confirms malicious activity and an isolated server · Energy Department and Justice Department assessing · Reported Justice Department alert system breach unconfirmed by the department · Wider victim list and attribution unconfirmed",
-    "happened": "Reuters reported on Dec. 15 that hackers used a recently disclosed weakness in Microsoft’s Internet Information Services (IIS) web server software against federal, state and local government systems. Microsoft released a fix on Dec. 8. The U.S. Patent and Trademark Office said it was affected, with impact “very limited.” Reuters quoted it as detecting a “deliberate intrusion” on Dec. 10, while the Associated Press reported it described apparent attempts to gain access to agency data and accounts that were unsuccessful. A Kentucky state government representative said the state “did detect malicious activity this week and acted quickly to place the server in isolation.” On Dec. 16, Forbes reported that one attack in the same wave targeted a federal emergency alert system for personnel. Researchers at Gambit Security, an Israeli security company, said they found the attackers’ logs on a server running Artex, a tool that uses several AI models to carry out attacks, but declined to name the department. An unnamed source told Forbes the system belongs to the Justice Department. A Justice Department spokesperson said the department “continues to assess the impact” of the Microsoft vulnerability and “is taking immediate steps to remediate it without disrupting operations.”",
+    "title": "Justice Department confirms an incident on a legacy system as U.S. agencies respond to a Microsoft web server flaw",
+    "evidence": "Patent Office reports limited impact (accounts differ on whether access attempts succeeded) · Kentucky confirms malicious activity and an isolated server · Justice Department confirms an incident on a legacy system · Energy Department assessing · Wider victim list and attribution unconfirmed",
+    "happened": "Reuters reported on Dec. 15 that hackers used a recently disclosed weakness in Microsoft’s Internet Information Services (IIS) web server software against federal, state and local government systems. Microsoft released a fix on Dec. 8. The U.S. Patent and Trademark Office said it was affected, with impact “very limited.” Reuters quoted it as detecting a “deliberate intrusion” on Dec. 10, while the Associated Press reported it described apparent attempts to gain access to agency data and accounts that were unsuccessful. A Kentucky state government representative said the state “did detect malicious activity this week and acted quickly to place the server in isolation.” On Dec. 16, Forbes reported that one attack in the same wave targeted a federal emergency alert system for personnel. Researchers at Gambit Security, an Israeli security company, said they found the attackers’ logs on a server running Artex, a tool that uses several AI models to carry out attacks, but declined to name the department. An unnamed source told Forbes the system belongs to the Justice Department. A Justice Department spokesperson said the department “continues to assess the impact” of the Microsoft vulnerability and “is taking immediate steps to remediate it without disrupting operations.” Also on Dec. 16, Reuters reported that a Justice Department spokesperson said: “The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.”",
     "affected": "The Patent Office said the impact was “very limited” and that filing services and other operations remain available online. Kentucky said it isolated an affected server. The Department of Energy did not directly address questions about whether it was hit. The San Diego Superior Court separately reported disruptions to public services tied to the same flaw. Gambit Security told Forbes the attackers’ logs showed access to databases that appeared to hold government employee phone numbers and text communications. The unnamed source said there was evidence that data on federal law enforcement personnel was taken. The alert service, hosted on an Amazon Web Services GovCloud server, was taken offline, and Forbes said it verified the server was offline as of Dec. 13. Separately, SocRadar told Forbes that another group attempted to breach a Justice Department recruitment site for immigration judges, with no recorded outcome, and that it had seen no successful breach of any Justice Department system.",
-    "confirmed": "Confirmed by the agencies themselves, as reported by Reuters: the Patent Office reported limited impact and no evidence that sensitive data was compromised (Reuters says it detected a deliberate intrusion on Dec. 10; the Associated Press says it described unsuccessful access attempts, so DAL-X is not stating whether access was gained); Kentucky detected malicious activity and isolated a server; the Energy Department said it is aware of the Microsoft vulnerability, that its cybersecurity teams are “actively assessing the reported activity” and that it has secured DOE systems. These are the agencies’ own statements and are not independently verified. DAL-X read them through Reuters syndication, not on agency pages. The Justice Department, through a spokesperson quoted by Forbes, said only that it is assessing the impact of the Microsoft vulnerability and remediating it. It did not answer questions about a breach and has not confirmed that its alert system was accessed or that data was taken. Microsoft told Forbes it has seen attackers using publicly available agentic AI software such as Artex to find and target remaining vulnerable systems at scale.",
-    "unknown": "Reuters said it could not immediately ascertain how severe the intrusions are. Whether the Justice Department alert system was breached, and whether data was taken, rest on Gambit Security’s log review and one unnamed source; the department has not confirmed either. Counts of nearly 80 affected agencies, the names of other victims, what data was taken, and who is behind the activity come from security firm blog posts and logs reviewed by Reuters, and Forbes cited Infrawatch for a count of up to 80 targeted government servers. Most agencies have not commented, and DAL-X is not publishing unconfirmed victim names or attacker claims.",
+    "confirmed": "Confirmed by the agencies themselves, as reported by Reuters: the Patent Office reported limited impact and no evidence that sensitive data was compromised (Reuters says it detected a deliberate intrusion on Dec. 10; the Associated Press says it described unsuccessful access attempts, so DAL-X is not stating whether access was gained); Kentucky detected malicious activity and isolated a server; the Energy Department said it is aware of the Microsoft vulnerability, that its cybersecurity teams are “actively assessing the reported activity” and that it has secured DOE systems. These are the agencies’ own statements and are not independently verified. DAL-X read them through Reuters syndication, not on agency pages. The Justice Department, through a spokesperson quoted by Forbes, said only that it is assessing the impact of the Microsoft vulnerability and remediating it. In a later statement to Reuters the same day, the department confirmed that an incident affected a legacy system that was being decommissioned and has been taken offline. The statement did not name the system, say how it was accessed or say that data was taken. Microsoft told Forbes it has seen attackers using publicly available agentic AI software such as Artex to find and target remaining vulnerable systems at scale.",
+    "unknown": "Reuters said it could not immediately ascertain how severe the intrusions are. The department has not confirmed that the legacy system is the emergency alert system or that data was taken; those points rest on Gambit Security’s log review and unnamed sources. Counts of nearly 80 affected agencies, the names of other victims, what data was taken, and who is behind the activity come from security firm blog posts and logs reviewed by Reuters, and Forbes cited Infrawatch for a count of up to 80 targeted government servers. Most agencies have not commented, and DAL-X is not publishing unconfirmed victim names or attacker claims.",
     "sources": [
       {
         "label": "Reuters via The Hindu, U.S. space, energy and patent agencies hit by new AI hacking wave (Dec. 15, 2026), quoting a Patent Office statement, the Energy Department and a Kentucky state representative",
@@ -9113,6 +9126,10 @@
       {
         "label": "Forbes, Justice Department Hit In Massive AI-Powered Cyberattack Wave (Dec. 16, 2026), quoting a Justice Department spokesperson, Gambit Security, SocRadar and Microsoft",
         "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+      },
+      {
+        "label": "Reuters, US Justice Department breached as part of AI-powered hacking wave (Dec. 16, 2026), quoting a Justice Department spokesperson",
+        "url": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/"
       }
     ],
     "timeline": [
@@ -9159,6 +9176,15 @@
         "source": {
           "label": "Forbes, Justice Department Hit In Massive AI-Powered Cyberattack Wave (Dec. 16, 2026), quoting a Justice Department spokesperson, Gambit Security, SocRadar and Microsoft",
           "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "Agency statement, as reported",
+        "fact": "The Justice Department confirmed an incident affected a legacy system, now offline and under investigation.",
+        "source": {
+          "label": "Reuters, US Justice Department breached as part of AI-powered hacking wave (Dec. 16, 2026), quoting a Justice Department spokesperson",
+          "url": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/"
         }
       }
     ]
