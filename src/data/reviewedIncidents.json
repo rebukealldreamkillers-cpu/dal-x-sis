@@ -6941,12 +6941,12 @@
   {
     "id": "wyoming-state-web-servers-unauthorized-activity-taken-offline-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
     "title": "Wyoming takes state web servers offline after detecting unauthorized activity",
     "evidence": "State-reported unauthorized activity · Disruption to state websites · No indication personal information was taken",
     "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases.",
-    "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it.",
+    "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it. On Dec. 22, WyoFile reported that, according to a Monday release, several Department of Environmental Quality applications and services were unavailable or limited, including reporting portals and data systems for spills, air quality, water quality and waste.",
     "confirmed": "The state confirmed unauthorized activity on state web servers and the precautionary shutdown. It said state teams are working around the clock with security partners to investigate and restore services safely, and that at this time there is no indication that personal information was taken.",
     "unknown": "Wyoming has not said how the activity began, who is responsible, how many servers or agencies are affected, whether the activity is linked to the attacks on other states' systems this month, or when services will return. The investigation is ongoing and the state said it will share updates as services return.",
     "sources": [
@@ -6957,6 +6957,10 @@
       {
         "label": "StateScoop, Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (Dec. 22, 2026)",
         "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
+      },
+      {
+        "label": "WyoFile via Wyoming Tribune Eagle, Wyoming takes state websites offline amid additional cyberattack (Dec. 22, 2026)",
+        "url": "https://www.wyomingnews.com/news/local_news/wyoming-takes-state-websites-offline-amid-additional-cyberattack/article_8cb7880c-4358-4fe6-b0fc-d445ffd9d28d.html"
       }
     ],
     "timeline": [
@@ -6977,23 +6981,32 @@
           "label": "StateScoop, Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (Dec. 22, 2026)",
           "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
         }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "WyoFile reported that several environmental quality applications were unavailable or limited.",
+        "source": {
+          "label": "WyoFile via Wyoming Tribune Eagle, Wyoming takes state websites offline amid additional cyberattack (Dec. 22, 2026)",
+          "url": "https://www.wyomingnews.com/news/local_news/wyoming-takes-state-websites-offline-amid-additional-cyberattack/article_8cb7880c-4358-4fe6-b0fc-d445ffd9d28d.html"
+        }
       }
     ]
   },
   {
     "id": "redis-development-systems-unauthorized-access-customer-backups-december-2026",
     "date": "2026-12-13",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
-    "title": "Redis says an attacker reached its development systems and took backups of 26 customer databases",
+    "title": "Redis says an attacker reached its development systems, took 26 customer database backups and later used exposed credentials",
     "evidence": "Company-confirmed compromise · Limited customer data taken · Software releases reported unmodified",
-    "happened": "Redis, the database software company, said in a Dec. 16 post that an attacker gained access to a service it uses to manage software test results on Dec. 13, and on Dec. 14 used compromised credentials to run unauthorized code on its build and test systems. It said credentials were exposed to the attacker, that it revoked the compromised tokens the same day, isolated affected systems and disabled GitHub Actions across 208 repositories by Dec. 15.",
+    "happened": "Redis, the database software company, said in a Dec. 16 post that an attacker gained access to a service it uses to manage software test results on Dec. 13, and on Dec. 14 used compromised credentials to run unauthorized code on its build and test systems. It said credentials were exposed to the attacker, that it revoked the compromised tokens the same day, isolated affected systems and disabled GitHub Actions across 208 repositories by Dec. 15. On Dec. 22, Redis said it had identified and restricted access obtained using some of the credentials exposed in the incident, and that it continues to see attempts to use them.",
     "affected": "Redis said the attacker retrieved 8.4 MB of backup data from 26 entry level Redis databases bought through third-party services and kept in Redis-managed storage, and that it has contacted all 26 owners directly. It said no other tier, no production Redis Cloud database and no service was affected. New Redis releases are paused while it rebuilds its build and release systems with new credentials and signing keys. Users of the packages.redis.io repositories must install a replacement signing key before their next install or update.",
-    "confirmed": "On Dec. 17 Redis said a completed review found the attacker did not modify, replace or publish any Redis software, including Redis Open Source, Redis Software, Redis Cloud, modules, container images and client libraries. These findings are Redis's own and have not been independently verified.",
-    "unknown": "Redis has not said who the attacker was, how the first access was obtained, what the 26 backups contained or whether they held personal information about consumers, or when releases will resume. It said some of its reviews were still in progress when it first posted.",
+    "confirmed": "On Dec. 17 Redis said a completed review found the attacker did not modify, replace or publish any Redis software, including Redis Open Source, Redis Software, Redis Cloud, modules, container images and client libraries. These findings are Redis's own and have not been independently verified. In its Dec. 22 update it said no additional affected customers had been identified, and that it had found no evidence published software was modified or confirmed further exposure of customer database contents. It also said it detected and blocked automated password guessing against Redis Cloud sign-in on Dec. 21, with no evidence so far that a customer account was accessed, and recommended multi-factor authentication or single sign-on.",
+    "unknown": "Redis has not said who the attacker was, how the first access was obtained, what the 26 backups contained, which systems the later access reached, or when all releases will resume. It was still verifying that the exposed credentials and sessions can no longer be used.",
     "sources": [
       {
-        "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+        "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
         "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
       }
     ],
@@ -7003,7 +7016,7 @@
         "kind": "Company statement",
         "fact": "Redis said the attacker gained access to a service it uses to manage software test results and read stored credentials.",
         "source": {
-          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
           "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
         }
       },
@@ -7012,7 +7025,7 @@
         "kind": "Company statement",
         "fact": "Redis said the attacker ran unauthorized code on its build and test systems; Redis revoked the compromised tokens the same day.",
         "source": {
-          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
           "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
         }
       },
@@ -7021,7 +7034,7 @@
         "kind": "Company statement",
         "fact": "Redis published its incident post, confirming backups of 26 entry level customer databases were retrieved, and replaced its package signing keys.",
         "source": {
-          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
           "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
         }
       },
@@ -7030,7 +7043,16 @@
         "kind": "Company statement",
         "fact": "Redis said its review of releases was complete and found no Redis software was modified; releases remain paused.",
         "source": {
-          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 17, 2026)",
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Company statement",
+        "fact": "Redis said it restricted access obtained using some exposed credentials and found no additional affected customers.",
+        "source": {
+          "label": "Redis, Security Incident: Update on Redis development systems and software releases (Dec. 16, 2026, last updated Dec. 22, 2026)",
           "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
         }
       }
