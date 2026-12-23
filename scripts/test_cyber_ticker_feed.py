@@ -77,6 +77,20 @@ class NewsLinksTest(unittest.TestCase):
         self.assertEqual(feed.cluster_news([row, public, direct])[0]['url'], direct['url'])
 
 class VendorAdvisoryTest(unittest.TestCase):
+    def test_cloudflare_advisory_is_in_ticker_and_saved_archive(self):
+        import json
+        seed = json.loads(feed.SEED.read_text())
+        archive = json.loads(feed.SEED.with_name('archive-snapshot.json').read_text())
+        now = feed.timestamp('2026-12-23T00:44:00Z')
+        doc, _, _ = feed.make_snapshot(seed, {k: [] for k in feed.SOURCES}, {}, now)
+        item_id = 'cloudflare-ai-attacks-non-production-dec-2026'
+        row, = [i for i in doc['items'] if i['id'] == item_id]
+        saved, = [i for i in archive['items'] if i['id'] == item_id]
+        self.assertEqual(row, saved)
+        self.assertEqual(row['kind'], 'advisory')
+        self.assertEqual(feed.report_day(row['date']), '2026-12-22')
+        self.assertEqual(row['url'], 'https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/')
+
     def test_direct_crowdstrike_record_stays_an_advisory(self):
         import json
         seed = json.loads((Path(__file__).resolve().parents[1] / 'public/cybersecurity-data/snapshot.json').read_text())

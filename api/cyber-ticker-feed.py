@@ -566,7 +566,7 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
     # Reserve a slot for each checked source and selected direct advisories.
     reserved = {}
     for i in other:
-        if i['sourceId'] in SOURCES or i['sourceId'] in {'nsa', 'crowdstrike'}:
+        if i['sourceId'] in SOURCES or i['sourceId'] in {'nsa', 'crowdstrike', 'cloudflare'}:
             reserved.setdefault(i['sourceId'], i)
     picked = set(i['id'] for i in reserved.values())
     remaining = [i for i in other if i['id'] not in picked]
