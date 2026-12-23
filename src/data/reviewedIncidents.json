@@ -4728,15 +4728,19 @@
   {
     "id": "cu-answers-edoc-software-unauthorized-activity-member-documents-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
     "title": "CU*Answers says an eDOC software incident may have exposed credit union member information",
-    "evidence": "Company update to credit unions · Possible member data exposure · Scope under review",
-    "happened": "CU*Answers, a Michigan company that serves credit unions, said its systems detected unauthorized activity on web servers running eDOC software and it shut the servers down, CUToday reported from a Dec. 21 update.",
-    "affected": "An intruder could see documents as credit union employees and members accessed them before the servers went offline, according to the report. Affected credit unions were notified.",
-    "confirmed": "CU*Answers confirmed the incident, said updated eDOC software has been deployed and that forensic specialists are investigating.",
-    "unknown": "It has not said how many credit unions or members were affected or whether information was stolen. DAL-X read the update through CUToday.",
+    "evidence": "Company notice to credit unions · Unauthorized access confirmed · Members' documents may have been seen · Scope under review",
+    "happened": "CU*Answers, a Michigan company that serves credit unions, said on Dec. 21 that its intrusion detection systems identified unauthorized activity on CU*Spy web servers and that it took the affected servers offline immediately. It said eDOC Innovations confirmed an unauthorized third party gained access through a cybersecurity incident, and that eDOC later identified the source of the vulnerability in its software running on those servers.",
+    "affected": "CU*Answers said that, based on the investigation so far, the intruder could see documents being viewed by credit union staff, and statements or other documents being viewed by members, during the brief period before the servers were taken offline. It said all affected credit unions were notified and told which members may have been affected. Each credit union is responsible for notifying its own members and regulators.",
+    "confirmed": "CU*Answers said it has installed eDOC's updated software on all of its servers and added protections. It said forensic specialists are investigating, which typically takes several weeks to several months, and that it is looking into offering free credit monitoring. It said there is no evidence of a connection to separate events on Dec. 18.",
+    "unknown": "CU*Answers has not said how many credit unions or members were affected, or whether any information was copied or taken. eDOC is leading the investigation.",
     "sources": [
+      {
+        "label": "CU*Answers, eDOC Security Incident: Questions and Answers for Credit Unions (Dec. 21, 2026)",
+        "url": "https://www.cuanswers.com/2026/12/edoc-security-incident-questions-and-answers-for-credit-unions/"
+      },
       {
         "label": "CUToday, CU*Answers Confirms Potential Member Data Exposure In eDOC Cyber Incident (Dec. 22, 2026), quoting CU*Answers' update to credit unions",
         "url": "https://www.cutoday.info/Fresh-Today/CU-Answers-Confirms-Potential-Member-Data-Exposure-In-eDOC-Cyber-Incident"
@@ -4745,11 +4749,11 @@
     "timeline": [
       {
         "date": "2026-12-21",
-        "kind": "Company update",
-        "fact": "CU*Answers updated credit unions on the eDOC incident.",
+        "kind": "Company notice",
+        "fact": "CU*Answers recapped the eDOC incident and said affected credit unions had been notified.",
         "source": {
-          "label": "CUToday, CU*Answers Confirms Potential Member Data Exposure In eDOC Cyber Incident (Dec. 22, 2026), quoting CU*Answers' update to credit unions",
-          "url": "https://www.cutoday.info/Fresh-Today/CU-Answers-Confirms-Potential-Member-Data-Exposure-In-eDOC-Cyber-Incident"
+          "label": "CU*Answers, eDOC Security Incident: Questions and Answers for Credit Unions (Dec. 21, 2026)",
+          "url": "https://www.cuanswers.com/2026/12/edoc-security-incident-questions-and-answers-for-credit-unions/"
         }
       }
     ]
