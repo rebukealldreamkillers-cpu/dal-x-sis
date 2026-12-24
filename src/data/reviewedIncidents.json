@@ -5988,14 +5988,14 @@
   {
     "id": "guitar-center-data-security-incident-payment-card-information-state-filings-december-2026",
     "date": "2026-12-16",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "topic": "national-cyber",
-    "title": "Guitar Center reports a data security incident to states, listing about 4.4 million people",
-    "evidence": "State filing · About 4.4 million people listed · Payment card information · Cause not disclosed",
-    "happened": "The Oregon Department of Justice list shows Guitar Center reported a data security incident on Dec. 16, 2026, with a discovery date of Nov. 27.",
-    "affected": "Oregon lists 4,372,397 people affected and a consumer notice date of Dec. 23. SecurityWeek reported that the Massachusetts filing covers roughly 120,000 residents and names payment card numbers, and that Vermont's covers more than 8,600 residents and lists financial account codes and credit and debit card information.",
-    "confirmed": "The Oregon entry confirms the filing, the count and the dates. Counts on that list reflect the initial report. SecurityWeek reported that Massachusetts showed no indication Social Security or driver's license numbers were compromised. The company's sample letter says personal information may have been affected. DAL-X read the Massachusetts and Vermont details through SecurityWeek.",
-    "unknown": "The filings do not say how or when access happened, how long it lasted, whether online or store purchases were involved, or who was responsible.",
+    "title": "Guitar Center says payment card data was stolen, with about 4.4 million people affected",
+    "evidence": "Company notices as reported · State filings · Payment card data taken · About 4.4 million people listed",
+    "happened": "The Oregon Department of Justice list shows Guitar Center reported a data security incident on Dec. 16, 2026, with a discovery date of Nov. 27. The Record reported on Dec. 22 that the company's notification letters say a cyberattack hit its online store system on Nov. 27, and that by Dec. 5 it had determined that a file of every online order from 2015 to Nov. 27, 2026 had been taken from a legacy server environment.",
+    "affected": "Oregon lists 4,372,397 people affected and a consumer notice date of Dec. 23. SecurityWeek reported that the Massachusetts filing covers roughly 120,000 residents and names payment card numbers, and that Vermont's covers more than 8,600 residents and lists financial account codes and credit and debit card information. The Record reported that the file held names, mailing and email addresses, phone numbers, card numbers and expiration dates, but not card security codes. The card numbers were encrypted, and the encryption key was also taken. Many of the cards had already expired.",
+    "confirmed": "The Oregon entry confirms the filing, the count and the dates. Counts on that list reflect the initial report. SecurityWeek reported that Massachusetts showed no indication Social Security or driver's license numbers were compromised. The company's sample letter says personal information may have been affected. DAL-X read the Massachusetts and Vermont details through SecurityWeek. The Record reported that the company notified the FBI, its payment processor and the card brands, and took the affected server offline.",
+    "unknown": "The number of cards still usable and who was responsible have not been stated. DAL-X read the letters' account of the incident through The Record.",
     "sources": [
       {
         "label": "Oregon Department of Justice, Data Security Breaches list (Guitar Center, Inc., reported Dec. 16, 2026)",
@@ -6004,6 +6004,10 @@
       {
         "label": "SecurityWeek, Guitar Center Data Breach Hits Nearly 4.4 Million People (Dec. 21, 2026), citing Oregon, Massachusetts and Vermont filings",
         "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+      },
+      {
+        "label": "The Record, Guitar Center says 4.3 million had payment card info stolen during Black Friday breach (Dec. 22, 2026), reporting the company's state notification letters",
+        "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
       }
     ],
     "timeline": [
@@ -6032,6 +6036,15 @@
         "source": {
           "label": "SecurityWeek, Guitar Center Data Breach Hits Nearly 4.4 Million People (Dec. 21, 2026), citing Oregon, Massachusetts and Vermont filings",
           "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Original reporting",
+        "fact": "The company's letters were reported to say a file of online order records with payment card data was taken.",
+        "source": {
+          "label": "The Record, Guitar Center says 4.3 million had payment card info stolen during Black Friday breach (Dec. 22, 2026), reporting the company's state notification letters",
+          "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
         }
       }
     ]
@@ -11407,7 +11420,7 @@
     "topic": "national-cyber",
     "title": "Maryland confirms outage of its BEACON unemployment portal",
     "evidence": "Confirmed disruption · State statements",
-    "happened": "Maryland took its BEACON unemployment insurance portal offline on Dec. 9. The state first described it as emergency maintenance. On Dec. 9 to 10 the Maryland Department of Labor said the system was temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system. Gov. Wes Moore declared a state of emergency. On Dec. 18 the state announced that people already approved for benefits can resume weekly certifications by online form, phone or in person. New claims remain unavailable. The department's Dec. 22 update said BEACON remains offline while it investigates and makes security upgrades, and that existing claimants can certify for the week ending Dec. 19 at unemployment.maryland.gov, by phone or in person.",
+    "happened": "Maryland took its BEACON unemployment insurance portal offline on Dec. 9. The state first described it as emergency maintenance. On Dec. 9 to 10 the Maryland Department of Labor said the system was temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system. Gov. Wes Moore declared a state of emergency. On Dec. 18 the state announced that people already approved for benefits can resume weekly certifications by online form, phone or in person. New claims remain unavailable. The department's Dec. 22 update said BEACON remains offline while it investigates and makes security upgrades, and that existing claimants can certify for the week ending Dec. 19 at unemployment.maryland.gov, by phone or in person. On Dec. 23 the Baltimore Mayor's Office said residents who receive weekly unemployment benefits are facing delayed payments because of the incident, and that it had partnered with The Y in Central Maryland and the Maryland Food Bank to distribute groceries on Dec. 22.",
     "affected": "The Maryland Department of Labor said it could not accept new unemployment claims or access employer account details while the system was offline. The department said payments may take longer than usual and that it is working with banking partners to issue them. It said the weeks ending Dec. 5 and Dec. 12 will be added as soon as possible, that claimants must confirm their identity, and that phone and in-person support will be unavailable Dec. 24 and 25.",
     "confirmed": "Gov. Wes Moore acknowledged the Maryland outage and said the state was taking precautions to secure its system. The Maryland Department of Labor confirmed the outage in a notice on the portal. The Department of Labor says on its own page that BEACON was taken offline in response to a cybersecurity incident.",
     "unknown": "Maryland has not given a date for BEACON to return or for new claims to resume, and has not publicly confirmed data exposure.",
@@ -11431,6 +11444,10 @@
       {
         "label": "Maryland Department of Labor, BEACON Cybersecurity Incident: Frequently Asked Questions (updated Dec. 22, 2026)",
         "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
+      },
+      {
+        "label": "Baltimore City, Baltimore Mayor's Office and The Y in Central Maryland Distribute Food to Residents Impacted by the BEACON Cybersecurity Incident (Dec. 23, 2026)",
+        "url": "https://www.baltimorecity.gov/mayor/news-media/press-releases/2026-12-23-baltimore-mayors-office-and-the-y-in-central-maryland-distribute-food-to-residents-impacted-by-the-beacon-cybersecurity-incident"
       }
     ],
     "timeline": [
