@@ -16157,5 +16157,43 @@
         }
       }
     ]
+  },
+  {
+    "id": "partyline-card-skimmer-payment-pages-alabama-county-tax-portals-research-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "Researchers report a card skimmer on payment pages, including Alabama county property tax portals",
+    "evidence": "Security research · Malicious code on payment pages · Stolen card count not known",
+    "happened": "Guardio Labs, a security company, reported on Dec. 24 that one card stealing operation had placed code on more than 300 payment pages in eight countries, including pages for parking fines, utility bills, county property taxes and tickets.",
+    "affected": "Guardio said property tax portals for 14 Alabama counties were serving the code again when it last checked on Dec. 23: Autauga, Barbour, Bullock, Cleburne, Coosa, Elmore, Henry (used by Mobile County's portal), Jefferson, Limestone, Macon, Morgan, Russell, Shelby and Wilcox. It also named paymycite.com, used to pay some California citations, which it found clean, and dspayments.com, which takes Atlanta parking and Virginia toll payments.",
+    "confirmed": "These are Guardio's findings. It said it notified affected organizations on Dec. 23. Guardio advises people who entered a card on the Alabama county portals since Nov. 23 to ask their bank for a new card and watch for small test charges and phishing. It said Apple Pay, Google Pay and PayPal payments do not pass through the affected card forms.",
+    "unknown": "Guardio does not know how many cards were stolen or how the operator got into each site. DAL-X has not seen a statement from the counties or payment companies, and has not checked whether the pages have been cleaned since Dec. 23.",
+    "sources": [
+      {
+        "label": "Guardio Labs, \"PartyLine\": The crew behind PaperCut put a card stealer on 300+ payment pages (Dec. 24, 2026)",
+        "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "kind": "Security research",
+        "fact": "Guardio found the code back on Alabama county tax portals.",
+        "source": {
+          "label": "Guardio Labs, \"PartyLine\": The crew behind PaperCut put a card stealer on 300+ payment pages (Dec. 24, 2026)",
+          "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Security research",
+        "fact": "Guardio published its findings.",
+        "source": {
+          "label": "Guardio Labs, \"PartyLine\": The crew behind PaperCut put a card stealer on 300+ payment pages (Dec. 24, 2026)",
+          "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages"
+        }
+      }
+    ]
   }
 ]
