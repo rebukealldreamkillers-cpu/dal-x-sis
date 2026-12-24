@@ -3768,18 +3768,22 @@
   {
     "id": "ridgewood-new-jersey-village-cyber-event-internal-network-shut-down-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-24",
     "topic": "national-cyber",
     "title": "Ridgewood, New Jersey shut down its internal network after a cyber event",
     "evidence": "Village notice · Internal network shut down · Emergency services operating",
     "happened": "The Village of Ridgewood said it experienced a cyber event on Dec. 20 and that law enforcement was notified.",
     "affected": "As a precaution, the village shut down its internal computer network, including email and server files, and told residents to expect temporary disruptions to some services. Police, fire and central dispatch remained operational.",
-    "confirmed": "The village confirmed the cyber event and the shutdown and said outside cybersecurity specialists are assisting.",
+    "confirmed": "The village confirmed the cyber event and the shutdown and said outside cybersecurity specialists are assisting. NorthJersey.com reported on Dec. 24 that the internal network was still shut down, leaving staff without email and files, and that it was not clear whether residents' private information was involved.",
     "unknown": "The village has not said what happened, whether information was accessed or when systems will return.",
     "sources": [
       {
         "label": "Village of Ridgewood, Cyber Event Notice (Dec. 21, 2026)",
         "url": "https://www.ridgewoodnj.net/m/newsflash/Home/Detail/264"
+      },
+      {
+        "label": "NorthJersey.com, Ridgewood cyber incident disrupts services as village hires lawyers (Dec. 24, 2026), quoting the village's update",
+        "url": "https://www.northjersey.com/story/news/bergen/ridgewood/2026/12/24/cyber-incident-could-disrupt-ridgewood-municipal-services/93372046007/"
       }
     ],
     "timeline": [
@@ -3799,6 +3803,15 @@
         "source": {
           "label": "Village of Ridgewood, Cyber Event Notice (Dec. 21, 2026)",
           "url": "https://www.ridgewoodnj.net/m/newsflash/Home/Detail/264"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Village statement, as reported",
+        "fact": "The village said its internal network stays shut down, law enforcement has been notified and it has retained legal counsel and a cybersecurity consultant.",
+        "source": {
+          "label": "NorthJersey.com, Ridgewood cyber incident disrupts services as village hires lawyers (Dec. 24, 2026), quoting the village's update",
+          "url": "https://www.northjersey.com/story/news/bergen/ridgewood/2026/12/24/cyber-incident-could-disrupt-ridgewood-municipal-services/93372046007/"
         }
       }
     ]
@@ -16301,6 +16314,44 @@
         "source": {
           "label": "WBKO, Electric Plant Board of Russellville's printing vendor experiences cyberattack (Dec. 24, 2026), quoting the utility's customer notice",
           "url": "https://www.wbko.com/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hellofresh-unauthorized-access-customer-information-across-brands-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "HelloFresh says intruders accessed some customer information across its brands",
+    "evidence": "Company statement, as reported · Customer information accessed · Count not stated",
+    "happened": "The HelloFresh Group, a meal kit company that sells in the United States and other countries, said it learned on Dec. 21 that unauthorized people used AI powered methods to access some customer information across all its brands, Global News reported on Dec. 24.",
+    "affected": "Some customers. An email to customers said the information may have included names, order information, email addresses, phone numbers, mailing addresses and billing addresses.",
+    "confirmed": "The company said full payment details and passwords were not exposed, business operations are not affected and it is notifying affected customers. Treat unexpected messages about orders or payments with care. DAL-X read the company's statement through Global News.",
+    "unknown": "The company has not said how many customers are affected, including how many in the United States, who is responsible or how long the access lasted.",
+    "sources": [
+      {
+        "label": "Global News, HelloFresh says some customer information accessed in AI cyberattack (Dec. 24, 2026), quoting the company's news release and customer email",
+        "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "Company statement, as reported",
+        "fact": "HelloFresh said it became aware of the unauthorized access.",
+        "source": {
+          "label": "Global News, HelloFresh says some customer information accessed in AI cyberattack (Dec. 24, 2026), quoting the company's news release and customer email",
+          "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company statement, as reported",
+        "fact": "The company said some customer information was accessed and it is notifying those affected.",
+        "source": {
+          "label": "Global News, HelloFresh says some customer information accessed in AI cyberattack (Dec. 24, 2026), quoting the company's news release and customer email",
+          "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
         }
       }
     ]
