@@ -11393,18 +11393,22 @@
   {
     "id": "texas-workforce-commission-cyber-incident-unemployment-december-2026",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-24",
     "topic": "national-cyber",
     "title": "Texas Workforce Commission confirms a cyber incident as unemployment systems stay offline",
     "evidence": "Confirmed disruption · Agency statement · Cause and data access not established",
     "happened": "The Texas Workforce Commission told BleepingComputer it is responding to a cyber incident, working with the Texas Cyber Command, the Governor’s Office and the Department of Information Resources. BleepingComputer reported that several TWC systems, including unemployment benefits and tax services, had been down for days under an emergency maintenance notice.",
     "affected": "TWC said some systems and services may be temporarily unavailable and that unemployment payments for eligible claimants continue. BleepingComputer reported that Texas residents said their accounts were hijacked. TWC did not address that. Maryland, covered in a separate card, and other states have also reported unemployment system outages.",
-    "confirmed": "TWC's statement to BleepingComputer is the only official account found. Maryland Governor Wes Moore said on Dec. 10 that multiple states are managing unemployment outages. A report that at least 17 states were hit and that the Labor Department opened a criminal probe comes from The Washington Post via BleepingComputer and is not confirmed here.",
-    "unknown": "TWC has not said whether the account takeovers are linked to the outage, whether data was accessed, who is responsible, or when systems return. Links between the state outages are not established.",
+    "confirmed": "TWC's statement to BleepingComputer is the only official account found. Maryland Governor Wes Moore said on Dec. 10 that multiple states are managing unemployment outages. A report that at least 17 states were hit and that the Labor Department opened a criminal probe comes from The Washington Post via BleepingComputer and is not confirmed here. The Dallas Morning News reported that the benefits portal was still down on Dec. 23, with no return time. New claims can be filed at 800-939-6631, and claim or payment requests go to 800-558-8321.",
+    "unknown": "TWC has not said whether the account takeovers are linked to the outage, whether data was accessed, who is responsible, or when systems return. Links between the state outages are not established. As of Dec. 23 the commission had not said whether personal information was compromised.",
     "sources": [
       {
         "label": "BleepingComputer, Texas, Maryland confirm cyber incidents as unemployment sites go dark (Dec. 10, 2026)",
         "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+      },
+      {
+        "label": "The Dallas Morning News, Texas unemployment portal still down two weeks after agency reported cyber incident (Dec. 23, 2026)",
+        "url": "https://www.dallasnews.com/news/politics/article/texas-unemployment-portal-still-offline-two-days-22595233.php"
       }
     ],
     "timeline": [
@@ -11415,6 +11419,15 @@
         "source": {
           "label": "BleepingComputer, Texas, Maryland confirm cyber incidents as unemployment sites go dark (Dec. 10, 2026)",
           "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Original reporting",
+        "fact": "The Texas unemployment benefits portal was still unavailable; the commission said benefits continue to be paid and new claims can be filed by phone.",
+        "source": {
+          "label": "The Dallas Morning News, Texas unemployment portal still down two weeks after agency reported cyber incident (Dec. 23, 2026)",
+          "url": "https://www.dallasnews.com/news/politics/article/texas-unemployment-portal-still-offline-two-days-22595233.php"
         }
       }
     ]
@@ -16839,6 +16852,35 @@
         "source": {
           "label": "California Attorney General, Lindy notice of data breach (dated Dec. 4, 2026)",
           "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634353"
+        }
+      }
+    ]
+  },
+  {
+    "id": "navient-investigates-claimed-theft-of-loan-records-company-statement-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "Navient investigates a group's claim of stolen loan records and says the information appears public",
+    "evidence": "Unverified claim · Company investigating · No personal information identified",
+    "happened": "Navient, a student loan finance company, told Reuters on Dec. 24 that it recently learned of a party claiming to have accessed confidential company data and threatening to expose it. A cyber extortion group claims about 1.1 million loan records.",
+    "affected": "No one has been confirmed as affected. The claim has not been verified.",
+    "confirmed": "Navient said an initial review found the information is already available to the public, and it has not identified any evidence that it includes consumer personally identifiable information or confidential company information. It said it notified law enforcement.",
+    "unknown": "Reuters could not verify the data. Navient has not said its investigation is finished.",
+    "sources": [
+      {
+        "label": "Reuters via CNA, US student loan firm Navient investigates alleged theft of 1.1 million records (Dec. 24, 2026)",
+        "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Company statement, as reported",
+        "fact": "Navient said it is investigating the claim and has not identified consumer personal information in it.",
+        "source": {
+          "label": "Reuters via CNA, US student loan firm Navient investigates alleged theft of 1.1 million records (Dec. 24, 2026)",
+          "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576"
         }
       }
     ]
