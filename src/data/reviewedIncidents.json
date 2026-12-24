@@ -534,18 +534,22 @@
   {
     "id": "cibc-bank-usa-texas-register-data-breach-48439-affected",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-24",
     "topic": "national-cyber",
     "title": "CIBC Bank USA data breach: Texas register lists 48,439 people affected",
     "evidence": "State register filing · Personal data reported affected",
     "happened": "CIBC Bank USA of Chicago, Illinois, appears on a Texas Attorney General register entry published Dec. 2, 2026 with 48,439 individuals affected in total, including 281 Texans. The register lists a discovery date of Oct. 9, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
     "affected": "The register lists Social Security numbers and financial information. Not every person necessarily had every type exposed.",
     "confirmed": "CIBC Bank USA reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible.",
+    "unknown": "The register does not say how access was gained or who was responsible. Courthouse News reported on Dec. 24 that a proposed class action alleges a file with names, Social Security numbers and phone numbers was downloaded in January to an outside storage site, was discovered in October and was not disclosed to customers until Dec. 8. These are allegations that no court has ruled on.",
     "sources": [
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "label": "Courthouse News Service, Customers hit Chicago bank with class action over data breach (Dec. 24, 2026)",
+        "url": "https://www.courthousenews.com/customers-hit-chicago-bank-with-class-action-over-data-breach/"
       }
     ],
     "timeline": [
@@ -565,6 +569,15 @@
         "source": {
           "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
           "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Court filing, as reported",
+        "fact": "A customer filed a proposed class action in Illinois federal court, Courthouse News reported.",
+        "source": {
+          "label": "Courthouse News Service, Customers hit Chicago bank with class action over data breach (Dec. 24, 2026)",
+          "url": "https://www.courthousenews.com/customers-hit-chicago-bank-with-class-action-over-data-breach/"
         }
       }
     ]
@@ -6494,14 +6507,14 @@
   {
     "id": "erie-indemnity-information-security-event-data-accessed-exfiltrated-sec-8k-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-24",
     "topic": "national-cyber",
     "title": "Erie Indemnity says it believes information was accessed and taken from its network",
     "evidence": "Company SEC filing · Unauthorized activity · Company believes data was exfiltrated · Scope under investigation",
     "happened": "Erie Indemnity Company said in a Form 8-K signed Dec. 21 that it recently learned of unauthorized activity involving its computer network and data. The filing gives Dec. 16, 2026 as the date of the earliest event reported. It said it started incident response, put containment measures in place, hired outside experts and engaged law enforcement. On Dec. 22, Insurance Journal reported that Erie Insurance was telling customers its online account services and mobile app were temporarily unavailable, that late payments would be accepted and that claims should be reported through an agent. On Dec. 22, the Erie Times-News quoted Erie Insurance as saying it is investigating a data security event and responding to additional cyberattacks targeting certain internet-facing systems, that it has preliminarily confirmed an unauthorized actor accessed some Erie Insurance data, and that it temporarily disabled some online systems.",
     "affected": "Erie said it believes certain information it maintains was accessed and exfiltrated by an unauthorized third party, including some information that may be private or confidential related to insurance policies and claims of Erie Insurance Exchange and its subsidiaries. It said it has had only minor interruptions to business operations from its protective measures.",
     "confirmed": "The company confirmed unauthorized activity and containment steps. The exfiltration is stated as the company's belief based on information available so far. It has not finished assessing whether the incident is material. DAL-X has not independently verified these statements.",
-    "unknown": "Erie has not said how many people are affected, what specific information was taken, how access was gained or who is responsible.",
+    "unknown": "Erie has not said how many people are affected, what specific information was taken, how access was gained or who is responsible. The Erie Times-News reported on Dec. 24 that at least three class action lawsuits have been filed. Their claims are allegations that no court has ruled on.",
     "sources": [
       {
         "label": "Erie Indemnity Company, Form 8-K dated Dec. 21, 2026, SEC EDGAR",
@@ -6514,6 +6527,10 @@
       {
         "label": "Erie Times-News, Erie Insurance works to recover from cyberattack that compromised data (Dec. 22, 2026), quoting a company statement",
         "url": "https://www.goerie.com/story/news/local/2026/12/22/erie-insurance-cyberattack-data-access-online-services/93338718007/"
+      },
+      {
+        "label": "Erie Times-News, Erie Insurance cyberattack spurs three lawsuits within a week (updated Dec. 24, 2026)",
+        "url": "https://www.goerie.com/story/news/local/2026/12/24/erie-insurance-faces-lawsuits-after-second-data-breach/93371099007/"
       }
     ],
     "timeline": [
@@ -6551,6 +6568,15 @@
         "source": {
           "label": "Erie Times-News, Erie Insurance works to recover from cyberattack that compromised data (Dec. 22, 2026), quoting a company statement",
           "url": "https://www.goerie.com/story/news/local/2026/12/22/erie-insurance-cyberattack-data-access-online-services/93338718007/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Court filings, as reported",
+        "fact": "The Erie Times-News reported at least three proposed class action lawsuits claiming personal information was not adequately protected.",
+        "source": {
+          "label": "Erie Times-News, Erie Insurance cyberattack spurs three lawsuits within a week (updated Dec. 24, 2026)",
+          "url": "https://www.goerie.com/story/news/local/2026/12/24/erie-insurance-faces-lawsuits-after-second-data-breach/93371099007/"
         }
       }
     ]
@@ -16525,6 +16551,44 @@
         "source": {
           "label": "Massachusetts data breach notification letters, The Upper Deck Company e-Pack notice (reference 2026-2323, undated sample)",
           "url": "https://www.mass.gov/doc/2026-2323-the-upper-deck-company/download"
+        }
+      }
+    ]
+  },
+  {
+    "id": "charles-county-public-schools-apptegy-website-forms-unauthorized-activity-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "Charles County, Md., schools say an outsider got into website forms hosted by Apptegy",
+    "evidence": "School system statement · Vendor web forms affected · No personal information found",
+    "happened": "Charles County Public Schools in Maryland said on Dec. 18 that its website host, Apptegy, detected and contained unauthorized activity by an outside party in the forms section of its platform on Dec. 10.",
+    "affected": "Five contact and enrollment forms on the school system's websites, with 16 submissions.",
+    "confirmed": "The school system said its review found no personally identifiable information in those submissions, and that it contacted people who had left an email address. It said Apptegy added security audits and authentication controls.",
+    "unknown": "The statement does not say who was responsible, how access was gained or whether other Apptegy customers were affected.",
+    "sources": [
+      {
+        "label": "Charles County Public Schools, Update about Apptegy forms (Dec. 18, 2026)",
+        "url": "https://www.ccboe.com/article/3674699/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "School system statement",
+        "fact": "Apptegy detected and contained the activity.",
+        "source": {
+          "label": "Charles County Public Schools, Update about Apptegy forms (Dec. 18, 2026)",
+          "url": "https://www.ccboe.com/article/3674699/"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "School system statement",
+        "fact": "The school system published its update.",
+        "source": {
+          "label": "Charles County Public Schools, Update about Apptegy forms (Dec. 18, 2026)",
+          "url": "https://www.ccboe.com/article/3674699/"
         }
       }
     ]
