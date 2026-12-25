@@ -6881,13 +6881,13 @@
   {
     "id": "orlando-health-cyber-event-electronic-systems-phone-lines-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
     "title": "Orlando Health cyber incident disrupts systems and phones, delaying some surgeries and visits",
     "evidence": "Organization-reported cyberattack · Disruption to systems, phones and some patient care · Data impact not stated",
     "happened": "Orlando Health, a Florida health system, said in a Dec. 21 Facebook post that it experienced a cyber event and is working to restore affected systems. WESH 2 quoted the post: \"Orlando Health experienced a cyber event and is working diligently to restore affected systems. This outage is impacting several electronic systems and phone lines. Updates will be shared as available.\" WFTV reported the hospital described an outage overnight. On Dec. 22, WFTV quoted an Orlando Health statement: \"A cyber incident has occurred at Orlando Health, and the organization is putting forth significant effort to bring impacted systems back online.\" WFTV reported that internal messaging, email, outside phone lines and the MyChart patient portal were offline, providers were using paper records, some surgical procedures were postponed and certain visits were moved to January. On Dec. 23, Spectrum News 13 quoted an Orlando Health statement that the outage was affecting several electronic systems and phone lines, three days into the event. healthsystemCIO reported on Dec. 24 that the system's outage notice tells imaging patients to bring a paper copy of their order or have their provider give a verbal order.",
     "affected": "WFTV reported that some surgical procedures were postponed and certain visits moved to January. It reported that regional emergency medical services and 911 call routing were operating, citing Orange County Fire Rescue. Patients with Dec. 22 appointments were told to attend unless contacted. WVTM reported that Baptist Health, Orlando Health's network in Alabama, was also affected. DAL-X read the statements only through news outlets. Spectrum News 13 reported the health system had not said what caused the event or whether personal information was compromised.",
-    "confirmed": "Orlando Health confirmed a cyber incident and that it is working to bring affected systems back online. The effects on phones, the patient portal and care are as reported by WFTV. In a Dec. 24 statement, quoted by WESH 2 and FOX 35, Orlando Health said it took select systems offline following a recent cyberattack, is defending select systems against an AI-enabled hacking tool called Artex, and is working with industry experts and making progress on restoration. Spectrum News 13 reported on Dec. 24 that patient MyChart access was restored in a limited way, with appointment scheduling, bill payment and prescription refill requests still unavailable.",
+    "confirmed": "Orlando Health confirmed a cyber incident and that it is working to bring affected systems back online. The effects on phones, the patient portal and care are as reported by WFTV. In a Dec. 24 statement, quoted by WESH 2 and FOX 35, Orlando Health said it took select systems offline following a recent cyberattack, is defending select systems against an AI-enabled hacking tool called Artex, and is working with industry experts and making progress on restoration. Spectrum News 13 reported on Dec. 24 that patient MyChart access was restored in a limited way, with appointment scheduling, bill payment and prescription refill requests still unavailable. Orlando Health's own updates page, read on Dec. 25, says it took select systems offline on the evening of Dec. 20 following a cyberattack, that all of its Florida emergency rooms are open, and that MyChart is only partly available. It warns patients about scammers posing as hospital staff.",
     "unknown": "Orlando Health has not said whether ransomware is involved, whether patient data was accessed, how many facilities and patients are affected, or when systems will return. WKMG reported on Dec. 24 that two proposed class action complaints allege a delayed disclosure of a November data breach. These are allegations in lawsuits; no court has ruled on them, and DAL-X has not seen Orlando Health confirm a data breach. WESH 2 later reported a third, filed in federal court for an employee. The Dec. 24 statement, as quoted, did not address patient data.",
     "sources": [
       {
@@ -6929,9 +6929,22 @@
       {
         "label": "Spectrum News 13, Orlando Health confirms it took systems offline to defend against cyberattack (Dec. 24, 2026)",
         "url": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack"
+      },
+      {
+        "label": "Orlando Health, Updates: Cyber Event (company page, read Dec. 25, 2026)",
+        "url": "https://www.orlandohealth.com/updates"
       }
     ],
     "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Containment",
+        "fact": "Orlando Health says that on the evening of Dec. 20 it purposefully took select technology systems offline.",
+        "source": {
+          "label": "Orlando Health, Updates: Cyber Event (company page, read Dec. 25, 2026)",
+          "url": "https://www.orlandohealth.com/updates"
+        }
+      },
       {
         "date": "2026-12-21",
         "kind": "Organization statement",
