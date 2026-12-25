@@ -6389,18 +6389,22 @@
   {
     "id": "click-clickdimensions-platform-offline-unusual-activity-application-secrets-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
     "title": "Click, formerly ClickDimensions, takes its marketing platform offline to investigate unusual activity",
-    "evidence": "Company alert as reported · Platform offline as a precaution · Secret abuse reported by a security vendor",
+    "evidence": "Company-confirmed unusual activity · Platform offline · Connector credentials may be involved",
     "happened": "Click, a marketing automation platform formerly called ClickDimensions, said in an alert that it temporarily took its platform offline as a precaution while it investigates unusual activity, The Hacker News reported.",
-    "affected": "Click asked online customers to remove the client secret tied to the Click application registration in Microsoft Entra ID and not to create a new one in Click for now. It asked on-premises customers to change the service account password for the application.",
-    "confirmed": "Click confirmed the unusual activity and the precautionary shutdown. Security company Huntress separately said it observed unauthorized abuse of Click customer application secrets across 18 Microsoft 365 or Google Workspace tenants it monitors. That is Huntress's finding, not Click's. DAL-X read both through The Hacker News.",
-    "unknown": "Click has not said how the secrets were obtained, whether its own systems were breached, what data was reached or when the platform will return.",
+    "affected": "Click asked online customers to remove the client secret tied to the Click application registration in Microsoft Entra ID and not to create a new one in Click for now. It asked on-premises customers to change the service account password for the application. On Dec. 23 Click widened the request: customers should also replace or revoke credentials for connectors they set up, including services such as Shopify, Twilio, Zoom and Microsoft Teams, and review activity from Dec. 18.",
+    "confirmed": "Click confirmed the unusual activity and the precautionary shutdown. Security company Huntress separately said it observed unauthorized abuse of Click customer application secrets across 18 Microsoft 365 or Google Workspace tenants it monitors. That is Huntress's finding, not Click's. DAL-X read both through The Hacker News. In a Dec. 23 status page update, Click said the credentials involved may extend beyond the Dynamics connection, and that it has engaged outside cybersecurity experts. Services were still offline on Dec. 24.",
+    "unknown": "Click has not said how the credentials were obtained, what data was reached, how many customers are affected or when the platform will return.",
     "sources": [
       {
         "label": "The Hacker News, ClickDimensions Takes Platform Offline (Dec. 22, 2026), quoting Click's alert and Huntress",
         "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      },
+      {
+        "label": "ClickDimensions status page, Service Incident updates (Dec. 22 to 24, 2026)",
+        "url": "https://status.clickdimensions.com/"
       }
     ],
     "timeline": [
@@ -6411,6 +6415,24 @@
         "source": {
           "label": "The Hacker News, ClickDimensions Takes Platform Offline (Dec. 22, 2026), quoting Click's alert and Huntress",
           "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Company update",
+        "fact": "Click said the credentials involved may extend beyond the Dynamics connection to connectors customers set up, and asked them to replace or revoke those credentials.",
+        "source": {
+          "label": "ClickDimensions status page, Service Incident updates (Dec. 22 to 24, 2026)",
+          "url": "https://status.clickdimensions.com/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company update",
+        "fact": "Click said its services remain offline while it investigates and its earlier guidance stands.",
+        "source": {
+          "label": "ClickDimensions status page, Service Incident updates (Dec. 22 to 24, 2026)",
+          "url": "https://status.clickdimensions.com/"
         }
       }
     ]
@@ -17176,6 +17198,44 @@
         "source": {
           "label": "Logz.io, Important Notice Regarding a Cybersecurity Incident (updated Dec. 24, 2026)",
           "url": "https://logz.io/important-notice-to-customers/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "walletconnect-unauthorized-access-internal-systems-pay-user-data-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-25",
+    "topic": "national-cyber",
+    "title": "WalletConnect says an intruder accessed internal systems and some personal and contact data",
+    "evidence": "Company statement, as reported · Unauthorized access to personal data",
+    "happened": "WalletConnect, whose software links crypto wallets to apps, said an unauthorized party gained access to certain internal systems and data on Dec. 21 and 22, crypto.news reported, quoting the company's Dec. 24 statement.",
+    "affected": "Personal details of some people who paid with WalletConnect Pay, and contact details and project IDs of some customers, partners, developers and users of the WalletConnect and Reown dashboards. No count has been published.",
+    "confirmed": "WalletConnect said it took steps to stop the access and is contacting affected customers and partners. It said wallet connections were unaffected and it has no evidence that any wallet connection or transaction was compromised. DAL-X read the statement through news reporting.",
+    "unknown": "The company has not said how the access happened, which personal fields were involved, how many people are affected or who was responsible.",
+    "sources": [
+      {
+        "label": "crypto.news, WalletConnect breach exposes Pay user and dashboard data, quoting the company's statement (Dec. 24, 2026)",
+        "url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "Incident",
+        "fact": "Unauthorized access to internal systems on Dec. 21 and 22.",
+        "source": {
+          "label": "crypto.news, WalletConnect breach exposes Pay user and dashboard data, quoting the company's statement (Dec. 24, 2026)",
+          "url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company statement, as reported",
+        "fact": "WalletConnect disclosed the access and warned users about impersonation messages.",
+        "source": {
+          "label": "crypto.news, WalletConnect breach exposes Pay user and dashboard data, quoting the company's statement (Dec. 24, 2026)",
+          "url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/"
         }
       }
     ]
