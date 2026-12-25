@@ -13239,7 +13239,7 @@
     "evidence": "Confirmed compromise; account data may have been exposed",
     "happened": "Turnitin confirmed unauthorized access to some systems supporting Similarity, SimCheck, iThenticate, and Turnitin Feedback Studio between Oct. 1 and Nov. 23. It said it contained the intrusion and its systems were fully operational.",
     "affected": "Names and email addresses for a subset of users may have been exposed. Turnitin said it had no indication student submissions were accessed. It said ExamSoft, Gradescope, LiftUpp, and ProctorExam were not affected.",
-    "confirmed": "Turnitin’s CEO confirmed the access. UC Berkeley said Turnitin notified it that its account was affected and that the forensic review of its account data remained open.",
+    "confirmed": "Turnitin’s CEO confirmed the access. UC Berkeley said Turnitin notified it that its account was affected and that the forensic review of its account data remained open. Boise State University reported to the Idaho Attorney General on Nov. 30 that Turnitin had notified it that its data was impacted.",
     "unknown": "Turnitin has not disclosed how many people or institutions were affected or which records were accessed at each institution. It said affected institutions would receive formal notices by Dec. 14.",
     "sources": [
       {
@@ -13261,6 +13261,10 @@
       {
         "label": "UC Berkeley, notice of Turnitin security incident",
         "url": "https://rtl.berkeley.edu/news/notice-turnitin-security-incident"
+      },
+      {
+        "label": "Idaho Attorney General, Boise State University breach report (Nov. 30, 2026)",
+        "url": "https://www.ag.idaho.gov/content/uploads/2026/12/2026-11-30-Boise-State.pdf"
       }
     ],
     "timeline": [
@@ -13290,9 +13294,18 @@
           "label": "Turnitin CEO’s Nov. 30 letter",
           "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
         }
+      },
+      {
+        "date": "2026-11-30",
+        "kind": "State filing",
+        "fact": "Boise State University told the Idaho Attorney General that Turnitin had notified it that Boise State data was impacted, and that it had not yet received final details.",
+        "source": {
+          "label": "Idaho Attorney General, Boise State University breach report (Nov. 30, 2026)",
+          "url": "https://www.ag.idaho.gov/content/uploads/2026/12/2026-11-30-Boise-State.pdf"
+        }
       }
     ],
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-24"
   },
   {
     "id": "cook-county-circuit-court-cyber-incident",
@@ -16881,6 +16894,48 @@
         "source": {
           "label": "Reuters via CNA, US student loan firm Navient investigates alleged theft of 1.1 million records (Dec. 24, 2026)",
           "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yazio-unauthorized-access-user-data-compromised-credentials-november-2026",
+    "date": "2026-12-17",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "Yazio tells users an intruder accessed account and nutrition data",
+    "evidence": "Company notice · Unauthorized access to user data",
+    "happened": "Yazio, a nutrition tracking app, said in a notice filed with the California Attorney General that an unauthorized party used compromised technical credentials in mid-November to access certain user data from its internal systems. The state listing gives Nov. 15 and 16, 2026.",
+    "affected": "Depending on what a user provided: email address, profile details such as name and date of birth, weight, height and dietary goals, and certain subscription and invoice information. For a small number of users, city or postal code and connected service data such as Polar may be affected. The notice gives no count.",
+    "confirmed": "Yazio said it stopped the access, replaced the compromised credentials and keys, disconnected Polar links and notified a data protection authority. It said passwords, full card numbers and bank account numbers were not accessed.",
+    "unknown": "The notice does not say how many users were affected or who was responsible. Yazio said it currently has no indication the data was published or misused.",
+    "sources": [
+      {
+        "label": "California Attorney General, YAZIO GmbH sample notice (submitted breach notification)",
+        "url": "https://oag.ca.gov/system/files/YAZIO_English_Notice_Sample.pdf"
+      },
+      {
+        "label": "California Attorney General, YAZIO GmbH breach listing",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-15",
+        "kind": "Incident",
+        "fact": "The California listing gives Nov. 15 and 16 as the breach dates.",
+        "source": {
+          "label": "California Attorney General, YAZIO GmbH breach listing",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "State listing",
+        "fact": "The California Attorney General listed Yazio's notice.",
+        "source": {
+          "label": "California Attorney General, YAZIO GmbH breach listing",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
         }
       }
     ]
