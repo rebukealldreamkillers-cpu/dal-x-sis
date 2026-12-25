@@ -17038,5 +17038,60 @@
         }
       }
     ]
+  },
+  {
+    "id": "mclean-county-illinois-court-records-portal-misconfiguration-exposed-personal-information-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2026-12-24",
+    "topic": "national-cyber",
+    "title": "McLean County, Illinois, says a court records portal setup error left personal information accessible",
+    "evidence": "County-confirmed exposure · Configuration error · No cyberattack indicated",
+    "happened": "McLean County, Illinois, said a system configuration issue may have made personal information tied to court cases accessible to registered users of its new online court records portal from Dec. 11. WGLT found the problem on Dec. 14 and the county took the portal offline that day.",
+    "affected": "WGLT reported that the county's FAQ points to at least 125 court cases, and that names and ages of crime victims, family members, witnesses and others were visible. The number of people involved has not been published.",
+    "confirmed": "The county said it disabled public access, is working with its software vendor, Journal Technologies, hired outside cybersecurity experts and will notify affected individuals. The vendor told WGLT there is no indication of a cyberattack or deliberate action by a malicious actor. DAL-X has read the county's statements through WGLT and 25News Now.",
+    "unknown": "The county has not said how many people are affected, who viewed the information, or when the portal will return.",
+    "sources": [
+      {
+        "label": "WGLT, McLean County: Court records portal exposed sensitive data in at least 125 cases (Dec. 24, 2026)",
+        "url": "https://www.wglt.org/local-news/2026-12-24/mclean-county-court-records-portal-exposed-sensitive-data-in-at-least-125-cases"
+      },
+      {
+        "label": "WGLT, Vendor: Significant progress in determining scope of exposed data in McLean County court records (Dec. 22, 2026)",
+        "url": "https://www.wglt.org/local-news/2026-12-22/vendor-significant-progress-in-determining-scope-of-exposed-data-in-mclean-county-court-records"
+      },
+      {
+        "label": "25News Now, McLean County to notify individuals affected by court records disclosure (Dec. 24, 2026)",
+        "url": "https://www.25newsnow.com/2026/12/25/mclean-county-notify-individuals-affected-by-court-records-disclosure/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "kind": "Discovery",
+        "fact": "WGLT alerted the county, which took the portal offline.",
+        "source": {
+          "label": "WGLT, McLean County: Court records portal exposed sensitive data in at least 125 cases (Dec. 24, 2026)",
+          "url": "https://www.wglt.org/local-news/2026-12-24/mclean-county-court-records-portal-exposed-sensitive-data-in-at-least-125-cases"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Vendor statement",
+        "fact": "Journal Technologies said the issue resulted from configuration settings and it saw no indication of a cyberattack.",
+        "source": {
+          "label": "WGLT, Vendor: Significant progress in determining scope of exposed data in McLean County court records (Dec. 22, 2026)",
+          "url": "https://www.wglt.org/local-news/2026-12-22/vendor-significant-progress-in-determining-scope-of-exposed-data-in-mclean-county-court-records"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "County update",
+        "fact": "WGLT reported that the county published an FAQ pointing to at least 125 court cases.",
+        "source": {
+          "label": "WGLT, McLean County: Court records portal exposed sensitive data in at least 125 cases (Dec. 24, 2026)",
+          "url": "https://www.wglt.org/local-news/2026-12-24/mclean-county-court-records-portal-exposed-sensitive-data-in-at-least-125-cases"
+        }
+      }
+    ]
   }
 ]
