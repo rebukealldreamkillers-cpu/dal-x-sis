@@ -17413,5 +17413,52 @@
         }
       }
     ]
+  },
+  {
+    "id": "zerotier-unauthorized-access-internal-network-databases-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-25",
+    "topic": "national-cyber",
+    "title": "ZeroTier reports unauthorized access to its systems and tells users to recreate their networks",
+    "evidence": "Company statement · Unauthorized access confirmed · Preliminary findings",
+    "happened": "ZeroTier, a networking software company, said it detected unauthorized access to its systems on Dec. 21, 2026. Its preliminary findings are that the access occurred between Dec. 18 and Dec. 22.",
+    "affected": "The company said the access included its internal network, databases and limited billing data, and potentially code repositories. It has not given a number of customers affected.",
+    "confirmed": "ZeroTier said it rotated its credentials and security keys, patched vulnerabilities and deployed new servers. It recommends that users create new ZeroTier networks, reset multifactor authentication and watch their accounts for unexpected changes. It said it is contacting customers whose data may have been affected.",
+    "unknown": "The company said keys for ZeroTier-hosted network controllers could have been accessed, but it cannot confirm that and has no evidence they were misused. It has not said who was responsible. The investigation is continuing.",
+    "sources": [
+      {
+        "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "Incident",
+        "fact": "ZeroTier's preliminary findings give this as the start of the unauthorized access.",
+        "source": {
+          "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Detection",
+        "fact": "ZeroTier detected unauthorized access to its systems.",
+        "source": {
+          "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company statement",
+        "fact": "ZeroTier posted its notice and advised users to create new networks.",
+        "source": {
+          "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      }
+    ]
   }
 ]
