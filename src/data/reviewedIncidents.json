@@ -17132,5 +17132,52 @@
         }
       }
     ]
+  },
+  {
+    "id": "logz-io-stolen-api-tokens-customer-log-data-access-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-25",
+    "topic": "national-cyber",
+    "title": "Logz.io tells customers to assume log data they sent was accessed after API tokens were stolen",
+    "evidence": "Company-confirmed · Unauthorized access to customer data",
+    "happened": "Logz.io, a log monitoring service, said it found on Dec. 21 that an attacker had stolen API tokens and gained access to restricted networks of its platform. The earliest confirmed access was on Dec. 20.",
+    "affected": "Logz.io said customers should assume that data they sent to the service was accessed. It has not published a number of customers or people affected.",
+    "confirmed": "The company said the incident is contained and it considers it resolved. It revoked all API and share tokens, ended web sessions and hired an incident response firm. It told customers to replace any keys, passwords or other secrets that may appear in their logs.",
+    "unknown": "The forensic investigation and root cause analysis are continuing. Logz.io said it has no evidence so far that shipping tokens, cold tier data or its archive were accessed. It has not said who was responsible.",
+    "sources": [
+      {
+        "label": "Logz.io, Important Notice Regarding a Cybersecurity Incident (updated Dec. 24, 2026)",
+        "url": "https://logz.io/important-notice-to-customers/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Incident",
+        "fact": "Earliest confirmed access to non-public Logz.io resources.",
+        "source": {
+          "label": "Logz.io, Important Notice Regarding a Cybersecurity Incident (updated Dec. 24, 2026)",
+          "url": "https://logz.io/important-notice-to-customers/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Detection",
+        "fact": "Logz.io identified the attack and revoked tokens.",
+        "source": {
+          "label": "Logz.io, Important Notice Regarding a Cybersecurity Incident (updated Dec. 24, 2026)",
+          "url": "https://logz.io/important-notice-to-customers/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company update",
+        "fact": "Logz.io said the incident is contained and told customers to assume their data was accessed.",
+        "source": {
+          "label": "Logz.io, Important Notice Regarding a Cybersecurity Incident (updated Dec. 24, 2026)",
+          "url": "https://logz.io/important-notice-to-customers/"
+        }
+      }
+    ]
   }
 ]
