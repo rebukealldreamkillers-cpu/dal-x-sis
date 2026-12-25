@@ -4301,21 +4301,47 @@
   {
     "id": "oncehub-vermont-data-breach-report-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
-    "title": "OnceHub reports a data breach to Vermont regulators",
-    "evidence": "State regulator listing · Personal information reported affected · Cause not stated",
-    "happened": "The Vermont Attorney General's list shows a data breach report from OnceHub dated Dec. 20.",
-    "affected": "The list shows 73 Vermont residents, with information types including login credentials.",
-    "confirmed": "The listing confirms a breach was reported and the types of information involved.",
-    "unknown": "It does not say what happened, when it happened, who was responsible or how many people are affected elsewhere.",
+    "title": "OnceHub says an unauthorized party gained access to its production data",
+    "evidence": "Company notice to state regulator · Unauthorized access · Scope under investigation",
+    "happened": "OnceHub, a scheduling software company, told customers that on Dec. 18, 2026, it became aware that an unauthorized third party had gained access to its production data. Vermont's list separately shows a breach report from OnceHub dated Dec. 20.",
+    "affected": "Delaware's database lists 11,000 people affected in total. Vermont's list shows 73 Vermont residents, with information types including login credentials.",
+    "confirmed": "The listing confirms a breach was reported and the types of information involved. OnceHub's preliminary notice to customers, filed in Delaware, says it became aware on Dec. 18 that an unauthorized third party had gained access to its production data. Delaware's database lists 11,000 people affected in total.",
+    "unknown": "The preliminary notice says OnceHub had not yet determined whose data was accessed, copied or altered. It does not say who was responsible.",
     "sources": [
       {
         "label": "Office of the Vermont Attorney General, Security Breach Notices list (read Dec. 22, 2026)",
         "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      },
+      {
+        "label": "Delaware Attorney General, OnceHub preliminary customer notification (Dec. 18, 2026)",
+        "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Data-breach-18-Dec-2026.pdf"
+      },
+      {
+        "label": "Delaware Data Security Breach Database (state open data)",
+        "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
       }
     ],
     "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "Company notice",
+        "fact": "OnceHub told customers that an unauthorized third party had gained access to its production data.",
+        "source": {
+          "label": "Delaware Attorney General, OnceHub preliminary customer notification (Dec. 18, 2026)",
+          "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Data-breach-18-Dec-2026.pdf"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "Delaware's breach database lists 11,000 people affected in total, including 19 Delaware residents.",
+        "source": {
+          "label": "Delaware Data Security Breach Database (state open data)",
+          "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
+        }
+      },
       {
         "date": "2026-12-20",
         "kind": "State listing",
@@ -5502,18 +5528,26 @@
   {
     "id": "boise-school-district-parchment-transcripts-unauthorized-access-december-2026",
     "date": "2026-12-13",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
-    "title": "Boise School District says an unauthorized party accessed transcripts in the Parchment service",
-    "evidence": "District notice to state attorney general · Third-party service · Data types under review",
+    "title": "Parchment transcript service breach: notice says Social Security numbers were accessed; 127,271 listed as affected",
+    "evidence": "Company notice to state regulator · Social Security numbers and transcripts accessed · Investigation continuing",
     "happened": "Boise School District told the Idaho Attorney General that Instructure, which owns the Parchment transcript service, notified it on Dec. 10, 2026, that an unauthorized party accessed transcripts tied to its schools.",
-    "affected": "The district said Instructure gave a combined count of 85 transcripts, with no breakdown by school.",
-    "confirmed": "The district confirmed it received Instructure's notification and reported it to the state.",
-    "unknown": "The district said it does not yet know whether the records included personal information as Idaho law defines it. DAL-X has not reviewed a statement from Instructure.",
+    "affected": "Delaware's breach database lists 127,271 people affected in total, including 726 Delaware residents. Boise School District separately told Idaho that Instructure gave a combined count of 85 transcripts for its schools.",
+    "confirmed": "The district confirmed it received Instructure's notification and reported it to the state. Parchment's own notice, filed in Delaware, says it found unauthorized activity in the Parchment Award database on Dec. 7 and that the recipient's Social Security number, other identifying data and recently requested transcripts were accessed. Delaware's breach database lists 127,271 people affected in total.",
+    "unknown": "Parchment said it is still investigating whether other data may have been compromised. It said it believes the incident was limited to the Parchment Award database. It has not said who was responsible.",
     "sources": [
       {
         "label": "Boise School District, notice to the Idaho Attorney General (Dec. 13, 2026)",
         "url": "https://www.ag.idaho.gov/content/uploads/2026/12/2026-12-14-Boise-School-District.pdf"
+      },
+      {
+        "label": "Delaware Attorney General, Parchment sample notice (Dec. 2026)",
+        "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Parchment_Individual-Notice-Template.pdf"
+      },
+      {
+        "label": "Delaware Data Security Breach Database (state open data)",
+        "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
       }
     ],
     "timeline": [
@@ -5533,6 +5567,15 @@
         "source": {
           "label": "Boise School District, notice to the Idaho Attorney General (Dec. 13, 2026)",
           "url": "https://www.ag.idaho.gov/content/uploads/2026/12/2026-12-14-Boise-School-District.pdf"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "State filing",
+        "fact": "Parchment's notice in Delaware says Social Security numbers and transcript data were accessed. The state database lists 127,271 people affected in total, including 726 Delaware residents.",
+        "source": {
+          "label": "Delaware Attorney General, Parchment sample notice (Dec. 2026)",
+          "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Parchment_Individual-Notice-Template.pdf"
         }
       }
     ]
@@ -8057,13 +8100,13 @@
   {
     "id": "au10tix-identity-verification-vendor-incident-coinbase-customers-december-2026",
     "date": "2026-11-25",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
     "title": "AU10TIX identity verification breach: Coinbase letters say names, ID numbers, birth dates and links to ID images were accessed",
     "evidence": "Vendor-confirmed unauthorized access · Customer data involved · Count not disclosed · Vendor third party",
     "happened": "AU10TIX, an identity verification provider, said it identified unauthorized access to identity verification data on Nov. 25, 2026. It said the attacker used legitimate verification links issued through one customer account, then exploited a platform vulnerability to reach information of a limited number of other customer organizations. On Dec. 18 Coinbase said it had notified a small group of its customers about the incident.",
     "affected": "AU10TIX said the information involved varies by verification and that it is sharing findings with each affected organization. Coinbase said the incident involved some Coinbase customer data, as well as data associated with other AU10TIX clients, and that notices went directly to potentially affected customers. Coinbase's notification letters, as quoted by BleepingComputer on Dec. 21, say the accessed information includes names, government ID details such as ID numbers and dates of birth, and links to ID images and photos customers submitted. BleepingComputer also reported that Coinbase told the Texas Attorney General that 17,382 Texans had data accessed; TechTarget reported it is unconfirmed whether that filing relates to this incident.",
-    "confirmed": "AU10TIX confirmed the access, said it fixed the vulnerability within hours, and said an independent firm completed a forensic review and validated the fix. Coinbase said its own systems and customer funds remain secure, that no Social Security numbers, payment or bank information or login credentials were accessed, and that it stopped providing data to AU10TIX and moved to another provider. DAL-X read the Coinbase statement through Protos, which embeds the Coinbase Support post.",
+    "confirmed": "AU10TIX confirmed the access, said it fixed the vulnerability within hours, and said an independent firm completed a forensic review and validated the fix. Coinbase said its own systems and customer funds remain secure, that no Social Security numbers, payment or bank information or login credentials were accessed, and that it stopped providing data to AU10TIX and moved to another provider. DAL-X read the Coinbase statement through Protos, which embeds the Coinbase Support post. Coinbase's own letter, filed in Delaware, confirms that names, ID numbers, dates of birth and links to ID and photo images were accessed, and says it has ended its relationship with AU10TIX. Delaware lists 565 people affected in total for that filing. That figure does not match the 17,382 Texans reported above, and neither company has explained the difference.",
     "unknown": "Neither company has said how many people or organizations were affected in total. AU10TIX has not named affected customers. Coinbase said it is not aware of any misuse. Reports linking other firms to this incident are not confirmed by those firms or by AU10TIX and are not included here.",
     "sources": [
       {
@@ -8077,6 +8120,14 @@
       {
         "label": "Protos, Coinbase claims no SSNs were accessed in Au10tix breach (Dec. 18, 2026), embedding a Coinbase Support post",
         "url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
+      },
+      {
+        "label": "Delaware Attorney General, Coinbase sample notice about AU10TIX (Dec. 18, 2026)",
+        "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/U.idual-Notice-Letter.pdf"
+      },
+      {
+        "label": "Delaware Data Security Breach Database (state open data)",
+        "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
       }
     ],
     "timeline": [
@@ -8105,6 +8156,15 @@
         "source": {
           "label": "Protos, Coinbase claims no SSNs were accessed in Au10tix breach (Dec. 18, 2026), embedding a Coinbase Support post",
           "url": "https://protos.com/coinbase-claims-no-ssns-were-accessed-in-au10tix-breach/"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "State filing",
+        "fact": "Coinbase's Delaware notice says AU10TIX discovered the access on Nov. 25 and that names, ID details and links to ID images were accessed. Delaware lists 565 people affected for that filing.",
+        "source": {
+          "label": "Delaware Attorney General, Coinbase sample notice about AU10TIX (Dec. 18, 2026)",
+          "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/U.idual-Notice-Letter.pdf"
         }
       },
       {
@@ -16777,18 +16837,26 @@
   {
     "id": "vagaro-ai-tools-account-information-password-decryption-key-october-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "topic": "national-cyber",
     "title": "Vagaro says an intruder using AI tools got account data and a key that can unlock passwords",
     "evidence": "Company filing · Account data obtained · Passwords treated as readable",
     "happened": "Vagaro, a company in Pleasanton, Calif., that makes booking software for salons, spas and fitness studios, said an unauthorized party using AI tools accessed part of its systems on Oct. 23, 2026. On Dec. 7 it determined the party had also obtained a file with the key that can decrypt stored account passwords.",
-    "affected": "Vagaro account holders. The company said about 71,910 Washington residents were affected. Information includes name, date of birth, username, email address and Vagaro login credentials.",
-    "confirmed": "The company said payment card numbers, bank account numbers, Social Security numbers and driver's license numbers were not involved, and it has no evidence the passwords have been decrypted or used. Vagaro users should change their password, and change it anywhere else they used it.",
-    "unknown": "The filing does not give a total number of people affected beyond Washington or say who was responsible.",
+    "affected": "Vagaro account holders. Delaware's breach database lists 16,880,667 people in total, including 100,788 Delaware residents. About 71,910 Washington residents were also reported. Information includes name, date of birth, username, email address and Vagaro login credentials.",
+    "confirmed": "The company said payment card numbers, bank account numbers, Social Security numbers and driver's license numbers were not involved, and it has no evidence the passwords have been decrypted or used. Vagaro users should change their password, and change it anywhere else they used it. Delaware's state breach database lists 16,880,667 people affected in total, including 100,788 Delaware residents.",
+    "unknown": "The notices read by DAL-X do not say who was responsible or how AI tools were used.",
     "sources": [
       {
         "label": "Washington Attorney General filing, Vagaro, Inc. notice of data security incident (Dec. 21, 2026)",
         "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44621.pdf"
+      },
+      {
+        "label": "Delaware Data Security Breach Database (state open data)",
+        "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
+      },
+      {
+        "label": "Delaware Attorney General, Vagaro sample notice (Dec. 2026)",
+        "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf"
       }
     ],
     "timeline": [
@@ -16817,6 +16885,15 @@
         "source": {
           "label": "Washington Attorney General filing, Vagaro, Inc. notice of data security incident (Dec. 21, 2026)",
           "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44621.pdf"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "State filing",
+        "fact": "Delaware's breach database lists 16,880,667 people affected in total, including 100,788 Delaware residents.",
+        "source": {
+          "label": "Delaware Data Security Breach Database (state open data)",
+          "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
         }
       }
     ]
@@ -17236,6 +17313,48 @@
         "source": {
           "label": "crypto.news, WalletConnect breach exposes Pay user and dashboard data, quoting the company's statement (Dec. 24, 2026)",
           "url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "annapath-pathology-lab-files-exfiltrated-october-2026",
+    "date": "2026-12-04",
+    "lastUpdated": "2026-12-25",
+    "topic": "national-cyber",
+    "title": "Annapath pathology lab says files with patient test information were taken",
+    "evidence": "Company notice to state regulator · Files exfiltrated · Health information",
+    "happened": "Annapath, a pathology laboratory, said that on Oct. 5, 2026, it discovered that an unauthorized party had taken files from certain systems earlier that day.",
+    "affected": "Delaware's breach database lists 86,693 people affected in total, including 1,026 Delaware residents. The files were lab requisition forms that may include name, demographic information, ordering provider, the type of testing and health insurance ID number.",
+    "confirmed": "Annapath said it secured its systems, investigated with a cybersecurity firm and strengthened security. It said Social Security numbers and financial account information were not included.",
+    "unknown": "The sample notice does not say who was responsible or how the systems were accessed.",
+    "sources": [
+      {
+        "label": "Delaware Attorney General, Annapath sample notice",
+        "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Annapath-Delaware-Attachment-2.pdf"
+      },
+      {
+        "label": "Delaware Data Security Breach Database (state open data)",
+        "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-05",
+        "kind": "Incident",
+        "fact": "Annapath discovered that files were taken from certain systems.",
+        "source": {
+          "label": "Delaware Attorney General, Annapath sample notice",
+          "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Annapath-Delaware-Attachment-2.pdf"
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "State filing",
+        "fact": "Delaware's database gives this as the notice date and lists 86,693 people affected.",
+        "source": {
+          "label": "Delaware Data Security Breach Database (state open data)",
+          "url": "https://data.delaware.gov/Public-Safety/Data-Security-Breach-Database/dir6-wx8v"
         }
       }
     ]
