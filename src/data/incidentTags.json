@@ -1011,7 +1011,8 @@
   },
   "oncehub-vermont-data-breach-report-december-2026": {
     "states": [
-      "VT"
+      "VT",
+      "DE"
     ],
     "sector": "Technology",
     "customerData": "yes",
@@ -1263,11 +1264,13 @@
   },
   "boise-school-district-parchment-transcripts-unauthorized-access-december-2026": {
     "states": [
-      "ID"
+      "ID",
+      "DE",
+      "UT"
     ],
     "sector": "Education",
-    "customerData": "unknown",
-    "severity": "Medium"
+    "customerData": "yes",
+    "severity": "High"
   },
   "missoula-county-public-schools-cybersecurity-incident-staff-computers-december-2026": {
     "states": [
@@ -2890,11 +2893,12 @@
   "vagaro-ai-tools-account-information-password-decryption-key-october-2026": {
     "states": [
       "CA",
-      "WA"
+      "WA",
+      "DE"
     ],
     "sector": "Technology",
     "customerData": "yes",
-    "severity": "High"
+    "severity": "Critical"
   },
   "consumer-portfolio-services-unauthorized-third-party-data-access-november-2026": {
     "states": [
@@ -2958,6 +2962,12 @@
   "walletconnect-unauthorized-access-internal-systems-pay-user-data-december-2026": {
     "states": [],
     "sector": "Technology",
+    "customerData": "yes",
+    "severity": "High"
+  },
+  "annapath-pathology-lab-files-exfiltrated-october-2026": {
+    "states": [],
+    "sector": "Healthcare",
     "customerData": "yes",
     "severity": "High"
   }
