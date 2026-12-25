@@ -13572,8 +13572,8 @@
     "title": "FinCEN confirms unauthorized access and takes some systems offline",
     "happened": "FinCEN said an unauthorized party accessed a limited subset of its systems. The bureau took some systems offline as a precaution.",
     "affected": "The BSA E-Filing website remained operational, but some services could be unavailable. The Financial Institutions Hotline was not affected. As of Dec. 11 FinCEN’s alert says it is targeting Dec. 14, 2026 to make Secure Direct Transfer Mode services available, with instructions for resuming submissions to follow.",
-    "confirmed": "FinCEN confirmed unauthorized access in its BSA E-Filing alert. A separate November 24 order extended certain filing deadlines to December 30 because of a service disruption.",
-    "unknown": "Which systems were accessed, whether data was taken, when access began, and when all services will return. FinCEN has given only the Dec. 14 target for Secure Direct Transfer Mode. OCCRP reported on Dec. 11 that banks are still not getting responses to filings, a claim from a compliance executive that FinCEN has not addressed. No public evidence links this incident to other recent federal reports.",
+    "confirmed": "FinCEN confirmed unauthorized access in its BSA E-Filing alert. A separate November 24 order extended certain filing deadlines to December 30 because of a service disruption. On Dec. 23 FinCEN ordered that beneficial ownership information reports and FinCEN ID updates otherwise due from Nov. 18 through Jan. 14, 2027, be filed by Jan. 15, 2027. That order does not change the earlier relief for institutions that file Bank Secrecy Act reports through Secure Direct Transfer Mode.",
+    "unknown": "Which systems were accessed, whether data was taken, when access began, and when all services will return. FinCEN has given only the Dec. 14 target for Secure Direct Transfer Mode. OCCRP reported on Dec. 11 that banks are still not getting responses to filings, a claim from a compliance executive that FinCEN has not addressed. No public evidence links this incident to other recent federal reports. On Nov. 25 a FinCEN spokesperson told The Record there was then no evidence of a breach of the Bank Secrecy Act or beneficial ownership databases; the investigation was continuing.",
     "sources": [
       {
         "label": "FinCEN BSA E-Filing alert",
@@ -13582,6 +13582,18 @@
       {
         "label": "FinCEN Order FIN-2026-R002",
         "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf"
+      },
+      {
+        "label": "FinCEN Order FIN-2026-R003, temporary exceptive relief for beneficial ownership reports (Dec. 23, 2026)",
+        "url": "https://www.fincen.gov/sites/default/files/100/BOI-ORDER-FIN-2026-R003.pdf"
+      },
+      {
+        "label": "The Record, Treasury's FinCEN takes systems offline after cybersecurity incident (Nov. 25, 2026)",
+        "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
+      },
+      {
+        "label": "Quartz, citing The Wall Street Journal, U.S. megabanks suspect China and state actors in AI cyberattacks (Dec. 18, 2026)",
+        "url": "https://qz.com/us-megabanks-china-state-actors-ai-cyberattacks-121826"
       }
     ],
     "timeline": [
@@ -13604,6 +13616,15 @@
         }
       },
       {
+        "date": "2026-11-25",
+        "kind": "Agency statement, as reported",
+        "fact": "A FinCEN spokesperson told The Record that investigators then believed there was no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases.",
+        "source": {
+          "label": "The Record, Treasury's FinCEN takes systems offline after cybersecurity incident (Nov. 25, 2026)",
+          "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
+        }
+      },
+      {
         "date": "2026-12-11",
         "kind": "Disclosure",
         "fact": "FinCEN’s alert said it is targeting Dec. 14, 2026 to make Secure Direct Transfer Mode services available.",
@@ -13611,11 +13632,29 @@
           "label": "FinCEN BSA E-Filing alert, read Dec. 11, 2026",
           "url": "https://bsaefiling.fincen.gov/"
         }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Agency statement, as reported",
+        "fact": "A FinCEN official said the threat actor was no longer in the agency's systems and that the scope and impact were still being determined.",
+        "source": {
+          "label": "Quartz, citing The Wall Street Journal, U.S. megabanks suspect China and state actors in AI cyberattacks (Dec. 18, 2026)",
+          "url": "https://qz.com/us-megabanks-china-state-actors-ai-cyberattacks-121826"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Deadline relief",
+        "fact": "FinCEN ordered that beneficial ownership reports and FinCEN ID updates otherwise due from Nov. 18 through Jan. 14, 2027, be filed by Jan. 15, 2027.",
+        "source": {
+          "label": "FinCEN Order FIN-2026-R003, temporary exceptive relief for beneficial ownership reports (Dec. 23, 2026)",
+          "url": "https://www.fincen.gov/sites/default/files/100/BOI-ORDER-FIN-2026-R003.pdf"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-12-11"
+    "lastUpdated": "2026-12-25"
   },
   {
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
