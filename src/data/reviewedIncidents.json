@@ -10405,18 +10405,22 @@
   {
     "id": "radnet-deephealth-three-cybersecurity-incidents-sec-filing-december-2026",
     "date": "2026-12-11",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-26",
     "topic": "national-cyber",
     "title": "RadNet discloses three cybersecurity incidents at its DeepHealth unit, with potential patient data exposure",
     "evidence": "Confirmed incidents (SEC filing) · Potential patient data exposure · December cloud incident under investigation",
     "happened": "RadNet told the SEC it became aware of three separate incidents at its DeepHealth subsidiary. In October an actor exploited a vulnerability in older eRAD software to reach data for a single DeepHealth customer. In November a third-party integration server used for eRAD data exchange was involved. In December DeepHealth’s cloud environment was affected.",
     "affected": "RadNet said the October and November investigations identified potential exposure of patient data. The December containment temporarily isolated environments and took services offline, which interrupted operations for a limited set of DeepHealth customers and some clinical and workflow operations at RadNet owned and managed centers.",
-    "confirmed": "RadNet confirmed all three incidents in its own Form 8-K filed Dec. 11, 2026. It said it found no other customer environments compromised in the October incident, that customer clinical workflows were not disrupted in November, and that the incidents have not materially disrupted its business or its ability to serve patients.",
+    "confirmed": "RadNet confirmed all three incidents in its own Form 8-K filed Dec. 11, 2026. It said it found no other customer environments compromised in the October incident, that customer clinical workflows were not disrupted in November, and that the incidents have not materially disrupted its business or its ability to serve patients. DeepHealth's service update page, last updated Dec. 23, says suspicious activity involving eRAD PACS led it to take hosted systems offline. It still lists several services as interrupted, tells sites running self-hosted or Cryanic-managed patient and provider portals to take them offline, and recommends that customers running their own PACS take those systems offline. It says customer outreach to coordinate restoration starts Dec. 28, and that its assessment of any patient information exposure is continuing.",
     "unknown": "RadNet has not said how many patients are involved, which data types, who was responsible, or whether the December cloud incident exposed customer or patient information. That assessment is ongoing. The filing describes a recent increase in AI-driven attempted intrusions as the company’s characterization; it does not say AI was used in these three incidents.",
     "sources": [
       {
         "label": "RadNet, Inc., Form 8-K, Item 8.01 (SEC EDGAR, filed Dec. 11, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+      },
+      {
+        "label": "DeepHealth, Service Update page (last updated Dec. 23, 2026)",
+        "url": "https://deephealth.com/service-update/"
       }
     ],
     "timeline": [
@@ -10445,6 +10449,24 @@
         "source": {
           "label": "RadNet, Inc., Form 8-K, Item 8.01 (SEC EDGAR, filed Dec. 11, 2026)",
           "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "Containment",
+        "fact": "DeepHealth said it had identified suspicious activity involving eRAD PACS, its medical imaging system, and temporarily took hosted systems offline as a precaution.",
+        "source": {
+          "label": "DeepHealth, Service Update page (last updated Dec. 23, 2026)",
+          "url": "https://deephealth.com/service-update/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Company statement",
+        "fact": "DeepHealth said more time was needed before restoring hosted PACS versions 7, 8 and 9, with customer outreach to coordinate restoration starting Dec. 28. It told sites running self-hosted or Cryanic-managed patient and provider portals to take them offline.",
+        "source": {
+          "label": "DeepHealth, Service Update page (last updated Dec. 23, 2026)",
+          "url": "https://deephealth.com/service-update/"
         }
       }
     ]
