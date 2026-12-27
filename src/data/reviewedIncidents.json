@@ -2954,15 +2954,23 @@
   {
     "id": "dentaquest-texas-register-data-breach-29000000-affected",
     "date": "2026-11-19",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "DentaQuest data breach: Texas register lists 29 million people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "DentaQuest LLC of Wellesley Hills, Massachusetts, appears on a Texas Attorney General register entry published Nov. 19, 2026 with 29,000,000 individuals affected in total, including 5,175,000 Texans. The register lists a breach from May 17, 2026 to May 19, 2026, discovered May 20, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names, addresses, Social Security numbers, driver's license numbers, financial, medical and health insurance information and dates of birth. Not every person necessarily had every type exposed.",
-    "confirmed": "DentaQuest LLC reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible. The listed total is a round number and may be an estimate.",
+    "title": "DentaQuest raises its final count to just over 29 million people, up from 15 million in July",
+    "evidence": "Company filing with state attorney general · State register filing · Personal and health data accessed",
+    "happened": "DentaQuest, a dental and vision benefits company in Wellesley Hills, Massachusetts, said an incident began on May 17, 2026, and was discovered on May 20, and that a threat actor obtained health and personal information from two file shares. In July it said it was notifying about 15 million people, BankInfoSecurity reported. In an Oct. 27 update filed with the Iowa Attorney General, it said its data review was complete and just over 29 million people had data accessed. Texas published a register entry on Nov. 19 listing 29,000,000 people, including 5,175,000 Texans.",
+    "affected": "Just over 29 million people nationwide, per DentaQuest's Oct. 27 update. The Texas register lists names, addresses, Social Security numbers, driver's license numbers, financial, medical and health insurance information and dates of birth. Not every person had every type exposed.",
+    "confirmed": "DentaQuest told the Iowa Attorney General that a threat actor obtained information from two file shares, and that additional people were being notified.",
+    "unknown": "Some public lists may still show the earlier 15 million figure. DentaQuest's Iowa update does not name who was responsible.",
     "sources": [
+      {
+        "label": "DentaQuest updated notice filed with the Iowa Attorney General (Oct. 27, 2026)",
+        "url": "https://www.iowaattorneygeneral.gov/media/cms/10272026_DentaQuest_LLC_Supplementa_20256FF3C4474.pdf"
+      },
+      {
+        "label": "BankInfoSecurity, DentaQuest Data Theft Hack Affects 15M Patients (July 31, 2026)",
+        "url": "https://www.bankinfosecurity.com/dentaquest-data-theft-hack-affects-15m-patients-a-32390"
+      },
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
@@ -2971,11 +2979,29 @@
     "timeline": [
       {
         "date": "2026-05-20",
-        "kind": "State register filing",
-        "fact": "DentaQuest LLC recorded this as the date it discovered the breach.",
+        "kind": "Discovery",
+        "fact": "DentaQuest discovered the incident, which began May 17.",
         "source": {
-          "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
-          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+          "label": "DentaQuest updated notice filed with the Iowa Attorney General (Oct. 27, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/10272026_DentaQuest_LLC_Supplementa_20256FF3C4474.pdf"
+        }
+      },
+      {
+        "date": "2026-07-31",
+        "kind": "News report",
+        "fact": "BankInfoSecurity reported that DentaQuest was notifying 15 million people.",
+        "source": {
+          "label": "BankInfoSecurity, DentaQuest Data Theft Hack Affects 15M Patients (July 31, 2026)",
+          "url": "https://www.bankinfosecurity.com/dentaquest-data-theft-hack-affects-15m-patients-a-32390"
+        }
+      },
+      {
+        "date": "2026-10-27",
+        "kind": "Company filing",
+        "fact": "DentaQuest said its review was complete and just over 29 million people had data accessed.",
+        "source": {
+          "label": "DentaQuest updated notice filed with the Iowa Attorney General (Oct. 27, 2026)",
+          "url": "https://www.iowaattorneygeneral.gov/media/cms/10272026_DentaQuest_LLC_Supplementa_20256FF3C4474.pdf"
         }
       },
       {
@@ -3224,15 +3250,19 @@
   {
     "id": "revspring-texas-register-data-breach-1974069-affected",
     "date": "2026-11-06",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "RevSpring data breach: Texas register lists 2 million people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "RevSpring, Inc. of Nashville, Tennessee, appears on a Texas Attorney General register entry published Nov. 6, 2026 with 1,974,069 individuals affected in total, including 6,252 Texans. The register lists a breach from May 15, 2026 to June 1, 2026, discovered Sept. 9, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names, addresses, Social Security numbers and dates of birth. Not every person necessarily had every type exposed.",
-    "confirmed": "RevSpring, Inc. reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible.",
+    "title": "RevSpring tells federal regulators its data breach affects 2.2 million people",
+    "evidence": "Company figure to federal regulators via news report · State register filing · Personal data obtained",
+    "happened": "RevSpring, a Nashville company that runs patient billing and outreach tools, said an unauthorized third party accessed its platform between May 15 and June 1, 2026, and obtained patient information, HIPAA Journal reported. RevSpring reported 2,231,237 people to the U.S. Department of Health and Human Services. A Texas register entry published Nov. 6 lists 1,974,069 people in total, including 6,252 Texans.",
+    "affected": "Information in RevSpring's bill payment platform, including names, addresses, phone numbers, email addresses, dates of birth, Social Security numbers and places of service. RevSpring said health information and bank and card numbers were not involved.",
+    "confirmed": "RevSpring said the incident was confined to its own platform, not its healthcare clients' systems, and offered identity monitoring.",
+    "unknown": "Who was responsible has not been stated. DAL-X read the company's account and federal figure through HIPAA Journal.",
     "sources": [
+      {
+        "label": "HIPAA Journal, RevSpring Data Breach Affects 2.2 Million Patients (Dec. 14, 2026)",
+        "url": "https://www.hipaajournal.com/revspring-data-breach/"
+      },
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
@@ -3255,6 +3285,15 @@
         "source": {
           "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
           "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "News report",
+        "fact": "HIPAA Journal reported RevSpring's federal figure of 2,231,237 people.",
+        "source": {
+          "label": "HIPAA Journal, RevSpring Data Breach Affects 2.2 Million Patients (Dec. 14, 2026)",
+          "url": "https://www.hipaajournal.com/revspring-data-breach/"
         }
       }
     ]
