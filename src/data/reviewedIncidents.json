@@ -1928,15 +1928,19 @@
   {
     "id": "best-egg-texas-register-data-breach-791852-affected",
     "date": "2026-11-25",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "Best Egg data breach: Texas register lists 791,852 people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "Best Egg of Wilmington, Delaware, appears on a Texas Attorney General register entry published Nov. 25, 2026 with 791,852 individuals affected in total, including 74,013 Texans. The register lists a breach from Oct. 25, 2026 to Oct. 26, 2026, discovered Oct. 26, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names, addresses, Social Security numbers, financial information and dates of birth. Not every person necessarily had every type exposed.",
-    "confirmed": "Best Egg reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible.",
+    "title": "Best Egg says personal data was acquired from its financial health platform",
+    "evidence": "Company notice · State register filing · Data acquired",
+    "happened": "Best Egg, a consumer lender, said it detected suspicious activity on its Financial Health platform on Oct. 26, 2026, and found that an unauthorized third party gained access and acquired information. Best Egg of Wilmington, Delaware, appears on a Texas Attorney General register entry published Nov. 25, 2026 with 791,852 individuals affected in total, including 74,013 Texans. The register lists a breach from Oct. 25, 2026 to Oct. 26, 2026, discovered Oct. 26, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
+    "affected": "The Texas register lists 791,852 people in total, including 74,013 Texans. The notice lists names, dates of birth, Social Security numbers, loan payment account numbers and contact details.",
+    "confirmed": "Best Egg confirmed the data was acquired, stopped the access and reported it to law enforcement and regulators.",
+    "unknown": "The notice gives no national count and does not say who was responsible. It said no fraud had been detected on online accounts.",
     "sources": [
+      {
+        "label": "Best Egg notice filed in California (Nov. 24, 2026)",
+        "url": "https://oag.ca.gov/system/files/L01%20BEST%20EGG.pdf"
+      },
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
@@ -1950,6 +1954,15 @@
         "source": {
           "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
           "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
+        "date": "2026-11-24",
+        "kind": "Company notice",
+        "fact": "Best Egg sent notice letters.",
+        "source": {
+          "label": "Best Egg notice filed in California (Nov. 24, 2026)",
+          "url": "https://oag.ca.gov/system/files/L01%20BEST%20EGG.pdf"
         }
       },
       {
@@ -2916,21 +2929,34 @@
   {
     "id": "drivewealth-texas-register-data-breach-30000000-affected",
     "date": "2026-10-02",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "DriveWealth data breach: Texas register lists 30 million people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "DriveWealth of New York, New York, appears on a Texas Attorney General register entry published Oct. 2, 2026 with 30,000,000 individuals affected in total, including 2,556,688 Texans. The register lists a breach from Sept. 4, 2026 to Sept. 5, 2026, discovered Sept. 28, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names, Social Security numbers and financial information. Not every person necessarily had every type exposed.",
-    "confirmed": "DriveWealth reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible. The listed total is a round number and may be an estimate.",
+    "title": "DriveWealth says data was taken from its network; Texas register lists 30 million people",
+    "evidence": "Company notice · State register filing · Data exfiltrated",
+    "happened": "DriveWealth, a firm that opens brokerage accounts for other financial companies, told customers it found unauthorized access to its network between Sept. 4 and Sept. 5, 2026, that it contained it on Sept. 5, and that names and other data were taken. DriveWealth of New York, New York, appears on a Texas Attorney General register entry published Oct. 2, 2026 with 30,000,000 individuals affected in total, including 2,556,688 Texans. The register lists a breach from Sept. 4, 2026 to Sept. 5, 2026, discovered Sept. 28, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
+    "affected": "The Texas register lists 30,000,000 people in total, including 2,556,688 Texans. The customer notice gives no national count. The types of data vary by person.",
+    "confirmed": "DriveWealth confirmed that data was exfiltrated, offered credit monitoring and said it was not aware of identity fraud from the incident.",
+    "unknown": "DAL-X has not found a second source for the 30 million total, which is a round number and may be an estimate. The notice does not say who was responsible.",
     "sources": [
+      {
+        "label": "DriveWealth customer notice filed in California",
+        "url": "https://oag.ca.gov/system/files/DriveWealth%20-%20Redacted%20Notice.pdf"
+      },
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
       }
     ],
     "timeline": [
+      {
+        "date": "2026-09-05",
+        "kind": "Containment",
+        "fact": "DriveWealth said it contained the unauthorized access.",
+        "source": {
+          "label": "DriveWealth customer notice filed in California",
+          "url": "https://oag.ca.gov/system/files/DriveWealth%20-%20Redacted%20Notice.pdf"
+        }
+      },
       {
         "date": "2026-09-28",
         "kind": "State register filing",
@@ -3377,15 +3403,23 @@
   {
     "id": "revolve-group-texas-register-data-breach-1515073-affected",
     "date": "2026-10-30",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "Revolve data breach: Texas register lists 1.5 million people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "Revolve Group, Inc. of Cerritos, California, appears on a Texas Attorney General register entry published Oct. 30, 2026 with 1,515,073 individuals affected in total, including 127,200 Texans. The register lists a breach on Sept. 11, 2026, discovered Sept. 29, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names and financial information. Not every person necessarily had every type exposed.",
-    "confirmed": "Revolve Group, Inc. reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible.",
+    "title": "Revolve says customer payment card details may have been taken; Texas lists 1.5 million people",
+    "evidence": "SEC filing · State register filing · Payment card data possibly obtained",
+    "happened": "Revolve Group, an online fashion retailer, told the Securities and Exchange Commission that an unauthorized actor may have obtained, through automated means, names, contact details, and payment card numbers and expiration dates for some customers who saved cards to their accounts. SecurityWeek reported the incident occurred on Sept. 11, 2026. Revolve Group, Inc. of Cerritos, California, appears on a Texas Attorney General register entry published Oct. 30, 2026 with 1,515,073 individuals affected in total, including 127,200 Texans. The register lists a breach on Sept. 11, 2026, discovered Sept. 29, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
+    "affected": "The Texas register lists 1,515,073 people in total, including 127,200 Texans. SecurityWeek reported that filings in five states showed at least 197,072 letters sent.",
+    "confirmed": "Revolve confirmed unauthorized access, said it remediated it and notified federal law enforcement.",
+    "unknown": "Revolve has not stated a national count. DAL-X shows the register total and the smaller letter count without reconciling them. Who was responsible is not stated.",
     "sources": [
+      {
+        "label": "Revolve Group Form 8-K (Oct. 30, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/rvlv-20261029.htm"
+      },
+      {
+        "label": "SecurityWeek, Revolve Data Breach Impacts at Least 200,000 People (Nov. 2, 2026)",
+        "url": "https://www.securityweek.com/revolve-data-breach-impacts-at-least-180000-people/"
+      },
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
@@ -3408,6 +3442,15 @@
         "source": {
           "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
           "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "SEC filing",
+        "fact": "Revolve disclosed the unauthorized access.",
+        "source": {
+          "label": "Revolve Group Form 8-K (Oct. 30, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/rvlv-20261029.htm"
         }
       }
     ]
