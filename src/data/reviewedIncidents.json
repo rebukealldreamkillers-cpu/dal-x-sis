@@ -3376,28 +3376,58 @@
   {
     "id": "aesto-texas-register-data-breach-1423768-affected",
     "date": "2026-11-03",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "Aesto data breach: Texas register lists 1.4 million people affected",
-    "evidence": "State register filing · Personal data reported affected",
-    "happened": "Aesto, LLC of Birmingham, Alabama, appears on a Texas Attorney General register entry published Nov. 3, 2026 with 1,423,768 individuals affected in total, including 171,357 Texans. The register lists a breach from Jan. 2, 2025 to Dec. 18, 2025, discovered May 26, 2026. The public table shows only the Texas count; DAL-X read the total from the register's own data.",
-    "affected": "The register lists names, addresses, Social Security numbers, government ID numbers, medical and health insurance information and dates of birth. Not every person necessarily had every type exposed.",
-    "confirmed": "Aesto, LLC reported the breach to the Texas Attorney General, whose register lists it. DAL-X has not read a company notice for this card.",
-    "unknown": "The register does not say how access was gained or who was responsible.",
+    "title": "Aesto Health reports to federal regulators that its data breach affects 9.5 million people",
+    "evidence": "Company figure to federal regulators via news reports · State register filing · Personal and health data",
+    "happened": "Aesto Health, a Birmingham, Alabama, company that moves and archives patient records for healthcare providers, said it detected unauthorized activity in part of its cloud infrastructure on Dec. 18, 2025. On May 26, 2026, it confirmed that data may have been accessed or acquired between Dec. 2 and Dec. 18, 2025. It reported 9,540,683 people affected to the U.S. Department of Health and Human Services, according to SecurityWeek, BleepingComputer and Becker's. Becker's said the report was made July 31 and the figure posted Aug. 31. Separately, a Texas Attorney General register entry published Nov. 3, 2026, lists 1,423,768 people in total, including 171,357 Texans, and a breach period starting Jan. 2, 2025. DAL-X cannot explain the different count or start date.",
+    "affected": "Patients of multiple healthcare provider clients. Information varied by person and may include names, dates of birth, Social Security, driver's license, taxpayer and other government ID numbers, financial account numbers, medical information and health insurance information.",
+    "confirmed": "Aesto reported the incident to federal and state regulators and began notifying people. Some provider clients report their own counts, which may overlap with Aesto's figure.",
+    "unknown": "Aesto has not said how access was gained or who was responsible. It said it had no evidence of identity theft or fraud. DAL-X read the federal figure through news reports.",
     "sources": [
       {
         "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
         "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      },
+      {
+        "label": "SecurityWeek, 9.5 Million Impacted by Aesto Health Data Breach (Sept. 1, 2026)",
+        "url": "https://www.securityweek.com/9-5-million-impacted-by-aesto-health-data-breach/"
+      },
+      {
+        "label": "BleepingComputer, Aesto Health says data breach affects over 9.5 million patients (Sept. 1, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/aesto-health-says-data-breach-affects-over-95-million-patients/"
+      },
+      {
+        "label": "Becker's Hospital Review, Aesto Health data breach hits 9.5 million patients (Sept. 1, 2026)",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/aesto-health-data-breach-hits-9-5-million-patients-what-to-know/"
       }
     ],
     "timeline": [
       {
-        "date": "2026-05-26",
-        "kind": "State register filing",
-        "fact": "Aesto, LLC recorded this as the date it discovered the breach.",
+        "date": "2025-12-18",
+        "kind": "Incident",
+        "fact": "Aesto detected unauthorized activity in part of its cloud infrastructure.",
         "source": {
-          "label": "Texas Attorney General, Data Security Breach Reports (register data read Dec. 22, 2026)",
-          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+          "label": "Becker's Hospital Review, Aesto Health data breach hits 9.5 million patients (Sept. 1, 2026)",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/aesto-health-data-breach-hits-9-5-million-patients-what-to-know/"
+        }
+      },
+      {
+        "date": "2026-05-26",
+        "kind": "Investigation",
+        "fact": "Aesto confirmed data may have been accessed or acquired between Dec. 2 and Dec. 18, 2025.",
+        "source": {
+          "label": "Becker's Hospital Review, Aesto Health data breach hits 9.5 million patients (Sept. 1, 2026)",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/aesto-health-data-breach-hits-9-5-million-patients-what-to-know/"
+        }
+      },
+      {
+        "date": "2026-09-01",
+        "kind": "News report",
+        "fact": "SecurityWeek reported that Aesto told federal regulators 9,540,683 people were affected.",
+        "source": {
+          "label": "SecurityWeek, 9.5 Million Impacted by Aesto Health Data Breach (Sept. 1, 2026)",
+          "url": "https://www.securityweek.com/9-5-million-impacted-by-aesto-health-data-breach/"
         }
       },
       {
