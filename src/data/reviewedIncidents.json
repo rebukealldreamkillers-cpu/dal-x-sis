@@ -7916,14 +7916,14 @@
   {
     "id": "advancedmd-healthcare-software-offline-security-concern-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
     "title": "AdvancedMD takes its healthcare software offline after finding unauthorized activity",
     "evidence": "Vendor-confirmed unauthorized activity · Platform taken offline as a precaution · PHI and PII not believed involved, per vendor · Phased restoration targeted",
-    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion. On Dec. 22, Behavioral Health Business reported that services were being phased back online but were not fully restored, and that LifeStance Health said it had put fallback procedures in place.",
+    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion. On Dec. 22, Behavioral Health Business reported that services were being phased back online but were not fully restored, and that LifeStance Health said it had put fallback procedures in place. AdvancedMD's status page shows phased restoration began Dec. 22, with e-prescribing back that evening. On Dec. 23 it said telehealth, the patient portal, online scheduling, card processing and claims connections were restored, while some functions such as in-office printing remained unavailable. On Dec. 24 it said the patient portal was unavailable again, with no time given.",
     "affected": "AdvancedMD's status notices list outages across its electronic health records, practice management, e-prescribing, telehealth, patient portal, scheduling and claims connections. TechCrunch reported, from figures on the company's website, that the EHR is used by about 65,000 practitioners across more than 14,000 US practices. The News & Observer, citing the company's website, reported 65,000 practitioners across 13,000 practices and 850 independent billing companies, and said providers could not reach medication and allergy information or order prescriptions easily. TechCrunch's figure was more than 14,000 practices, so DAL-X shows both. AdvancedMD said the first phase will offer limited functions in Practice Manager, EHR and the Patient Portal, including patient records, scheduling, charting, orders and results, charge posting and claims through Change Healthcare and Availity. It said e-prescribing inside AdvancedMD, Waystar claims and remittance, card processing, eligibility checks, patient statements, third-party integrations, API connections, mobile and kiosk apps and patient texting are expected to stay unavailable at first, and that all users must create a new password before signing in. It is offering eligible prescribers temporary free e-prescribing through DrFirst's iPrescribe.",
     "confirmed": "AdvancedMD confirmed unauthorized activity within its environment, an ongoing investigation with external cybersecurity specialists, and that it took the platform offline as a precaution. It said that based on its investigation to date it does not currently believe customer or patient protected health information or personally identifiable information was involved, and that it will contact customers directly if that changes. These statements are the company's own and have not been independently verified. Earlier statements DAL-X read through TechCrunch described a 'technical security concern.'",
-    "unknown": "AdvancedMD has not said how the unauthorized activity occurred, who is responsible, whether it was ransomware, how many practices are affected, or when the full platform will return. It said it has no confirmed timeline for full restoration. As of the evening of Dec. 21 the platform was still offline and the company had given no new restoration date. TechCrunch noted report-generation errors on Dec. 16 and the company has not linked them to the shutdown.",
+    "unknown": "AdvancedMD has not said how the unauthorized activity occurred, who is responsible, whether it was ransomware or how many practices are affected. The last status page update DAL-X read, on Dec. 24, said the patient portal was unavailable and gave no restoration time.",
     "sources": [
       {
         "label": "AdvancedMD Status, updates of Dec. 21, 2026 (10:43 and 19:04 MST)",
@@ -7948,6 +7948,10 @@
       {
         "label": "Behavioral Health Business, AdvancedMD Outage Impacts Telehealth, EHR Services at LifeStance and Others (Dec. 22, 2026), quoting company spokespeople",
         "url": "https://bhbusiness.com/2026/12/22/advancedmd-outage-impacts-telehealth-ehr-services-at-lifestance-and-others/"
+      },
+      {
+        "label": "AdvancedMD status page, incident updates (Dec. 22 to Dec. 24, 2026)",
+        "url": "https://status.advancedmd.com/"
       }
     ],
     "timeline": [
@@ -8021,6 +8025,24 @@
         "source": {
           "label": "Behavioral Health Business, AdvancedMD Outage Impacts Telehealth, EHR Services at LifeStance and Others (Dec. 22, 2026), quoting company spokespeople",
           "url": "https://bhbusiness.com/2026/12/22/advancedmd-outage-impacts-telehealth-ehr-services-at-lifestance-and-others/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Partial restoration",
+        "fact": "AdvancedMD said telehealth, the patient portal, scheduling, card processing and claims connections were restored.",
+        "source": {
+          "label": "AdvancedMD status page, incident updates (Dec. 22 to Dec. 24, 2026)",
+          "url": "https://status.advancedmd.com/"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Status page update",
+        "fact": "AdvancedMD said the patient portal was unavailable.",
+        "source": {
+          "label": "AdvancedMD status page, incident updates (Dec. 22 to Dec. 24, 2026)",
+          "url": "https://status.advancedmd.com/"
         }
       }
     ]
@@ -20259,6 +20281,355 @@
         "source": {
           "label": "SecurityWeek, 3.1 Million Impacted by QualDerm Data Breach (March 24, 2026)",
           "url": "https://www.securityweek.com/3-1-million-impacted-by-qualderm-data-breach/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "columbia-university-network-intrusion-data-stolen-2025-notifications",
+    "date": "2026-05-20",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Columbia University's 2025 network breach reached about 3 million people, including prospective students",
+    "evidence": "University statements and state record · Network intrusion · Data stolen",
+    "happened": "Columbia University said on July 2, 2025, that an unauthorized party had accessed its network, stolen data and disrupted systems. In June 2026 it said it had completed notifications, and that some people with no known tie to the university likely appeared in its systems through student recruitment services.",
+    "affected": "The Texas register lists 3,067,242 people affected in total, including 161,544 Texans, with names, Social Security numbers, driver's license and other government ID numbers, financial account information, health insurance information and dates of birth among the types involved.",
+    "confirmed": "Columbia confirmed that data was stolen, notified law enforcement and offered two years of credit monitoring and identity restoration.",
+    "unknown": "Which data was involved varies by person. The university statements DAL-X read do not name who was responsible.",
+    "sources": [
+      {
+        "label": "Columbia University, Updating Our Community on 2025 Cyber Incident (Jan. 6, 2026)",
+        "url": "https://communications.news.columbia.edu/news/updating-our-community-2025-cyber-incident"
+      },
+      {
+        "label": "Columbia University Information Technology, An Update on the 2025 Cyber Incident (June 3, 2026)",
+        "url": "https://www.cuit.columbia.edu/content/update-2025-cyber-incident"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-07-02",
+        "kind": "University statement",
+        "fact": "Columbia told its community that data had been stolen.",
+        "source": {
+          "label": "Columbia University, Updating Our Community on 2025 Cyber Incident (Jan. 6, 2026)",
+          "url": "https://communications.news.columbia.edu/news/updating-our-community-2025-cyber-incident"
+        }
+      },
+      {
+        "date": "2026-05-20",
+        "kind": "State record",
+        "fact": "Texas published a report listing 3,067,242 people affected.",
+        "source": {
+          "label": "Texas Attorney General data security breach reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      },
+      {
+        "date": "2026-06-03",
+        "kind": "University update",
+        "fact": "Columbia said notifications were complete and addressed why non-affiliates received them.",
+        "source": {
+          "label": "Columbia University Information Technology, An Update on the 2025 Cyber Incident (June 3, 2026)",
+          "url": "https://www.cuit.columbia.edu/content/update-2025-cyber-incident"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pih-health-network-intrusion-patient-data-december-2024",
+    "date": "2026-02-27",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "PIH Health says data taken or accessed in a December 2024 incident affects about 1.4 million people",
+    "evidence": "Company notice and state record · Unauthorized access · Sensitive data involved",
+    "happened": "PIH Health, a Whittier, California, health system, said it discovered unusual activity on Dec. 1, 2024. On Dec. 16, 2025, it confirmed that personal information was in files identified as accessed or acquired without authorization, and finished identifying people on Feb. 25, 2026.",
+    "affected": "The Texas register lists 1,369,533 people affected in total, with Social Security and driver's license numbers, financial account and card information, medical and health insurance information among the types involved.",
+    "confirmed": "PIH Health confirmed unauthorized access, secured its network, investigated and offered identity protection services.",
+    "unknown": "Who was responsible has not been named in the notice. The company said it had no evidence of misuse.",
+    "sources": [
+      {
+        "label": "PIH Health sample notice filed in California (Feb. 27, 2026)",
+        "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20-%20CA%2814234556.3%29%20%281%29_0.pdf"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-12-01",
+        "kind": "Incident",
+        "fact": "PIH Health discovered unusual activity.",
+        "source": {
+          "label": "PIH Health sample notice filed in California (Feb. 27, 2026)",
+          "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20-%20CA%2814234556.3%29%20%281%29_0.pdf"
+        }
+      },
+      {
+        "date": "2026-02-27",
+        "kind": "Company notice",
+        "fact": "PIH Health sent notice letters.",
+        "source": {
+          "label": "PIH Health sample notice filed in California (Feb. 27, 2026)",
+          "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20-%20CA%2814234556.3%29%20%281%29_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "insightin-health-file-transfer-tool-health-plan-member-data-september-2025",
+    "date": "2026-03-04",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Health plan vendor Insightin Health says member data may have been accessed through a file transfer tool",
+    "evidence": "Company notice and state record · File transfer software · Data possibly accessed",
+    "happened": "Insightin Health, a Baltimore analytics vendor to health plans, said it identified unusual activity on Sept. 23, 2025. It found that an unauthorized party gained access to its file transfer tool and could potentially access data on some servers between Sept. 17 and Sept. 23.",
+    "affected": "The Texas register lists 1,777,141 people affected in total, including 143,346 Texans. The notice says the information may include names, provider names, insurance information and member IDs, and no Social Security or financial data.",
+    "confirmed": "Insightin confirmed the unauthorized access to the tool, secured its environment and reported the incident to law enforcement and regulators.",
+    "unknown": "The notice does not say whether data was copied or who was responsible.",
+    "sources": [
+      {
+        "label": "Insightin Health sample notice filed in California (March 4, 2026)",
+        "url": "https://oag.ca.gov/system/files/Insightin%20Health%2C%20Inc.%20-%20Sample%20Notice.pdf"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-17",
+        "kind": "Incident",
+        "fact": "The period of possible access ran to Sept. 23, 2025.",
+        "source": {
+          "label": "Insightin Health sample notice filed in California (March 4, 2026)",
+          "url": "https://oag.ca.gov/system/files/Insightin%20Health%2C%20Inc.%20-%20Sample%20Notice.pdf"
+        }
+      },
+      {
+        "date": "2026-03-04",
+        "kind": "Company notice",
+        "fact": "Insightin sent notice letters.",
+        "source": {
+          "label": "Insightin Health sample notice filed in California (March 4, 2026)",
+          "url": "https://oag.ca.gov/system/files/Insightin%20Health%2C%20Inc.%20-%20Sample%20Notice.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dermcare-management-network-access-patient-data-february-2025",
+    "date": "2026-04-10",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Dermatology manager DermCare says patient data was accessed or acquired, affecting about 1.4 million",
+    "evidence": "Company notice via news report and state record · Unauthorized access · Sensitive data involved",
+    "happened": "DermCare Management, a Florida company that provides management services to dermatology practices, found suspicious activity on Feb. 26, 2025, and determined there had been unauthorized network access from Feb. 14 to Feb. 26, during which patient information was accessed or acquired, HIPAA Journal reported.",
+    "affected": "The Texas register lists 1,367,176 people affected in total, with Social Security, driver's license and government ID numbers, financial information and medical information among the types involved.",
+    "confirmed": "DermCare confirmed that the information was exposed or acquired and sent notice letters.",
+    "unknown": "Who was responsible has not been named.",
+    "sources": [
+      {
+        "label": "HIPAA Journal, DermCare Management Data Breach Affects 1.4 Million Individuals (April 13, 2026)",
+        "url": "https://www.hipaajournal.com/data-breaches-dermcare-management-option-care-health-aetna/"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-02-14",
+        "kind": "Incident",
+        "fact": "Unauthorized access ran from Feb. 14 to Feb. 26, 2025.",
+        "source": {
+          "label": "HIPAA Journal, DermCare Management Data Breach Affects 1.4 Million Individuals (April 13, 2026)",
+          "url": "https://www.hipaajournal.com/data-breaches-dermcare-management-option-care-health-aetna/"
+        }
+      },
+      {
+        "date": "2026-04-10",
+        "kind": "State record",
+        "fact": "Texas published a report listing 1,367,176 people.",
+        "source": {
+          "label": "Texas Attorney General data security breach reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "everside-health-aesto-data-archiving-vendor-patient-data-december-2025",
+    "date": "2026-07-31",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Everside Health patient data may have been accessed in an incident at its archiving vendor Aesto",
+    "evidence": "Vendor notice and state record · Vendor incident · Data possibly accessed",
+    "happened": "Aesto, a healthcare data migration and archiving vendor, said it experienced a network security incident around Dec. 18, 2025, affecting part of its cloud infrastructure. On May 26, 2026, it confirmed that protected health information may have been accessed or acquired between Dec. 2 and Dec. 18, 2025. The notice was filed under Everside Health.",
+    "affected": "The Texas register lists 1,389,758 people for Everside Health, with names, addresses, Social Security numbers, medical information and dates of birth among the types involved.",
+    "confirmed": "Aesto confirmed the incident and said it investigated with outside specialists.",
+    "unknown": "The notice says data may have been accessed or acquired. Who was responsible has not been named.",
+    "sources": [
+      {
+        "label": "Everside Health sample notice filed in California, letter from vendor Aesto (2026)",
+        "url": "https://oag.ca.gov/system/files/Everside%20-%20California%20Notification_Redacted.pdf"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-12-02",
+        "kind": "Incident",
+        "fact": "Possible access ran from Dec. 2 to Dec. 18, 2025.",
+        "source": {
+          "label": "Everside Health sample notice filed in California, letter from vendor Aesto (2026)",
+          "url": "https://oag.ca.gov/system/files/Everside%20-%20California%20Notification_Redacted.pdf"
+        }
+      },
+      {
+        "date": "2026-07-31",
+        "kind": "State filing",
+        "fact": "A sample notice was filed in California under Everside Health.",
+        "source": {
+          "label": "Everside Health sample notice filed in California, letter from vendor Aesto (2026)",
+          "url": "https://oag.ca.gov/system/files/Everside%20-%20California%20Notification_Redacted.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "texas-tech-health-sciences-center-ransomware-patient-data-september-2024",
+    "date": "2026-04-27",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Texas Tech's health sciences center says a 2024 ransomware attack affected 813,892 people",
+    "evidence": "Center notice via news report and state record · Ransomware · Data exfiltrated",
+    "happened": "Texas Tech University Health Sciences Center said a ransomware attack targeted its computer systems between Sept. 17 and Sept. 29, 2024, and that records containing patient information were taken, teiss reported.",
+    "affected": "The Texas register lists 813,892 people affected in total, including 738,506 Texans, with Social Security, driver's license and government ID numbers, financial, medical and health insurance information among the types involved.",
+    "confirmed": "The center filed notices with several state attorneys general.",
+    "unknown": "An affiliated El Paso institution reported its own count. DAL-X does not combine the two.",
+    "sources": [
+      {
+        "label": "teiss, Texas Tech University Health Sciences Center says 2024 breach impacted 813,892 patients (April 27, 2026)",
+        "url": "https://www.teiss.co.uk/news/texas-tech-university-health-sciences-center-says-2024-breach-impacted-813892-patients-17406"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-09-17",
+        "kind": "Incident",
+        "fact": "The attack ran to Sept. 29, 2024.",
+        "source": {
+          "label": "teiss, Texas Tech University Health Sciences Center says 2024 breach impacted 813,892 patients (April 27, 2026)",
+          "url": "https://www.teiss.co.uk/news/texas-tech-university-health-sciences-center-says-2024-breach-impacted-813892-patients-17406"
+        }
+      },
+      {
+        "date": "2026-04-27",
+        "kind": "State record",
+        "fact": "Texas published a report listing 813,892 people.",
+        "source": {
+          "label": "Texas Attorney General data security breach reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mcbs-medical-billing-company-network-access-patient-data-september-2025",
+    "date": "2026-07-27",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Medical billing company MCBS says intruders may have taken patient files; about 1.2 million affected",
+    "evidence": "Company notice via news report and state record · Network access · Data possibly taken",
+    "happened": "Medical Computer Business Services, or MCBS, a medical business management company based in Georgia, said attackers had access to its systems between Sept. 22 and Sept. 26, 2025, potentially taking files with personal information, SecurityWeek reported.",
+    "affected": "The federal tracker shows 1,261,464 people, SecurityWeek reported. The Texas register lists 1,241,154. The files include names, addresses, Social Security numbers, dates of birth, health insurance and medical information.",
+    "confirmed": "MCBS posted a notice and named healthcare organizations whose data was involved.",
+    "unknown": "Whether files were taken for every person listed is not stated. A criminal group's claim is not confirmed.",
+    "sources": [
+      {
+        "label": "SecurityWeek, MCBS Data Breach Affects 1.2 Million Individuals (July 27, 2026)",
+        "url": "https://www.securityweek.com/mcbs-data-breach-affects-1-2-million-individuals/"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-22",
+        "kind": "Incident",
+        "fact": "Attackers had access from Sept. 22 to Sept. 26, 2025.",
+        "source": {
+          "label": "SecurityWeek, MCBS Data Breach Affects 1.2 Million Individuals (July 27, 2026)",
+          "url": "https://www.securityweek.com/mcbs-data-breach-affects-1-2-million-individuals/"
+        }
+      },
+      {
+        "date": "2026-06-30",
+        "kind": "State record",
+        "fact": "Texas published a report listing 1,241,154 people.",
+        "source": {
+          "label": "Texas Attorney General data security breach reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "covenant-health-new-england-2025-cyberattack-patient-records-revised-count",
+    "date": "2026-01-05",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Covenant Health raises the count from its 2025 cyberattack to more than 478,000 people",
+    "evidence": "State attorney general figures via news report · Unauthorized access · Data possibly obtained",
+    "happened": "Covenant Health, a health system based in Andover, Massachusetts, mailed more letters about a cyberattack from spring 2025. Maine Public reported that the Maine attorney general's office said more than 478,000 people were affected, up from about 8,000 first reported.",
+    "affected": "The Texas register lists 478,188 people affected in total, with Social Security numbers, medical and health insurance information and dates of birth among the types involved. More than half were Maine residents.",
+    "confirmed": "Covenant said an unauthorized third party may have obtained personal information, including medical records and Social Security numbers.",
+    "unknown": "Who was responsible is not confirmed in the sources DAL-X read.",
+    "sources": [
+      {
+        "label": "Maine Public, Data breach at Covenant Health last spring much larger than originally reported (Jan. 5, 2026)",
+        "url": "https://www.mainepublic.org/health/2026-01-05/data-breach-at-covenant-health-last-spring-much-larger-than-originally-reported-by-officials"
+      },
+      {
+        "label": "Texas Attorney General data security breach reports",
+        "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-05",
+        "kind": "State figures",
+        "fact": "Maine Public reported the revised count of more than 478,000.",
+        "source": {
+          "label": "Maine Public, Data breach at Covenant Health last spring much larger than originally reported (Jan. 5, 2026)",
+          "url": "https://www.mainepublic.org/health/2026-01-05/data-breach-at-covenant-health-last-spring-much-larger-than-originally-reported-by-officials"
+        }
+      },
+      {
+        "date": "2026-01-05",
+        "kind": "State record",
+        "fact": "Texas published a report listing 478,188 people.",
+        "source": {
+          "label": "Texas Attorney General data security breach reports",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
         }
       }
     ]
