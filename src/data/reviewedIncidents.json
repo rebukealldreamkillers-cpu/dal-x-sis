@@ -4759,18 +4759,22 @@
   {
     "id": "andover-ma-town-and-schools-encryption-extortion-personal-data-august-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
     "title": "Andover, Massachusetts says an August intruder encrypted servers, sought payment and took some personal information",
     "evidence": "Town report · Completed forensic review · Personal information affected · No ransom paid",
-    "happened": "The Town of Andover said an unauthorized party got into town systems on Aug. 13, 2026, using compromised credentials, encrypted the server environment and sought payment. The town said no payment was discussed or made.",
-    "affected": "A limited amount of personal information was affected, mainly for town employees, their dependents and some retirees, with some resident records. The town said no large-scale school student data was involved.",
+    "happened": "The Town of Andover said an unauthorized party got into town systems on Aug. 13, 2026, using compromised credentials, encrypted the server environment and sought payment. The town said no payment was discussed or made. The Massachusetts breach report, in a Dec. 24 entry, lists 7,745 state residents and marks Social Security and driver's license numbers.",
+    "affected": "A limited amount of personal information was affected, mainly for town employees, their dependents and some retirees, with some resident records. The town said no large-scale school student data was involved. The state report lists 7,745 Massachusetts residents and marks Social Security and driver's license numbers; it does not say how many people had each type taken.",
     "confirmed": "The town confirmed the intrusion, encryption and extortion attempt, said operations were normal again by Aug. 20 and that notices have been mailed to affected people.",
-    "unknown": "The summary gives no count of people affected and does not name who was responsible.",
+    "unknown": "The town summary gives no total count and does not name who was responsible. The state figure covers Massachusetts residents only.",
     "sources": [
       {
         "label": "Town of Andover, Cybersecurity Incident Executive Summary and Status Update (Dec. 21, 2026)",
         "url": "https://andoverma.gov/DocumentCenter/View/20918"
+      },
+      {
+        "label": "Massachusetts Office of Consumer Affairs and Business Regulation, Data Breach Report 2026",
+        "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
       }
     ],
     "timeline": [
@@ -4799,6 +4803,15 @@
         "source": {
           "label": "Town of Andover, Cybersecurity Incident Executive Summary and Status Update (Dec. 21, 2026)",
           "url": "https://andoverma.gov/DocumentCenter/View/20918"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "State filing",
+        "fact": "Massachusetts lists the town's report, covering 7,745 state residents, with Social Security and driver's license numbers marked.",
+        "source": {
+          "label": "Massachusetts Office of Consumer Affairs and Business Regulation, Data Breach Report 2026",
+          "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
         }
       }
     ]
@@ -19089,6 +19102,78 @@
         "source": {
           "label": "Gem status page, Security incident affecting Gem (Dec. 24, 2026)",
           "url": "https://status.gem.com/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "springfield-ma-public-schools-ransomware-school-closure-personal-data-september-2026",
+    "date": "2026-09-15",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "Springfield, Massachusetts schools closed for days after a ransomware attack that exposed staff and student data",
+    "evidence": "District statements via news reports · Ransomware · Data stolen",
+    "happened": "A cyberattack closed Springfield Public Schools for four days in early September 2026. On Sept. 15 the district said student and staff data had been breached, The Boston Globe reported. MassLive reported that the district's Sept. 30 report to the state said the intrusion began Aug. 15, that servers were found being encrypted on Sept. 5 and that the attackers demanded a ransom. It also reported that the district found in mid-September that stolen data had been posted on the dark web. DAL-X read the district statements and the state filing only through news outlets.",
+    "affected": "On Oct. 8 a district official said Social Security numbers of some current employees hired before 2008 were compromised, along with records of some former employees, volunteers and contractors, WAMC reported. MassLive reported that the district's state filing put the number of students and employees affected at about 100,000. The Massachusetts breach report lists 10,000 state residents and marks Social Security numbers, medical records and financial account numbers.",
+    "confirmed": "The district confirmed that student and staff data was breached and that some staff Social Security numbers were compromised. Schools reopened on Sept. 14.",
+    "unknown": "The two public counts, about 100,000 people and 10,000 state residents, have not been reconciled. The district's review of what was taken was still under way in late October.",
+    "sources": [
+      {
+        "label": "The Boston Globe, Springfield Public Schools suffer cyberattack, data breach at hands of hackers (Sept. 15, 2026)",
+        "url": "https://www.bostonglobe.com/2026/09/15/metro/springfield-schools-cyberattack-data-breach/"
+      },
+      {
+        "label": "WAMC, Springfield Public Schools hack compromised some staff Social Security numbers, district says (Oct. 9, 2026)",
+        "url": "https://www.wamc.org/news/2026-10-09/springfield-public-schools-hack-compromised-some-staff-social-security-numbers-district-says"
+      },
+      {
+        "label": "MassLive via GovTech, Federal Report Pins Springfield Schools Cyber Attack on Hacker Group (Oct. 28, 2026)",
+        "url": "https://www.govtech.com/education/k-12/federal-report-pins-springfield-schools-cyber-attack-on-hacker-group"
+      },
+      {
+        "label": "MassLive via Governing, Cyber Threats Are Moving Faster Than State Legislatures (Dec. 8, 2026)",
+        "url": "https://www.governing.com/infrastructure/cyber-threats-are-moving-faster-than-state-legislatures"
+      },
+      {
+        "label": "Massachusetts Office of Consumer Affairs and Business Regulation, Data Breach Report 2026",
+        "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-15",
+        "kind": "District statement",
+        "fact": "The district said student and staff data had been breached.",
+        "source": {
+          "label": "The Boston Globe, Springfield Public Schools suffer cyberattack, data breach at hands of hackers (Sept. 15, 2026)",
+          "url": "https://www.bostonglobe.com/2026/09/15/metro/springfield-schools-cyberattack-data-breach/"
+        }
+      },
+      {
+        "date": "2026-09-30",
+        "kind": "State filing",
+        "fact": "Massachusetts lists the district's report, covering 10,000 state residents.",
+        "source": {
+          "label": "Massachusetts Office of Consumer Affairs and Business Regulation, Data Breach Report 2026",
+          "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+        }
+      },
+      {
+        "date": "2026-10-08",
+        "kind": "District update",
+        "fact": "An official said Social Security numbers of some current employees hired before 2008 were compromised.",
+        "source": {
+          "label": "WAMC, Springfield Public Schools hack compromised some staff Social Security numbers, district says (Oct. 9, 2026)",
+          "url": "https://www.wamc.org/news/2026-10-09/springfield-public-schools-hack-compromised-some-staff-social-security-numbers-district-says"
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "News report",
+        "fact": "MassLive reported that the district's state filing put the number of people affected at about 100,000.",
+        "source": {
+          "label": "MassLive via Governing, Cyber Threats Are Moving Faster Than State Legislatures (Dec. 8, 2026)",
+          "url": "https://www.governing.com/infrastructure/cyber-threats-are-moving-faster-than-state-legislatures"
         }
       }
     ]
