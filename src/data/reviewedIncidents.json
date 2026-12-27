@@ -17777,12 +17777,12 @@
     "date": "2026-12-26",
     "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "Blackboard takes its learning platform offline to investigate a security incident",
-    "evidence": "Company status page · Security incident · Platform taken offline · Scope not established",
-    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable.",
-    "affected": "Blackboard said it believes the impacted customers are an isolated subset of its LMS customers. The learning platform remained unavailable out of caution as of 12:36 p.m. Eastern on Dec. 27. The company has not given a number.",
-    "confirmed": "Blackboard confirmed it took the platform offline over a security incident. It said it is working to bring the system back safely and will post another update when it has substantive information.",
-    "unknown": "The company has not described the incident, said whether any customer information was affected, named who was responsible or given a restoration time. It said it would contact any customer it finds was affected.",
+    "title": "Blackboard confirms unauthorized access and says it is preparing to restore its learning platform",
+    "evidence": "Company status page · Unauthorized access confirmed · Platform offline · Data impact not established",
+    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day.",
+    "affected": "Blackboard said a limited number of customers were directly affected and that it is communicating with them. Some other customers and partners must change their configuration before access returns. The company has not given a number. The platform had been offline about 35 hours as of 1:06 p.m. Eastern on Dec. 27.",
+    "confirmed": "Blackboard referred to unauthorized access, took the platform offline and said it is remediating vulnerabilities.",
+    "unknown": "The company has not said whether any personal information was accessed or taken, how access was gained or who was responsible. The restoration estimate is not a completed restoration.",
     "sources": [
       {
         "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
@@ -17829,6 +17829,15 @@
         "date": "2026-12-27",
         "kind": "Company update",
         "fact": "Blackboard said it was still identifying impacted customers and the platform remained unavailable. It said another update would follow later in the day.",
+        "source": {
+          "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company update",
+        "fact": "Blackboard referred to unauthorized access and said it expected to restore service for most customers over 24 to 36 hours once restoration begins later that day.",
         "source": {
           "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
           "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
@@ -19073,12 +19082,12 @@
   {
     "id": "university-of-arizona-cybersecurity-incident-systems-unavailable-december-2026",
     "date": "2026-12-26",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
     "title": "University of Arizona takes email and other systems offline after a cybersecurity incident",
     "evidence": "University notice · Cybersecurity incident · Access suspended",
-    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password.",
-    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems.",
+    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable.",
+    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable.",
     "confirmed": "The university confirmed the incident and the access restriction. It asked people to report suspicious email or Duo prompts they did not start.",
     "unknown": "The university has not described the incident, said whether data was accessed, named who was responsible or given a restoration time.",
     "sources": [
@@ -19101,6 +19110,15 @@
         "date": "2026-12-26",
         "kind": "University notice",
         "fact": "The university said systems requiring a NetID sign in were temporarily unavailable.",
+        "source": {
+          "label": "University of Arizona Information Technology Services, Cybersecurity Incident Updates (Dec. 26, 2026)",
+          "url": "https://it.arizona.edu/incident"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "University update",
+        "fact": "The university said enterprise systems, including UAWifi, continue to be unavailable.",
         "source": {
           "label": "University of Arizona Information Technology Services, Cybersecurity Incident Updates (Dec. 26, 2026)",
           "url": "https://it.arizona.edu/incident"
