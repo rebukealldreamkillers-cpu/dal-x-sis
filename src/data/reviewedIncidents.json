@@ -17797,14 +17797,14 @@
   {
     "id": "pointclickcare-senior-care-ehr-offline-suspicious-activity-december-2026",
     "date": "2026-12-25",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
     "title": "PointClickCare brings nursing home records system back online after a confirmed security incident",
     "evidence": "Company status page · Security incident confirmed · Phased restoration",
-    "happened": "PointClickCare, which provides electronic health records to senior care facilities, reported a service disruption beginning at 5 a.m. Eastern on Dec. 25, 2026. That afternoon it said it had detected suspicious activity related to its Senior Care EHR platform and took the system offline out of caution. On Dec. 26 the company said its investigation had confirmed a security incident. It said it was bringing the Senior Care EHR platform back online in phases that day. At 6:56 p.m. Eastern on Dec. 26, the company said its teams were still working toward getting the platform back online that day. At 9:48 p.m. Eastern the company said the platform was partly available, with access restored for many customers while other environments and third-party integrations were still coming online. At 10:49 p.m. Eastern the company said the platform was back online and customers could resume normal clinical and operational work while it kept monitoring.",
+    "happened": "PointClickCare, which provides electronic health records to senior care facilities, reported a service disruption beginning at 5 a.m. Eastern on Dec. 25, 2026. That afternoon it said it had detected suspicious activity related to its Senior Care EHR platform and took the system offline out of caution. On Dec. 26 the company said its investigation had confirmed a security incident. It said it was bringing the Senior Care EHR platform back online in phases that day. At 6:56 p.m. Eastern on Dec. 26, the company said its teams were still working toward getting the platform back online that day. At 9:48 p.m. Eastern the company said the platform was partly available, with access restored for many customers while other environments and third-party integrations were still coming online. At 10:49 p.m. Eastern the company said the platform was back online and customers could resume normal clinical and operational work while it kept monitoring. In a statement to McKnight's Long-Term Care News reported on Dec. 27, the company said its security monitoring detected suspicious activity in its QuickMAR service on Dec. 20, 2026, and that it began an investigation, engaged outside cybersecurity experts and notified law enforcement.",
     "affected": "The status page listed a full service disruption to the Senior Care EHR application and related tools, including medication administration and pharmacy connection services, after the Dec. 25 shutdown. As of 10:49 p.m. Eastern on Dec. 26, the company said the platform was back online. It has not said how many facilities or residents were affected.",
-    "confirmed": "PointClickCare confirmed a security incident. It said its security team and outside cybersecurity consultants completed necessary security checks before restoring the platform in phases, and reported it back online while monitoring continues.",
-    "unknown": "The company has not described the incident, said whether any data was accessed or named who was responsible.",
+    "confirmed": "PointClickCare confirmed a security incident. It said its security team and outside cybersecurity consultants completed necessary security checks before restoring the platform in phases, and reported it back online while monitoring continues. In its statement to McKnight's, it said it detected suspicious activity in QuickMAR on Dec. 20 and notified law enforcement.",
+    "unknown": "The company has not described the incident, said whether any data was accessed or named who was responsible. The statement does not say how the Dec. 20 activity relates to the Dec. 25 shutdown.",
     "sources": [
       {
         "label": "PointClickCare service status page, incident updates (Dec. 25, 2026)",
@@ -17825,9 +17825,22 @@
       {
         "label": "PointClickCare service status page, incident updates (Dec. 26, 2026, 10:49 p.m. ET)",
         "url": "https://status.pointclickcare.com/"
+      },
+      {
+        "label": "McKnight's Long-Term Care News, PointClickCare restores most services after 2-day outage (Dec. 27, 2026), quoting a company statement",
+        "url": "https://www.mcknights.com/news/pointclickcare-restores-most-services-after-two-day-outage/"
       }
     ],
     "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Detection",
+        "fact": "PointClickCare later said its monitoring detected suspicious activity in its QuickMAR service.",
+        "source": {
+          "label": "McKnight's Long-Term Care News, PointClickCare restores most services after 2-day outage (Dec. 27, 2026), quoting a company statement",
+          "url": "https://www.mcknights.com/news/pointclickcare-restores-most-services-after-two-day-outage/"
+        }
+      },
       {
         "date": "2026-12-25",
         "kind": "Service disruption",
@@ -17880,6 +17893,15 @@
         "source": {
           "label": "PointClickCare service status page, incident updates (Dec. 26, 2026, 10:49 p.m. ET)",
           "url": "https://status.pointclickcare.com/"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company statement",
+        "fact": "The company said it had notified law enforcement and engaged outside cybersecurity experts.",
+        "source": {
+          "label": "McKnight's Long-Term Care News, PointClickCare restores most services after 2-day outage (Dec. 27, 2026), quoting a company statement",
+          "url": "https://www.mcknights.com/news/pointclickcare-restores-most-services-after-two-day-outage/"
         }
       }
     ]
@@ -22877,6 +22899,108 @@
         "source": {
           "label": "Texas Attorney General data security breach reports",
           "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hhaexchange-home-care-platform-offline-security-vulnerability-december-2026",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "HHAeXchange took its home care platform offline for two days over a software security vulnerability",
+    "evidence": "Company status page · State Medicaid notice · Platform taken offline",
+    "happened": "HHAeXchange, which runs home care management software used in Medicaid programs, said its monitoring detected unusual activity on a small number of its servers on Dec. 9, 2026, consistent with a widely reported security vulnerability known as NemesIIS. It took its systems offline, rebuilt affected servers and rotated security credentials. Access to the platform was restored on Dec. 11.",
+    "affected": "The company listed all states as affected. Portal access and visit processing were interrupted, and the company warned of longer processing times, including for payroll. Texas Medicaid said visit files and claims were processing normally again on Dec. 11 and gave instructions for entering missed visits by hand.",
+    "confirmed": "HHAeXchange confirmed the unusual activity and the precautionary shutdown. On Dec. 10 it said there was no evidence that customer data had been compromised, and McKnight's Home Care reported the same position on Dec. 22.",
+    "unknown": "The company has not named anyone responsible. Its status page also records login outages on Dec. 14 and Dec. 24 and does not describe either as a security incident.",
+    "sources": [
+      {
+        "label": "HHAeXchange status page, Service Advisory updates (Dec. 9 to 11, 2026)",
+        "url": "https://hhaexchange.statuspage.io/incidents/bc4tfgsnv1kd"
+      },
+      {
+        "label": "Texas Medicaid & Healthcare Partnership, HHAeXchange EVV Portal downtime resolved (Dec. 11, 2026)",
+        "url": "https://www.tmhp.com/news/2026-12-11-hhaexchange-electronic-visit-verificiation-portal-downtime-and-delay-visit"
+      },
+      {
+        "label": "McKnight's Home Care, Two vendor service outages highlight tech risks (Dec. 22, 2026)",
+        "url": "https://www.mcknightshomecare.com/news/two-vendor-service-outages-highlight-tech-risks-facing-home-care-experts/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "kind": "Company update",
+        "fact": "HHAeXchange took its systems offline as a precaution.",
+        "source": {
+          "label": "HHAeXchange status page, Service Advisory updates (Dec. 9 to 11, 2026)",
+          "url": "https://hhaexchange.statuspage.io/incidents/bc4tfgsnv1kd"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "Company statement",
+        "fact": "The company cited unusual activity consistent with NemesIIS and said there was no evidence customer data was compromised.",
+        "source": {
+          "label": "HHAeXchange status page, Service Advisory updates (Dec. 9 to 11, 2026)",
+          "url": "https://hhaexchange.statuspage.io/incidents/bc4tfgsnv1kd"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Service restored",
+        "fact": "HHAeXchange restored access to the platform.",
+        "source": {
+          "label": "HHAeXchange status page, Service Advisory updates (Dec. 9 to 11, 2026)",
+          "url": "https://hhaexchange.statuspage.io/incidents/bc4tfgsnv1kd"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "State notice",
+        "fact": "Texas Medicaid said the visit verification portal was online and processing normally.",
+        "source": {
+          "label": "Texas Medicaid & Healthcare Partnership, HHAeXchange EVV Portal downtime resolved (Dec. 11, 2026)",
+          "url": "https://www.tmhp.com/news/2026-12-11-hhaexchange-electronic-visit-verificiation-portal-downtime-and-delay-visit"
+        }
+      }
+    ]
+  },
+  {
+    "id": "matrixcare-360-offline-unusual-activity-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2026-12-27",
+    "topic": "national-cyber",
+    "title": "MatrixCare took its care records system offline after unusual activity and restored it on Dec. 24",
+    "evidence": "Vendor messages relayed by a customer · Unusual activity · Service restored",
+    "happened": "MatrixCare, which provides electronic health record software to long-term care providers, told customers on Dec. 23, 2026, that it had taken MatrixCare 360 offline as a precaution after detecting unusual activity. It said on Dec. 24 that the system had been restored. DAL-X read MatrixCare's messages as relayed on the status page of one customer, Ambassador Health.",
+    "affected": "Customers were told to follow downtime procedures and to enter documentation afterward. The messages give no count of affected providers or residents.",
+    "confirmed": "MatrixCare's relayed messages confirm that it took the system offline over unusual activity and later restored it.",
+    "unknown": "The messages do not call the event a cyberattack, do not say whether any data was accessed and name no one responsible.",
+    "sources": [
+      {
+        "label": "Ambassador Health status page, MatrixCare down (Dec. 23 to 24, 2026), relaying MatrixCare messages",
+        "url": "https://status.ambassadorhealth.com/incident/1164958"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "kind": "Company message",
+        "fact": "MatrixCare said it took MatrixCare 360 offline after detecting unusual activity.",
+        "source": {
+          "label": "Ambassador Health status page, MatrixCare down (Dec. 23 to 24, 2026), relaying MatrixCare messages",
+          "url": "https://status.ambassadorhealth.com/incident/1164958"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Service restored",
+        "fact": "A message relayed by Ambassador Health said MatrixCare 360 was restored.",
+        "source": {
+          "label": "Ambassador Health status page, MatrixCare down (Dec. 23 to 24, 2026), relaying MatrixCare messages",
+          "url": "https://status.ambassadorhealth.com/incident/1164958"
         }
       }
     ]
