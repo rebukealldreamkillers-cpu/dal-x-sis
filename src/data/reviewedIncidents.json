@@ -18003,14 +18003,14 @@
   {
     "id": "blackboard-lms-offline-security-incident-december-2026",
     "date": "2026-12-26",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Blackboard says some institutions' data may have been affected and begins restoring its learning platform",
-    "evidence": "Company-confirmed unauthorized access · Data at a limited number of institutions may be affected · Restoration under way",
-    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day. In an update dated 6:30 p.m. Eastern on Dec. 27, Blackboard said unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on. It said data at a limited number of institutions may have been impacted, that it had contacted all the institutions it believes were directly affected, and that no unauthorized data access occurred outside them. At 7 p.m. Eastern it said restoration had begun for most customers.",
-    "affected": "Blackboard said data at a limited number of institutions may have been impacted and that it is working with them directly. It has not named them or given a count. All customers were affected by the outage. Restoration was expected to take 24 to 36 hours, and some customers must change their configuration first.",
+    "title": "Blackboard restores its learning platform for most customers and says some institutions' data may have been affected",
+    "evidence": "Company-confirmed unauthorized access · Data at a limited number of institutions may be affected · Service restored except for directly affected customers",
+    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day. In an update dated 6:30 p.m. Eastern on Dec. 27, Blackboard said unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on. It said data at a limited number of institutions may have been impacted, that it had contacted all the institutions it believes were directly affected, and that no unauthorized data access occurred outside them. At 7 p.m. Eastern it said restoration had begun for most customers. At 8:35 a.m. Eastern on Dec. 28, Blackboard said all Blackboard LMS instances had been restored across all environments except for the small number of customers impacted by the security incident and notified. It asked institutions with single sign-on problems to follow its instructions for updating SAML settings.",
+    "affected": "Blackboard said data at a limited number of institutions may have been impacted and that it is working with them directly. It has not named them or given a count. All customers were affected by the outage. On Dec. 28 it said service had been restored except for the small number of customers impacted by the incident and notified.",
     "confirmed": "Blackboard confirmed unauthorized access to a limited number of customer environments, took the platform offline, rotated credentials it identified as potentially exposed and hired a forensics firm.",
-    "unknown": "Blackboard has not said what information was involved, how many people it concerns or who was responsible. Third-party analysis is continuing. Restoration had begun but was not complete.",
+    "unknown": "Blackboard has not said what information was involved, how many people it concerns or who was responsible. Third-party analysis is continuing. Blackboard has not said when the directly affected customers will be restored.",
     "sources": [
       {
         "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
@@ -18031,6 +18031,10 @@
       {
         "label": "Blackboard status page, restoration begins (Dec. 27, 2026, 7:00 p.m. ET)",
         "url": "https://status.blackboard.com/"
+      },
+      {
+        "label": "Blackboard status page, Blackboard LMS Service Interruption (Dec. 28, 2026, 8:35 a.m. ET)",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
       }
     ],
     "timeline": [
@@ -18095,6 +18099,15 @@
         "source": {
           "label": "Blackboard status page, restoration begins (Dec. 27, 2026, 7:00 p.m. ET)",
           "url": "https://status.blackboard.com/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company update",
+        "fact": "Blackboard said all LMS instances had been restored except for the small number of customers impacted by the incident and notified.",
+        "source": {
+          "label": "Blackboard status page, Blackboard LMS Service Interruption (Dec. 28, 2026, 8:35 a.m. ET)",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
         }
       }
     ]
@@ -18924,14 +18937,14 @@
   {
     "id": "springer-nature-cybersecurity-incident-systems-suspended-december-2026",
     "date": "2026-12-25",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
     "title": "Springer Nature suspends systems and Nature goes offline during a cybersecurity incident",
     "evidence": "Company statement · Systems suspended · Under investigation",
-    "happened": "Springer Nature, the publisher of Nature, said on Dec. 25, 2026, that it was investigating a cybersecurity incident and had proactively suspended some systems for security reasons.",
-    "affected": "The Next Web reported that the Nature website had been offline since Dec. 24, and that Nature, SpringerLink, BMC and the manuscript submission page showed a Service Unavailable error on Dec. 26.",
+    "happened": "Springer Nature, the publisher of Nature, said on Dec. 25, 2026, that it was investigating a cybersecurity incident and had proactively suspended some systems for security reasons. In a Dec. 27 notice, the company said it found evidence of a cybersecurity incident on Dec. 24 and proactively shut down multiple systems and platforms. It said there is no evidence that research records have been impacted, and that it expects to restore access in phases starting in the coming week.",
+    "affected": "The Next Web reported that the Nature website had been offline since Dec. 24, and that Nature, SpringerLink, BMC and the manuscript submission page showed a Service Unavailable error on Dec. 26. On Dec. 27 the company said websites and publishing systems remained suspended.",
     "confirmed": "The company said it is working with external cybersecurity specialists and will reinstate systems as investigations are completed. It said there is currently no evidence that customer data has been impacted.",
-    "unknown": "The company has not described the incident, named who was responsible or given a restoration time.",
+    "unknown": "The company has not described the incident, named who was responsible or given a date for full restoration.",
     "sources": [
       {
         "label": "Springer Nature, statement posted on LinkedIn (Dec. 25, 2026)",
@@ -18940,6 +18953,10 @@
       {
         "label": "The Next Web, Nature's website is down as publisher probes a cybersecurity incident (Dec. 26, 2026)",
         "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+      },
+      {
+        "label": "Springer Nature, Notice of Cybersecurity Incident at Springer Nature (Dec. 27, 2026)",
+        "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
       }
     ],
     "timeline": [
@@ -18959,6 +18976,15 @@
         "source": {
           "label": "Springer Nature, statement posted on LinkedIn (Dec. 25, 2026)",
           "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company notice",
+        "fact": "Springer Nature said access would be restored in phases starting in the coming week, that websites and publishing systems remain suspended, and that there is no evidence research records were impacted.",
+        "source": {
+          "label": "Springer Nature, Notice of Cybersecurity Incident at Springer Nature (Dec. 27, 2026)",
+          "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
         }
       }
     ]
