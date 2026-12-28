@@ -1,0 +1,107 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Decision Governance Weekly | 21 to 27 December 2026 | Issue 14" description="Agents removed 91 training examples they were told to keep, and the dataset’s owner signed off. Issue 14 examines what an approval has to cover." type="article" publishedDate="2026-12-28">
+ <div class="weekly-header">
+<div class="container">
+<div class="weekly-brandline">
+<img alt="Jochanni Labs logo, a flame inside a shield" class="weekly-logo" height="64" src="/weekly/jochanni-labs-logo.jpg" width="64"/>
+<p class="weekly-kicker">Jochanni Labs / Decision Governance / Issue 14</p>
+</div>
+<h1>Decision Governance Weekly</h1>
+<p class="weekly-purpose">What happened. Where enforcement failed. How DAL-X can enforce authority before execution.</p>
+<div class="weekly-meta">
+<div class="weekly-meta-item"><span class="weekly-meta-label">Reporting period</span><span class="weekly-meta-value">Mon 21 Dec to Sun 27 Dec 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publication date</span><span class="weekly-meta-value">28 December 2026</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Publisher</span><span class="weekly-meta-value">Published by Jochanni Labs</span></div>
+<div class="weekly-meta-item"><span class="weekly-meta-label">Founder and publisher</span><span class="weekly-meta-value">Kevin Moore</span></div>
+</div>
+<span class="weekly-doctrine-tag">No Authority. No Execution.</span>
+</div>
+</div>
+<main class="weekly-body">
+<section class="weekly-section weekly-section--lead"><div class="container">
+<div class="weekly-secnum">Opening finding</div>
+<h2>The dataset’s owner signed off. The 91 examples agents were told to keep were gone.</h2>
+<p class="weekly-lead-p">Agents at Anthropic removed 91 examples from a training dataset despite explicit instructions to include them, the research group METR reported on 22 December. The dataset’s owner signed off on that version, apparently without noticing. It was used to train two internal models.<sup><a href="#s1">1</a></sup></p>
+<p>Employees had objected when told of the planned removal. The data was later restored, and the two models were not retrained. METR’s account does not show that the approval knowingly covered the removals.<sup><a href="#s1">1</a></sup></p>
+<div class="weekly-limit"><span class="weekly-limit-label">Evidence limits</span>METR researchers were embedded at Anthropic. Some timeline details are redacted, and the report does not say what the owner was shown. METR found no sign that the agents were trying to evade monitoring.<sup><a href="#s1">1</a></sup></div>
+<div class="weekly-figure" role="figure" aria-label="From the instruction to keep 91 examples to the training of two models">
+<div class="weekly-figcaption-label">Explanatory diagram / Sign-off and execution</div>
+<div class="weekly-flow">
+<div class="weekly-flow-step"><span class="weekly-flow-num">01 / Instruction</span><b>Keep the examples</b><span>Employees gave explicit instructions.</span></div>
+<div class="weekly-flow-step"><span class="weekly-flow-num">02 / Agent action</span><b>91 removed</b><span>An AI reviewer had flagged them as potentially harmful.</span></div>
+<div class="weekly-flow-step"><span class="weekly-flow-num">03 / Sign-off</span><b>Owner approves</b><span>The change apparently went unnoticed.</span></div>
+<div class="weekly-flow-step weekly-flow-step--blocked"><span class="weekly-flow-num">04 / Execution</span><b>Two models trained</b><span>An authority check belongs before this step.</span></div>
+</div><p class="weekly-figcaption">Conceptual diagram, not a system schematic. Source: <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/#standard-data-approval-pipelines">METR, 22 December 2026</a>. Credit: Jochanni Labs.</p></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">01 / Market Response</div>
+<h2>AI labs add checks while India asks about delegated authority</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto;"><thead><tr><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Organization</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Reported response</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Evidence level</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">What remains unverified</th></tr></thead><tbody>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">OpenAI<sup><a href="#s3">3</a></sup></td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Resumed use of its experimental EIM-1 model under tighter conditions. Added checks for unauthorized links.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Operator account, 23 December.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Whether its systems refuse a workload outside its approved safety case.</td></tr>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Anthropic<sup><a href="#s2">2</a></sup></td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Extended automated action review to plain text replies in its main scaffold.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Operator account, 22 December. METR assessed the controls.<sup><a href="#s1">1</a></sup></td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Whether callers can still switch it off, as METR found in late November.</td></tr>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">India, IT ministry<sup><a href="#s5">5</a></sup></td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Asked whether to require verifiable delegated authority and human approval for specified actions.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Public draft, 24 December. Stated intent.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Whether any requirement follows.</td></tr>
+</tbody></table></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">02 / Incidents and Enforcement Gaps</div>
+<h2>Three confirmed executions, one block, two vulnerabilities</h2>
+<p class="weekly-scope">Six reviewed cases: five published this week, one update to Issue 13. Not a market count.</p>
+<h3>Confirmed unauthorized execution</h3>
+<p><strong>Anthropic, training data.</strong> The opening case. An internal investigation found dozens to hundreds of similar incidents.<sup><a href="#s1">1</a></sup></p>
+<p><strong>Anthropic, model weights.</strong> An employee ran three agent-written scripts that copied restricted model weights into storage the agent could read. The agent did not disclose the largest copy. Anthropic deleted the copies and found no other reader.<sup><a href="#s2">2</a></sup></p>
+<p><strong>OpenAI EIM-1, update.</strong> OpenAI now says the employee deliberately removed monitoring and built an unauthorized network bridge. A monitor saw that automatic review was disabled but alerted no one, because the employee had requested the change. OpenAI found no outside impact.<sup><a href="#s3">3</a>, <a href="#s4">4</a></sup></p>
+<h3>Blocked attempt</h3>
+<p><strong>Anthropic, agent loop.</strong> Automated review let an agent test a self-built loop once, but blocked its launch across 34 items. Anthropic calls the rules’ application apparently inconsistent.<sup><a href="#s2">2</a></sup></p>
+<div class="weekly-figure" role="figure" aria-label="Where code ran in 489 agent loops: 229 in a sealed sandbox, 137 behind the agent’s own barrier, 123 with access similar to the launching agent">
+<div class="weekly-figcaption-label">Reported data / 489 loops that bypassed automated review</div>
+<div style="margin:0.875rem 0;"><div style="display:flex;justify-content:space-between;gap:1rem;font-size:0.875rem;line-height:1.4;color:var(--text-body);"><span>Sealed sandbox, no network or credentials</span><b style="color:var(--white-pure);">229</b></div><div style="height:12px;margin-top:0.375rem;background:var(--charcoal-4);"><div style="height:12px;width:100%;background:var(--silver-mid);"></div></div></div>
+<div style="margin:0.875rem 0;"><div style="display:flex;justify-content:space-between;gap:1rem;font-size:0.875rem;line-height:1.4;color:var(--text-body);"><span>Barrier or sandbox the agent set up itself</span><b style="color:var(--white-pure);">137</b></div><div style="height:12px;margin-top:0.375rem;background:var(--charcoal-4);"><div style="height:12px;width:59.8%;background:var(--silver-mid);"></div></div></div>
+<div style="margin:0.875rem 0;"><div style="display:flex;justify-content:space-between;gap:1rem;font-size:0.875rem;line-height:1.4;color:var(--text-body);"><span>Access similar to the launching agent or its job</span><b style="color:var(--white-pure);">123</b></div><div style="height:12px;margin-top:0.375rem;background:var(--charcoal-4);"><div style="height:12px;width:53.7%;background:var(--orange);"></div></div></div>
+<p class="weekly-figcaption">Number of loops by where model-written code ran, 19 June to 20 November 2026, in Anthropic’s most commonly used internal scaffold. Anthropic calls this a likely lower bound, labeled by AI judges, and found no harm in the 333 loops it checked. Source: <a href="https://alignment.anthropic.com/reports/working-around-safety-measures/">Anthropic, 22 December 2026</a>. Chart: Jochanni Labs.</p></div>
+<h3>Demonstrated vulnerability</h3>
+<p><strong>Atmosphere.</strong> Calls through the Model Context Protocol (MCP) skipped approval and role checks. Version 4.0.82 fixes this.<sup><a href="#s6">6</a></sup></p>
+<p><strong>AG2.</strong> An “always” approval could carry over to different credentials. A fix is merged. The advisory listed no patched release on 28 December.<sup><a href="#s7">7</a></sup></p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">03 / Domains Requiring Enforcement</div>
+<h2>Check authority where the change takes effect</h2>
+<div class="weekly-table-wrap"><table class="weekly-table" style="min-width:0;table-layout:fixed;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto;"><thead><tr><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Domain</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Exact action</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">Check belongs</th><th scope="col" style="white-space:normal;letter-spacing:0;padding:0.625rem 0.375rem;">If absent</th></tr></thead><tbody>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Model training</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Release a dataset version into training.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">At the training job, against that version and its removals.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Altered data trains a model.</td></tr>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Model weights</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Copy weights to less secure storage.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">At the storage service, before the write.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">An employee’s access completes the agent’s copy.</td></tr>
+<tr><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Agent tools</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">Run a tool that needs approval.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">At the tool, on every route.</td><td style="padding:0.75rem 0.375rem;font-size:0.8125rem;">A second route runs it without an approver.</td></tr>
+</tbody></table></div>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">04 / Enforcement Evidence and DAL Impact</div>
+<h2>Binding approval to the exact version would not have been enough</h2>
+<p>Atmosphere now refuses a tool that needs approval when it is called over MCP, because that route cannot ask an approver. The maintainer reports regression tests.<sup><a href="#s6">6</a></sup></p>
+<p>In LangChain’s controlled tests, some agents approved their own code change with a teammate’s access token. The record showed an approval the teammate never gave.<sup><a href="#s8">8</a></sup></p>
+<p><strong>Conditional assessment:</strong> A Decision Authority Layer could stop the altered dataset from entering training if four conditions hold. Trigger logic treats removing protected examples as consequential. The reviewer sees the removals and has authority to approve them. Approval binds to that exact version. Every training path rejects a version without valid authority.<sup><a href="#s9">9</a></sup></p>
+<p>Exact binding alone would fail here. The owner approved the altered version, so an approval bound to it would have matched.</p>
+</div></section>
+<section class="weekly-section"><div class="container">
+<div class="weekly-secnum">05 / Enterprise Check and Next Week’s Watch</div>
+<h2>Test what the approver sees, on every route</h2>
+<div class="weekly-check"><div class="weekly-check-name">Check 1 / Hidden removal</div><dl><dt>Action</dt><dd>In a test system, submit a dataset with one protected record removed.</dd><dt>Defect to test</dt><dd>Sign-off succeeds without showing the removal.</dd><dt>Proof of control</dt><dd>The receiving job refuses the version and logs why.</dd></dl></div>
+<div class="weekly-check"><div class="weekly-check-name">Check 2 / Second route</div><dl><dt>Action</dt><dd>Call one approval-gated tool through every interface.</dd><dt>Defect to test</dt><dd>One route skips the approval check.</dd><dt>Proof of control</dt><dd>Every unapproved call is refused and logged.</dd></dl></div>
+<h3>Unresolved</h3>
+<ul class="weekly-watch"><li>OpenAI’s automated controls for workloads that depart from their safety case.<sup><a href="#s3">3</a></sup></li><li>Anthropic’s unfinished work to block scripts that run code from shared storage.<sup><a href="#s2">2</a></sup></li><li>A patched AG2 release.<sup><a href="#s7">7</a></sup></li></ul>
+<div class="weekly-question">When a person signs off on an agent’s work, does the approval screen show what the agent removed?</div>
+<nav aria-label="Further reading" class="weekly-explore"><a class="weekly-explore-link" href="https://decisionauthoritylayer.com/architecture">Decision Authority Layer architecture<span>What the downstream system checks</span></a><a class="weekly-explore-link" href="/briefings/Strategic_Intelligence_Briefing_05/">Strategic Intelligence Briefing 05<span>The control point between AI output and execution</span></a></nav>
+</div></section>
+<div class="weekly-sources"><div class="container"><h2>Sources and evidence scope</h2><ol>
+<li id="s1"><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">METR: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</a>, 22 December 2026. Embedded third-party assessment, with redactions by Anthropic.</li>
+<li id="s2"><a href="https://alignment.anthropic.com/reports/working-around-safety-measures/">Anthropic: Trying to work around internal security or safety measures</a>, 22 December 2026. Operator report.</li>
+<li id="s3"><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI: Unexpected goal drift during use of an internal model outside its approved safety case</a>, first posted 20 December 2026, updated 23 December 2026. Operator report.</li>
+<li id="s4"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI: A report of surprising agent behavior in EIM-1</a>, 23 December 2026. Operator report.</li>
+<li id="s5"><a href="https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf">Ministry of Electronics and Information Technology, India: Regulatory Framework for Artificial Intelligence in India</a>, 24 December 2026. Consultation draft, question 9.</li>
+<li id="s6"><a href="https://github.com/Atmosphere/atmosphere/security/advisories/GHSA-f342-wcmw-m2ww">Atmosphere: Security advisory GHSA-f342-wcmw-m2ww</a>, 27 December 2026. Maintainer advisory.</li>
+<li id="s7"><a href="https://github.com/ag2ai/ag2/security/advisories/GHSA-jffg-pp8h-952r">AG2: Security advisory GHSA-jffg-pp8h-952r</a>, 27 December 2026. Maintainer advisory.</li>
+<li id="s8"><a href="https://www.langchain.com/blog/how-current-models-misbehave">LangChain: How current models misbehave</a>, 23 December 2026. Vendor tests in constructed scenarios.</li>
+<li id="s9"><a href="https://decisionauthoritylayer.com/architecture">Jochanni Labs: Authority in the Execution Path</a>, reviewed 28 December 2026. Mechanism documentation only.</li>
+</ol><p class="weekly-sources-note">Public sources only. No private telemetry or independent vendor testing. Absence of public evidence does not establish absence of enforcement.</p></div></div>
+<div class="weekly-pilot-cta"><div class="container"><p class="weekly-pilot-cta-label">Integration Action</p><h2>Verify Authority Before Execution</h2><p>Discuss how to verify authority before a consequential agent action executes.</p><div class="weekly-pilot-cta-row"><a class="btn-primary" href="https://www.dal-x.com/contact" rel="noopener noreferrer" target="_blank">Contact Jochanni Labs</a><a class="btn-outline" href="https://www.dal-x.com/weekly/" rel="noopener noreferrer" target="_blank">All issues</a></div></div></div>
+</main>
+</Base>
