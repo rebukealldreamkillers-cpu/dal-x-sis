@@ -7524,12 +7524,12 @@
     "date": "2026-12-20",
     "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Wyoming declares a state of emergency after repeated cyberattacks on state systems",
-    "evidence": "State-declared emergency · Repeated attacks on state servers · State websites disrupted",
-    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice. On Dec. 28, Gov. Gordon signed Executive Order 2026-0013 declaring a state of emergency, so the state's technology department can use all available resources, including the National Guard. Cowboy State Daily reported that the order describes a Dec. 9 mass exploitation event affecting state servers, further attacks on Dec. 20 and 25, and a Dec. 8 incident at the state's payroll and financial system vendor, CGI, which took systems offline.",
-    "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it. On Dec. 22, WyoFile reported that, according to a Monday release, several Department of Environmental Quality applications and services were unavailable or limited, including reporting portals and data systems for spills, air quality, water quality and waste. Cowboy State Daily reported that several state websites, including the Secretary of State's, were still down on Dec. 28.",
-    "confirmed": "The state confirmed unauthorized activity on state web servers and the precautionary shutdown. It said state teams are working around the clock with security partners to investigate and restore services safely, and that at this time there is no indication that personal information was taken.",
-    "unknown": "Wyoming has not said how the activity began, who is responsible, how many servers or agencies are affected, whether the activity is linked to the attacks on other states' systems this month, or when services will return. The investigation is ongoing and the state said it will share updates as services return.",
+    "title": "Wyoming confirms personal information was taken in cyberattacks on state systems",
+    "evidence": "State officials · Data taken",
+    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice. On Dec. 28, Gov. Gordon signed Executive Order 2026-0013 declaring a state of emergency, so the state's technology department can use all available resources, including the National Guard. Cowboy State Daily reported that the order describes a Dec. 9 mass exploitation event affecting state servers, further attacks on Dec. 20 and 25, and a Dec. 8 incident at the state's payroll and financial system vendor, CGI, which took systems offline. At a Dec. 28 news conference, Gov. Gordon said the state can now confirm that some personal information has been taken, WyoFile reported. The state's technology director said it includes information belonging to residents and state employees, and that payroll and retirement data was not compromised, SweetwaterNOW reported.",
+    "affected": "State officials say some personal information of residents and state employees was taken. They have not said how much or how many people. Several state websites and online services, including Secretary of State business filing services, are offline or limited.",
+    "confirmed": "The governor confirmed on Dec. 28 that some personal information was taken. The state also confirmed unauthorized activity on state web servers and applications and a precautionary shutdown.",
+    "unknown": "The state has not said what types of information were taken, how many people are affected, who is responsible or when all services will return. Officials said they have not seen ransomware. There is no set timeline for notifying people.",
     "sources": [
       {
         "label": "Governor Mark Gordon's Dec. 20, 2026 news release on unauthorized activity on state web servers, as published in full by County 10",
@@ -7558,6 +7558,14 @@
       {
         "label": "Cowboy State Daily, Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call (Dec. 28, 2026)",
         "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+      },
+      {
+        "label": "WyoFile, Wyoming governor readies National Guard under cyberattack state of emergency (Dec. 28, 2026)",
+        "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/"
+      },
+      {
+        "label": "SweetwaterNOW, State confirms data breach, public and employees affected (Dec. 28, 2026)",
+        "url": "https://www.sweetwaternow.com/state-confirms-data-breach-public-and-employees-affected/"
       }
     ],
     "timeline": [
@@ -7622,6 +7630,15 @@
         "source": {
           "label": "Office of Governor Mark Gordon, Governor Gordon Announces State of Emergency Designation Following Cyber Attacks (Dec. 28, 2026), as posted on Forth",
           "url": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "State update",
+        "fact": "Gov. Gordon said some personal information has been taken.",
+        "source": {
+          "label": "WyoFile, Wyoming governor readies National Guard under cyberattack state of emergency (Dec. 28, 2026)",
+          "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/"
         }
       }
     ]
@@ -26722,6 +26739,203 @@
         "source": {
           "label": "SEC, Cass Information Systems Form 8-K (filed Dec. 28, 2026)",
           "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "minnesota-department-of-revenue-public-website-forms-potential-access-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Minnesota Revenue says information entered in website forms may have been accessed",
+    "evidence": "State agency notice · Potential access",
+    "happened": "The Minnesota Department of Revenue said on Dec. 28, 2026, that on Dec. 15 it identified potential unauthorized access to the administrative area of its public website, and that information people submitted through forms there may have been accessed.",
+    "affected": "The department said about 20,000 submissions include a name and email address. Initial analysis shows about 1,200 include a state or federal tax ID number and about 300 include a Social Security number. It will contact affected people in the coming weeks.",
+    "confirmed": "The department announced the incident, secured the site with Minnesota IT Services and said no other state systems were compromised.",
+    "unknown": "The department has not confirmed that information was accessed or said who was responsible.",
+    "sources": [
+      {
+        "label": "Minnesota Department of Revenue release, unauthorized access to public website (Dec. 28, 2026)",
+        "url": "https://www.einpresswire.com/article/965345622/minnesota-department-of-revenue-discovers-unauthorized-access-to-public-website-taxpayer-information-potentially-accessed"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "kind": "Discovery",
+        "fact": "The department identified potential unauthorized access to its website's administrative area.",
+        "source": {
+          "label": "Minnesota Department of Revenue release, unauthorized access to public website (Dec. 28, 2026)",
+          "url": "https://www.einpresswire.com/article/965345622/minnesota-department-of-revenue-discovers-unauthorized-access-to-public-website-taxpayer-information-potentially-accessed"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "State notice",
+        "fact": "The department announced that form submissions may have been accessed.",
+        "source": {
+          "label": "Minnesota Department of Revenue release, unauthorized access to public website (Dec. 28, 2026)",
+          "url": "https://www.einpresswire.com/article/965345622/minnesota-department-of-revenue-discovers-unauthorized-access-to-public-website-taxpayer-information-potentially-accessed"
+        }
+      }
+    ]
+  },
+  {
+    "id": "washoe-county-nevada-cybersecurity-incident-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Washoe County, Nevada, says it contained a Christmas Eve cybersecurity incident",
+    "evidence": "County statement · Unauthorized activity",
+    "happened": "Washoe County said it identified a cybersecurity incident on Dec. 24, 2026, and remediated the unauthorized activity within two hours. It is working with the FBI, local law enforcement and cybersecurity professionals.",
+    "affected": "The county said it has identified no operational impacts to county services or public-facing systems.",
+    "confirmed": "The county confirmed the incident and an ongoing investigation.",
+    "unknown": "The county has not said whether any information was accessed or compromised, or who was responsible.",
+    "sources": [
+      {
+        "label": "Washoe County, Washoe County Responds to Cybersecurity Incident (Dec. 28, 2026)",
+        "url": "https://washoelife.washoecounty.gov/washoe-county/washoe-county-responds-to-cybersecurity-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Discovery",
+        "fact": "Washoe County identified the incident.",
+        "source": {
+          "label": "Washoe County, Washoe County Responds to Cybersecurity Incident (Dec. 28, 2026)",
+          "url": "https://washoelife.washoecounty.gov/washoe-county/washoe-county-responds-to-cybersecurity-incident/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "County statement",
+        "fact": "The county said the activity was contained and the investigation continues.",
+        "source": {
+          "label": "Washoe County, Washoe County Responds to Cybersecurity Incident (Dec. 28, 2026)",
+          "url": "https://washoelife.washoecounty.gov/washoe-county/washoe-county-responds-to-cybersecurity-incident/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "florida-student-financial-aid-website-breach-4-9-million-october-2026",
+    "date": "2026-10-29",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Florida says its student financial aid website breach may affect 4.9 million people",
+    "evidence": "State agency statement · Unauthorized access confirmed",
+    "happened": "The Florida Department of Education said on Oct. 29, 2026, that it became aware on Oct. 19 of unauthorized criminal access involving the Florida Student Financial Aid website. It said it stopped the activity, took the site offline and notified the Attorney General.",
+    "affected": "The department said as many as 4.9 million people may be affected. SecurityWeek reported that information which may have been accessed includes names, Social Security numbers, dates of birth, addresses, phone numbers and email addresses.",
+    "confirmed": "The department confirmed unauthorized access and said the compromised personal information included Social Security numbers. The incident is under criminal investigation.",
+    "unknown": "The department has not said how the access happened or who was responsible, and the count may change. DAL-X read its statements only through news outlets.",
+    "sources": [
+      {
+        "label": "CBS Miami, Hackers breached Florida's Department of Education financial aid website, officials confirm (Oct. 29, 2026)",
+        "url": "https://www.cbsnews.com/miami/news/florida-department-of-education-financial-aid-website-data-breach-october-2026/"
+      },
+      {
+        "label": "The Record, Florida warns that 4.9 million people had Social Security numbers leaked in financial aid site breach (Oct. 30, 2026)",
+        "url": "https://therecord.media/florida-warns-5-million-affected-financial-aid-site-breach"
+      },
+      {
+        "label": "SecurityWeek, Florida Student Aid Website Hack Puts Data of 4.9 Million People at Risk (Nov. 2, 2026)",
+        "url": "https://www.securityweek.com/florida-student-aid-website-hack-puts-data-of-4-9-million-people-at-risk/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-19",
+        "kind": "Discovery",
+        "fact": "The department became aware of the breach.",
+        "source": {
+          "label": "CBS Miami, Hackers breached Florida's Department of Education financial aid website, officials confirm (Oct. 29, 2026)",
+          "url": "https://www.cbsnews.com/miami/news/florida-department-of-education-financial-aid-website-data-breach-october-2026/"
+        }
+      },
+      {
+        "date": "2026-10-29",
+        "kind": "State statement",
+        "fact": "The department disclosed the breach and said up to 4.9 million people may be affected.",
+        "source": {
+          "label": "CBS Miami, Hackers breached Florida's Department of Education financial aid website, officials confirm (Oct. 29, 2026)",
+          "url": "https://www.cbsnews.com/miami/news/florida-department-of-education-financial-aid-website-data-breach-october-2026/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "defense-manpower-data-center-pentagon-personnel-records-breach-september-2026",
+    "date": "2026-09-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Pentagon personnel data breach exposed records of about 3 million people",
+    "evidence": "Federal official · Unauthorized access confirmed",
+    "happened": "A Pentagon official said unauthorized users had access to a Defense Manpower Data Center file-sharing system from October 2025 to July 2026, Federal News Network reported. A notice to an affected person said the vulnerability was discovered and patched on July 16, 2026.",
+    "affected": "The official put the number at nearly 2.8 million living people and 294,000 who have died. The information varies by person and includes names, Social Security numbers, dates of birth, contact information and military job information.",
+    "confirmed": "The official confirmed the breach and said credit monitoring is being offered.",
+    "unknown": "The Pentagon has not said who was responsible. The official said there is no indication the information has been misused.",
+    "sources": [
+      {
+        "label": "Federal News Network, More than 3 million people affected by military data breach (Sept. 28, 2026)",
+        "url": "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/"
+      },
+      {
+        "label": "SecurityWeek, Pentagon Personnel Agency Data Breach Impacts 3 Million People (Sept. 29, 2026)",
+        "url": "https://www.securityweek.com/pentagon-personnel-agency-data-breach-impacts-3-million-people/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-16",
+        "kind": "Discovery",
+        "fact": "The center discovered the file-sharing vulnerability.",
+        "source": {
+          "label": "Federal News Network, More than 3 million people affected by military data breach (Sept. 28, 2026)",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/"
+        }
+      },
+      {
+        "date": "2026-09-28",
+        "kind": "Official statement",
+        "fact": "A Pentagon official confirmed the number of people affected.",
+        "source": {
+          "label": "Federal News Network, More than 3 million people affected by military data breach (Sept. 28, 2026)",
+          "url": "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "expedia-group-third-party-data-platform-supply-chain-attack-november-2026",
+    "date": "2026-11-12",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Expedia says attackers reached its systems through a data platform vendor",
+    "evidence": "Company statement · Unauthorized access confirmed",
+    "happened": "Expedia Group said on Nov. 12, 2026, that attackers compromised a third-party data platform provider and used its trusted access to reach systems at multiple companies, including Expedia. It said it took action to contain the issue and began investigating with outside security experts.",
+    "affected": "The company said its platforms remain safe to use for travelers and partners. It has not said which customers or brands are affected.",
+    "confirmed": "Expedia confirmed access to its systems through the vendor.",
+    "unknown": "Expedia has not said what information was involved, how many people are affected or which vendor it was. DAL-X read its statement only through news outlets.",
+    "sources": [
+      {
+        "label": "Skift, Expedia Confirms Cyberattack Through Third-Party Vendor (Nov. 12, 2026)",
+        "url": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
+      },
+      {
+        "label": "Forbes Middle East, Russian Cyberattackers Hit Expedia (Nov. 13, 2026)",
+        "url": "https://forbesmiddleeast.com/lifestyle/travel-hospitality/russian-cyberattackers-hit-expedia-nearly-a-billion-traveler-records-exposed"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-12",
+        "kind": "Company statement",
+        "fact": "Expedia confirmed attackers reached its systems through a third-party data platform provider.",
+        "source": {
+          "label": "Skift, Expedia Confirms Cyberattack Through Third-Party Vendor (Nov. 12, 2026)",
+          "url": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
         }
       }
     ]
