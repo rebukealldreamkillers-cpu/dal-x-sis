@@ -23170,14 +23170,14 @@
   {
     "id": "halo-psa-itsm-hosted-service-offline-software-vulnerabilities-december-2026",
     "date": "2026-12-27",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Halo takes its hosted help desk software offline to fix critical security flaws",
-    "evidence": "Vendor status page · Security researcher findings · Precautionary shutdown · No breach found by vendor",
-    "happened": "Halo Service Solutions, maker of the HaloPSA and HaloITSM service desk software, took all hosted customer instances offline on Dec. 27, 2026, after an independent researcher published a working exploit. Halo said it patched the original flaw, confirmed some further critical flaws the researcher published and was preparing fixes for them.",
+    "title": "Halo restores its hosted help desk software after patching critical security flaws",
+    "evidence": "Vendor status page · Security researcher findings · Patched and restored · No breach found by vendor",
+    "happened": "Halo Service Solutions, maker of the HaloPSA and HaloITSM service desk software, took all hosted customer instances offline on Dec. 27, 2026, after an independent researcher published a working exploit. Halo said it patched the original flaw, confirmed some further critical flaws the researcher published and was preparing fixes for them. At 6:25 a.m. UTC on Dec. 28 (1:25 a.m. Eastern), Halo said it had patched all hosted instances and brought them back online. It said fixed files were available to customers who run the software themselves, and that it was still investigating and monitoring logs.",
     "affected": "Halo listed USA customers among the affected locations, along with other regions. The North Dakota University System said Halo had taken its work management system offline. Huntress said IT service providers and organizations that run HaloPSA on their own servers need to take action.",
-    "confirmed": "Halo confirmed the security flaws and the precautionary shutdown. It said its review of firewall logs showed no evidence of a breach.",
-    "unknown": "Halo's no-breach finding concerns its hosted service and does not cover servers that customers run themselves. Huntress said it had not observed exploitation as of Dec. 27. Service had not been restored at the time of the last update DAL-X read.",
+    "confirmed": "Halo confirmed the security flaws and the precautionary shutdown. It said its review of firewall logs showed no evidence of a breach. It later said hosted instances were patched and back online.",
+    "unknown": "Halo's no-breach finding concerns its hosted service and does not cover servers that customers run themselves. Huntress said it had not observed exploitation as of Dec. 27. Halo had not closed the incident at the time of the last update DAL-X read.",
     "sources": [
       {
         "label": "Halo Service Solutions status page, incident updates (Dec. 27 and 28, 2026, UTC)",
@@ -23190,6 +23190,10 @@
       {
         "label": "North Dakota University System status notice, HaloITSM Security Incident (Dec. 27, 2026)",
         "url": "https://status.ndus.edu/notices/uthu5ww8kn6cnayc-haloitsm-security-incident"
+      },
+      {
+        "label": "Halo Service Solutions status page, restoration update (Dec. 28, 2026, 6:25 a.m. UTC)",
+        "url": "https://status.haloservicesolutions.com/"
       }
     ],
     "timeline": [
@@ -23218,6 +23222,15 @@
         "source": {
           "label": "North Dakota University System status notice, HaloITSM Security Incident (Dec. 27, 2026)",
           "url": "https://status.ndus.edu/notices/uthu5ww8kn6cnayc-haloitsm-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Service restored",
+        "fact": "Halo said all hosted instances were patched and back online, and released fixed files for self-hosted customers.",
+        "source": {
+          "label": "Halo Service Solutions status page, restoration update (Dec. 28, 2026, 6:25 a.m. UTC)",
+          "url": "https://status.haloservicesolutions.com/"
         }
       }
     ]
