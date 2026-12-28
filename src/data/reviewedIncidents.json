@@ -19290,17 +19290,21 @@
   {
     "id": "university-of-arizona-cybersecurity-incident-systems-unavailable-december-2026",
     "date": "2026-12-26",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "University of Arizona takes email and other systems offline after a cybersecurity incident",
+    "title": "University of Arizona delays winter classes as systems stay offline after a cybersecurity incident",
     "evidence": "University notice · Cybersecurity incident · Access suspended",
-    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable.",
-    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable.",
+    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable. At 7:40 p.m. on Dec. 27, the university said winter session classes would be briefly delayed, with instructions to affected students and instructors to follow on Dec. 28. It said it had mobilized its Critical Incident Response Team and that the investigation was in its early stages.",
+    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable. Winter session classes will be briefly delayed.",
     "confirmed": "The university confirmed the incident and the access restriction. It asked people to report suspicious email or Duo prompts they did not start.",
     "unknown": "The university has not described the incident, said whether data was accessed, named who was responsible or given a restoration time.",
     "sources": [
       {
         "label": "University of Arizona Information Technology Services, Cybersecurity Incident Updates (Dec. 26, 2026)",
+        "url": "https://it.arizona.edu/incident"
+      },
+      {
+        "label": "University of Arizona, Cybersecurity Incident Updates (Dec. 27, 2026, 7:40 p.m.)",
         "url": "https://it.arizona.edu/incident"
       }
     ],
@@ -19329,6 +19333,15 @@
         "fact": "The university said enterprise systems, including UAWifi, continue to be unavailable.",
         "source": {
           "label": "University of Arizona Information Technology Services, Cybersecurity Incident Updates (Dec. 26, 2026)",
+          "url": "https://it.arizona.edu/incident"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Classes delayed",
+        "fact": "The university said winter session classes would be briefly delayed and that UAWiFi and university systems remained unavailable.",
+        "source": {
+          "label": "University of Arizona, Cybersecurity Incident Updates (Dec. 27, 2026, 7:40 p.m.)",
           "url": "https://it.arizona.edu/incident"
         }
       }
