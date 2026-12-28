@@ -18200,7 +18200,7 @@
     "topic": "national-cyber",
     "title": "Blackboard restores its learning platform for most customers and says some institutions' data may have been affected",
     "evidence": "Company-confirmed unauthorized access · Data at a limited number of institutions may be affected · Service restored except for directly affected customers",
-    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day. In an update dated 6:30 p.m. Eastern on Dec. 27, Blackboard said unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on. It said data at a limited number of institutions may have been impacted, that it had contacted all the institutions it believes were directly affected, and that no unauthorized data access occurred outside them. At 7 p.m. Eastern it said restoration had begun for most customers. At 8:35 a.m. Eastern on Dec. 28, Blackboard said all Blackboard LMS instances had been restored across all environments except for the small number of customers impacted by the security incident and notified. It asked institutions with single sign-on problems to follow its instructions for updating SAML settings.",
+    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day. In an update dated 6:30 p.m. Eastern on Dec. 27, Blackboard said unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on. It said data at a limited number of institutions may have been impacted, that it had contacted all the institutions it believes were directly affected, and that no unauthorized data access occurred outside them. At 7 p.m. Eastern it said restoration had begun for most customers. At 8:35 a.m. Eastern on Dec. 28, Blackboard said all Blackboard LMS instances had been restored across all environments except for the small number of customers impacted by the security incident and notified. It asked institutions with single sign-on problems to follow its instructions for updating SAML settings. On its outage page, Blackboard says the unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on, and CEO Matthew Pittinsky wrote that no unauthorized access to data occurred outside the institutions it believes were directly affected.",
     "affected": "Blackboard said data at a limited number of institutions may have been impacted and that it is working with them directly. It has not named them or given a count. All customers were affected by the outage. On Dec. 28 it said service had been restored except for the small number of customers impacted by the incident and notified.",
     "confirmed": "Blackboard confirmed unauthorized access to a limited number of customer environments, took the platform offline, rotated credentials it identified as potentially exposed and hired a forensics firm.",
     "unknown": "Blackboard has not said what information was involved, how many people it concerns or who was responsible. Third-party analysis is continuing. Blackboard has not said when the directly affected customers will be restored.",
@@ -18292,6 +18292,15 @@
         "source": {
           "label": "Blackboard status page, restoration begins (Dec. 27, 2026, 7:00 p.m. ET)",
           "url": "https://status.blackboard.com/"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company update",
+        "fact": "Blackboard attributed the unauthorized access to a single sign-on configuration issue.",
+        "source": {
+          "label": "Blackboard, LMS Outage Updates and letter from CEO Matthew Pittinsky (updated Dec. 27, 2026, 6:30 p.m. ET)",
+          "url": "https://www.blackboard.com/outage-updates"
         }
       },
       {
@@ -26629,6 +26638,90 @@
         "source": {
           "label": "KFOR, City of Shawnee experiences cybersecurity incident (Dec. 28, 2026)",
           "url": "https://kfor.com/news/local/city-of-shawnee-experiences-cybersecurity-incident/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "california-ets-student-data-copied-statewide-testing-contractor-october-2026",
+    "date": "2026-10-16",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "California students' data copied from testing contractor ETS, affecting millions",
+    "evidence": "State agency notice · Data copied",
+    "happened": "The California Department of Education says Educational Testing Service (ETS), its statewide testing contractor, identified unauthorized activity on Sept. 25, 2026, on a secure file transfer site used to exchange student assessment information. The investigation found that an unauthorized party used a compromised login to copy files at various times between May 22 and Sept. 18, 2026.",
+    "affected": "The department says information about California students was copied, including but not limited to all students enrolled in the three previous school years. It may include names, dates of birth, home addresses, schools, student identifiers, demographic details, disability and Section 504 status and assessment results. Social Security numbers, financial account information and passwords were not included. Reuters reported that more than 5.7 million students were enrolled in 2025-26.",
+    "confirmed": "The department confirmed that files containing student information were accessed and copied. It says ETS has not found evidence that the information was made public, and is offering identity protection to those affected.",
+    "unknown": "The department's notice does not give a total number of people affected or say who was responsible.",
+    "sources": [
+      {
+        "label": "California Department of Education, Educational Testing Service (ETS) Incident",
+        "url": "https://www.cde.ca.gov/nr/in/ets-incident.asp"
+      },
+      {
+        "label": "Irvine Unified School District, Statewide Data Breach Notification (Oct. 16, 2026)",
+        "url": "https://iusd.org/article/statewide-data-breach-notification-originally-shared-oct-16"
+      },
+      {
+        "label": "Reuters via Investing.com, Hacker gets data on millions of California students (Oct. 16, 2026)",
+        "url": "https://www.investing.com/news/world-news/hacker-gets-data-on-millions-of-california-students-state-education-department-says-4955148"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-25",
+        "kind": "Discovery",
+        "fact": "ETS identified unauthorized activity on its file transfer site.",
+        "source": {
+          "label": "California Department of Education, Educational Testing Service (ETS) Incident",
+          "url": "https://www.cde.ca.gov/nr/in/ets-incident.asp"
+        }
+      },
+      {
+        "date": "2026-10-16",
+        "kind": "State notice",
+        "fact": "The California Department of Education told districts, and ETS began notifying students and families.",
+        "source": {
+          "label": "Irvine Unified School District, Statewide Data Breach Notification (Oct. 16, 2026)",
+          "url": "https://iusd.org/article/statewide-data-breach-notification-originally-shared-oct-16"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cass-information-systems-touchpoint-church-software-unauthorized-access-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Cass says data on church congregants and donors was taken from its TouchPoint platform",
+    "evidence": "SEC filing · Data obtained",
+    "happened": "Cass Information Systems said in an SEC filing that on Dec. 21, 2026, it identified unauthorized access to a software platform used by customers of its TouchPoint church management software division. It said it has not identified any ransomware or encryption.",
+    "affected": "Cass believes the unauthorized party accessed and obtained certain data, including information of some congregants and donors of its church customers, and initiated a limited number of unauthorized payment transactions. It said the amount was not material and all identified transactions have been voided.",
+    "confirmed": "Cass reported the incident to the SEC and notified its banking regulators. It has not identified evidence that its corporate systems or Cass Commercial Bank's systems were accessed.",
+    "unknown": "Cass says the full source, scope, nature and impact are not yet known. The filing gives no count of churches or people affected.",
+    "sources": [
+      {
+        "label": "SEC, Cass Information Systems Form 8-K (filed Dec. 28, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "kind": "Discovery",
+        "fact": "Cass identified the incident.",
+        "source": {
+          "label": "SEC, Cass Information Systems Form 8-K (filed Dec. 28, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "SEC filing",
+        "fact": "Cass reported that data was obtained and some unauthorized payments were started and voided.",
+        "source": {
+          "label": "SEC, Cass Information Systems Form 8-K (filed Dec. 28, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm"
         }
       }
     ]
