@@ -7433,12 +7433,12 @@
   {
     "id": "wyoming-state-web-servers-unauthorized-activity-taken-offline-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Wyoming takes state web servers offline after detecting unauthorized activity",
-    "evidence": "State-reported unauthorized activity · Disruption to state websites · No indication personal information was taken",
-    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice.",
-    "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it. On Dec. 22, WyoFile reported that, according to a Monday release, several Department of Environmental Quality applications and services were unavailable or limited, including reporting portals and data systems for spills, air quality, water quality and waste.",
+    "title": "Wyoming declares a state of emergency after repeated cyberattacks on state systems",
+    "evidence": "State-declared emergency · Repeated attacks on state servers · State websites disrupted",
+    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice. On Dec. 28, Gov. Gordon signed Executive Order 2026-0013 declaring a state of emergency, so the state's technology department can use all available resources, including the National Guard. Cowboy State Daily reported that the order describes a Dec. 9 mass exploitation event affecting state servers, further attacks on Dec. 20 and 25, and a Dec. 8 incident at the state's payroll and financial system vendor, CGI, which took systems offline.",
+    "affected": "The release said some state websites, including the Governor's website and several Secretary of State online services, are temporarily unavailable. It said many other state websites and services remain available, but that additional state agency websites may be taken down as a precaution through the day and night. DAL-X read the release as published in full by County 10; the Governor's website returned a server error when DAL-X tried to open it. On Dec. 22, WyoFile reported that, according to a Monday release, several Department of Environmental Quality applications and services were unavailable or limited, including reporting portals and data systems for spills, air quality, water quality and waste. Cowboy State Daily reported that several state websites, including the Secretary of State's, were still down on Dec. 28.",
     "confirmed": "The state confirmed unauthorized activity on state web servers and the precautionary shutdown. It said state teams are working around the clock with security partners to investigate and restore services safely, and that at this time there is no indication that personal information was taken.",
     "unknown": "Wyoming has not said how the activity began, who is responsible, how many servers or agencies are affected, whether the activity is linked to the attacks on other states' systems this month, or when services will return. The investigation is ongoing and the state said it will share updates as services return.",
     "sources": [
@@ -7461,6 +7461,14 @@
       {
         "label": "Wyoming Secretary of State website (returned a temporarily unavailable notice when DAL-X checked Dec. 27, 2026)",
         "url": "https://sos.wyo.gov/"
+      },
+      {
+        "label": "Office of Governor Mark Gordon, Governor Gordon Announces State of Emergency Designation Following Cyber Attacks (Dec. 28, 2026), as posted on Forth",
+        "url": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr"
+      },
+      {
+        "label": "Cowboy State Daily, Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call (Dec. 28, 2026)",
+        "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
       }
     ],
     "timeline": [
@@ -7507,6 +7515,24 @@
         "source": {
           "label": "Wyoming Secretary of State website (returned a temporarily unavailable notice when DAL-X checked Dec. 27, 2026)",
           "url": "https://sos.wyo.gov/"
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "Incident",
+        "fact": "Cowboy State Daily reported that the emergency order describes a further attack on this date.",
+        "source": {
+          "label": "Cowboy State Daily, Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call (Dec. 28, 2026)",
+          "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "State action",
+        "fact": "Gov. Gordon declared a state of emergency over the recent cyberattacks.",
+        "source": {
+          "label": "Office of Governor Mark Gordon, Governor Gordon Announces State of Emergency Designation Following Cyber Attacks (Dec. 28, 2026), as posted on Forth",
+          "url": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr"
         }
       }
     ]
@@ -24625,6 +24651,755 @@
         "source": {
           "label": "Valley Family Health Care notice, sample filed with the California Attorney General",
           "url": "https://oag.ca.gov/system/files/Valley%20Family%20Health%20Care%2C%20Inc.%20-%20Consumer%20Notification%20Letter.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hitec-group-usa-online-store-customer-data-accessed-september-2026",
+    "date": "2026-10-27",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Hitec Group says customer data in its online store was accessed through a third-party application",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access · Customer data",
+    "happened": "Hitec Group USA said it became aware on Sept. 19, 2026, that an unauthorized person gained access to data in its online store through a third-party application. The activity appears to have run from Sept. 13 to Sept. 17.",
+    "affected": "The company said names, email addresses, shipping and billing addresses, phone numbers and order history were accessed.",
+    "confirmed": "The company said the application was disabled and harmful code and unauthorized website content were removed.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Hitec Group USA notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20v1-L01.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-13",
+        "kind": "Incident",
+        "fact": "The unauthorized activity appears to have begun.",
+        "source": {
+          "label": "Hitec Group USA notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20v1-L01.pdf"
+        }
+      },
+      {
+        "date": "2026-09-19",
+        "kind": "Detection",
+        "fact": "Hitec became aware of the access.",
+        "source": {
+          "label": "Hitec Group USA notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20v1-L01.pdf"
+        }
+      },
+      {
+        "date": "2026-10-27",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Hitec Group USA notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach%20v1-L01.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "indico-data-solutions-online-repositories-customer-information-may-2026",
+    "date": "2026-10-27",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Indico says an incident may have involved access to repositories holding customer information",
+    "evidence": "Company notice filed with California Attorney General · Possible access · Repositories",
+    "happened": "Indico Data Solutions said it determined on May 7, 2026, that it had a cybersecurity incident which may have involved unauthorized access to online repositories containing customer information.",
+    "affected": "Indico said notified people's information was present in documents in the repositories and may have included names and test data.",
+    "confirmed": "The company said it rotated access credentials, added monitoring and tightened access controls.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Indico Data Solutions notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Adult%20CM.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-07",
+        "kind": "Detection",
+        "fact": "Indico determined it had a cybersecurity incident.",
+        "source": {
+          "label": "Indico Data Solutions notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Adult%20CM.pdf"
+        }
+      },
+      {
+        "date": "2026-10-27",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Indico Data Solutions notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Adult%20CM.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alma-family-services-network-possible-unauthorized-access-july-2026",
+    "date": "2026-10-19",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Alma Family Services says it could not rule out access to information on its servers",
+    "evidence": "Company notice filed with California Attorney General · Possible access · Notification as a precaution",
+    "happened": "Alma Family Services said it became aware on July 10, 2026, of possible unauthorized access to its computer network, and engaged cybersecurity experts.",
+    "affected": "Alma said its investigation could not determine whether anyone accessed specific material, and it notified people whose information was on the affected servers as a precaution.",
+    "confirmed": "The organization said it secured its systems and contained the incident.",
+    "unknown": "The organization's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Alma Family Services notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Sample%20Notice%20Letters_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-10",
+        "kind": "Detection",
+        "fact": "Alma became aware of possible unauthorized access.",
+        "source": {
+          "label": "Alma Family Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Sample%20Notice%20Letters_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-19",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Alma Family Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Sample%20Notice%20Letters_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "harman-fitness-network-unauthorized-access-social-security-numbers-september-2025",
+    "date": "2026-10-05",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Harman Fitness says a 2025 network intrusion involved Social Security and bank account numbers",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access · Social Security numbers",
+    "happened": "Harman Fitness said that on Sept. 4, 2025, it experienced a data security incident involving unauthorized access to its network.",
+    "affected": "The company said the impacted information included names and, if provided, Social Security, driver's license and passport numbers, health and financial information and bank account and routing numbers.",
+    "confirmed": "The company said no financial or banking passwords were involved. It said it is not aware of reports of identity theft as a direct result.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Harman Fitness notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/DBM-6073_HARMAN_L01_SAS_V2.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-04",
+        "kind": "Incident",
+        "fact": "Harman experienced unauthorized access to its network.",
+        "source": {
+          "label": "Harman Fitness notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/DBM-6073_HARMAN_L01_SAS_V2.pdf"
+        }
+      },
+      {
+        "date": "2026-10-05",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Harman Fitness notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/DBM-6073_HARMAN_L01_SAS_V2.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "foster-city-ca-city-systems-accessed-files-february-march-2026",
+    "date": "2026-10-15",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Foster City says an outsider accessed city systems and may have viewed or taken files",
+    "evidence": "Company notice filed with California Attorney General · Possible file access · City government",
+    "happened": "The City of Foster City, California, said it identified suspicious activity in its network earlier in 2026. Its investigation determined an unauthorized third party accessed certain city systems and may have viewed or acquired files between Feb. 28 and March 25.",
+    "affected": "The city reviewed the files potentially involved and is notifying people. The details differ by person.",
+    "confirmed": "The city said it secured its systems, notified law enforcement and engaged a forensic security firm.",
+    "unknown": "The city has not confirmed that files were taken, given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "City of Foster City notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/ELN-28528%20Foster%20City%20-%20Adult%2012%20months%20CM.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-02-28",
+        "kind": "Incident",
+        "fact": "The period of possible access to files began.",
+        "source": {
+          "label": "City of Foster City notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/ELN-28528%20Foster%20City%20-%20Adult%2012%20months%20CM.pdf"
+        }
+      },
+      {
+        "date": "2026-03-25",
+        "kind": "Incident",
+        "fact": "The period ended.",
+        "source": {
+          "label": "City of Foster City notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/ELN-28528%20Foster%20City%20-%20Adult%2012%20months%20CM.pdf"
+        }
+      },
+      {
+        "date": "2026-10-15",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "City of Foster City notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/ELN-28528%20Foster%20City%20-%20Adult%2012%20months%20CM.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lexitas-deposition-files-accessible-online-server-configuration-error",
+    "date": "2026-10-22",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Lexitas says a server error left deposition files open on the internet for years",
+    "evidence": "Company notice filed with California Attorney General · Configuration error · Files exposed",
+    "happened": "Lexitas, which provides court reporting and litigation support, said it learned from a customer on May 29, 2026, that a web server configuration error had made certain files accessible over the internet without a login. It said the error occurred in or around September 2019.",
+    "affected": "The company said the files were mainly deposition transcripts, exhibits and other legal documents containing personal information.",
+    "confirmed": "Lexitas said it restricted access within hours of learning of the error and found no sign of malware or an ongoing intruder.",
+    "unknown": "Lexitas said limited server logs mean it cannot determine whether a person's information was viewed, copied or downloaded. It has not given a number of people affected.",
+    "sources": [
+      {
+        "label": "Lexitas Deposition Solutions notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Deposition%20Solutions%20LLC%20-%20Breach%20Notification%20Letter%20%28Adult%29%20-%20Final%20Proof.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2019-09-01",
+        "kind": "Incident",
+        "fact": "The configuration error occurred in or around September 2019.",
+        "source": {
+          "label": "Lexitas Deposition Solutions notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Deposition%20Solutions%20LLC%20-%20Breach%20Notification%20Letter%20%28Adult%29%20-%20Final%20Proof.pdf"
+        }
+      },
+      {
+        "date": "2026-05-29",
+        "kind": "Detection",
+        "fact": "A customer told Lexitas about the error.",
+        "source": {
+          "label": "Lexitas Deposition Solutions notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Deposition%20Solutions%20LLC%20-%20Breach%20Notification%20Letter%20%28Adult%29%20-%20Final%20Proof.pdf"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Lexitas Deposition Solutions notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Deposition%20Solutions%20LLC%20-%20Breach%20Notification%20Letter%20%28Adult%29%20-%20Final%20Proof.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tulare-joint-union-high-school-district-files-copied-august-2026",
+    "date": "2026-10-13",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Tulare high school district says an unknown actor copied files from its network",
+    "evidence": "Company notice filed with California Attorney General · Files copied · School district",
+    "happened": "Tulare Joint Union High School District in California said it identified unauthorized activity in its network on Aug. 28, 2026. On Aug. 30 it determined that certain files and folders were copied or downloaded by an unknown actor.",
+    "affected": "The district completed its review on Sept. 18 and said the information involved may include names and other details that differ by person.",
+    "confirmed": "The district said it isolated and secured its network, engaged specialists and added safeguards.",
+    "unknown": "The district has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Tulare Joint Union High School District notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Tulare%20Sample%20Notice_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-28",
+        "kind": "Detection",
+        "fact": "The district identified unauthorized activity.",
+        "source": {
+          "label": "Tulare Joint Union High School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Tulare%20Sample%20Notice_0.pdf"
+        }
+      },
+      {
+        "date": "2026-08-30",
+        "kind": "Investigation",
+        "fact": "The district determined files were copied or downloaded.",
+        "source": {
+          "label": "Tulare Joint Union High School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Tulare%20Sample%20Notice_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-13",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Tulare Joint Union High School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Tulare%20Sample%20Notice_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "alisal-union-school-district-network-information-accessed-june-2026",
+    "date": "2026-10-07",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Alisal school district says information may have been accessed or downloaded from its network",
+    "evidence": "Company notice filed with California Attorney General · Possible access · School district",
+    "happened": "Alisal Union School District in California said it identified unusual network activity on about June 22, 2026. Its investigation determined certain information may have been accessed or downloaded without authorization on about June 19.",
+    "affected": "The district said the information identified for notified people included names and other details that differ by person.",
+    "confirmed": "The district said backups let it restore operations quickly and that it engaged outside specialists.",
+    "unknown": "The district has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Alisal Union School District notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Alisal%20Exhibit%20A.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-06-19",
+        "kind": "Incident",
+        "fact": "Information may have been accessed or downloaded.",
+        "source": {
+          "label": "Alisal Union School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Alisal%20Exhibit%20A.pdf"
+        }
+      },
+      {
+        "date": "2026-06-22",
+        "kind": "Detection",
+        "fact": "The district identified unusual activity.",
+        "source": {
+          "label": "Alisal Union School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Alisal%20Exhibit%20A.pdf"
+        }
+      },
+      {
+        "date": "2026-10-07",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Alisal Union School District notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Alisal%20Exhibit%20A.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mercadien-cpa-firm-files-obtained-social-security-numbers-2025",
+    "date": "2026-11-25",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Accounting firm Mercadien says an intruder obtained files with Social Security and account numbers",
+    "evidence": "Company notice filed with California Attorney General · Files obtained · Social Security numbers",
+    "happened": "Mercadien, an accounting firm, said it discovered a data security incident on Nov. 7, 2025. It determined that between Sept. 17 and Oct. 9, 2025, an unauthorized actor obtained certain files from its network.",
+    "affected": "The firm said it determined on Oct. 29, 2026, that the files contained names, Social Security numbers and financial account numbers of notified people, who were connected to a bank it formerly served.",
+    "confirmed": "The firm said it took steps to contain the incident and investigated.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Mercadien notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/WSFS%20%28Mercadien%29%20Adult%20CA%20CM%20%28SSN%2C%20Acct%29.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-17",
+        "kind": "Incident",
+        "fact": "The period in which files were obtained began.",
+        "source": {
+          "label": "Mercadien notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/WSFS%20%28Mercadien%29%20Adult%20CA%20CM%20%28SSN%2C%20Acct%29.pdf"
+        }
+      },
+      {
+        "date": "2025-11-07",
+        "kind": "Detection",
+        "fact": "Mercadien discovered the incident.",
+        "source": {
+          "label": "Mercadien notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/WSFS%20%28Mercadien%29%20Adult%20CA%20CM%20%28SSN%2C%20Acct%29.pdf"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Mercadien notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/WSFS%20%28Mercadien%29%20Adult%20CA%20CM%20%28SSN%2C%20Acct%29.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bangkok-bank-new-york-branch-mercadien-incident-personal-information",
+    "date": "2026-11-03",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Bangkok Bank's New York branch says customer information was involved in an accounting firm incident",
+    "evidence": "Company notice filed with California Attorney General · Vendor incident · Social Security numbers",
+    "happened": "The New York branch of Bangkok Bank said it was informed on Aug. 12, 2026, that customer information may have been included in a data security incident at Mercadien, an accounting firm.",
+    "affected": "The notice says Mercadien found personal information in files accessed by an unauthorized third party, and that names, addresses, dates of birth and Social Security numbers could have been compromised.",
+    "confirmed": "The notice says there is no evidence so far that personal information has been misused.",
+    "unknown": "The notice does not give a number of customers affected.",
+    "sources": [
+      {
+        "label": "Bangkok Bank New York notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Bangkok%20Bank%20Data%20Security%20Incident%20Notification%20Letter%20-%20FINAL.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-12",
+        "kind": "Notification",
+        "fact": "The branch was informed of the incident.",
+        "source": {
+          "label": "Bangkok Bank New York notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Bangkok%20Bank%20Data%20Security%20Incident%20Notification%20Letter%20-%20FINAL.pdf"
+        }
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Bangkok Bank New York notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Bangkok%20Bank%20Data%20Security%20Incident%20Notification%20Letter%20-%20FINAL.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plant-construction-company-files-downloaded-social-security-numbers-september-october-2026",
+    "date": "2026-11-13",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Plant Construction says files containing Social Security numbers were involved in a download incident",
+    "evidence": "Company notice filed with California Attorney General · Files downloaded · Social Security numbers",
+    "happened": "Plant Construction Company said it was alerted on Oct. 14, 2026, to potential unauthorized access to files. It determined that between Sept. 8 and Oct. 15, an unauthorized actor accessed certain systems and downloaded certain files.",
+    "affected": "The company said information potentially affected included names and Social Security numbers.",
+    "confirmed": "The company said it has no evidence of identity theft or fraud connected to the incident.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Plant Construction Company notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Plant%20Construction%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-08",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Plant Construction Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Plant%20Construction%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-14",
+        "kind": "Detection",
+        "fact": "The company was alerted.",
+        "source": {
+          "label": "Plant Construction Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Plant%20Construction%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Plant Construction Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Plant%20Construction%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "el-camino-health-microsoft-365-employee-accounts-documents-copied-august-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "El Camino Health says documents were copied from four employees' email and file accounts",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access · Documents copied",
+    "happened": "El Camino Health said it identified unusual activity in its Microsoft 365 system on Sept. 1, 2026. It found intermittent unauthorized access to four employees' accounts between Aug. 26 and Sept. 2, and that certain documents were copied or downloaded.",
+    "affected": "The health system said the documents may contain names, contact and demographic details, Social Security and driver's license numbers, dates of birth and medical information.",
+    "confirmed": "The health system said it secured the system, engaged forensic experts and notified law enforcement.",
+    "unknown": "The review of the documents was still continuing when the notice was written, and no number of people affected was given.",
+    "sources": [
+      {
+        "label": "El Camino Health notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/El%20Camino%20-%20California%20Notification.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-26",
+        "kind": "Incident",
+        "fact": "The intermittent unauthorized access began.",
+        "source": {
+          "label": "El Camino Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/El%20Camino%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-09-01",
+        "kind": "Detection",
+        "fact": "El Camino Health identified unusual activity.",
+        "source": {
+          "label": "El Camino Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/El%20Camino%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "El Camino Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/El%20Camino%20-%20California%20Notification.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nueva-school-network-files-copied-june-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Nueva School says files with personal information were accessed and copied",
+    "evidence": "Company notice filed with California Attorney General · Files copied · School",
+    "happened": "Nueva School said it became aware on June 21, 2026, of suspicious activity in part of its network. Its investigation determined that certain files were accessed and copied without authorization between June 13 and June 22.",
+    "affected": "The school said its review found notified people's names and other details were in the affected files.",
+    "confirmed": "The school said it secured its network and investigated with forensic specialists. It said it has no indication of identity theft or fraud.",
+    "unknown": "The school's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Nueva School notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-06-13",
+        "kind": "Incident",
+        "fact": "The unauthorized access and copying began.",
+        "source": {
+          "label": "Nueva School notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-06-21",
+        "kind": "Detection",
+        "fact": "The school became aware of suspicious activity.",
+        "source": {
+          "label": "Nueva School notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Nueva School notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/The%20Nueva%20School%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "central-ohio-primary-care-vishing-attack-patient-information-august-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Central Ohio Primary Care says a voice phishing attack gave a criminal access to patient files",
+    "evidence": "Company notice filed with California Attorney General · Voice phishing · Patient information",
+    "happened": "Central Ohio Primary Care said it discovered on Aug. 25, 2026, that a criminal had gained unauthorized access to certain files containing protected health information through a voice phishing attack.",
+    "affected": "The organization said information potentially exposed may include names, addresses, Social Security numbers, limited health data and financial information.",
+    "confirmed": "It said it engaged cybersecurity experts and is working with law enforcement on a criminal investigation. It said there is no evidence of misuse.",
+    "unknown": "The organization's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Central Ohio Primary Care notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Central%20Ohio%20Primary%20Care-%20HIPAA%20Breach%20Notification%20INDIVIDUAL%20TEMPLATE%20%28ADULT%29%20v2__Static_Proof_R3%20%281%29.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-25",
+        "kind": "Detection",
+        "fact": "The organization discovered the incident.",
+        "source": {
+          "label": "Central Ohio Primary Care notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Central%20Ohio%20Primary%20Care-%20HIPAA%20Breach%20Notification%20INDIVIDUAL%20TEMPLATE%20%28ADULT%29%20v2__Static_Proof_R3%20%281%29.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Central Ohio Primary Care notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Central%20Ohio%20Primary%20Care-%20HIPAA%20Breach%20Notification%20INDIVIDUAL%20TEMPLATE%20%28ADULT%29%20v2__Static_Proof_R3%20%281%29.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "inner-city-education-foundation-systems-intrusion-information-2024",
+    "date": "2026-10-16",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Inner City Education Foundation says information may have been taken in a 2024 intrusion",
+    "evidence": "Company notice filed with California Attorney General · Possible data theft · 2024 incident",
+    "happened": "Inner City Education Foundation said it became aware of suspicious network activity on Sept. 30, 2024. It determined that between Aug. 4 and Sept. 29, 2024, an unauthorized actor gained access to certain systems and may have taken certain information.",
+    "affected": "The foundation reviewed the information involved and is now notifying people.",
+    "confirmed": "The foundation said it investigated with third-party cybersecurity specialists.",
+    "unknown": "The foundation's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Inner City Education Foundation notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Inner%20City%20Education%20Foundation%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-08-04",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Inner City Education Foundation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Inner%20City%20Education%20Foundation%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2024-09-30",
+        "kind": "Detection",
+        "fact": "The foundation became aware of suspicious activity.",
+        "source": {
+          "label": "Inner City Education Foundation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Inner%20City%20Education%20Foundation%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-16",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Inner City Education Foundation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Inner%20City%20Education%20Foundation%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yphantides-law-corporation-network-files-acquired-april-2026",
+    "date": "2026-10-16",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Law firm of John G. Yphantides says an intruder took files from its network",
+    "evidence": "Company notice filed with California Attorney General · Files acquired · Law firm",
+    "happened": "The John G. Yphantides professional law corporation said it identified suspicious activity in its computer systems. It determined that between April 9 and April 13, 2026, an unauthorized actor gained access to its network and acquired certain files.",
+    "affected": "The firm said it determined on Sept. 14 that notified people's information was in the files. The details differ by person.",
+    "confirmed": "The firm said it secured its systems and investigated with forensic specialists.",
+    "unknown": "The firm's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Yphantides notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/John%20G.%20Yphantides%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-04-09",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Yphantides notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/John%20G.%20Yphantides%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-04-13",
+        "kind": "Incident",
+        "fact": "The access period ended.",
+        "source": {
+          "label": "Yphantides notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/John%20G.%20Yphantides%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-16",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Yphantides notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/John%20G.%20Yphantides%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rhode-island-judiciary-cyber-incident-widespread-outage-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Rhode Island courts report a widespread technology outage after a cyber incident",
+    "evidence": "Court statement · Systems unavailable · State police investigating",
+    "happened": "The Rhode Island Judiciary said on Dec. 28, 2026, that it was experiencing a widespread technology outage resulting from a cyber incident that occurred over the weekend. A spokesperson told Rhode Island Current the incident was identified on Sunday, Dec. 27.",
+    "affected": "WJAR reported that the judiciary's website, email, e-filing systems and public portal were inaccessible. People with immediate court business were asked to call the appropriate clerk's office.",
+    "confirmed": "The judiciary confirmed the incident and the outage. A spokesperson said the Rhode Island State Police are investigating.",
+    "unknown": "The judiciary has not said what kind of attack it was, whether personal information was involved or when systems will return.",
+    "sources": [
+      {
+        "label": "Rhode Island Current, RI courts website, emails down due to cyberattack (Dec. 28, 2026)",
+        "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
+      },
+      {
+        "label": "WJAR, Rhode Island Judiciary reports widespread technology outage from cyber incident (Dec. 28, 2026)",
+        "url": "https://turnto10.com/news/local/rhode-island-judiciary-reports-widespread-technology-outage-from-cyber-incident-weekend-clerks-office-december-28-2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "kind": "Detection",
+        "fact": "The cyber incident was identified.",
+        "source": {
+          "label": "Rhode Island Current, RI courts website, emails down due to cyberattack (Dec. 28, 2026)",
+          "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Court statement",
+        "fact": "The judiciary announced a widespread technology outage.",
+        "source": {
+          "label": "Rhode Island Current, RI courts website, emails down due to cyberattack (Dec. 28, 2026)",
+          "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
         }
       }
     ]
