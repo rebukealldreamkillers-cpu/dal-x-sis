@@ -17924,12 +17924,12 @@
     "date": "2026-12-26",
     "lastUpdated": "2026-12-27",
     "topic": "national-cyber",
-    "title": "Blackboard confirms unauthorized access and says it is preparing to restore its learning platform",
-    "evidence": "Company status page · Unauthorized access confirmed · Platform offline · Data impact not established",
-    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day.",
-    "affected": "Blackboard said a limited number of customers were directly affected and that it is communicating with them. Some other customers and partners must change their configuration before access returns. The company has not given a number. The platform had been offline about 35 hours as of 1:06 p.m. Eastern on Dec. 27.",
-    "confirmed": "Blackboard referred to unauthorized access, took the platform offline and said it is remediating vulnerabilities.",
-    "unknown": "The company has not said whether any personal information was accessed or taken, how access was gained or who was responsible. The restoration estimate is not a completed restoration.",
+    "title": "Blackboard says some institutions' data may have been affected and begins restoring its learning platform",
+    "evidence": "Company-confirmed unauthorized access · Data at a limited number of institutions may be affected · Restoration under way",
+    "happened": "Blackboard said on Dec. 26, 2026, that it was investigating a security incident affecting Blackboard LMS, the online learning platform used by schools and universities, and was taking it offline as a precaution. At 11:59 a.m. Eastern on Dec. 26, Blackboard said its investigation was ongoing, that it had made progress investigating and remediating the security issue, and that it would provide another update by 2 p.m. Eastern. At 4:24 p.m. Eastern the company said it was identifying impacted customers, which it believes to be an isolated subset of its LMS customers, and expected restoration to take at least 24 more hours. On Dec. 27 at 12:36 p.m. Eastern, Blackboard said it was still identifying impacted customers, which it believes are an isolated subset, and that the platform remained unavailable. At 1:06 p.m. Eastern on Dec. 27, Blackboard referred to unauthorized access and said taking the platform offline had let it limit the impact. It said it had completed the initial phase of its investigation, was near completing the fixes needed to begin restoration, and expected service to return for most customers over 24 to 36 hours once restoration begins later that day. In an update dated 6:30 p.m. Eastern on Dec. 27, Blackboard said unauthorized access reached a limited number of customer environments through a configuration issue in single sign-on. It said data at a limited number of institutions may have been impacted, that it had contacted all the institutions it believes were directly affected, and that no unauthorized data access occurred outside them. At 7 p.m. Eastern it said restoration had begun for most customers.",
+    "affected": "Blackboard said data at a limited number of institutions may have been impacted and that it is working with them directly. It has not named them or given a count. All customers were affected by the outage. Restoration was expected to take 24 to 36 hours, and some customers must change their configuration first.",
+    "confirmed": "Blackboard confirmed unauthorized access to a limited number of customer environments, took the platform offline, rotated credentials it identified as potentially exposed and hired a forensics firm.",
+    "unknown": "Blackboard has not said what information was involved, how many people it concerns or who was responsible. Third-party analysis is continuing. Restoration had begun but was not complete.",
     "sources": [
       {
         "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
@@ -17941,6 +17941,14 @@
       },
       {
         "label": "Blackboard status page, Blackboard LMS Service Interruption (Dec. 26, 2026, 4:24 p.m. ET update)",
+        "url": "https://status.blackboard.com/"
+      },
+      {
+        "label": "Blackboard, LMS Outage Updates and letter from CEO Matthew Pittinsky (updated Dec. 27, 2026, 6:30 p.m. ET)",
+        "url": "https://www.blackboard.com/outage-updates"
+      },
+      {
+        "label": "Blackboard status page, restoration begins (Dec. 27, 2026, 7:00 p.m. ET)",
         "url": "https://status.blackboard.com/"
       }
     ],
@@ -17988,6 +17996,24 @@
         "source": {
           "label": "Blackboard status page, LMS service interruption (Dec. 26, 2026)",
           "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company update",
+        "fact": "Blackboard said data at a limited number of institutions may have been impacted and that it had contacted those it believes were directly affected.",
+        "source": {
+          "label": "Blackboard, LMS Outage Updates and letter from CEO Matthew Pittinsky (updated Dec. 27, 2026, 6:30 p.m. ET)",
+          "url": "https://www.blackboard.com/outage-updates"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Restoration begins",
+        "fact": "At 7 p.m. Eastern Blackboard said it had begun restoring service for most customers.",
+        "source": {
+          "label": "Blackboard status page, restoration begins (Dec. 27, 2026, 7:00 p.m. ET)",
+          "url": "https://status.blackboard.com/"
         }
       }
     ]
