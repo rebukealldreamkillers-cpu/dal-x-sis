@@ -19448,17 +19448,21 @@
   {
     "id": "gem-recruiting-platform-offline-security-incident-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Gem takes its recruiting platform offline during a security incident",
-    "evidence": "Company status page · Security incident · Platform taken offline",
-    "happened": "Gem, a recruiting software platform used by employers, said on Dec. 24, 2026, that it was investigating a security incident affecting the platform. As a precaution it took Gem offline, ended all active sessions and revoked API and integration credentials.",
+    "title": "Gem restores its recruiting platform after taking it offline during a security incident",
+    "evidence": "Company status page · Security incident · Service restored",
+    "happened": "Gem, a recruiting software platform used by employers, said on Dec. 24, 2026, that it was investigating a security incident affecting the platform. As a precaution it took Gem offline, ended all active sessions and revoked API and integration credentials. On Dec. 28, Gem's status page marked the incident resolved and said the website was back online and service had been restored.",
     "affected": "The company said integrations with applicant tracking systems, Slack and other connected tools were interrupted.",
-    "confirmed": "Gem confirmed the security incident and the steps it took. It said it would contact affected customers directly. When DAL-X checked on Dec. 26, the status page showed no newer update.",
-    "unknown": "The company has not described the incident, said whether data was accessed, named who was responsible or given a restoration time.",
+    "confirmed": "Gem confirmed the security incident and the steps it took. It said it would contact affected customers directly.",
+    "unknown": "The company has not described the incident, said whether data was accessed or named who was responsible.",
     "sources": [
       {
         "label": "Gem status page, Security incident affecting Gem (Dec. 24, 2026)",
+        "url": "https://status.gem.com/"
+      },
+      {
+        "label": "Gem status page, Security incident affecting Gem (Dec. 28, 2026)",
         "url": "https://status.gem.com/"
       }
     ],
@@ -19469,6 +19473,15 @@
         "fact": "Gem said it was investigating a security incident and had taken the platform offline, ended sessions and revoked integration credentials.",
         "source": {
           "label": "Gem status page, Security incident affecting Gem (Dec. 24, 2026)",
+          "url": "https://status.gem.com/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company update",
+        "fact": "Gem said its website was back online and service had been restored.",
+        "source": {
+          "label": "Gem status page, Security incident affecting Gem (Dec. 28, 2026)",
           "url": "https://status.gem.com/"
         }
       }
@@ -23773,6 +23786,845 @@
         "source": {
           "label": "Dataiku, notice on unauthorized access to Dataiku Cloud, in Japanese (Dec. 24, 2026)",
           "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bausch-health-company-records-acquired-june-july-2026",
+    "date": "2026-11-25",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Bausch Health says names and contact details were taken from company records",
+    "evidence": "Company notice filed with California Attorney General · Data acquired",
+    "happened": "Bausch Health said it identified evidence on July 1, 2026, of unauthorized access to a limited number of company records. It identified June 24 to July 1 as the access period.",
+    "affected": "The company said a review completed on Oct. 28 found the incident resulted in the acquisition of names and contact information, along with other details that differ by person.",
+    "confirmed": "The company said it has no reason to believe the unauthorized person still has access and is cooperating with law enforcement.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Bausch Health Companies notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/INDIVIDUAL%20LTR%20SAMPLES%20ATTACHMENT.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-06-24",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Bausch Health Companies notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/INDIVIDUAL%20LTR%20SAMPLES%20ATTACHMENT.pdf"
+        }
+      },
+      {
+        "date": "2026-07-01",
+        "kind": "Detection",
+        "fact": "Bausch Health identified evidence of unauthorized access.",
+        "source": {
+          "label": "Bausch Health Companies notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/INDIVIDUAL%20LTR%20SAMPLES%20ATTACHMENT.pdf"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Bausch Health Companies notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/INDIVIDUAL%20LTR%20SAMPLES%20ATTACHMENT.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pmb-real-estate-network-intrusion-files-accessed-december-2025",
+    "date": "2026-11-19",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "PMB says files may have been accessed or taken from its computer systems",
+    "evidence": "Company notice filed with California Attorney General · Possible access or acquisition",
+    "happened": "PMB Real Estate Services said it detected irregular activity in its network on Feb. 3, 2026. Its investigation found an unauthorized actor gained access to certain systems between Dec. 27, 2025, and Jan. 13, 2026, and potentially accessed or acquired files.",
+    "affected": "PMB said information about notified people may have been affected. The details differ by person.",
+    "confirmed": "The company said it contained the incident, reported it to law enforcement and has no evidence of fraudulent use of the data.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "PMB Real Estate Services notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/PMB%20Real%20Estate%20Services%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-12-27",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "PMB Real Estate Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/PMB%20Real%20Estate%20Services%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-02-03",
+        "kind": "Detection",
+        "fact": "PMB detected irregular network activity.",
+        "source": {
+          "label": "PMB Real Estate Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/PMB%20Real%20Estate%20Services%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-11-19",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "PMB Real Estate Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/PMB%20Real%20Estate%20Services%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "icw-group-employee-social-engineering-documents-accessed-may-2026",
+    "date": "2026-11-05",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Insurer ICW Group says a social engineering attack gave an outsider access to documents",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access",
+    "happened": "ICW Group, a group of commercial insurance companies, said that on May 1, 2026, one employee was the target of a social engineering event that let an unknown third party gain unauthorized access to a limited set of documents. ICW said it became aware of the event on May 19.",
+    "affected": "ICW said it receives information from employees and claimants in the normal course of business. The information involved differs by person.",
+    "confirmed": "The company said it investigated with a forensic firm, notified law enforcement and has found no evidence the data was used for fraud.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "ICW Group Holdings notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Individual%20Notification%20-%20ICW%20-%20NOV%202026_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-01",
+        "kind": "Incident",
+        "fact": "An employee was targeted and documents were accessed.",
+        "source": {
+          "label": "ICW Group Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Individual%20Notification%20-%20ICW%20-%20NOV%202026_0.pdf"
+        }
+      },
+      {
+        "date": "2026-05-19",
+        "kind": "Detection",
+        "fact": "ICW became aware of the event.",
+        "source": {
+          "label": "ICW Group Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Individual%20Notification%20-%20ICW%20-%20NOV%202026_0.pdf"
+        }
+      },
+      {
+        "date": "2026-11-05",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "ICW Group Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Individual%20Notification%20-%20ICW%20-%20NOV%202026_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "altamed-employee-email-social-engineering-health-information-september-2026",
+    "date": "2026-11-08",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "AltaMed says health information may have been accessed through an employee email account",
+    "evidence": "Company notice filed with California Attorney General · Possible access · Social Security numbers",
+    "happened": "AltaMed Health Services said that on Sept. 9, 2026, it was targeted by a social engineering campaign that resulted in unauthorized access to an employee email account.",
+    "affected": "AltaMed said information that may have been accessed includes names, Social Security numbers, dates of birth and diagnoses.",
+    "confirmed": "The company said it secured its systems, engaged cybersecurity experts and added safeguards. It said it has no evidence of identity theft or fraud.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "AltaMed Health Services notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/AltaMed.Adult_.Patient.CM_.10.27.26%20Final_Redacted.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-09",
+        "kind": "Incident",
+        "fact": "The campaign led to unauthorized access to an employee email account.",
+        "source": {
+          "label": "AltaMed Health Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/AltaMed.Adult_.Patient.CM_.10.27.26%20Final_Redacted.pdf"
+        }
+      },
+      {
+        "date": "2026-11-08",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "AltaMed Health Services notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/AltaMed.Adult_.Patient.CM_.10.27.26%20Final_Redacted.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eureka-city-schools-ca-files-accessed-social-security-numbers-september-2026",
+    "date": "2026-11-06",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Eureka City Schools says accessed files included names and Social Security numbers",
+    "evidence": "Company notice filed with California Attorney General · Files accessed · Social Security numbers",
+    "happened": "Eureka City Schools in California said it identified unusual network activity on Sept. 25, 2026. Its investigation found certain files were accessed that day in a small part of its network, separate from where student data is stored.",
+    "affected": "The sample letter says the information identified for the recipient included name and Social Security number.",
+    "confirmed": "The district said it contained the activity, engaged third-party specialists and notified state regulators.",
+    "unknown": "The district has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Eureka City Schools notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/ECS%20-%20Individual%20notice%20letter%20-%20Exhibit%20A_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-25",
+        "kind": "Incident",
+        "fact": "The district identified unusual activity; files were accessed that day.",
+        "source": {
+          "label": "Eureka City Schools notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/ECS%20-%20Individual%20notice%20letter%20-%20Exhibit%20A_0.pdf"
+        }
+      },
+      {
+        "date": "2026-11-06",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Eureka City Schools notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/ECS%20-%20Individual%20notice%20letter%20-%20Exhibit%20A_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cotton-incorporated-cottonworks-database-export-exposed-passwords-2026",
+    "date": "2026-11-02",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Cotton Incorporated says a CottonWorks user database was exposed and downloaded",
+    "evidence": "Company notice filed with California Attorney General · Database exposed · Passwords",
+    "happened": "Cotton Incorporated said that while moving its CottonWorks.com website to a new host, a database export with user information was made public by mistake. It believes unknown parties downloaded it four times between Sept. 18 and Oct. 15, 2026.",
+    "affected": "The company said the export may have included names, email and physical addresses, employers or schools, biographical entries and CottonWorks passwords in plain text.",
+    "confirmed": "The company said it disabled access to the database and removed plain text passwords. It said it has no evidence the information has been used.",
+    "unknown": "The company has not given a number of users affected or said who downloaded the file.",
+    "sources": [
+      {
+        "label": "Cotton Incorporated notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Data%20Breach%20Notice_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-18",
+        "kind": "Incident",
+        "fact": "The first period of downloads began.",
+        "source": {
+          "label": "Cotton Incorporated notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Data%20Breach%20Notice_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-15",
+        "kind": "Incident",
+        "fact": "The period of downloads ended.",
+        "source": {
+          "label": "Cotton Incorporated notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Data%20Breach%20Notice_0.pdf"
+        }
+      },
+      {
+        "date": "2026-11-02",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Cotton Incorporated notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Data%20Breach%20Notice_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "baanx-us-crypto-life-card-user-accounts-accessed-september-october-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Baanx says outsiders accessed personal information of some Crypto Life card users",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access · Account data",
+    "happened": "Baanx US Corp said unknown parties accessed personal information tied to certain U.S. user accounts in its Crypto Life program between about Sept. 23 and 28, 2026, and on about Oct. 17, including through a service provider's access and an internal administrative system.",
+    "affected": "The company said the information may include names, dates of birth, addresses, contact details, transaction history, hashed passwords, encrypted login tokens and Social Security numbers.",
+    "confirmed": "The company said the access has been contained, passwords and two-factor authentication were reset and it found no evidence that customer funds were accessed.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Baanx US notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Baanx%20US%20Corp%20-%20Notification%20Letter.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-23",
+        "kind": "Incident",
+        "fact": "The first period of unauthorized access began.",
+        "source": {
+          "label": "Baanx US notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Baanx%20US%20Corp%20-%20Notification%20Letter.pdf"
+        }
+      },
+      {
+        "date": "2026-10-17",
+        "kind": "Incident",
+        "fact": "Further unauthorized access on about this date.",
+        "source": {
+          "label": "Baanx US notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Baanx%20US%20Corp%20-%20Notification%20Letter.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Baanx US notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Baanx%20US%20Corp%20-%20Notification%20Letter.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "photon-health-metabase-zero-day-data-acquired-august-2026",
+    "date": "2026-10-08",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Photon Health says data may have been taken through a flaw in a reporting tool",
+    "evidence": "Company notice filed with California Attorney General · Third-party software flaw · Possible acquisition",
+    "happened": "Photon Health said it learned on Aug. 21, 2026, that an unauthorized third party exploited a previously unknown flaw in Metabase, a third-party application it runs for analytics. It said certain data may have been acquired on Aug. 9 and 10.",
+    "affected": "The company said the information involved includes phone numbers and text messages that the recipient sent. It said Social Security numbers and financial information were not affected.",
+    "confirmed": "The company said it secured the application, engaged cybersecurity experts and has found no evidence of misuse.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Photon Health notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Photon_%20No%20CE%20Version2_Adult_Final%20%28003%29_Redacted.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-08-09",
+        "kind": "Incident",
+        "fact": "Data may have been acquired on Aug. 9 and 10.",
+        "source": {
+          "label": "Photon Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Photon_%20No%20CE%20Version2_Adult_Final%20%28003%29_Redacted.pdf"
+        }
+      },
+      {
+        "date": "2026-08-21",
+        "kind": "Detection",
+        "fact": "Photon Health learned of the exploitation.",
+        "source": {
+          "label": "Photon Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Photon_%20No%20CE%20Version2_Adult_Final%20%28003%29_Redacted.pdf"
+        }
+      },
+      {
+        "date": "2026-10-08",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Photon Health notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Photon_%20No%20CE%20Version2_Adult_Final%20%28003%29_Redacted.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "directed-trust-company-dropbox-sign-files-accessed-july-2026",
+    "date": "2026-10-27",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Directed Trust Company says an outsider accessed files in its e-signature platform",
+    "evidence": "Company notice filed with California Attorney General · Files accessed · E-signature platform",
+    "happened": "Directed Trust Company said it became aware on about July 7, 2026, of suspicious activity involving its electronic signature platform, Dropbox Sign. Its investigation found an unauthorized actor gained access to files containing personal information.",
+    "affected": "A review completed on Oct. 12 determined information about notified people may have been affected. The details differ by person.",
+    "confirmed": "The company said it secured the access and that its client portal and account logins were not affected. It said it has no evidence of fraudulent use.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "Directed Trust Company notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Directed%20Trust%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-07",
+        "kind": "Detection",
+        "fact": "The company became aware of suspicious activity.",
+        "source": {
+          "label": "Directed Trust Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Directed%20Trust%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-12",
+        "kind": "Investigation",
+        "fact": "The file review was completed.",
+        "source": {
+          "label": "Directed Trust Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Directed%20Trust%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-27",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Directed Trust Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Directed%20Trust%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bass-medical-group-network-suspicious-activity-health-information-september-2026",
+    "date": "2026-10-22",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "BASS Medical Group says billing and insurance information may have been accessed or taken",
+    "evidence": "Company notice filed with California Attorney General · Possible access or acquisition · Health information",
+    "happened": "BASS Medical Group in Walnut Creek, California, said it discovered suspicious activity in its network on about Sept. 4, 2026. On about Sept. 22, it determined certain personal or health information may have been accessed or acquired without authorization.",
+    "affected": "BASS said the information may include treatment codes or billing information and health insurance information.",
+    "confirmed": "BASS said it secured its network, engaged cybersecurity experts and notified the FBI, California's Attorney General and federal health regulators.",
+    "unknown": "BASS has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "BASS Medical Group notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/BASS%20-%20Preliminary%20Regulatory%20Notice%20Letter%20-%20CA_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-04",
+        "kind": "Detection",
+        "fact": "BASS discovered suspicious activity.",
+        "source": {
+          "label": "BASS Medical Group notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/BASS%20-%20Preliminary%20Regulatory%20Notice%20Letter%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-09-22",
+        "kind": "Investigation",
+        "fact": "BASS determined information may have been accessed or acquired.",
+        "source": {
+          "label": "BASS Medical Group notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/BASS%20-%20Preliminary%20Regulatory%20Notice%20Letter%20-%20CA_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Company notice",
+        "fact": "BASS posted its notice.",
+        "source": {
+          "label": "BASS Medical Group notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/BASS%20-%20Preliminary%20Regulatory%20Notice%20Letter%20-%20CA_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "toyo-tire-holdings-americas-files-copied-january-february-2026",
+    "date": "2026-10-20",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Toyo Tire's Americas company says copies of files were taken from its network",
+    "evidence": "Company notice filed with California Attorney General · Files taken",
+    "happened": "Toyo Tire Holdings of Americas said it identified unusual activity in its network. Its investigation found unauthorized access between Jan. 6 and Feb. 4, 2026, and that copies of certain files were taken.",
+    "affected": "The company said it determined on Sept. 22 that the files taken contained the names of notified people, along with other details that differ by person.",
+    "confirmed": "The company said it secured its network, engaged a cybersecurity firm and took additional security steps.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Toyo Tire Holdings of Americas notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Toyo_CA%20App%20%26%20Sample_0.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-06",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Toyo Tire Holdings of Americas notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Toyo_CA%20App%20%26%20Sample_0.pdf"
+        }
+      },
+      {
+        "date": "2026-02-04",
+        "kind": "Incident",
+        "fact": "The access period ended.",
+        "source": {
+          "label": "Toyo Tire Holdings of Americas notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Toyo_CA%20App%20%26%20Sample_0.pdf"
+        }
+      },
+      {
+        "date": "2026-10-20",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Toyo Tire Holdings of Americas notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Toyo_CA%20App%20%26%20Sample_0.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "covered-california-agent-spreadsheets-accessed-phishing-may-2026",
+    "date": "2026-10-16",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Covered California says a phishing scheme exposed information about its insurance agents",
+    "evidence": "Company notice filed with California Attorney General · Phishing · Agent records",
+    "happened": "Covered California, the state's health insurance marketplace, said an unauthorized person used a phishing scheme to gain access to information about agents.",
+    "affected": "The notice says agent spreadsheets that were accessed included names, agency names, license numbers, federal tax or Social Security numbers and roles.",
+    "confirmed": "Covered California said it is strengthening its procedures and reviewing the scope of the incident.",
+    "unknown": "The notice does not give a number of agents affected or say who was responsible. It does not describe consumer records as involved.",
+    "sources": [
+      {
+        "label": "Covered California notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Agent%20Breach%20Letter%20Template_APPROVED.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-13",
+        "kind": "Incident",
+        "fact": "Date of breach listed with the California Attorney General.",
+        "source": {
+          "label": "Covered California notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Agent%20Breach%20Letter%20Template_APPROVED.pdf"
+        }
+      },
+      {
+        "date": "2026-10-16",
+        "kind": "Company notice",
+        "fact": "The sample notice was posted by the California Attorney General.",
+        "source": {
+          "label": "Covered California notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Agent%20Breach%20Letter%20Template_APPROVED.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "telecare-digital-environment-unusual-activity-personal-information-january-2026",
+    "date": "2026-10-22",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Telecare says personal information was in data affected by a January incident",
+    "evidence": "Company notice filed with California Attorney General · Personal information in affected data",
+    "happened": "Telecare said it discovered unusual activity in its digital environment on about Jan. 25, 2026, and investigated with outside cybersecurity specialists.",
+    "affected": "Telecare said a review completed on Sept. 4 determined that notified people's personal information was present in the affected data set. The details differ by person.",
+    "confirmed": "The company said it confirmed the security of its network and is offering identity protection services. It said it has no evidence of misuse.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Telecare notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Notice%20Letter%20-%20Patients%20-%20All%20Other%20Entities%20v2%28185716471.1%29.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-25",
+        "kind": "Detection",
+        "fact": "Telecare discovered unusual activity.",
+        "source": {
+          "label": "Telecare notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20Letter%20-%20Patients%20-%20All%20Other%20Entities%20v2%28185716471.1%29.pdf"
+        }
+      },
+      {
+        "date": "2026-09-04",
+        "kind": "Investigation",
+        "fact": "The data review was completed.",
+        "source": {
+          "label": "Telecare notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20Letter%20-%20Patients%20-%20All%20Other%20Entities%20v2%28185716471.1%29.pdf"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Telecare notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notice%20Letter%20-%20Patients%20-%20All%20Other%20Entities%20v2%28185716471.1%29.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nch-corporation-network-files-copied-social-security-numbers-january-february-2026",
+    "date": "2026-10-30",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "NCH Corporation says an intruder took copies of files with Social Security and ID numbers",
+    "evidence": "Company notice filed with California Attorney General · Files taken · Social Security numbers",
+    "happened": "NCH Corporation said it became aware on March 9, 2026, that an unauthorized actor may have taken files from its network. It found unauthorized activity between Jan. 21 and Feb. 25, during which the actor obtained copies of certain files.",
+    "affected": "The company said the files included names, Social Security and taxpayer numbers and driver's license or state ID numbers, and may have included passport, financial account, payment card, medical or insurance information.",
+    "confirmed": "The company said it contained the incident, engaged cybersecurity professionals and notified law enforcement.",
+    "unknown": "The company has not given a number of people affected or said who was responsible.",
+    "sources": [
+      {
+        "label": "NCH Corporation notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/NCH%20-%20California%20Notification.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-01-21",
+        "kind": "Incident",
+        "fact": "The unauthorized activity began.",
+        "source": {
+          "label": "NCH Corporation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/NCH%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-03-09",
+        "kind": "Detection",
+        "fact": "NCH became aware files may have been taken.",
+        "source": {
+          "label": "NCH Corporation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/NCH%20-%20California%20Notification.pdf"
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "NCH Corporation notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/NCH%20-%20California%20Notification.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "apollo-management-social-engineering-cloud-platforms-access-july-2026",
+    "date": "2026-10-23",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Apollo says a social engineering attack led to access to some of its cloud platforms",
+    "evidence": "Company notice filed with California Attorney General · Unauthorized access · Cloud platforms",
+    "happened": "Apollo, a financial services firm, said it experienced a social engineering incident and that there was unauthorized access to certain cloud platforms between July 6 and July 10, 2026.",
+    "affected": "Apollo said it learned on Aug. 12 that information potentially affected included names and other details that differ by person.",
+    "confirmed": "The company said it notified law enforcement, engaged forensic experts and strengthened security. It said it has no evidence the information was publicly posted or used for fraud.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Apollo Management Holdings notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/L01%20CA%20Notice.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-06",
+        "kind": "Incident",
+        "fact": "The unauthorized access began.",
+        "source": {
+          "label": "Apollo Management Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/L01%20CA%20Notice.pdf"
+        }
+      },
+      {
+        "date": "2026-07-10",
+        "kind": "Incident",
+        "fact": "The access period ended.",
+        "source": {
+          "label": "Apollo Management Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/L01%20CA%20Notice.pdf"
+        }
+      },
+      {
+        "date": "2026-10-23",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Apollo Management Holdings notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/L01%20CA%20Notice.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fragomen-single-account-social-engineering-files-copied-may-2026",
+    "date": "2026-10-02",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Immigration law firm Fragomen says an intruder copied files containing personal information",
+    "evidence": "Company notice filed with California Attorney General · Files copied · Law firm",
+    "happened": "Fragomen, an immigration law firm, said it learned on May 5, 2026, that an unauthorized third party gained remote access to a single user account as part of a social engineering campaign. Its investigation found the party accessed and copied a subset of files.",
+    "affected": "The firm said its review determined notified people's information was in the files. The details differ by person.",
+    "confirmed": "The firm said it contained the incident, engaged cybersecurity experts and notified law enforcement.",
+    "unknown": "The firm's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Fragomen Del Rey Bernsen Loewy notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Fragomen_Sample%20US%20Notice%20Letter.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-05",
+        "kind": "Detection",
+        "fact": "Fragomen learned of the unauthorized remote access.",
+        "source": {
+          "label": "Fragomen Del Rey Bernsen Loewy notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Fragomen_Sample%20US%20Notice%20Letter.pdf"
+        }
+      },
+      {
+        "date": "2026-10-02",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Fragomen Del Rey Bernsen Loewy notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Fragomen_Sample%20US%20Notice%20Letter.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lincoln-property-company-files-accessed-march-2026",
+    "date": "2026-10-01",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Lincoln Property Company says an unauthorized party accessed files with personal information",
+    "evidence": "Company notice filed with California Attorney General · Files accessed",
+    "happened": "Lincoln Property Company said it became aware of a cybersecurity incident on March 24, 2026. Its investigation found an unauthorized party gained access to certain files containing personal information.",
+    "affected": "Lincoln said it determined on Sept. 3 that notified people's information was affected, including names and other details that differ by person.",
+    "confirmed": "The company said the incident has been contained, it notified law enforcement and it is taking steps to improve security.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Lincoln Property Company notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Notification%20Letter%20-%20Template.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-03-24",
+        "kind": "Detection",
+        "fact": "Lincoln became aware of the incident.",
+        "source": {
+          "label": "Lincoln Property Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notification%20Letter%20-%20Template.pdf"
+        }
+      },
+      {
+        "date": "2026-09-03",
+        "kind": "Investigation",
+        "fact": "Affected information was determined.",
+        "source": {
+          "label": "Lincoln Property Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notification%20Letter%20-%20Template.pdf"
+        }
+      },
+      {
+        "date": "2026-10-01",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Lincoln Property Company notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Notification%20Letter%20-%20Template.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "advantest-servers-data-extracted-personal-information-february-2026",
+    "date": "2026-10-06",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Chip test equipment maker Advantest says data with personal information was taken from its servers",
+    "evidence": "Company notice filed with California Attorney General · Data taken from servers",
+    "happened": "Advantest said it became aware in February 2026 of a cybersecurity incident in which an unauthorized third party accessed its systems and extracted some data from its servers.",
+    "affected": "The company told notified people the extracted data included their personal information. The types differ by person.",
+    "confirmed": "The company said it worked with cybersecurity firms and law enforcement and has no information suggesting the data was disclosed publicly.",
+    "unknown": "The sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Advantest America notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Advantest%20Corporation%20-%20Notice%20of%20Data%20Breach%20-%20Individual%20Letter.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-06",
+        "kind": "Company notice",
+        "fact": "Date of the notice letter.",
+        "source": {
+          "label": "Advantest America notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Advantest%20Corporation%20-%20Notice%20of%20Data%20Breach%20-%20Individual%20Letter.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "valley-family-health-care-network-disruption-files-acquired-march-2026",
+    "date": "2026-11-18",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Valley Family Health Care says files may have been accessed and taken after a network disruption",
+    "evidence": "Company notice filed with California Attorney General · Possible access and acquisition · Patient information",
+    "happened": "Valley Family Health Care, based in Payette, Idaho, said it experienced a network disruption on March 13, 2026. Its investigation determined certain files may have been accessed and acquired without authorization.",
+    "affected": "The organization said its review found personal information was involved, including names and other details that differ by person.",
+    "confirmed": "It said it engaged cybersecurity experts, added security measures and notified the FBI.",
+    "unknown": "The organization's sample letter does not list every type of information or give a number of people affected.",
+    "sources": [
+      {
+        "label": "Valley Family Health Care notice, sample filed with the California Attorney General",
+        "url": "https://oag.ca.gov/system/files/Valley%20Family%20Health%20Care%2C%20Inc.%20-%20Consumer%20Notification%20Letter.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-03-13",
+        "kind": "Incident",
+        "fact": "Valley Family Health Care experienced a network disruption.",
+        "source": {
+          "label": "Valley Family Health Care notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Valley%20Family%20Health%20Care%2C%20Inc.%20-%20Consumer%20Notification%20Letter.pdf"
+        }
+      },
+      {
+        "date": "2026-10-09",
+        "kind": "Investigation",
+        "fact": "The process to identify people to notify was completed.",
+        "source": {
+          "label": "Valley Family Health Care notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Valley%20Family%20Health%20Care%2C%20Inc.%20-%20Consumer%20Notification%20Letter.pdf"
+        }
+      },
+      {
+        "date": "2026-11-18",
+        "kind": "Company notice",
+        "fact": "The sample letter was posted by the California Attorney General.",
+        "source": {
+          "label": "Valley Family Health Care notice, sample filed with the California Attorney General",
+          "url": "https://oag.ca.gov/system/files/Valley%20Family%20Health%20Care%2C%20Inc.%20-%20Consumer%20Notification%20Letter.pdf"
         }
       }
     ]
