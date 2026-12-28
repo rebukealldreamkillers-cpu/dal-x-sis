@@ -17793,17 +17793,21 @@
   {
     "id": "zerotier-unauthorized-access-internal-network-databases-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
     "title": "ZeroTier reports unauthorized access to its systems and tells users to recreate their networks",
     "evidence": "Company statement · Unauthorized access confirmed · Preliminary findings",
-    "happened": "ZeroTier, a networking software company, said it detected unauthorized access to its systems on Dec. 21, 2026. Its preliminary findings are that the access occurred between Dec. 18 and Dec. 22.",
+    "happened": "ZeroTier, a networking software company, said it detected unauthorized access to its systems on Dec. 21, 2026. Its preliminary findings are that the access occurred between Dec. 18 and Dec. 22. In a Dec. 26 update, the company said its investigation had not identified evidence of further impact beyond what it disclosed on Dec. 24. It said initial root cause analysis points to a previously unknown flaw in its Legacy Central software, which it said is now patched.",
     "affected": "The company said the access included its internal network, databases and limited billing data, and potentially code repositories. It has not given a number of customers affected.",
-    "confirmed": "ZeroTier said it rotated its credentials and security keys, patched vulnerabilities and deployed new servers. It recommends that users create new ZeroTier networks, reset multifactor authentication and watch their accounts for unexpected changes. It said it is contacting customers whose data may have been affected.",
+    "confirmed": "ZeroTier said it rotated its credentials and security keys, patched vulnerabilities and deployed new servers. It recommends that users create new ZeroTier networks, reset multifactor authentication and watch their accounts for unexpected changes. It said it is contacting customers whose data may have been affected. On Dec. 26 it said its root servers, self-hosted controllers, the ZeroTier One software and protocol, and ZeroTier Quantum were not affected, and that traffic passing through its networks is end-to-end encrypted.",
     "unknown": "The company said keys for ZeroTier-hosted network controllers could have been accessed, but it cannot confirm that and has no evidence they were misused. It has not said who was responsible. The investigation is continuing.",
     "sources": [
       {
         "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      },
+      {
+        "label": "ZeroTier status page, investigation update and questions (Dec. 26, 2026)",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB"
       }
     ],
@@ -17832,6 +17836,15 @@
         "fact": "ZeroTier posted its notice and advised users to create new networks.",
         "source": {
           "label": "ZeroTier status page, data security incident notice (Dec. 24, 2026)",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "kind": "Company update",
+        "fact": "ZeroTier said initial analysis points to a previously unknown flaw in Legacy Central, now patched, and that it had found no evidence of further impact.",
+        "source": {
+          "label": "ZeroTier status page, investigation update and questions (Dec. 26, 2026)",
           "url": "https://status.zerotier.com/posts/details/PEAUZTB"
         }
       }
