@@ -1,5 +1,51 @@
 [
   {
+    "id": "mistral-vibe-sandbox-unauthorized-access-december-2026",
+    "date": "2026-12-27",
+    "lastUpdated": "2026-12-28",
+    "topic": "ai-agent-security",
+    "title": "Mistral AI confirms unauthorized access to Vibe sandboxes",
+    "evidence": "Company-confirmed unauthorized access · Customer data exposure and U.S. impact not established",
+    "happened": "Mistral AI said an unidentified third party gained unauthorized access to a limited number of temporary cloud workspaces used by Vibe Code and Vibe Work in November. The company said it contained the access within hours, revoked stolen system credentials and took the affected sandboxes out of service.",
+    "affected": "Mistral said only sandboxes created on November 3 or 4 that were active during the incident were in scope. Depending on the task, they could have held GitHub source code, uploaded files or Vibe session content and history. The company said information shared after November 4 was not affected. It advised notified users to revoke and replace credentials or secrets that might have been stored there and to check for unusual account activity.",
+    "confirmed": "Mistral AI, in on-record statements to Radio France and AFP and in a December 24 customer notice quoted by reporters.",
+    "unknown": "Mistral did not say what customer material, if any, was copied, whether customer credentials were taken, how many customers were affected, or whether any were in the United States. The notice was dated 50 days after November 4. Mistral has not disclosed when it discovered the intrusion, so the time from discovery to notification is unknown.",
+    "sources": [
+      {
+        "label": "Radio France, Mistral AI statement and customer notice (Dec. 27, 2026)",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+      },
+      {
+        "label": "AFP via France 24, Mistral AI statement and Dec. 24 notice (Dec. 27, 2026)",
+        "url": "https://www.france24.com/fr/info-en-continu/20261227-incident-de-s%C3%A9curit%C3%A9-en-novembre-chez-mistral-qui-a-depuis-renforc%C3%A9-sa-plateforme"
+      },
+      {
+        "label": "The Hacker News, quoting Mistral AI’s customer notice (Dec. 27, 2026 Eastern)",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Customer notice, as reported",
+        "fact": "Mistral told notified customers it could not determine what data was present in each affected sandbox or what was copied. It advised them to revoke and replace credentials or secrets that might have been stored there.",
+        "source": {
+          "label": "The Hacker News, quoting Mistral AI’s customer notice (Dec. 27, 2026 Eastern)",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company statement",
+        "fact": "Mistral publicly confirmed unauthorized access to active Vibe sandboxes created November 3 or 4. It said it contained the access within hours, revoked stolen system credentials and took affected sandboxes out of service.",
+        "source": {
+          "label": "Radio France, Mistral AI statement and customer notice (Dec. 27, 2026)",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+        }
+      }
+    ]
+  },
+  {
     "id": "tradier-brokerage-texas-register-data-breach-98844-affected",
     "date": "2026-10-28",
     "lastUpdated": "2026-12-22",
