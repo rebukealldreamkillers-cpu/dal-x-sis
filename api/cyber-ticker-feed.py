@@ -19,11 +19,11 @@ DAY = 24 * HOUR
 MAX_BYTES = 5 * 1024 * 1024
 MAX_NEWS_URL_LENGTH = 8192
 NEWS_INTERVAL = 15 * 60
-ARCHIVE_NEWS = {'gnewsarchive': 'gnews', 'gnewsincidentarchive': 'gnewsincident'}
+ARCHIVE_NEWS = {'gnewsarchive': 'gnews', 'gnewsincidentarchive': 'gnewsincident', 'gnewskywarchive': 'gnewskyw'}
 ARCHIVE_NEWS_DAYS = 30
-GOOGLE_NEWS_SOURCES = ('gnews', 'gnewsincident', *ARCHIVE_NEWS)
+GOOGLE_NEWS_SOURCES = ('gnews', 'gnewsincident', 'gnewskyw', *ARCHIVE_NEWS)
 NEWS_SOURCES = (*GOOGLE_NEWS_SOURCES, 'bleeping', 'record', 'securityweek', 'cyberscoop')
-NEWS_HOSTS = {**dict.fromkeys(ARCHIVE_NEWS, 'news.google.com'), 'gnews': 'news.google.com', 'gnewsincident': 'news.google.com', 'bleeping': 'www.bleepingcomputer.com', 'record': 'therecord.media',
+NEWS_HOSTS = {**dict.fromkeys(GOOGLE_NEWS_SOURCES, 'news.google.com'), 'bleeping': 'www.bleepingcomputer.com', 'record': 'therecord.media',
               'securityweek': 'www.securityweek.com', 'cyberscoop': 'cyberscoop.com'}
 NEWS_EVENT = re.compile(r'\b(?:cyber ?attacks?|ai attacks?|hack(?:ed|ers?|s|ing)?|breach(?:ed|es)?|ransomware|intrusions?|compromis(?:e|ed|es)|data (?:theft|leak|exposure)|stole|stolen|extortion|cyber incident|cybersecurity incident|security incident|unauthorized access|outage)\b', re.I)
 NEWS_SKIP = re.compile(r"^(?:what|how|why|when|opinion|podcast|webinar|video|watch|listen|week in review|the week)\b|\b(?:could|tips|guide|explained|best practices|survey|report finds|funding|raises|acquires|launches|appoint|appoints|taps|nominee|wasn['’]t|isn['’]t|let['’]s)\b|\((?:OB|LSE|TSX|ASX|NSE|HKEX|KRX|TYO|EPA|ETR):", re.I)
@@ -57,6 +57,7 @@ SOURCES = {
     'gnews': ('Google News (U.S.)', 'https://news.google.com/rss/search?q=cyberattack+OR+hackers+OR+%22data+breach%22+OR+ransomware+OR+%22cyber+incident%22+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
     # Official disclosures often say 'cybersecurity incident' or 'unauthorized access' rather than 'cyberattack'.
     'gnewsincident': ('Google News (U.S.) incident disclosures', 'https://news.google.com/rss/search?q=%22cybersecurity+incident%22+OR+%22security+incident%22+OR+%22unauthorized+access%22+OR+intrusion+OR+breached+OR+%22systems+offline%22+OR+%22AI+attacks%22+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
+    'gnewskyw': ('KYW Newsradio via Google News', 'https://news.google.com/rss/search?q=site%3Aaudacy.com%2Fkywnewsradio+%28%22cybersecurity+incident%22+OR+%22security+incident%22+OR+%22unauthorized+access%22+OR+intrusion+OR+breached+OR+%22systems+offline%22+OR+%22AI+attacks%22%29+when:2d&hl=en-US&gl=US&ceid=US:en', NEWS_INTERVAL),
     'bleeping': ('BleepingComputer', 'https://www.bleepingcomputer.com/feed/', NEWS_INTERVAL),
     'record': ('The Record', 'https://therecord.media/feed', NEWS_INTERVAL),
     'securityweek': ('SecurityWeek', 'https://www.securityweek.com/feed/', NEWS_INTERVAL),
@@ -73,6 +74,8 @@ class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         return None
 
+PHILADELPHIA_OUTLETS = {"phl17.com", "phl17", "nbc10 philadelphia", "phillyvoice", "kyw newsradio"}
+
 TRUSTED_OUTLETS = {o.lower() for o in [
     'Reuters', 'Associated Press', 'AP News', 'Bloomberg', 'Bloomberg.com', 'Financial Times', 'The Wall Street Journal', 'WSJ',
     'The New York Times', 'The Washington Post', 'CNN', 'NBC News', 'CBS News', 'ABC News', 'NPR', 'PBS', 'Politico',
@@ -84,7 +87,7 @@ TRUSTED_OUTLETS = {o.lower() for o in [
     'Insurance Journal', 'BankInfoSecurity', 'Cybernews', 'The Hacker News', 'Help Net Security', 'Krebs on Security',
     '404 Media', 'Engadget', 'Newsweek', 'Forbes', 'Business Insider', 'Fortune', 'TIME', 'Time', 'Gizmodo', 'Semafor',
     'The Daily Beast', 'Breitbart', 'NewsNation', 'Scripps News', 'Spectrum News', 'ProPublica', 'The Guardian US', 'MarketWatch',
-    'Barron\'s', 'Yahoo', 'Yahoo News', 'Yahoo Finance', 'MSN', 'Newsmax', 'Washington Examiner', 'National Review', 'Vox']}
+    'Barron\'s', 'Yahoo', 'Yahoo News', 'Yahoo Finance', 'MSN', 'Newsmax', 'Washington Examiner', 'National Review', 'Vox']} | PHILADELPHIA_OUTLETS
 # Google News is a discovery feed. Only outlets approved for normally open access
 # can supply a public link. Access policies can change; this is not a live paywall detector.
 OPEN_NEWS_OUTLETS = {name.casefold() for name in (
@@ -94,7 +97,7 @@ OPEN_NEWS_OUTLETS = {name.casefold() for name in (
     'CyberScoop', 'Cybersecurity Dive', 'The Register', 'Federal News Network', 'StateScoop',
     'Government Technology', 'GovTech', 'Healthcare Dive', 'The HIPAA Journal', 'HIPAA Journal',
     'TechCrunch', 'Help Net Security', 'Krebs on Security', 'The Hacker News',
-)}
+)} | PHILADELPHIA_OUTLETS
 
 
 def open_news_link(row):
@@ -272,6 +275,11 @@ def parse(key, body):
             outlet = clean(outlet_node.text) if outlet_node is not None and outlet_node.text else SOURCES[key][0]
             if key in GOOGLE_NEWS_SOURCES and outlet and title.endswith(' - ' + outlet):
                 title = title[:-(len(outlet) + 3)].strip()
+            if key in ('gnewskyw', 'gnewskywarchive'):
+                # Google labels this path-scoped feed with the parent brand. Never admit Audacy generally.
+                if outlet.casefold() not in ('audacy', 'kyw newsradio'):
+                    continue
+                outlet = 'KYW Newsradio'
             # RSS article URLs can contain long opaque tokens. Never apply headline truncation to them.
             link = (row.findtext('link') or '').strip()
             if not link or len(link) > MAX_NEWS_URL_LENGTH or re.search(r'[\s\x00-\x1f\x7f]', link):
@@ -434,6 +442,9 @@ def current_story(row):
             return 'cook-county-court-2026-11'
         if re.search(r'\bsap\b', title) and ('github' in title or 'source code' in title):
             return 'sap-source-code-2026-11'
+    if day == '2026-12-28' and re.search(r'\b(?:philadelphia parking authority|ppa)\b', title):
+        if 'payment' in title and re.search(r'\b(?:suspends?|taken down|shuts? down|offline)\b', title):
+            return 'philadelphia-parking-payments-2026-12-28'
     return None
 
 
@@ -518,6 +529,9 @@ def make_snapshot(seed, results, old_records, now, previous_success=None):
                                   for i in current[:800] if earliest.isoformat() <= report_day(i['date']) <= latest.isoformat())
         feed_health[key] = dict(health[key], latestReportAt=current[0]['date'] if current else None)
         source_id = ARCHIVE_NEWS.get(key, key)
+        if source_id == 'gnewskyw':
+            # Same Google News article URL rules on the ticker and archive.
+            source_id = 'gnewsincident'
         if key in NEWS_SOURCES:
             history = [dict(clean_output(i), kind='news', sourceId=source_id, source=i.get('outlet') or label, topic=None)
                        for i in current if now - ARCHIVE_NEWS_DAYS * DAY <= timestamp(i['date']) <= now]

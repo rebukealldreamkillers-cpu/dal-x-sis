@@ -65,6 +65,46 @@ class NewsLinksTest(unittest.TestCase):
         self.assertIn('%22AI+attacks%22', feed.SOURCES['gnewsincident'][1])
         self.assertIn('%22AI+attacks%22', feed.SOURCES['gnewsincidentarchive'][1])
 
+    def test_philadelphia_outlets_use_existing_news_filters(self):
+        title = b'Philadelphia Parking Authority suspends payments after cybersecurity incident'
+        for outlet in ('PHL17.com', 'NBC10 Philadelphia', 'PhillyVoice', 'KYW Newsradio'):
+            with self.subTest(outlet=outlet):
+                url = 'https://news.google.com/rss/articles/CBMiPhiladelphia'
+                fixture = rss(url).replace(b'Data breach reported in California', title).replace(b'BleepingComputer', outlet.encode())
+                row, = feed.parse('gnewsincident', fixture)
+                self.assertEqual(row['outlet'], outlet)
+                self.assertEqual(len(feed.cluster_news([dict(row, sourceId='gnewsincident', source=outlet)])), 1)
+                self.assertEqual(feed.parse('gnewsincident', fixture.replace(title, b'Philadelphia parking rates change')), [])
+                self.assertEqual(feed.parse('gnewsincident', fixture.replace(title, b'French hospital reports data breach')), [])
+                roundup, = feed.parse('gnewsincident', fixture.replace(title, b'Cybersecurity roundup: hospitals hit by ransomware'))
+                self.assertEqual(feed.cluster_news([dict(roundup, sourceId='gnewsincident', source=outlet)]), [])
+
+    def test_audacy_is_only_admitted_from_path_scoped_kyw_feeds(self):
+        url = 'https://news.google.com/rss/articles/CBMiKYW'
+        fixture = rss(url).replace(b'BleepingComputer', b'Audacy')
+        self.assertFalse(feed.open_news_link(dict(sourceId='gnewsincident', source='Audacy')))
+        self.assertEqual(feed.parse('gnewsincident', fixture), [])
+        for key in ('gnewskyw', 'gnewskywarchive'):
+            self.assertIn('site%3Aaudacy.com%2Fkywnewsradio', feed.SOURCES[key][1])
+            self.assertEqual(feed.parse(key, fixture.replace(b'Audacy', b'Unrelated outlet')), [])
+            row, = feed.parse(key, fixture)
+            self.assertEqual(row['outlet'], 'KYW Newsradio')
+            results = {name: [row] if name == key else [] for name in feed.SOURCES}
+            doc, _, _ = feed.make_snapshot(dict(items=[], sources={}, generatedAt='2026-11-22'), results, {}, feed.timestamp('2026-11-26T22:00:00Z' if key.endswith('archive') else '2026-11-22T22:00:00Z'))
+            reports = doc['archivedBreakingReports' if key.endswith('archive') else 'recentReports']
+            self.assertEqual([(r['source'], r['sourceId'], r['url']) for r in reports], [('KYW Newsradio', 'gnewsincident', url)])
+
+    def test_philadelphia_payment_outage_headlines_group_only_for_that_day(self):
+        rows = [dict(title=title, source=outlet, sourceId='gnewsincident', date='2026-12-28T18:00:00Z',
+                     url=f'https://news.google.com/rss/articles/CBMiPPA{i}') for i, (outlet, title) in enumerate([
+            ('PHL17.com', 'Philadelphia Parking Authority temporarily suspends online, phone payments following cybersecurity incident'),
+            ('PhillyVoice', "PPA's payment system shuts down due to cybersecurity incident"),
+            ('KYW Newsradio', 'PPA temporarily shuts down payment system due to cybersecurity incident'),
+        ])]
+        self.assertEqual(len(feed.cluster_news(rows)), 1)
+        later = dict(rows[1], date='2027-01-05T18:00:00Z')
+        self.assertEqual(len(feed.cluster_news([*rows, later])), 2)
+
     def test_public_breaking_links_exclude_subscription_only_coverage(self):
         title = 'Example hospital confirms unauthorized access'
         row = dict(title=title, url='https://news.google.com/rss/articles/example',
