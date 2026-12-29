@@ -9880,11 +9880,11 @@
   {
     "id": "dosher-memorial-hospital-cybersecurity-incident-network-systems-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
     "title": "Dosher Memorial Hospital in North Carolina investigates a cybersecurity incident that affected its network and email",
     "evidence": "Hospital-confirmed cybersecurity incident · Patient care continuing on downtime procedures · Whether patient data was affected is not stated",
-    "happened": "Dosher Memorial Hospital in Southport, North Carolina said a cybersecurity incident on the morning of Dec. 14 disrupted access to information technology systems across the organization, and that it moved to downtime protocols. On Dec. 17 its CEO said some hospital departments have had interruptions in care and the hospital does not know when it will be fully operational. In its Dec. 23 update the hospital said some departments still have service interruptions, emergency patients may wait longer, some diagnostic services may be limited and its investigation into the potential effect on patient information is ongoing. The next scheduled update is Dec. 28.",
+    "happened": "Dosher Memorial Hospital in Southport, North Carolina said a cybersecurity incident on the morning of Dec. 14 disrupted access to information technology systems across the organization, and that it moved to downtime protocols. On Dec. 17 its CEO said some hospital departments have had interruptions in care and the hospital does not know when it will be fully operational. In its Dec. 23 update the hospital said some departments still have service interruptions, emergency patients may wait longer, some diagnostic services may be limited and its investigation into the potential effect on patient information is ongoing. The next scheduled update is Dec. 28. In a Dec. 28 update, the hospital said email access was restored and some departments still had technology disruptions, Becker's Hospital Review reported. It had not determined whether patient information was compromised and gave no timeline for full recovery.",
     "affected": "The Emergency Department remains open, with longer waits and some limited or delayed diagnostic services. On Dec. 16 the hospital said Medical Records, Patient Accounts and the Blood Draw Lab at the Wellness Center were closed. Scheduled appointments and procedures in affected areas have been postponed, and patients are notified by staff. Email is down; callers are asked to use 910-457-3800.",
     "confirmed": "The hospital confirmed the incident, said software and network systems were compromised, said it is working with government and healthcare agencies and cybersecurity experts, and said it will update daily. These are now read from the hospital's own page.",
     "unknown": "The hospital said its investigation is ongoing and it has not determined whether personal or protected health information was accessed or compromised. It has not said how the incident began, who is responsible, or when systems will be restored.",
@@ -9900,6 +9900,10 @@
       {
         "label": "Dosher Memorial Hospital, Systems Impacted at Dosher Memorial Hospital (update for Dec. 23, 2026)",
         "url": "https://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital"
+      },
+      {
+        "label": "Becker's Hospital Review, North Carolina hospital restores email 2 weeks after cyber incident (Dec. 29, 2026), citing the hospital's Dec. 28 update",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/north-carolina-hospital-restores-email-2-weeks-after-cyber-incident/"
       }
     ],
     "timeline": [
@@ -9937,6 +9941,15 @@
         "source": {
           "label": "Dosher Memorial Hospital, Systems Impacted at Dosher Memorial Hospital (update for Dec. 23, 2026)",
           "url": "https://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Hospital update, as reported",
+        "fact": "Email access was restored; some departments remained disrupted.",
+        "source": {
+          "label": "Becker's Hospital Review, North Carolina hospital restores email 2 weeks after cyber incident (Dec. 29, 2026), citing the hospital's Dec. 28 update",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/north-carolina-hospital-restores-email-2-weeks-after-cyber-incident/"
         }
       }
     ]
@@ -27345,7 +27358,7 @@
     "topic": "national-cyber",
     "title": "Google says an intruder copied code from two Gemini 4 models in a testing environment",
     "evidence": "Company disclosure · Unauthorized access · Model code copied",
-    "happened": "Google said on Dec. 29, 2026, that on Dec. 24 and 25 an intruder got into a standalone cloud testing environment hosting Gemini models and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the attacker exploited a vulnerability involving an employee credential.",
+    "happened": "Google said on Dec. 29, 2026, that on Dec. 24 and 25 an intruder got into a standalone cloud testing environment hosting Gemini models and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the attacker exploited a vulnerability involving an employee credential. Alphabet, Google's parent company, also reported the incident to the Securities and Exchange Commission on Dec. 29 under the Form 8-K item for material cybersecurity incidents.",
     "affected": "Google said its products and operations continue to operate normally. It said there are no signs of unauthorized access to customer, user or training data.",
     "confirmed": "Google confirmed the intrusion and the copying of model code, said it blocked the attacker's access and is working with law enforcement. BleepingComputer reported that parent company Alphabet disclosed it in a filing with the Securities and Exchange Commission.",
     "unknown": "Google has not identified the attacker or said how much code was taken. It said it has seen no signs of model tampering or insider involvement, and no indication that other models were accessed.",
@@ -27357,6 +27370,10 @@
       {
         "label": "BleepingComputer, Google confirms hackers stole Gemini 4 AI model code in breach (Dec. 29, 2026), quoting Alphabet's Form 8-K",
         "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+      },
+      {
+        "label": "Alphabet, Form 8-K, Item 1.05 Material Cybersecurity Incidents (filed Dec. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/0001652044-26-000091-index.html"
       }
     ],
     "timeline": [
@@ -27376,6 +27393,15 @@
         "source": {
           "label": "Google, Unauthorized exfiltration from a testing environment (Dec. 29, 2026)",
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "SEC filing",
+        "fact": "Alphabet filed a Form 8-K under Item 1.05, Material Cybersecurity Incidents.",
+        "source": {
+          "label": "Alphabet, Form 8-K, Item 1.05 Material Cybersecurity Incidents (filed Dec. 29, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/0001652044-26-000091-index.html"
         }
       }
     ]
