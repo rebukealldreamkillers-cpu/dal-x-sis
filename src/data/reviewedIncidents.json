@@ -27337,5 +27337,114 @@
         }
       }
     ]
+  },
+  {
+    "id": "google-gemini-4-model-code-copied-testing-environment-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Google says an intruder copied code from two Gemini 4 models in a testing environment",
+    "evidence": "Company disclosure · Unauthorized access · Model code copied",
+    "happened": "Google said on Dec. 29, 2026, that on Dec. 24 and 25 an intruder got into a standalone cloud testing environment hosting Gemini models and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the attacker exploited a vulnerability involving an employee credential.",
+    "affected": "Google said its products and operations continue to operate normally. It said there are no signs of unauthorized access to customer, user or training data.",
+    "confirmed": "Google confirmed the intrusion and the copying of model code, said it blocked the attacker's access and is working with law enforcement. BleepingComputer reported that parent company Alphabet disclosed it in a filing with the Securities and Exchange Commission.",
+    "unknown": "Google has not identified the attacker or said how much code was taken. It said it has seen no signs of model tampering or insider involvement, and no indication that other models were accessed.",
+    "sources": [
+      {
+        "label": "Google, Unauthorized exfiltration from a testing environment (Dec. 29, 2026)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "label": "BleepingComputer, Google confirms hackers stole Gemini 4 AI model code in breach (Dec. 29, 2026), quoting Alphabet's Form 8-K",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Intrusion",
+        "fact": "Google dates the intrusion to Dec. 24 and 25.",
+        "source": {
+          "label": "Google, Unauthorized exfiltration from a testing environment (Dec. 29, 2026)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Company disclosure",
+        "fact": "Google disclosed that model code was copied.",
+        "source": {
+          "label": "Google, Unauthorized exfiltration from a testing environment (Dec. 29, 2026)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "highmark-cybersecurity-incident-systems-offline-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Highmark takes several systems offline and reports unauthorized access to employee cloud software",
+    "evidence": "Company statement · Unauthorized access · Systems offline",
+    "happened": "Health insurer Highmark said on Dec. 29, 2026, that it is investigating a cybersecurity incident that, so far, appears limited to unauthorized access to cloud-based employee productivity software after a social engineering attack. It said that, separately, it is investigating additional suspicious activity and deliberately took several systems offline as a precaution.",
+    "affected": "Highmark said it is working to restore services and understands the disruption this may cause. The statement does not list which services are affected.",
+    "confirmed": "Highmark confirmed the investigation, said it notified law enforcement and said outside advisers are assisting.",
+    "unknown": "The company has not said whether personal information was compromised, when the access happened, how many people may be affected or when systems will return. It said it will notify people if it finds their information was compromised.",
+    "sources": [
+      {
+        "label": "Highmark, Statement on Cybersecurity Incident (Dec. 29, 2026)",
+        "url": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "Company statement",
+        "fact": "Highmark disclosed the incident and said several systems are temporarily offline.",
+        "source": {
+          "label": "Highmark, Statement on Cybersecurity Incident (Dec. 29, 2026)",
+          "url": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bronson-healthcare-employee-email-account-access-notice-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Bronson Healthcare says an employee email account was accessed and patient information may have been exposed",
+    "evidence": "Company notice · Unauthorized email access · Possible data access",
+    "happened": "Michigan's Bronson Healthcare Group said it learned on about July 9, 2026, that an employee's email account had been accessed without authorization. After reviewing the data, it found on Dec. 3 that protected health information for a limited number of people may have been accessed between July 2 and July 9.",
+    "affected": "The information potentially involved includes full names with one or more of: Social Security number, driver's license number, medical treatment information and health insurance information.",
+    "confirmed": "Bronson confirmed unauthorized access to the email account and began notifying people on Dec. 29. It said people whose Social Security numbers may be involved were offered credit monitoring.",
+    "unknown": "Bronson has not given a number of people affected or said who accessed the account. It said it has no evidence the information has been or will be used for identity theft.",
+    "sources": [
+      {
+        "label": "Bronson Healthcare, Notice of Data Security Incident (Dec. 29, 2026)",
+        "url": "https://www.bronsonhealth.com/about/privacy/notice-of-data-security-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-07-09",
+        "kind": "Discovery",
+        "fact": "Bronson learned of the email account access on about this date.",
+        "source": {
+          "label": "Bronson Healthcare, Notice of Data Security Incident (Dec. 29, 2026)",
+          "url": "https://www.bronsonhealth.com/about/privacy/notice-of-data-security-incident/"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Company notice",
+        "fact": "Bronson published its notice and began notifying people.",
+        "source": {
+          "label": "Bronson Healthcare, Notice of Data Security Incident (Dec. 29, 2026)",
+          "url": "https://www.bronsonhealth.com/about/privacy/notice-of-data-security-incident/"
+        }
+      }
+    ]
   }
 ]
