@@ -214,7 +214,15 @@ section.block:last-of-type { padding-bottom: clamp(56px, 9vw, 104px); }
 .pulse-ring { fill: none; stroke: var(--orange-bright); stroke-width: 2; animation: pulse 1.1s var(--ease) 1 forwards; pointer-events: none; }
 .map-stage { position: relative; }
 .map-count-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-#mapzoomout { min-height: 32px; padding: 5px 12px; }
+.pin.open circle.ring { stroke: var(--orange-bright); stroke-width: 2; }
+.places { padding: 12px 16px 14px; border-top: 1px solid var(--border-faint); }
+.places-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; margin-bottom: 10px; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--silver-faint); }
+.places-head .btn { min-height: 32px; padding: 5px 12px; text-transform: none; letter-spacing: 0; white-space: nowrap; flex: none; }
+.places-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.places-list button { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 6px 10px; border: 1px solid var(--border-subtle); border-radius: 4px; background: var(--charcoal-2); color: var(--text-body); font-size: 0.85rem; transition: border-color 0.2s, background 0.2s; }
+.places-list button:hover { border-color: var(--orange-border); background: var(--charcoal-3); }
+.places-list button[aria-pressed="true"] { border-color: var(--orange); color: var(--white); }
+.places-list .pl-n { font-family: var(--font-mono); font-size: 0.72rem; color: var(--orange-bright); }
 .map-note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding: 12px 16px; border-top: 1px solid var(--border-faint); font-size: 0.82rem; color: var(--text-dim); }
 .map-note .mono { color: var(--silver-faint); }
 .legend { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 6px; margin-top: 14px; }
@@ -625,18 +633,19 @@ footer.site .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-cont
     <div class="wrap">
       <p class="label accent">02 / Where</p>
       <h2 class="section-title" id="h-map">Where execution needed authority</h2>
-      <p class="lede">Numbered pins mark the execution location or the jurisdiction that ruled, where a source documents one. Where pins crowd together, they are spread apart with a thin line to the exact point.</p>
+      <p class="lede">Each circle is a jurisdiction, counted where a source documents the execution location or the jurisdiction that ruled. Its number is the incidents documented there. Select a country to see its states or places, then a place to list its incidents.</p>
       <div class="map-shell" style="margin-top:24px">
         <div class="map-stage">
           <svg id="map" role="group" tabindex="-1" aria-label="World map of incidents with a documented location"></svg>
         </div>
+        <div class="places" id="places" aria-label="Incidents by place"></div>
         <div class="map-note">
-          <span class="map-count-row"><span id="mapcount" class="mono"></span><button class="btn primary" type="button" id="mapzoomout" hidden>Show whole map</button></span>
-          <span>A thin line runs from a pin to its exact point when nearby pins push it aside. Only incidents with a documented location are pinned. Unpinned findings are equally complete; placing a pin at a company headquarters would be a guess.</span>
+          <span class="map-count-row"><span id="mapcount" class="mono"></span></span>
+          <span>A thin line runs from a circle to its place when nearby circles push it aside. Only incidents with a documented location are counted. The others are equally complete; placing them at a company headquarters would be a guess.</span>
         </div>
       </div>
       <details class="legend-box" id="legendbox">
-        <summary><span id="legendsum">List pinned incidents</span><span class="schev" aria-hidden="true"></span></summary>
+        <summary><span id="legendsum">List located incidents</span><span class="schev" aria-hidden="true"></span></summary>
         <div class="legend-inner">
           <ol class="legend" id="legend" aria-label="Map legend"></ol>
           <div class="pager" id="legendpager" hidden><span class="pos" id="legendpos"></span><span class="btns"><button class="btn" type="button" id="legendprev">Previous</button><button class="btn" type="button" id="legendnext">Next</button></span></div>
@@ -791,6 +800,6 @@ footer.site .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-cont
 </aside>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="/weekly/lets-talk-about-it/app.js?v=20261117-catalog"></script>
+<script src="/weekly/lets-talk-about-it/app.js?v=20261229-places"></script>
 </body>
 </html>

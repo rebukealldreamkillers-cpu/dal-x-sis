@@ -140,7 +140,7 @@
   var watchPage = 0, tilePage = 0, LEGEND_PAGE = 12, legendPage = 0, legendList = [];
   var F = { defect: '', auth: '', dep: '', domain: '', evidence: '', coverage: '', newOnly: false, q: '' };
   var exclState = null;
-  var openId = null, lastTrigger = null, expandedCluster = null, mapFocus = null, pushedHash = false;
+  var openId = null, lastTrigger = null, mapCountry = null, mapPlace = null, pushedHash = false;
 
   /* ---------- Load ---------- */
   function getJSON(name) {
@@ -316,6 +316,11 @@
     });
     bindPager('tile', function (d) { tilePage += d; renderTiles(); }, 'resultcount');
     bindPager('legend', function (d) { legendPage += d; renderLegend(legendList); }, 'legendbox');
+    $('places').addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.back) { mapCountry = null; mapPlace = null; legendPage = 0; renderMap(); return; }
+      if (b.dataset.place != null) choosePlace(b.dataset.place, b);
+    });
     $('legend').addEventListener('click', function (e) {
       var b = e.target.closest('button[data-id]'); if (b) openCase(b.dataset.id, { trigger: b });
     });
@@ -400,7 +405,7 @@
     $('resultcount').innerHTML = (list.length !== D.rows.length ? 'Showing <b>' + list.length + '</b> of ' + D.rows.length : '<b>' + D.rows.length + '</b>') + ' incidents' +
       (qt.length ? ' matching ' + esc(qt.map(function (t) { return '"' + t + '"'; }).join(' and ')) : '');
     Array.prototype.forEach.call(document.querySelectorAll('#isuggest button.chip'), function (b) { b.setAttribute('aria-pressed', String(F.q.toLowerCase() === b.dataset.q.toLowerCase())); });
-    expandedCluster = null; mapFocus = null;
+    mapPlace = null;
     tilePage = 0; legendPage = 0;
     renderTiles(list);
     renderMap();
@@ -655,144 +660,183 @@
     return l && l.documented === true && typeof l.lat === 'number' && typeof l.lon === 'number' && isFinite(l.lat) && isFinite(l.lon);
   }
 
+  // One circle per jurisdiction, not one pin per incident, so the map stays
+  // readable however many incidents are added. Locations are jurisdictions
+  // (a court, a regulator, a state), so the count per place is the honest unit.
+  var US_STATES = ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts', 'Michigan', 'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming', 'Puerto Rico'];
+  var SUBDIVISIONS = {
+    'United States': US_STATES,
+    'Australia': ['New South Wales', 'Victoria', 'Queensland', 'Western Australia', 'South Australia', 'Tasmania', 'Northern Territory', 'Australian Capital Territory'],
+    'Canada': ['British Columbia', 'Alberta', 'Saskatchewan', 'Manitoba', 'Ontario', 'Quebec', 'New Brunswick', 'Nova Scotia', 'Prince Edward Island', 'Newfoundland and Labrador']
+  };
+  var CAPITAL_CITIES = { Sydney: 'New South Wales', Melbourne: 'Victoria', Canberra: 'Australian Capital Territory', Brisbane: 'Queensland', Perth: 'Western Australia', Adelaide: 'South Australia', Hobart: 'Tasmania', Darwin: 'Northern Territory' };
+  var COUNTRY_ALIAS = { 'Commonwealth of Australia': 'Australia' };
+  var NATIONAL = 'National or unspecified';
+  function hasWord(s, w) { return new RegExp('(^|[^A-Za-z])' + w.replace(/ /g, '\\s+') + '([^A-Za-z]|$)').test(s); }
+  function findName(s, names) {
+    return names.slice().sort(function (a, b) { return b.length - a.length; }).find(function (n) { return hasWord(s, n); }) || '';
+  }
+  function placeOf(r) {
+    if (r._place) return r._place;
+    var head = String(r.published.location.label || '').replace(/\s*\(.*$/, '').trim();
+    var parts = head.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    var last = parts[parts.length - 1] || head;
+    var country = COUNTRY_ALIAS[last] || last;
+    var sub = '';
+    if (/\bDC\b|District of Columbia/.test(head)) { country = 'United States'; sub = 'District of Columbia'; }
+    else if (US_STATES.indexOf(last) >= 0) { country = 'United States'; sub = last; }
+    else if (SUBDIVISIONS[country]) sub = findName(head, SUBDIVISIONS[country]) || CAPITAL_CITIES[parts[0]] || '';
+    else if (parts.length > 1) sub = parts[0];
+    r._place = { country: country, sub: sub || NATIONAL };
+    return r._place;
+  }
+  function placeGroups(list) {
+    var by = {}, out = [];
+    list.forEach(function (r) {
+      var p = placeOf(r);
+      if (mapCountry && p.country !== mapCountry) return;
+      var key = mapCountry ? p.sub : p.country;
+      if (!by[key]) { by[key] = { key: key, rows: [] }; out.push(by[key]); }
+      by[key].rows.push(r);
+    });
+    out.forEach(function (g) {
+      g.lon = d3.mean(g.rows, function (r) { return r.published.location.lon; });
+      g.lat = d3.mean(g.rows, function (r) { return r.published.location.lat; });
+    });
+    return out.sort(function (a, b) { return b.rows.length - a.rows.length || a.key.localeCompare(b.key); });
+  }
+  function selectedRows(list) {
+    return list.filter(function (r) {
+      var p = placeOf(r);
+      return (!mapCountry || p.country === mapCountry) && (!mapPlace || p.sub === mapPlace);
+    });
+  }
   function renderMap() {
     var svg = $('map');
     var list = filtered().filter(located).sort(function (a, b) { return incNum(a.incident_id) - incNum(b.incident_id); });
-    var totalLocated = D.rows.filter(located).length;
-    $('mapcount').textContent = list.length + ' of ' + (anyFilter() ? filtered().length + ' shown' : D.rows.length) + ' ' + plural(list.length, 'incident', 'incidents') + ' pinned';
-    renderLegend(list);
+    if (mapCountry && !list.some(function (r) { return placeOf(r).country === mapCountry; })) { mapCountry = null; mapPlace = null; }
+    if (mapPlace && !list.some(function (r) { return placeOf(r).sub === mapPlace && placeOf(r).country === mapCountry; })) mapPlace = null;
+    $('mapcount').textContent = list.length + ' of ' + (anyFilter() ? filtered().length + ' shown' : D.rows.length) + ' ' + plural(list.length, 'incident', 'incidents') + ' located';
+    renderLegend(selectedRows(list));
+    var groups = (window.d3 ? placeGroups(list) : []);
+    renderPlaces(groups);
     if (mapFailed || !world) {
       if (mapFailed) {
         svg.setAttribute('height', '0');
         if (!$('mapfallback')) {
           var p = document.createElement('p'); p.id = 'mapfallback'; p.className = 'map-fallback';
-          p.textContent = 'The map could not load. Every pinned incident is listed below with its place.';
+          p.textContent = 'The map could not load. Every located incident is listed below with its place.';
           svg.parentNode.insertBefore(p, svg);
         }
       }
       return;
     }
     var W = svg.parentNode.clientWidth || 320;
-    var H = Math.round(W * (W < 600 ? (mapFocus ? 0.85 : 0.6) : 0.5));
+    var H = Math.round(W * (W < 600 ? (mapCountry ? 0.85 : 0.6) : 0.5));
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
     svg.setAttribute('width', W); svg.setAttribute('height', H);
     var proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], { type: 'FeatureCollection', features: world });
-    var pinR = W < 500 ? 10 : 11;
-    var lonlat = function (r) { return [r.published.location.lon, r.published.location.lat]; };
-    if (mapFocus) {
-      var fp = list.filter(function (r) { return mapFocus.indexOf(r.incident_id) >= 0; }).map(function (r) { return proj(lonlat(r)); });
-      if (fp.length) {
-        var xs = fp.map(function (q) { return q[0]; }), ys = fp.map(function (q) { return q[1]; });
-        var bw = Math.max(1, d3.max(xs) - d3.min(xs)), bh = Math.max(1, d3.max(ys) - d3.min(ys));
-        var padZ = Math.max(pinR * 5, Math.min(W, H) * 0.26);
-        var k = Math.min(5, Math.max(1.8, Math.min((W - 2 * padZ) / bw, (H - 2 * padZ) / bh)));
-        var c = [(d3.max(xs) + d3.min(xs)) / 2, (d3.max(ys) + d3.min(ys)) / 2];
-        var t0 = proj.translate();
-        proj.scale(proj.scale() * k).translate([W / 2 - k * (c[0] - t0[0]), H / 2 - k * (c[1] - t0[1])]);
-      } else mapFocus = null;
+    var small = W < 600;
+    var rMin = small ? 11 : 10, rMax = mapCountry ? (small ? 20 : 26) : (small ? 24 : 32);
+    if (mapCountry) {
+      var fp = list.filter(function (r) { return placeOf(r).country === mapCountry; }).map(function (r) { return proj([r.published.location.lon, r.published.location.lat]); });
+      var xs = fp.map(function (q) { return q[0]; }), ys = fp.map(function (q) { return q[1]; });
+      var bw = Math.max(1, d3.max(xs) - d3.min(xs)), bh = Math.max(1, d3.max(ys) - d3.min(ys));
+      var padZ = Math.max(rMax * 2, Math.min(W, H) * 0.12);
+      var k = Math.min(5, Math.max(1.8, Math.min((W - 2 * padZ) / bw, (H - 2 * padZ) / bh)));
+      var c = [(d3.max(xs) + d3.min(xs)) / 2, (d3.max(ys) + d3.min(ys)) / 2];
+      var t0 = proj.translate();
+      proj.scale(proj.scale() * k).translate([W / 2 - k * (c[0] - t0[0]), H / 2 - k * (c[1] - t0[1])]);
     }
     proj.clipExtent([[0, 0], [W, H]]);
     var path = d3.geoPath(proj);
-    var pts = list.map(function (r) {
-      var xy = proj(lonlat(r));
-      return { r: r, id: r.incident_id, n: incNum(r.incident_id), x: xy[0], y: xy[1] };
-    }).filter(function (q) { return q.x > -pinR && q.x < W + pinR && q.y > -pinR && q.y < H + pinR; });
-    var groups = [];
-
-    // Every pin stays visible. Crowded pins are pushed apart and keep a thin
-    // leader line to their documented point.
-    var gap = pinR + 2.5;
-    var nodes = pts.map(function (q, i) {
-      var a = i * 2.39996, j = 0.6 * (i + 1);
-      return { q: q, x0: q.x, y0: q.y, x: q.x + Math.cos(a) * j, y: q.y + Math.sin(a) * j };
+    var maxN = d3.max(groups, function (g) { return g.rows.length; }) || 1;
+    var nodes = groups.map(function (g) {
+      var xy = proj([g.lon, g.lat]);
+      var r = maxN > 1 ? rMin + (rMax - rMin) * Math.sqrt((g.rows.length - 1) / (maxN - 1)) : rMin;
+      return { g: g, r: r, x0: xy[0], y0: xy[1], x: xy[0], y: xy[1] };
     });
+    // Circles that overlap are pushed apart and keep a thin line to their place.
     if (nodes.length > 1) {
       var sim = d3.forceSimulation(nodes)
-        .force('x', d3.forceX(function (d) { return d.x0; }).strength(0.18))
-        .force('y', d3.forceY(function (d) { return d.y0; }).strength(0.18))
-        .force('collide', d3.forceCollide(gap).strength(1).iterations(6))
+        .force('x', d3.forceX(function (d) { return d.x0; }).strength(0.2))
+        .force('y', d3.forceY(function (d) { return d.y0; }).strength(0.2))
+        .force('collide', d3.forceCollide(function (d) { return d.r + 2; }).strength(1).iterations(6))
         .stop();
-      for (var t = 0; t < 320; t++) {
+      for (var t = 0; t < 300; t++) {
         sim.tick();
         nodes.forEach(function (d) {
-          d.x = Math.min(Math.max(d.x, pinR + 3), W - pinR - 3);
-          d.y = Math.min(Math.max(d.y, pinR + 3), H - pinR - 3);
+          d.x = Math.min(Math.max(d.x, d.r + 3), W - d.r - 3);
+          d.y = Math.min(Math.max(d.y, d.r + 3), H - d.r - 3);
         });
       }
     }
-
     var h = [];
     var gd = path(d3.geoGraticule10());
     if (gd) h.push('<path class="grat" d="' + gd + '"/>');
     h.push('<g>' + world.map(function (f) { var d = path(f); return d ? '<path class="land" d="' + d + '"/>' : ''; }).join('') + '</g>');
     h.push('<g class="leaders">');
     nodes.forEach(function (d) {
-      if (Math.hypot(d.x - d.x0, d.y - d.y0) > pinR * 0.6) {
+      if (Math.hypot(d.x - d.x0, d.y - d.y0) > d.r * 0.6) {
         h.push('<line class="leader" x1="' + d.x0.toFixed(1) + '" y1="' + d.y0.toFixed(1) + '" x2="' + d.x.toFixed(1) + '" y2="' + d.y.toFixed(1) + '"/><circle class="anchor" r="2" cx="' + d.x0.toFixed(1) + '" cy="' + d.y0.toFixed(1) + '"/>');
       }
     });
     h.push('</g>');
-    nodes.forEach(function (d) { h.push(pinMarkup(d.q, d.x, d.y, pinR)); });
+    // Largest first, so smaller circles sit on top and stay selectable.
+    nodes.slice().sort(function (a, b) { return b.r - a.r; }).forEach(function (d) { h.push(placeMarkup(d)); });
     svg.innerHTML = h.join('');
-    var zb = $('mapzoomout');
-    zb.hidden = !mapFocus;
-    zb.onclick = function () { mapFocus = null; expandedCluster = null; renderMap(); svg.focus(); };
     svg.onclick = function (e) {
       var pin = e.target.closest('.pin');
-      if (!pin) { if (expandedCluster) { expandedCluster = null; renderMap(); } return; }
-      if (pin.dataset.cluster) {
-        var g = groups.find(function (x) { return x.key === pin.dataset.cluster; });
-        var spread = g ? Math.max.apply(null, g.pts.map(function (q) { return Math.hypot(q.x - g.x, q.y - g.y); })) : 0;
-        if (g && spread > 1.5) { mapFocus = g.pts.map(function (q) { return q.id; }); expandedCluster = null; renderMap(); focusFirstPin(); }
-        else { expandedCluster = pin.dataset.cluster; renderMap(); focusFirstFan(); }
-        return;
-      }
-      if (pin.dataset.id) openCase(pin.dataset.id, { trigger: pin });
+      if (!pin) { if (mapPlace) { mapPlace = null; legendPage = 0; renderMap(); } return; }
+      choosePlace(pin.dataset.place, pin);
     };
     svg.onkeydown = function (e) {
-      if (e.key === 'Escape' && !expandedCluster && mapFocus && !openId) { mapFocus = null; renderMap(); svg.focus(); return; }
-      if (e.key === 'Escape' && expandedCluster && !openId) { var k = expandedCluster; expandedCluster = null; renderMap(); var c = svg.querySelector('[data-cluster="' + k + '"]'); if (c) c.focus(); return; }
+      if (e.key === 'Escape' && !openId && (mapPlace || mapCountry)) { stepOut(); svg.focus(); return; }
       if (e.key !== 'Enter' && e.key !== ' ') return;
       var pin = e.target.closest('.pin'); if (!pin) return;
       e.preventDefault(); pin.dispatchEvent(new MouseEvent('click', { bubbles: true }));
     };
     if (openId) markMapSelection(false);
   }
-  function focusFirstPin() { var f = document.querySelector('#map .pin'); if (f) f.focus(); }
-  function focusFirstFan() { var f = document.querySelector('#map .fan .pin'); if (f) f.focus(); }
-  function pinMarkup(p, x, y, r) {
-    var loc = p.r.published.location;
-    return '<g class="pin' + (p.id === openId ? ' sel' : '') + '" role="button" tabindex="0" data-id="' + esc(p.id) + '" transform="translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ')" aria-label="' + esc('Incident ' + p.n + ', ' + placeName(loc.label) + ': ' + (p.r.published.title || '')) + '">' +
-      '<circle class="ring" r="' + (r + 3) + '"/><circle class="dot" r="' + r + '"/><text>' + p.n + '</text></g>';
+  function placeTitle(key) { return mapCountry && key === NATIONAL ? mapCountry + ', national or unspecified' : key; }
+  function placeMarkup(d) {
+    var n = d.g.rows.length;
+    var sel = mapPlace === d.g.key;
+    var label = placeTitle(d.g.key) + ': ' + n + ' ' + plural(n, 'incident', 'incidents') + (mapCountry ? '' : '. Select to zoom in.');
+    return '<g class="pin place' + (sel ? ' sel' : '') + '" role="button" tabindex="0" data-place="' + esc(d.g.key) + '" data-ids="' + esc(d.g.rows.map(function (r) { return r.incident_id; }).join(' ')) + '" transform="translate(' + d.x.toFixed(1) + ',' + d.y.toFixed(1) + ')" aria-label="' + esc(label) + '">' +
+      '<title>' + esc(label) + '</title><circle class="ring" r="' + (d.r + 3).toFixed(1) + '"/><circle class="dot" r="' + d.r.toFixed(1) + '"/><text style="font-size:' + Math.max(10, Math.min(15, d.r * 0.62)).toFixed(1) + 'px">' + n + '</text></g>';
   }
-  function clusterPoints(pts, dist) {
-    var groups = [];
-    pts.forEach(function (p) {
-      var g = groups.find(function (g) { return Math.hypot(g.x - p.x, g.y - p.y) < dist; });
-      if (g) { g.pts.push(p); g.x = d3.mean(g.pts, function (q) { return q.x; }); g.y = d3.mean(g.pts, function (q) { return q.y; }); }
-      else groups.push({ pts: [p], x: p.x, y: p.y });
-    });
-    var merged = true;
-    while (merged) {
-      merged = false;
-      for (var i = 0; i < groups.length && !merged; i++) for (var j = i + 1; j < groups.length; j++) {
-        if (Math.hypot(groups[i].x - groups[j].x, groups[i].y - groups[j].y) < dist) {
-          groups[i].pts = groups[i].pts.concat(groups[j].pts);
-          groups[i].x = d3.mean(groups[i].pts, function (q) { return q.x; });
-          groups[i].y = d3.mean(groups[i].pts, function (q) { return q.y; });
-          groups.splice(j, 1); merged = true; break;
-        }
-      }
+  function choosePlace(key, trigger) {
+    if (!mapCountry) { mapCountry = key; mapPlace = null; legendPage = 0; renderMap(); return; }
+    var g = placeGroups(filtered().filter(located)).find(function (x) { return x.key === key; });
+    if (g && g.rows.length === 1) { openCase(g.rows[0].incident_id, { trigger: trigger }); return; }
+    mapPlace = mapPlace === key ? null : key; legendPage = 0;
+    renderMap();
+    if (mapPlace) {
+      var box = $('legendbox'); box.open = true;
+      if (box.getBoundingClientRect().top > window.innerHeight - 80) box.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
     }
-    groups.forEach(function (g) { g.key = g.pts.map(function (p) { return p.n; }).sort(function (a, b) { return a - b; }).join('-'); });
-    return groups;
+  }
+  function stepOut() {
+    if (mapPlace) mapPlace = null; else mapCountry = null;
+    legendPage = 0; renderMap();
+  }
+  function renderPlaces(groups) {
+    var box = $('places'); if (!box) return;
+    var head = mapCountry
+      ? '<p class="places-head"><span>' + esc(mapCountry) + ' by state or place</span><button class="btn" type="button" data-back="1">All countries</button></p>'
+      : '<p class="places-head"><span>By country. Select one to zoom in.</span></p>';
+    box.innerHTML = head + '<div class="places-list">' + groups.map(function (g) {
+      return '<button type="button" data-place="' + esc(g.key) + '" aria-pressed="' + (mapPlace === g.key) + '" aria-label="' + esc(placeTitle(g.key) + ': ' + g.rows.length + ' ' + plural(g.rows.length, 'incident', 'incidents')) + '"><span class="pl-name">' + esc(mapCountry && g.key === NATIONAL ? 'National' : g.key) + '</span><span class="pl-n">' + g.rows.length + '</span></button>';
+    }).join('') + '</div>';
   }
   function renderLegend(list) {
     legendList = list;
     var pg = pageSlice(list, legendPage, LEGEND_PAGE); legendPage = pg.page;
-    $('legendsum').textContent = 'List pinned incidents (' + list.length + ')';
-    setPager('legend', pg, list.length, 'pinned');
-    if (!list.length) { $('legend').innerHTML = '<li class="empty" style="grid-column:1/-1">No pinned incidents match these filters.</li>'; return; }
+    var where = mapPlace ? placeTitle(mapPlace) + (mapCountry && mapPlace !== NATIONAL ? ', ' + mapCountry : '') : mapCountry;
+    $('legendsum').textContent = (where ? 'Incidents in ' + where : 'List located incidents') + ' (' + list.length + ')';
+    setPager('legend', pg, list.length, 'located');
+    if (!list.length) { $('legend').innerHTML = '<li class="empty" style="grid-column:1/-1">No located incidents match these filters.</li>'; return; }
     $('legend').innerHTML = pg.items.map(function (r) {
       var p = r.published;
       return '<li><button type="button" data-id="' + esc(r.incident_id) + '" title="' + esc(p.title || '') + '"><span class="num">' + incNum(r.incident_id) + '</span><span><span class="place">' + esc(placeName(p.location.label)) + '</span><span class="ttl">' + esc(p.title || r.incident_id) + '</span></span></button></li>';
@@ -800,14 +844,13 @@
   }
   function markMapSelection(pulse) {
     var svg = $('map');
-    Array.prototype.forEach.call(svg.querySelectorAll('.pin[data-id]'), function (g) { g.classList.toggle('sel', g.dataset.id === openId); });
-    if (!pulse || reduceMotion || !openId) return;
-    var target = svg.querySelector('.pin[data-id="' + openId + '"]');
-    if (!target) {
-      var n = incNum(openId);
-      target = Array.prototype.find.call(svg.querySelectorAll('.pin[data-cluster]'), function (c) { return c.dataset.cluster.split('-').indexOf(String(n)) >= 0; });
-    }
-    if (!target) return;
+    var target = null;
+    Array.prototype.forEach.call(svg.querySelectorAll('.pin[data-ids]'), function (g) {
+      var has = !!openId && g.dataset.ids.split(' ').indexOf(openId) >= 0;
+      g.classList.toggle('open', has);
+      if (has) target = g;
+    });
+    if (!pulse || reduceMotion || !target) return;
     var ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
     ring.setAttribute('class', 'pulse-ring'); ring.setAttribute('r', '11');
     target.insertBefore(ring, target.firstChild);
