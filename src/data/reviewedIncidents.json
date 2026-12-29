@@ -2,13 +2,13 @@
   {
     "id": "philadelphia-parking-authority-payments-offline-duncan-solutions-vendor-incident-december-2026",
     "date": "2026-12-28",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
-    "title": "Philadelphia Parking Authority online and phone payments go offline after a vendor security incident",
+    "title": "Philadelphia and Milwaukee online parking payments go offline after a vendor security incident",
     "evidence": "Vendor incident disclosed by a public authority · Payments suspended · Data impact not established",
-    "happened": "The Philadelphia Parking Authority (PPA) said on Dec. 28, 2026, that its payment vendor, Duncan Solutions, had temporarily disabled online and phone payments. The authority said the cause was a security incident involving another Duncan Solutions client. It did not report an attack on its own systems.",
-    "affected": "Online and phone payments for parking, red-light and speed camera violations. The authority said no payment plans will be canceled and no additional late penalties will be added during the interruption. Payments for booted and impounded vehicles can still be made in person at PPA impoundment lots and at the Parking Violations Branch, 801 Arch Street. A spokesperson told PhillyVoice that vehicles will not be booted during the interruption.",
-    "confirmed": "The authority, in a consumer alert posted on its X account, and spokesperson Martin O'Rourke, quoted by PhillyVoice. O'Rourke said Duncan Solutions gave no indication that PPA customers' information was affected, and that the vendor expects to begin restoring services on Jan. 4. The Duncan Solutions website showed only a temporarily unavailable message when DAL-X checked on Dec. 28.",
+    "happened": "The Philadelphia Parking Authority (PPA) said on Dec. 28, 2026, that its payment vendor, Duncan Solutions, had temporarily disabled online and phone payments. The authority said the cause was a security incident involving another Duncan Solutions client. It did not report an attack on its own systems. The city of Milwaukee also said on Dec. 28 that online and phone payments for parking citations and permits were unavailable because of a cybersecurity issue affecting its citation processing vendor, Duncan Solutions.",
+    "affected": "Online and phone payments for parking, red-light and speed camera violations. The authority said no payment plans will be canceled and no additional late penalties will be added during the interruption. Payments for booted and impounded vehicles can still be made in person at PPA impoundment lots and at the Parking Violations Branch, 801 Arch Street. A spokesperson told PhillyVoice that vehicles will not be booted during the interruption. In Milwaukee, parking citations and permits cannot be paid online or by phone. The city said no additional late penalties will be assessed and grace periods for expired permits will be extended.",
+    "confirmed": "The authority, in a consumer alert posted on its X account, and spokesperson Martin O'Rourke, quoted by PhillyVoice. O'Rourke said Duncan Solutions gave no indication that PPA customers' information was affected, and that the vendor expects to begin restoring services on Jan. 4. The Duncan Solutions website showed only a temporarily unavailable message when DAL-X checked on Dec. 28. Milwaukee's Department of Public Works, as quoted by Urban Milwaukee, said the issue involved a third-party partner supporting the vendor's services for another municipality.",
     "unknown": "The other client has not been named. DAL-X has not found a public statement from Duncan Solutions describing what happened, whether its own systems were accessed, whether any data was taken, or whether other cities that use it are affected.",
     "sources": [
       {
@@ -26,6 +26,10 @@
       {
         "label": "NBC10 Philadelphia, PPA's online payment system taken down due to cybersecurity issue (Dec. 28, 2026)",
         "url": "https://www.nbcphiladelphia.com/news/local/ppas-online-payment-system-taken-down-due-to-cybersecurity-issue/4518257/"
+      },
+      {
+        "label": "Urban Milwaukee, City Can't Process Online Payments for Parking Tickets, Permits (Dec. 28, 2026), quoting the Department of Public Works",
+        "url": "https://urbanmilwaukee.com/2026/12/28/city-cant-process-online-payments-for-parking-tickets-permits/"
       }
     ],
     "timeline": [
@@ -45,6 +49,15 @@
         "source": {
           "label": "PhillyVoice, PPA's payment system shuts down due to cybersecurity incident (Dec. 28, 2026), quoting the authority and its spokesperson",
           "url": "https://www.phillyvoice.com/ppa-payment-cyberattack-offline-parking-violations-duncan-solutions/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "City statement",
+        "fact": "Milwaukee said online and phone parking payments were unavailable because of the vendor issue.",
+        "source": {
+          "label": "Urban Milwaukee, City Can't Process Online Payments for Parking Tickets, Permits (Dec. 28, 2026), quoting the Department of Public Works",
+          "url": "https://urbanmilwaukee.com/2026/12/28/city-cant-process-online-payments-for-parking-tickets-permits/"
         }
       }
     ]
@@ -27469,6 +27482,102 @@
         "source": {
           "label": "Bronson Healthcare, Notice of Data Security Incident (Dec. 29, 2026)",
           "url": "https://www.bronsonhealth.com/about/privacy/notice-of-data-security-incident/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "southern-farm-bureau-life-insurance-systems-offline-suspicious-activity-december-2026",
+    "date": "2026-12-18",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Southern Farm Bureau Life takes customer and agent systems offline after suspicious activity",
+    "evidence": "Company statement · Systems offline · Data impact under investigation",
+    "happened": "Southern Farm Bureau Life Insurance said that during the week of Dec. 14, 2026, it identified suspicious activity that it believes came from an AI-based threat attempting to access its computer systems. On Dec. 18 it took its customer and agent-facing systems offline to protect data.",
+    "affected": "Some online services are temporarily unavailable, including certain policyholder and agent e-application systems. The company said it remains open for business and can be reached by phone.",
+    "confirmed": "The company confirmed the suspicious activity, the systems taken offline and an investigation with outside cybersecurity experts.",
+    "unknown": "The company has not said whether any system was accessed or any personal information was affected. It said it will contact people if it determines their information was affected. It has not given a restoration date.",
+    "sources": [
+      {
+        "label": "Southern Farm Bureau Life Insurance, notice on company website (read Dec. 29, 2026)",
+        "url": "https://www.sfbli.com"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "kind": "Containment",
+        "fact": "The company took customer and agent-facing systems offline.",
+        "source": {
+          "label": "Southern Farm Bureau Life Insurance, notice on company website (read Dec. 29, 2026)",
+          "url": "https://www.sfbli.com"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hyosung-americas-atm-cybersecurity-incident-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Hyosung Americas says a cybersecurity incident affected a limited number of ATMs",
+    "evidence": "Company statement · Cybersecurity incident · Vulnerability addressed",
+    "happened": "Hyosung Americas, a Texas-based ATM provider, said on Dec. 28, 2026, that a cybersecurity incident on Dec. 24 affected a limited number of ATMs.",
+    "affected": "A limited number of ATMs. The company did not name the customers or locations.",
+    "confirmed": "The company said it contained the threat, resolved the underlying vulnerability and is supporting affected customers and partners.",
+    "unknown": "The statement does not say how many ATMs were affected, whether any cash or data was taken, or who was responsible.",
+    "sources": [
+      {
+        "label": "Hyosung Americas, Provides Update on Recent Cybersecurity Incident (Business Wire, Dec. 28, 2026)",
+        "url": "https://www.businesswire.com/news/home/20261228478120/en/Hyosung-Americas-Provides-Update-on-Recent-Cybersecurity-Incident"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Incident",
+        "fact": "The company dates the incident to Dec. 24.",
+        "source": {
+          "label": "Hyosung Americas, Provides Update on Recent Cybersecurity Incident (Business Wire, Dec. 28, 2026)",
+          "url": "https://www.businesswire.com/news/home/20261228478120/en/Hyosung-Americas-Provides-Update-on-Recent-Cybersecurity-Incident"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company statement",
+        "fact": "Hyosung said the underlying vulnerability has been resolved.",
+        "source": {
+          "label": "Hyosung Americas, Provides Update on Recent Cybersecurity Incident (Business Wire, Dec. 28, 2026)",
+          "url": "https://www.businesswire.com/news/home/20261228478120/en/Hyosung-Americas-Provides-Update-on-Recent-Cybersecurity-Incident"
+        }
+      }
+    ]
+  },
+  {
+    "id": "norwalk-iowa-online-utility-accounts-payments-offline-software-provider-december-2026",
+    "date": "2026-12-25",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Norwalk, Iowa takes online accounts and payments offline after its software provider reports unauthorized activity",
+    "evidence": "City statement, as reported · Services offline · Data impact not confirmed",
+    "happened": "KCCI reported on Dec. 28, 2026, that the city of Norwalk, Iowa, was experiencing disruptions linked to a cybersecurity incident. Services were taken offline on Dec. 25 because the city's software provider reported unauthorized activity.",
+    "affected": "Online customer account access and online payments are unavailable. City Hall was accepting only checks, and the city gave no timeline for restoring access.",
+    "confirmed": "The city's account of the disruption, as reported by KCCI. DAL-X read it through that outlet.",
+    "unknown": "The city said it cannot confirm whether data or customer information was compromised. The software provider was not named in the report.",
+    "sources": [
+      {
+        "label": "KCCI, Norwalk services disrupted by cybersecurity incident (Dec. 28, 2026), reporting the city's statement",
+        "url": "https://www.kcci.com/article/norwalk-cybersecurity-incident-disrupts-city-services/74806179"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "kind": "Services offline",
+        "fact": "Services were taken offline after the software provider reported unauthorized activity.",
+        "source": {
+          "label": "KCCI, Norwalk services disrupted by cybersecurity incident (Dec. 28, 2026), reporting the city's statement",
+          "url": "https://www.kcci.com/article/norwalk-cybersecurity-incident-disrupts-city-services/74806179"
         }
       }
     ]
