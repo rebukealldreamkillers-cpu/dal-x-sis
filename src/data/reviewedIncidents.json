@@ -19470,15 +19470,19 @@
   {
     "id": "bandago-personal-information-drivers-license-copies-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
-    "title": "Bandago says copies of driver's licenses may have been obtained",
-    "evidence": "Company notice to state regulator · Data possibly obtained",
-    "happened": "Bandago, a San Francisco company, told people in a letter filed in Massachusetts that some of their personal information may have been obtained by an unauthorized person.",
-    "affected": "The company said the information may have included a copy of a driver's license, showing name, license number, date of birth and address. Massachusetts lists 175 residents.",
-    "confirmed": "The company's letter is on file with the Massachusetts report.",
-    "unknown": "The public letter does not say what happened, when, who was responsible or the national count.",
+    "title": "Bandago says records with driver's license details were accessed without authorization",
+    "evidence": "Company notice · Unauthorized access to records · Data involved varies by person",
+    "happened": "Bandago, a San Francisco van rental company, said it discovered on Dec. 17, 2026, that certain customer, driver and employee records had been accessed without authorization between Dec. 14 and 17.",
+    "affected": "The company said the records may have included names and driver's license numbers, insurance details and, for some people, pictures of licenses or passports, payment card numbers, or contact and rental details. For former employees they may have included Social Security numbers. Massachusetts lists 175 residents.",
+    "confirmed": "Bandago confirmed unauthorized access to records and said it secured the affected systems and is notifying people.",
+    "unknown": "The company has not said how many people are affected nationally, how the access happened or who was responsible. Which details were involved differs by person.",
     "sources": [
+      {
+        "label": "Bandago, Notice of Data Breach (posted Dec. 21, updated Dec. 28, 2026)",
+        "url": "https://www.bandago.com/notice"
+      },
       {
         "label": "Bandago notice letter filed in Massachusetts (2026)",
         "url": "https://www.mass.gov/doc/2026-2360-bandago-inc/download"
@@ -19489,6 +19493,15 @@
       }
     ],
     "timeline": [
+      {
+        "date": "2026-12-17",
+        "kind": "Discovery",
+        "fact": "Bandago discovered unauthorized access dating from Dec. 14 to 17.",
+        "source": {
+          "label": "Bandago, Notice of Data Breach (posted Dec. 21, updated Dec. 28, 2026)",
+          "url": "https://www.bandago.com/notice"
+        }
+      },
       {
         "date": "2026-12-24",
         "kind": "State filing",
@@ -27237,6 +27250,90 @@
         "source": {
           "label": "Citrix, Notice of Security Incident: Citrix Endpoint Management Cloud Service (Dec. 28, 2026)",
           "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yale-new-haven-health-7-million-multistate-settlement-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Yale New Haven Health to pay $7 million to three states over a data breach affecting about 5.83 million patients",
+    "evidence": "State enforcement settlement · Patient data accessed",
+    "happened": "The attorneys general of Connecticut, New York and Massachusetts announced a $7 million settlement with Yale New Haven Health on Dec. 28, 2026. It resolves their investigation of a breach that they say began in 2024, when an intruder got into the health system's network after some multifactor authentication protections were temporarily turned off, and ransomware then encrypted servers.",
+    "affected": "The states said the intruder accessed a database covering about 5.83 million patients, including about 4.38 million in Connecticut and 595,372 in New York. The data included names, Social Security numbers, dates of birth, addresses, phone numbers and email addresses. Connecticut said patient care was not affected.",
+    "confirmed": "The settlement requires a $7 million payment to the states, a comprehensive security program and yearly security assessments for five years.",
+    "unknown": "This is an enforcement action about an earlier breach, not a new one. The releases do not say who carried out the attack. The findings about the health system's security are those of the attorneys general.",
+    "sources": [
+      {
+        "label": "Connecticut Attorney General, Attorney General Tong Leads $7 Million Settlement with Yale New Haven Health over Data Breach (Dec. 28, 2026)",
+        "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/settlement-with-yale-new-haven-health-over-data-breach"
+      },
+      {
+        "label": "New York Attorney General, Attorney General James Secures $7 Million From Yale New Haven Health (Dec. 28, 2026)",
+        "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State announcement",
+        "fact": "Three states announced the $7 million settlement.",
+        "source": {
+          "label": "Connecticut Attorney General, Attorney General Tong Leads $7 Million Settlement with Yale New Haven Health over Data Breach (Dec. 28, 2026)",
+          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/settlement-with-yale-new-haven-health-over-data-breach"
+        }
+      }
+    ]
+  },
+  {
+    "id": "inszoom-immigration-case-software-data-copied-2026",
+    "date": "2026-11-04",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "INSZoom immigration case software: an affected law firm says the vendor reported client data was copied",
+    "evidence": "Affected customer's notice relaying the vendor · Data copied · Earlier service outage",
+    "happened": "Mitratech's INSZoom status page reported on Nov. 4, 2026, that access to the immigration case management application was unavailable as a precaution, and later described a potential security risk. On Dec. 24 the law firm Maggio Kattar, a customer, said INSZoom had told it that an unauthorized person copied data from the INSZoom system between Oct. 26 and Nov. 3.",
+    "affected": "The firm said some current and former clients, their employees and family members are affected. The information varies and may include names, contact details, Social Security or taxpayer numbers, driver's license and passport numbers, immigration identification numbers, and employment and education details.",
+    "confirmed": "INSZoom confirmed to the firm on Dec. 14 that its data was affected. The status page says limited access returned Nov. 6 and nearly all workflows were restored by Nov. 23. The firm said INSZoom reported it had secured and rebuilt the system and is not aware of misuse.",
+    "unknown": "How many people and how many INSZoom customers are affected, how the access happened and who was responsible have not been stated in these sources. DAL-X has not found a public statement from INSZoom or Mitratech about the copied data beyond what the firm relayed.",
+    "sources": [
+      {
+        "label": "Maggio Kattar, Notice of Data Security Incident Involving INSZoom (Dec. 24, 2026)",
+        "url": "https://maggio-kattar.com/news-events/notice-of-data-security-incident-involving-inszoom/"
+      },
+      {
+        "label": "Mitratech, INSZoom Status page (updates Nov. 4 to Nov. 24, 2026)",
+        "url": "https://status.inszoom.com"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-04",
+        "kind": "Service status",
+        "fact": "INSZoom reported the application was unavailable as a precaution.",
+        "source": {
+          "label": "Mitratech, INSZoom Status page (updates Nov. 4 to Nov. 24, 2026)",
+          "url": "https://status.inszoom.com"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "Service status",
+        "fact": "Mitratech said nearly all workflows had been restored as of this date.",
+        "source": {
+          "label": "Mitratech, INSZoom Status page (updates Nov. 4 to Nov. 24, 2026)",
+          "url": "https://status.inszoom.com"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Customer notice",
+        "fact": "Maggio Kattar said the vendor reported that data was copied.",
+        "source": {
+          "label": "Maggio Kattar, Notice of Data Security Incident Involving INSZoom (Dec. 24, 2026)",
+          "url": "https://maggio-kattar.com/news-events/notice-of-data-security-incident-involving-inszoom/"
         }
       }
     ]
