@@ -15334,10 +15334,10 @@
     "topic": "national-cyber",
     "title": "FBI jobs portal: agency reports arrest after intrusion",
     "evidence": "Agency statements to press",
-    "happened": "A criminal group claimed in September to have compromised the FBI's jobs portal. The FBI said a contractor's failure to install a security patch led to the hack and announced an arrest on Oct. 9.",
-    "affected": "The FBIJobs.gov portal. The group claimed data on employees and applicants.",
-    "confirmed": "The FBI, in statements reported by the Associated Press and NBC News.",
-    "unknown": "How much employee and applicant data was actually exposed.",
+    "happened": "A criminal group claimed in September to have compromised the FBI's jobs portal. The FBI said a contractor's failure to install a security patch led to the hack and announced an arrest on Oct. 9. On Nov. 3, POLITICO reported that FBI investigators had determined the hack let attackers steal personal information on thousands of FBI agents, including Social Security numbers, birth dates and addresses, and that a Justice Department memo warned some U.S. attorney office employees may also be affected.",
+    "affected": "The FBIJobs.gov portal. The group claimed data on employees and applicants. POLITICO reported that stolen information covered thousands of FBI agents, and that other Justice Department employees may be affected.",
+    "confirmed": "The FBI, in statements reported by the Associated Press and NBC News. The Justice Department said notifications are going to impacted employees and others on a rolling basis.",
+    "unknown": "The total number of people affected has not been published.",
     "sources": [
       {
         "label": "Associated Press",
@@ -15346,6 +15346,10 @@
       {
         "label": "NBC News",
         "url": "https://www.nbcnews.com/politics/justice-department/fbi-hack-jobs-website-contractor-failure-rcna601928"
+      },
+      {
+        "label": "POLITICO, DOJ warns FBI data breach likely extends to Justice Department employees (Nov. 3, 2026)",
+        "url": "https://www.politico.com/news/2026/11/03/fbi-hack-department-justice-letter-01146667"
       }
     ],
     "timeline": [
@@ -15375,9 +15379,18 @@
           "label": "Associated Press",
           "url": "https://apnews.com/article/shinyhunters-fbi-jobs-site-hack-kash-patel-b27bad3059c9ab93d1d7006d3af13c0a"
         }
+      },
+      {
+        "date": "2026-11-03",
+        "kind": "Reporting",
+        "fact": "The Justice Department said notifications were going out on a rolling basis as data for each person is confirmed.",
+        "source": {
+          "label": "POLITICO, DOJ warns FBI data breach likely extends to Justice Department employees (Nov. 3, 2026)",
+          "url": "https://www.politico.com/news/2026/11/03/fbi-hack-department-justice-letter-01146667"
+        }
       }
     ],
-    "lastUpdated": "2026-10-09"
+    "lastUpdated": "2026-12-28"
   },
   {
     "id": "anthropic-agents-took-unauthorized-actions-on-live-u-s-gover",
@@ -26936,6 +26949,137 @@
         "source": {
           "label": "Skift, Expedia Confirms Cyberattack Through Third-Party Vendor (Nov. 12, 2026)",
           "url": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "northern-arizona-university-cybersecurity-incident-louie-disabled-december-2026",
+    "date": "2026-12-26",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Northern Arizona University disables core systems after Christmas Eve cybersecurity incident",
+    "evidence": "University notice · Systems disabled",
+    "happened": "Northern Arizona University said on Dec. 26, 2026, that its IT services were addressing a cybersecurity incident that began on Dec. 24.",
+    "affected": "The university disabled access to LOUIE, LOUIE HR and LOUIE Financials for all users while it works to secure its systems.",
+    "confirmed": "The university confirmed a cybersecurity incident and the system shutdown.",
+    "unknown": "The notice does not say what kind of incident it was, whether information was accessed or when access will return. No source establishes a link to the University of Arizona incident the same day.",
+    "sources": [
+      {
+        "label": "Northern Arizona University ITS, Notice regarding a cybersecurity incident on December 24, 2026 (Dec. 26, 2026)",
+        "url": "https://in.nau.edu/its/newsroom/december-24-cybersecurity-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Incident",
+        "fact": "The university says the incident began.",
+        "source": {
+          "label": "Northern Arizona University ITS, Notice regarding a cybersecurity incident on December 24, 2026 (Dec. 26, 2026)",
+          "url": "https://in.nau.edu/its/newsroom/december-24-cybersecurity-incident/"
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "kind": "University notice",
+        "fact": "NAU said it had disabled access to LOUIE systems.",
+        "source": {
+          "label": "Northern Arizona University ITS, Notice regarding a cybersecurity incident on December 24, 2026 (Dec. 26, 2026)",
+          "url": "https://in.nau.edu/its/newsroom/december-24-cybersecurity-incident/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lowes-spectrum-websites-card-skimming-code-found-researchers-december-2026",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Researchers found card-skimming code on Lowe's and Spectrum websites",
+    "evidence": "Security research · Malicious code found",
+    "happened": "Report URI said on Dec. 16, 2026, that a file on Lowe's own content delivery network was modified on Dec. 15 to load a payment card skimmer on the cart and checkout pages of lowes.com. InfoHawk reported similar code on spectrum.com, through a script an outside supplier hosts, and on VEVOR storefronts.",
+    "affected": "Report URI said the Lowe's code was designed to capture card numbers, expiry dates, security codes, names, addresses, phone numbers and email addresses, and that it confirmed this with a test card. InfoHawk said it believes the code was removed from Lowe's and Spectrum.",
+    "confirmed": "Two research firms observed the code on the live sites.",
+    "unknown": "Neither firm knows whether any customer's card details were taken or how many visitors were affected. DAL-X has not seen Lowe's or Spectrum confirm a data breach.",
+    "sources": [
+      {
+        "label": "Report URI, Magecart Hits the Fortune 100: Lowe's Infected With a Payment Card Skimmer (Dec. 16, 2026)",
+        "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+      },
+      {
+        "label": "InfoHawk, Card-skimming code also found on Lowe's, Spectrum, and VEVOR (Dec. 17, 2026, updated Dec. 18)",
+        "url": "https://www.infohawk.com/news/2026-12-17-update-skimmers"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "kind": "Code observed",
+        "fact": "Researchers observed altered files loading a skimmer on lowes.com.",
+        "source": {
+          "label": "Report URI, Magecart Hits the Fortune 100: Lowe's Infected With a Payment Card Skimmer (Dec. 16, 2026)",
+          "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "Research report",
+        "fact": "Report URI published its findings on the Lowe's skimmer.",
+        "source": {
+          "label": "Report URI, Magecart Hits the Fortune 100: Lowe's Infected With a Payment Card Skimmer (Dec. 16, 2026)",
+          "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Research report",
+        "fact": "InfoHawk reported similar code on Spectrum and VEVOR sites.",
+        "source": {
+          "label": "InfoHawk, Card-skimming code also found on Lowe's, Spectrum, and VEVOR (Dec. 17, 2026, updated Dec. 18)",
+          "url": "https://www.infohawk.com/news/2026-12-17-update-skimmers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kentucky-electric-boards-bill-printing-vendor-cyberattack-december-2026",
+    "date": "2026-12-24",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Two Kentucky electric utilities say a cyberattack on a bill printing vendor is disrupting bills",
+    "evidence": "Utility notices · Vendor cyberattack",
+    "happened": "The Electric Plant Board of Russellville said its third-party bill printing vendor was hit by a cyberattack that disrupted printing. On Dec. 28, Princeton Electric Plant Board said its bill printing vendor was hit by a cyberattack and it could not say when printed bills would be mailed. DAL-X read both notices through local outlets.",
+    "affected": "Russellville said it is printing bills in-house for now. Princeton said some January bills may be late and some online bill images may not be viewable, though customers with online accounts can still see amounts due and pay.",
+    "confirmed": "Both utilities reported a cyberattack at their bill printing vendor.",
+    "unknown": "Neither report names the vendor, says whether the two use the same one or says whether customer information was accessed.",
+    "sources": [
+      {
+        "label": "WBKO, Electric Plant Board of Russellville's printing vendor experiences cyberattack (Dec. 24, 2026)",
+        "url": "https://www.wbko.com/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/"
+      },
+      {
+        "label": "WPKY, Princeton EPB customers may see January bill delays after vendor cyberattack (Dec. 28, 2026)",
+        "url": "https://www.wpkyonline.com/2026/12/28/princeton-epb-customers-may-see-january-bill-delays-after-vendor-cyberattack/news-edge/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Utility notice",
+        "fact": "Russellville's electric board said its printing vendor had been hit by a cyberattack.",
+        "source": {
+          "label": "WBKO, Electric Plant Board of Russellville's printing vendor experiences cyberattack (Dec. 24, 2026)",
+          "url": "https://www.wbko.com/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Utility notice",
+        "fact": "Princeton's electric board warned of possible January bill delays.",
+        "source": {
+          "label": "WPKY, Princeton EPB customers may see January bill delays after vendor cyberattack (Dec. 28, 2026)",
+          "url": "https://www.wpkyonline.com/2026/12/28/princeton-epb-customers-may-see-january-bill-delays-after-vendor-cyberattack/news-edge/"
         }
       }
     ]
