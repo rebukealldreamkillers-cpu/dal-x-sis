@@ -7835,14 +7835,14 @@
   {
     "id": "wellsky-home-health-hospice-personal-care-offline-suspicious-activity-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
-    "title": "WellSky takes home health, hospice and personal care software offline after detecting suspicious activity",
+    "title": "WellSky restores home health and hospice software after taking it offline over suspicious activity",
     "evidence": "Vendor-confirmed suspicious activity · Service disruption · Cause and data exposure not disclosed",
-    "happened": "WellSky, a Kansas-based healthcare software company, posted on its status page at about 8:53 p.m. Central on Dec. 17 that it had identified an issue requiring maintenance and was taking its Home Health & Hospice and Personal Care systems offline. By Dec. 18 it said it detected suspicious activity on Dec. 17 that required immediate attention and, out of an abundance of caution, took the systems offline to protect customers and their data. As of its Dec. 19 updates the systems remained unavailable.",
+    "happened": "WellSky, a Kansas-based healthcare software company, posted on its status page at about 8:53 p.m. Central on Dec. 17 that it had identified an issue requiring maintenance and was taking its Home Health & Hospice and Personal Care systems offline. By Dec. 18 it said it detected suspicious activity on Dec. 17 that required immediate attention and, out of an abundance of caution, took the systems offline to protect customers and their data. As of its Dec. 19 updates the systems remained unavailable. Becker's Hospital Review reported on Dec. 28, citing WellSky's status page, that the home health and hospice products came back online on Dec. 20 and that all users must now enroll in multifactor authentication. LeadingAge reported the same day that WellSky platforms were reported restored.",
     "affected": "WellSky Home Health, Home Health POC, Hospice and Personal Care US customers, which are agencies that schedule visits, document care and bill for home-based care. Business Insider reported WellSky serves more than 20,000 client sites, including hospital systems and government agencies. DAL-X has not seen a count of agencies or patients affected by this outage.",
     "confirmed": "WellSky confirmed on its status page that it detected suspicious activity on Dec. 17, took the systems offline as a precaution, and expected them to stay down through the weekend while it made 'significant progress' toward restoring them. It said Personal Care will require multi-factor authentication when it returns and told users to set it up through a legitimate email titled 'Welcome to WellSky Identity! Account Verification Setup.' Its first notices on Dec. 17 and 18 called the work 'maintenance' without mentioning suspicious activity.",
-    "unknown": "WellSky has not said what the suspicious activity was, whether it was an attack, whether customer or patient data was accessed, who is responsible, or exactly when service will return. Its next update was due at 6 p.m. Central on Dec. 19.",
+    "unknown": "WellSky has not said what the suspicious activity was, whether it was an attack, whether customer or patient data was accessed or who is responsible.",
     "sources": [
       {
         "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
@@ -7851,6 +7851,14 @@
       {
         "label": "Business Insider, WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' (Dec. 19, 2026)",
         "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12"
+      },
+      {
+        "label": "Becker's Hospital Review, 3 EHR vendors go offline within 8 days after security scares (Dec. 28, 2026), citing company status pages",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/3-ehr-vendors-go-offline-within-8-days-after-security-scares/"
+      },
+      {
+        "label": "LeadingAge, EHR Outages: What Providers Need to Know (Dec. 28, 2026)",
+        "url": "https://leadingage.org/ehr-outages-what-providers-need-to-know/"
       }
     ],
     "timeline": [
@@ -7879,6 +7887,15 @@
         "source": {
           "label": "WellSky Home status page, Home Health & Hospice and Personal Care unavailable (updates through Dec. 19, 2026)",
           "url": "https://status.home.wellsky.com"
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "Restoration, as reported",
+        "fact": "Home health and hospice products came back online.",
+        "source": {
+          "label": "Becker's Hospital Review, 3 EHR vendors go offline within 8 days after security scares (Dec. 28, 2026), citing company status pages",
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/3-ehr-vendors-go-offline-within-8-days-after-security-scares/"
         }
       }
     ]
@@ -8310,11 +8327,11 @@
   {
     "id": "advancedmd-healthcare-software-offline-security-concern-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
     "title": "AdvancedMD takes its healthcare software offline after finding unauthorized activity",
     "evidence": "Vendor-confirmed unauthorized activity · Platform taken offline as a precaution · PHI and PII not believed involved, per vendor · Phased restoration targeted",
-    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion. On Dec. 22, Behavioral Health Business reported that services were being phased back online but were not fully restored, and that LifeStance Health said it had put fallback procedures in place. AdvancedMD's status page shows phased restoration began Dec. 22, with e-prescribing back that evening. On Dec. 23 it said telehealth, the patient portal, online scheduling, card processing and claims connections were restored, while some functions such as in-office printing remained unavailable. On Dec. 24 it said the patient portal was unavailable again, with no time given. On Dec. 27, AdvancedMD's updated customer page said restoration was continuing in phases, with limited functionality in Practice Manager and EHR. It listed reporting and the Patient Portal as still unavailable, and said it does not currently believe patient or customer personal or health information was involved.",
+    "happened": "AdvancedMD, a Utah-based cloud healthcare software company, took its platform offline on Dec. 17 while it investigates what it calls a security concern, with sign-ins paused as a precaution. On Dec. 18 it said it expected to stay offline through at least the end of the business day and had no restoration time. On its status page AdvancedMD said at 11:47 p.m. ET on Dec. 18 that it will likely remain offline through at least the end of the day Saturday, Dec. 19, with no restoration time. On Dec. 19 it posted a Resource Center with updates, temporary e-prescribing workarounds and answers to questions. At 7:59 p.m. Mountain on Dec. 19 the status page extended the outlook again, to likely offline through at least the end of the day Sunday, Dec. 20, still with no restoration time. On Dec. 20 at 7:14 p.m. Mountain the Resource Center said that upon identifying unauthorized activity within its environment AdvancedMD took the platform offline as a precaution, and that the interruption was the result of that proactive measure, not the intrusion itself. It said it is targeting midday Monday, Dec. 21 to begin a phased restoration. On Dec. 21 AdvancedMD said secure restoration was taking longer than expected and delayed its midday target. At 7:04 p.m. Mountain it said it does not expect the platform to be operational on Tuesday, Dec. 22, and attributed the delay to proactive security measures, not an intrusion. On Dec. 22, Behavioral Health Business reported that services were being phased back online but were not fully restored, and that LifeStance Health said it had put fallback procedures in place. AdvancedMD's status page shows phased restoration began Dec. 22, with e-prescribing back that evening. On Dec. 23 it said telehealth, the patient portal, online scheduling, card processing and claims connections were restored, while some functions such as in-office printing remained unavailable. On Dec. 24 it said the patient portal was unavailable again, with no time given. On Dec. 27, AdvancedMD's updated customer page said restoration was continuing in phases, with limited functionality in Practice Manager and EHR. It listed reporting and the Patient Portal as still unavailable, and said it does not currently believe patient or customer personal or health information was involved. On Dec. 29 AdvancedMD's status page said reporting was available with some limitations, while analytics, clinical quality measures, flexible reports and scheduled reports were not yet available.",
     "affected": "AdvancedMD's status notices list outages across its electronic health records, practice management, e-prescribing, telehealth, patient portal, scheduling and claims connections. TechCrunch reported, from figures on the company's website, that the EHR is used by about 65,000 practitioners across more than 14,000 US practices. The News & Observer, citing the company's website, reported 65,000 practitioners across 13,000 practices and 850 independent billing companies, and said providers could not reach medication and allergy information or order prescriptions easily. TechCrunch's figure was more than 14,000 practices, so DAL-X shows both. AdvancedMD said the first phase will offer limited functions in Practice Manager, EHR and the Patient Portal, including patient records, scheduling, charting, orders and results, charge posting and claims through Change Healthcare and Availity. It said e-prescribing inside AdvancedMD, Waystar claims and remittance, card processing, eligibility checks, patient statements, third-party integrations, API connections, mobile and kiosk apps and patient texting are expected to stay unavailable at first, and that all users must create a new password before signing in. It is offering eligible prescribers temporary free e-prescribing through DrFirst's iPrescribe.",
     "confirmed": "AdvancedMD confirmed unauthorized activity within its environment, an ongoing investigation with external cybersecurity specialists, and that it took the platform offline as a precaution. It said that based on its investigation to date it does not currently believe customer or patient protected health information or personally identifiable information was involved, and that it will contact customers directly if that changes. These statements are the company's own and have not been independently verified. Earlier statements DAL-X read through TechCrunch described a 'technical security concern.'",
     "unknown": "AdvancedMD has not said how the unauthorized activity occurred, who is responsible, whether it was ransomware or how many practices are affected. As of Dec. 27, AdvancedMD gave no timeline for full restoration.",
@@ -8350,6 +8367,10 @@
       {
         "label": "AdvancedMD, Customer security incident update (updated Dec. 27, 2026, 2:36 p.m. MST)",
         "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
+      },
+      {
+        "label": "AdvancedMD, Status page (updates through Dec. 29, 2026)",
+        "url": "https://status.advancedmd.com/"
       }
     ],
     "timeline": [
@@ -8450,6 +8471,15 @@
         "source": {
           "label": "AdvancedMD, Customer security incident update (updated Dec. 27, 2026, 2:36 p.m. MST)",
           "url": "https://info.advancedmd.com/security-incident-response-resource-center.html"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Company status update",
+        "fact": "AdvancedMD said reporting was partly restored.",
+        "source": {
+          "label": "AdvancedMD, Status page (updates through Dec. 29, 2026)",
+          "url": "https://status.advancedmd.com/"
         }
       }
     ]
@@ -18170,11 +18200,11 @@
   {
     "id": "pointclickcare-senior-care-ehr-offline-suspicious-activity-december-2026",
     "date": "2026-12-25",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
-    "title": "PointClickCare brings nursing home records system back online after a confirmed security incident",
+    "title": "PointClickCare says nursing home records systems are fully restored after a confirmed security incident",
     "evidence": "Company status page · Security incident confirmed · Phased restoration",
-    "happened": "PointClickCare, which provides electronic health records to senior care facilities, reported a service disruption beginning at 5 a.m. Eastern on Dec. 25, 2026. That afternoon it said it had detected suspicious activity related to its Senior Care EHR platform and took the system offline out of caution. On Dec. 26 the company said its investigation had confirmed a security incident. It said it was bringing the Senior Care EHR platform back online in phases that day. At 6:56 p.m. Eastern on Dec. 26, the company said its teams were still working toward getting the platform back online that day. At 9:48 p.m. Eastern the company said the platform was partly available, with access restored for many customers while other environments and third-party integrations were still coming online. At 10:49 p.m. Eastern the company said the platform was back online and customers could resume normal clinical and operational work while it kept monitoring. In a statement to McKnight's Long-Term Care News reported on Dec. 27, the company said its security monitoring detected suspicious activity in its QuickMAR service on Dec. 20, 2026, and that it began an investigation, engaged outside cybersecurity experts and notified law enforcement. On the afternoon and evening of Dec. 27, its status page listed Data Relay, Secure FTP, Connected Care Center, User Account Provisioning and other connected services as unavailable or partly disrupted. It also asked customers to have messages and referrals sent since 5 a.m. Eastern on Dec. 25 resent and processed.",
+    "happened": "PointClickCare, which provides electronic health records to senior care facilities, reported a service disruption beginning at 5 a.m. Eastern on Dec. 25, 2026. That afternoon it said it had detected suspicious activity related to its Senior Care EHR platform and took the system offline out of caution. On Dec. 26 the company said its investigation had confirmed a security incident. It said it was bringing the Senior Care EHR platform back online in phases that day. At 6:56 p.m. Eastern on Dec. 26, the company said its teams were still working toward getting the platform back online that day. At 9:48 p.m. Eastern the company said the platform was partly available, with access restored for many customers while other environments and third-party integrations were still coming online. At 10:49 p.m. Eastern the company said the platform was back online and customers could resume normal clinical and operational work while it kept monitoring. In a statement to McKnight's Long-Term Care News reported on Dec. 27, the company said its security monitoring detected suspicious activity in its QuickMAR service on Dec. 20, 2026, and that it began an investigation, engaged outside cybersecurity experts and notified law enforcement. On the afternoon and evening of Dec. 27, its status page listed Data Relay, Secure FTP, Connected Care Center, User Account Provisioning and other connected services as unavailable or partly disrupted. It also asked customers to have messages and referrals sent since 5 a.m. Eastern on Dec. 25 resent and processed. A PointClickCare spokesperson said on Dec. 28 that the Senior Care EHR and QuickMAR platforms were fully restored and back online, LeadingAge reported.",
     "affected": "The status page listed a full service disruption to the Senior Care EHR application and related tools, including medication administration and pharmacy connection services, after the Dec. 25 shutdown. As of 10:49 p.m. Eastern on Dec. 26, the company said the platform was back online. It has not said how many facilities or residents were affected.",
     "confirmed": "PointClickCare confirmed a security incident. It said its security team and outside cybersecurity consultants completed necessary security checks before restoring the platform in phases, and reported it back online while monitoring continues. In its statement to McKnight's, it said it detected suspicious activity in QuickMAR on Dec. 20 and notified law enforcement.",
     "unknown": "The company has not described the incident, said whether any data was accessed or named who was responsible. The statement does not say how the Dec. 20 activity relates to the Dec. 25 shutdown. The status page did not say when the remaining connected services would be restored.",
@@ -18206,6 +18236,10 @@
       {
         "label": "PointClickCare service status page, incident notices (Dec. 27, 2026, 12:49 to 9:22 p.m. ET)",
         "url": "https://status.pointclickcare.com/"
+      },
+      {
+        "label": "LeadingAge, EHR Outages: What Providers Need to Know (Dec. 28, 2026)",
+        "url": "https://leadingage.org/ehr-outages-what-providers-need-to-know/"
       }
     ],
     "timeline": [
@@ -18297,6 +18331,15 @@
         "source": {
           "label": "PointClickCare service status page, incident notices (Dec. 27, 2026, 12:49 to 9:22 p.m. ET)",
           "url": "https://status.pointclickcare.com/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company statement, as reported",
+        "fact": "PointClickCare said Senior Care EHR and QuickMAR were fully restored.",
+        "source": {
+          "label": "LeadingAge, EHR Outages: What Providers Need to Know (Dec. 28, 2026)",
+          "url": "https://leadingage.org/ehr-outages-what-providers-need-to-know/"
         }
       }
     ]
@@ -27234,7 +27277,7 @@
     "topic": "national-cyber",
     "title": "Hunting and fishing license vendor incident reaches Florida, Georgia, Oklahoma, South Carolina and Tennessee",
     "evidence": "State agency notices · Customer data compromised",
-    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29.",
+    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29. Tennessee's agency said in a Dec. 29 notice that it is still working to learn what information was taken and that there is currently no evidence credit card information was included.",
     "affected": "Florida said certain customer information was compromised and that numerous states, including Florida, were affected. South Carolina said information belonging to some GoOutdoorsSC customers was involved. It took the app offline for a time and has restored it. Tennessee said some customer information was compromised and that services such as harvest reporting were affected and have been restored. Oklahoma said some mobile app features were disabled during the response and have been restored.",
     "confirmed": "All three state agencies confirmed that customer information was involved. Florida said the incident was addressed and there is no indication of further or ongoing unauthorized access.",
     "unknown": "The agencies have not named the vendor, given a count, said what information was involved or said when the incident happened. Georgia did not say whether its residents' information was involved.",
@@ -27258,6 +27301,10 @@
       {
         "label": "News On 6, Oklahoma wildlife officials investigate security incident involving third-party vendor (Dec. 29, 2026)",
         "url": "https://www.newson6.com/outdoors/oklahoma-department-wildlife-conservation-go-outdoors-data-breach-security"
+      },
+      {
+        "label": "Tennessee Wildlife Resources Agency, December 2026 Data Security Incident (Dec. 29, 2026)",
+        "url": "https://www.tn.gov/twra/news/2026/12/29/december-2026-data-security-incident.html"
       }
     ],
     "timeline": [
@@ -27304,6 +27351,15 @@
         "source": {
           "label": "News On 6, Oklahoma wildlife officials investigate security incident involving third-party vendor (Dec. 29, 2026)",
           "url": "https://www.newson6.com/outdoors/oklahoma-department-wildlife-conservation-go-outdoors-data-breach-security"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Agency notice",
+        "fact": "Tennessee said there is no evidence so far that credit card information was included.",
+        "source": {
+          "label": "Tennessee Wildlife Resources Agency, December 2026 Data Security Incident (Dec. 29, 2026)",
+          "url": "https://www.tn.gov/twra/news/2026/12/29/december-2026-data-security-incident.html"
         }
       }
     ]
@@ -28223,6 +28279,35 @@
         "source": {
           "label": "Massachusetts Office of Consumer Affairs and Business Regulation, Data Breach Report 2026",
           "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+        }
+      }
+    ]
+  },
+  {
+    "id": "knox-county-r1-school-district-missouri-malicious-emails-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Knox County, Missouri schools investigate malicious emails that appear to come from the district",
+    "evidence": "District statement, as reported · Malicious email incident",
+    "happened": "KTVO reported on Dec. 29, 2026, that the Knox County R-I School District in northeast Missouri identified a cybersecurity incident involving malicious emails that appear to originate from the district.",
+    "affected": "Recipients of emails with a subject line and attachment referring to a reference check. The district asked people not to open them.",
+    "confirmed": "The district's statement, as reported, said it acted to investigate and contain the threat. DAL-X read it through KTVO.",
+    "unknown": "The district has not said whether any account or system was accessed or whether personal information was involved.",
+    "sources": [
+      {
+        "label": "KTVO, Knox Co. schools respond to cybersecurity incident, malicious emails (Dec. 29, 2026), quoting the district",
+        "url": "https://www.ktvo.com/news/local/knox-co-schools-respond-to-cybersecurity-incident-malicious-emails/article_5bd2b5b9-e877-4cec-a43b-3ac551f7d589.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "District statement, as reported",
+        "fact": "The district warned of malicious emails and said it was investigating.",
+        "source": {
+          "label": "KTVO, Knox Co. schools respond to cybersecurity incident, malicious emails (Dec. 29, 2026), quoting the district",
+          "url": "https://www.ktvo.com/news/local/knox-co-schools-respond-to-cybersecurity-incident-malicious-emails/article_5bd2b5b9-e877-4cec-a43b-3ac551f7d589.html"
         }
       }
     ]
