@@ -27202,5 +27202,43 @@
         }
       }
     ]
+  },
+  {
+    "id": "citrix-endpoint-management-cloud-customer-data-copied-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Citrix says an attacker copied customer data from its device management cloud service",
+    "evidence": "Company notice · Data copied",
+    "happened": "Citrix said on Dec. 28, 2026, that on Dec. 24 an attacker gained unauthorized access to the production environment of its Citrix Endpoint Management cloud service and copied customer data. It said the attacker used a known vulnerability, CVE-2026-90436, in a third-party software component.",
+    "affected": "Citrix said some cloud customers are affected. Depending on the customer, the data can include user names, email addresses and mobile numbers, device details including location history, directory and gateway settings, and credentials, tokens, certificates and keys. It urged all cloud customers to replace credentials configured in the service.",
+    "confirmed": "Citrix confirmed unauthorized access and that customer data was copied. It said it removed the access, rebuilt the service on new servers and notified affected customers directly.",
+    "unknown": "Citrix has not said how many customers or people are affected and has not attributed the attack to anyone. It said it has no evidence that other Citrix products were accessed, and that customers running XenMobile Server themselves were not part of this data incident.",
+    "sources": [
+      {
+        "label": "Citrix, Notice of Security Incident: Citrix Endpoint Management Cloud Service (Dec. 28, 2026)",
+        "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Unauthorized access",
+        "fact": "An attacker accessed the cloud service and copied customer data.",
+        "source": {
+          "label": "Citrix, Notice of Security Incident: Citrix Endpoint Management Cloud Service (Dec. 28, 2026)",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company notice",
+        "fact": "Citrix disclosed the incident and urged customers to replace credentials.",
+        "source": {
+          "label": "Citrix, Notice of Security Incident: Citrix Endpoint Management Cloud Service (Dec. 28, 2026)",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        }
+      }
+    ]
   }
 ]
