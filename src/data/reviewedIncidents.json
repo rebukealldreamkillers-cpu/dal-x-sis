@@ -19637,10 +19637,10 @@
     "topic": "national-cyber",
     "title": "University of Arizona delays winter classes as systems stay offline after a cybersecurity incident",
     "evidence": "University notice · Cybersecurity incident · Access suspended",
-    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable. At 7:40 p.m. on Dec. 27, the university said winter session classes would be briefly delayed, with instructions to affected students and instructors to follow on Dec. 28. It said it had mobilized its Critical Incident Response Team and that the investigation was in its early stages.",
-    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable. Winter session classes will be briefly delayed.",
+    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable. At 7:40 p.m. on Dec. 27, the university said winter session classes would be briefly delayed, with instructions to affected students and instructors to follow on Dec. 28. It said it had mobilized its Critical Incident Response Team and that the investigation was in its early stages. At 6:55 p.m. on Dec. 28, the university said it had set up a temporary way for students and instructors to take part in winter session classes starting Tuesday, Dec. 29. It said university systems, including UAWiFi and NetID applications, remain offline.",
+    "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable. Winter session classes will be briefly delayed. Campus Health is temporarily closed and appointments are being rescheduled. The university said Banner Health and its medical facilities are running without interruption.",
     "confirmed": "The university confirmed the incident and the access restriction. It asked people to report suspicious email or Duo prompts they did not start.",
-    "unknown": "The university has not described the incident, said whether data was accessed, named who was responsible or given a restoration time.",
+    "unknown": "The university has not described the incident or named who was responsible, and has not given a full restoration time. It said it cannot confirm whether any personal financial information was stolen.",
     "sources": [
       {
         "label": "University of Arizona Information Technology Services, Cybersecurity Incident Updates (Dec. 26, 2026)",
@@ -19648,6 +19648,10 @@
       },
       {
         "label": "University of Arizona, Cybersecurity Incident Updates (Dec. 27, 2026, 7:40 p.m.)",
+        "url": "https://it.arizona.edu/incident"
+      },
+      {
+        "label": "University of Arizona ITS, Cybersecurity Incident Updates (Dec. 28, 2026, 6:55 p.m.)",
         "url": "https://it.arizona.edu/incident"
       }
     ],
@@ -19685,6 +19689,15 @@
         "fact": "The university said winter session classes would be briefly delayed and that UAWiFi and university systems remained unavailable.",
         "source": {
           "label": "University of Arizona, Cybersecurity Incident Updates (Dec. 27, 2026, 7:40 p.m.)",
+          "url": "https://it.arizona.edu/incident"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "University update",
+        "fact": "The university said a temporary solution will let winter session classes start Tuesday while systems remain offline.",
+        "source": {
+          "label": "University of Arizona ITS, Cybersecurity Incident Updates (Dec. 28, 2026, 6:55 p.m.)",
           "url": "https://it.arizona.edu/incident"
         }
       }
