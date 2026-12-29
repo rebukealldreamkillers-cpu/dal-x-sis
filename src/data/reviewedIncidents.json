@@ -27089,12 +27089,12 @@
     "date": "2026-12-28",
     "lastUpdated": "2026-12-28",
     "topic": "national-cyber",
-    "title": "Hunting and fishing license vendor incident compromised customer data in Florida and South Carolina",
+    "title": "Hunting and fishing license vendor incident compromised customer data in Florida, South Carolina and Tennessee",
     "evidence": "State agency notices · Customer data compromised",
-    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported.",
-    "affected": "Florida said certain customer information was compromised and that numerous states, including Florida, were affected. South Carolina said information belonging to some GoOutdoorsSC customers was involved. It took the app offline for a time and has restored it.",
-    "confirmed": "Both state agencies confirmed that customer information was involved. Florida said the incident was addressed and there is no indication of further or ongoing unauthorized access.",
-    "unknown": "Neither agency named the vendor, gave a count, said what information was involved or said when the incident happened.",
+    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported.",
+    "affected": "Florida said certain customer information was compromised and that numerous states, including Florida, were affected. South Carolina said information belonging to some GoOutdoorsSC customers was involved. It took the app offline for a time and has restored it. Tennessee said some customer information was compromised and that services such as harvest reporting were affected and have been restored.",
+    "confirmed": "All three state agencies confirmed that customer information was involved. Florida said the incident was addressed and there is no indication of further or ongoing unauthorized access.",
+    "unknown": "The agencies have not named the vendor, given a count, said what information was involved or said when the incident happened.",
     "sources": [
       {
         "label": "Florida Fish and Wildlife Conservation Commission, Public Notice Regarding Security Incident (Dec. 28, 2026)",
@@ -27103,6 +27103,10 @@
       {
         "label": "WIS, SCDNR says state app faced compromise of some customer information (Dec. 28, 2026)",
         "url": "https://www.wistv.com/2026/12/28/scdnr-says-state-app-faced-compromise-some-customer-information-nationwide-security-incident/"
+      },
+      {
+        "label": "WBIR, TWRA warns of security breach affecting its Go Outdoors Tennessee platform (Dec. 28, 2026)",
+        "url": "https://www.wbir.com/article/sports/outdoors/twra-security-breach-affecting-go-outdoors-tennessee-platform/51-0fdb6ed9-b0c9-47e7-897f-c13311ac2f94"
       }
     ],
     "timeline": [
@@ -27122,6 +27126,66 @@
         "source": {
           "label": "WIS, SCDNR says state app faced compromise of some customer information (Dec. 28, 2026)",
           "url": "https://www.wistv.com/2026/12/28/scdnr-says-state-app-faced-compromise-some-customer-information-nationwide-security-incident/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "State statement",
+        "fact": "Tennessee said some customer information was compromised at the licensing vendor.",
+        "source": {
+          "label": "WBIR, TWRA warns of security breach affecting its Go Outdoors Tennessee platform (Dec. 28, 2026)",
+          "url": "https://www.wbir.com/article/sports/outdoors/twra-security-breach-affecting-go-outdoors-tennessee-platform/51-0fdb6ed9-b0c9-47e7-897f-c13311ac2f94"
+        }
+      }
+    ]
+  },
+  {
+    "id": "caselle-municipal-utility-billing-software-unauthorized-access-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-28",
+    "topic": "national-cyber",
+    "title": "Utility billing vendor Caselle takes services offline after unauthorized access",
+    "evidence": "Town and city notices · Unauthorized access",
+    "happened": "Wellington, Colorado, said on Dec. 28, 2026, that its utility billing provider, Caselle, took services offline on Dec. 25 following suspected unauthorized access. The Iowa cities of Clive and Norwalk said the same day that Caselle had identified unauthorized access to data belonging to the cities, WOI reported.",
+    "affected": "Online utility payments are unavailable in the three communities. Clive and Norwalk said the information that may have been accessed includes account holder names, account numbers, service addresses, contact information and billing history, with no evidence that full card or bank account numbers were accessed.",
+    "confirmed": "The town and cities confirmed the outage. Caselle told Clive and Norwalk it had identified unauthorized access to their data.",
+    "unknown": "Caselle has not given a restoration date. Wellington said Caselle had not identified unauthorized access to its residents' information. The number of communities and people affected is not known, and DAL-X found no public statement from Caselle.",
+    "sources": [
+      {
+        "label": "Town of Wellington, Colorado, Online Utility Payment Outage (Dec. 28, 2026)",
+        "url": "https://wellingtoncolorado.gov/AlertCenter.aspx?AID=Online-Utility-Payment-Outage-94"
+      },
+      {
+        "label": "WOI, Clive, Norwalk utility billing software disrupted by cybersecurity incident (Dec. 28, 2026)",
+        "url": "https://www.weareiowa.com/article/tech/clive-norwalk-utility-billing-software-down-cybersecurity-incident/524-2d52ccf6-a84e-46cb-a9c6-04b869d76f05"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "kind": "Services offline",
+        "fact": "Caselle took services offline following suspected unauthorized access.",
+        "source": {
+          "label": "Town of Wellington, Colorado, Online Utility Payment Outage (Dec. 28, 2026)",
+          "url": "https://wellingtoncolorado.gov/AlertCenter.aspx?AID=Online-Utility-Payment-Outage-94"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Town notice",
+        "fact": "Wellington said its online utility payment portal was unavailable.",
+        "source": {
+          "label": "Town of Wellington, Colorado, Online Utility Payment Outage (Dec. 28, 2026)",
+          "url": "https://wellingtoncolorado.gov/AlertCenter.aspx?AID=Online-Utility-Payment-Outage-94"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "City statements",
+        "fact": "Clive and Norwalk said Caselle had identified unauthorized access to city data.",
+        "source": {
+          "label": "WOI, Clive, Norwalk utility billing software disrupted by cybersecurity incident (Dec. 28, 2026)",
+          "url": "https://www.weareiowa.com/article/tech/clive-norwalk-utility-billing-software-down-cybersecurity-incident/524-2d52ccf6-a84e-46cb-a9c6-04b869d76f05"
         }
       }
     ]
