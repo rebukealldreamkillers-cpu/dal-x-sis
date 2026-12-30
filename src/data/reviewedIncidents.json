@@ -6668,11 +6668,11 @@
   {
     "id": "ivanti-itsm-cloud-environments-suspended-security-incident-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
     "title": "Ivanti cloud ITSM incident: Microsoft says stored credentials were used to access some customers' Microsoft tenants",
     "evidence": "Company-confirmed incident · Cloud service suspended · Database with stored credentials accessed · Microsoft observed follow-on access to customer tenants",
-    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised. On Dec. 22, Microsoft said its experts had been investigating since Dec. 18 a campaign in which an attacker signed in to organizations' Microsoft Entra ID tenants using credentials for their Ivanti integrations. Microsoft said that in some tenants the attacker searched mailboxes and retrieved selected messages, added new credentials to other applications, or reached Azure resources. SiliconANGLE reported on Dec. 23 that Ivanti had said hundreds of customers were targeted by attacks connected to the incident and that it had also temporarily disabled its Ivanti ITAM service, which runs on the same infrastructure.",
+    "happened": "Ivanti said it has been responding to suspicious activity in its IT Service Management cloud environments, first recorded on Dec. 17 in one environment. It said that after seeing activity in more environments starting Dec. 20, it suspended all ITSM cloud environments to contain the incident. On Dec. 22, TechTarget reported that Ivanti's status update confirmed the services remained suspended with no restoration timeline, and that Ivanti had contacted a small number of customers whose data might have been compromised. On Dec. 22, Microsoft said its experts had been investigating since Dec. 18 a campaign in which an attacker signed in to organizations' Microsoft Entra ID tenants using credentials for their Ivanti integrations. Microsoft said that in some tenants the attacker searched mailboxes and retrieved selected messages, added new credentials to other applications, or reached Azure resources. SiliconANGLE reported on Dec. 23 that Ivanti had said hundreds of customers were targeted by attacks connected to the incident and that it had also temporarily disabled its Ivanti ITAM service, which runs on the same infrastructure. On Dec. 28, the University of Wisconsin-Milwaukee, an Ivanti customer, posted that Ivanti had indicated recovery and rebuild work will extend into January 2027, with no confirmed restoration timeline. The university's notice said forensic analysis indicates customer data has not been impacted. Ivanti's earlier statement was that data for a handful of customers may have been impacted.",
     "affected": "ITSM cloud customers have lost access while the suspension lasts, and Ivanti has not given a restoration time. It said a database holding credentials shared with the service was accessed and may have been impacted, and urged customers to rotate relevant credentials. It said it has received reports that harvested credentials were used in a limited number of customers' environments. Microsoft said the affected applications are registered in customers' own tenants, so Ivanti cannot disable them or change their credentials. Organizations that used the integrations should check for unauthorized access and remove it.",
     "confirmed": "Ivanti confirmed the incident, the suspension and the database access. It said it is aware of only a handful of customers whose data may have been impacted and has been in contact with them. It described an automated attack using AI tooling and said it does not believe a zero-day vulnerability is involved. These statements are the company's own and have not been independently verified.",
     "unknown": "Ivanti has not said how access was first gained, who is responsible, how many customers were affected or when service will return. Microsoft has not said how many organizations had mail or other data accessed. The investigations are ongoing.",
@@ -6692,6 +6692,10 @@
       {
         "label": "SiliconANGLE, Ivanti takes two cloud services offline after hackers steal customer credentials (Dec. 23, 2026)",
         "url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
+      },
+      {
+        "label": "University of Wisconsin-Milwaukee, Ivanti Neurons Global Outage (update of Dec. 28, 2026)",
+        "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
       }
     ],
     "timeline": [
@@ -6747,6 +6751,15 @@
         "source": {
           "label": "SiliconANGLE, Ivanti takes two cloud services offline after hackers steal customer credentials (Dec. 23, 2026)",
           "url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Customer notice",
+        "fact": "UW-Milwaukee said Ivanti expects recovery work to extend into January 2027.",
+        "source": {
+          "label": "University of Wisconsin-Milwaukee, Ivanti Neurons Global Outage (update of Dec. 28, 2026)",
+          "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
         }
       }
     ]
@@ -28373,6 +28386,81 @@
         "source": {
           "label": "KTVO, Knox Co. schools respond to cybersecurity incident, malicious emails (Dec. 29, 2026), quoting the district",
           "url": "https://www.ktvo.com/news/local/knox-co-schools-respond-to-cybersecurity-incident-malicious-emails/article_5bd2b5b9-e877-4cec-a43b-3ac551f7d589.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nightfall-data-security-vendor-access-used-customer-files-downloaded-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "A customer of U.S. data security vendor Nightfall says its access was used to download files",
+    "evidence": "Customer statement, as reported · Vendor access misused",
+    "happened": "Endowus, a Singapore wealth platform, told affected clients on Dec. 29, 2026, that an unauthorized party used access held by Nightfall, a U.S. data security company, to download files from Endowus' internal document storage on Dec. 24, CNA and Reuters reported. Separately, ChosunBiz identified Nightfall as the vendor behind an exposure of employee data at Toss, a Korean fintech company.",
+    "affected": "Endowus said the files included client names, email addresses, broker account numbers, amounts invested or deposited, residency status, funding sources and account status. It said it found no sign that any client account, app or website was accessed. Endowus said other Nightfall clients in the region were also affected. No U.S. customer has been identified in the reporting DAL-X reviewed.",
+    "confirmed": "Endowus said Nightfall disabled the access key used to download the files on Dec. 24. DAL-X read the Endowus notice through news reports.",
+    "unknown": "DAL-X found no public statement from Nightfall. It is not known how the access was obtained, how many Nightfall customers were affected or whether any are in the United States.",
+    "sources": [
+      {
+        "label": "CNA, Endowus customer data downloaded without authorisation in third-party security breach (Dec. 29, 2026)",
+        "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+      },
+      {
+        "label": "Reuters via StreetInsider, Endowus says vendor breach exposed client data, no sign of account access (Dec. 29, 2026)",
+        "url": "https://www.streetinsider.com/Reuters/Endowus+says+vendor+breach+exposed+client+data%2C+no+sign+of+account+access/27522107.html"
+      },
+      {
+        "label": "ChosunBiz, Toss Hacked Two Months After Hiring U.S. Security Firm Nightfall (Dec. 30, 2026)",
+        "url": "https://www.chosun.com/english/market-money-en/2026/12/30/MX25BG7MRJA3NKZ5EDFUPTVKHM/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "kind": "Customer account of the access",
+        "fact": "Files were downloaded from Endowus storage using Nightfall's access.",
+        "source": {
+          "label": "CNA, Endowus customer data downloaded without authorisation in third-party security breach (Dec. 29, 2026)",
+          "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Customer notice, as reported",
+        "fact": "Endowus told affected clients their information was accessed.",
+        "source": {
+          "label": "Reuters via StreetInsider, Endowus says vendor breach exposed client data, no sign of account access (Dec. 29, 2026)",
+          "url": "https://www.streetinsider.com/Reuters/Endowus+says+vendor+breach+exposed+client+data%2C+no+sign+of+account+access/27522107.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sussex-county-new-jersey-cyberattack-avoided-online-records-unavailable-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Sussex County, New Jersey, says it avoided a major cyberattack; some online records unavailable",
+    "evidence": "County administrator, as reported · Attempted attack",
+    "happened": "Sussex County Administrator Christina Marks said at a Dec. 23, 2026, county commissioners meeting that the county avoided a recent major cyberattack that was affecting certain servers, TAPinto reported on Dec. 29.",
+    "affected": "Some online public records were unavailable, including the geographic information system with maps and property information, and some sewer and well-testing documents. The county encouraged residents to file public records requests.",
+    "confirmed": "The county administrator said the county's safeguards prevented the attack. DAL-X read her remarks through TAPinto.",
+    "unknown": "The county has not said when the attempt happened, whether any information was compromised or when online access will be fully restored.",
+    "sources": [
+      {
+        "label": "TAPinto Newton, Major Cyberattack Avoided In Sussex County, Administrator Says (Dec. 29, 2026), quoting the county administrator",
+        "url": "https://www.tapinto.net/towns/newton/categories/news/articles/major-cyberattack-avoided-in-sussex-county-administrator-says"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "kind": "Official remarks, as reported",
+        "fact": "The county administrator said the county avoided a major cyberattack.",
+        "source": {
+          "label": "TAPinto Newton, Major Cyberattack Avoided In Sussex County, Administrator Says (Dec. 29, 2026), quoting the county administrator",
+          "url": "https://www.tapinto.net/towns/newton/categories/news/articles/major-cyberattack-avoided-in-sussex-county-administrator-says"
         }
       }
     ]
