@@ -30116,5 +30116,34 @@
         }
       }
     ]
+  },
+  {
+    "id": "appian-community-gainsight-unauthorized-access-december-2026",
+    "date": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Appian discloses unauthorized data exports from Gainsight-hosted Appian Community",
+    "evidence": "Company-confirmed unauthorized access · Community user data exported · Core Appian systems not affected",
+    "happened": "On Dec. 30, 2026, Appian published knowledge base notice KB-2464 disclosing that its community hosting vendor, Gainsight, detected unauthorized activity in the Gainsight-hosted Appian Community (community.appian.com) on Dec. 22, 2026. According to Appian, an unauthorized party signed in using valid administrator and community manager credentials and downloaded data exports from Appian Community. Gainsight shut down access to the affected accounts and blocked related IP addresses within hours, and Appian confirmed the activity was unauthorized and declared a security incident on Dec. 23. Appian said the same IP address probed Appian sites starting Dec. 19 and made failed attempts against Appian's own identity provider on Dec. 22, with no successful sign-ins to corporate or cloud systems. Appian said the incident was not caused by a vulnerability in the Gainsight platform.",
+    "affected": "Appian Community user account data exported from community.appian.com. According to Appian and Gainsight's reviews, the exports included usernames, email addresses, first and last names, primary organizations, phone numbers, public profile fields (such as company, job title, job function, interests, country and display name), community roles, ranks and badges, activity metadata, certifications, LinkedIn profile URLs, login records, private message metadata (sender, receiver and timestamps, without message content) and moderation records from Jan. 1, 2021 through Dec. 22, 2026, plus public posts from 2024. Appian said no passwords, PCI, PHI, private message content or sensitive personal data were involved, and that it found no evidence of access to Appian Cloud, Appian software, corporate systems, its SSO provider, MyAppian, Appian Forum or Appian Academy.",
+    "confirmed": "Appian, in knowledge base article KB-2464 posted on Appian Community on Dec. 30, 2026. Appian said it concluded forensic investigations, reset administrator credentials, reviewed community content for unauthorized changes and found none, and will contact affected users directly.",
+    "unknown": "Appian has not disclosed how many Appian Community users were included in the exported data, how the unauthorized party obtained the valid administrator and community manager credentials, or whether any other Gainsight-hosted customer communities were affected.",
+    "sources": [
+      {
+        "label": "Appian Community, KB-2464: Information about the Appian Community unauthorized access incident (Dec. 30, 2026)",
+        "url": "https://community.appian.com/security-42/kb-2464-information-about-the-appian-community-unauthorized-access-incident-16257"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "kind": "Company notice",
+        "fact": "Appian published KB-2464 confirming that an unauthorized party used valid administrator and community manager credentials on Dec. 22 to download user data exports from the Gainsight-hosted Appian Community. Appian said passwords, private message content, PCI, PHI and Appian Cloud and corporate systems were not affected.",
+        "source": {
+          "label": "Appian Community, KB-2464: Information about the Appian Community unauthorized access incident (Dec. 30, 2026)",
+          "url": "https://community.appian.com/security-42/kb-2464-information-about-the-appian-community-unauthorized-access-incident-16257"
+        }
+      }
+    ]
   }
 ]
