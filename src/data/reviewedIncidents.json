@@ -18232,18 +18232,22 @@
   {
     "id": "coinbase-corporate-funds-taken-deposit-bug-december-2026",
     "date": "2026-12-25",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
     "title": "Coinbase says a platform bug let someone take company funds; customer funds not affected",
-    "evidence": "Company statement quoted by news outlet · Corporate funds taken · Amount not disclosed",
-    "happened": "Coinbase said on Dec. 25, 2026, that a small amount of its own corporate cash was taken through a bug in its platform. DAL-X read the statement as quoted by Cointelegraph.",
+    "evidence": "Company statement quoted by news outlets · Corporate funds taken · Loss estimated at $87.5 million",
+    "happened": "Coinbase said on Dec. 25, 2026, that a small amount of its own corporate cash was taken through a bug in its platform. DAL-X read the statement as quoted by Cointelegraph. On Dec. 29, Coinbase put the loss at an estimated $87.5 million of its own corporate funds, BleepingComputer reported. The company said no customer funds were affected, there was no unauthorized access to Coinbase systems, and it stopped the attack, blocked the accounts involved and fixed the bug.",
     "affected": "Coinbase said the incident does not affect any customer funds or its corporate operations.",
     "confirmed": "Coinbase said there was no access to its systems or accounts, that the bug has been patched, and that it is pursuing those responsible and working to recover the funds.",
-    "unknown": "Coinbase has not said how much was taken or who was responsible. Outside estimates of about $80 million in withdrawals have not been confirmed by the company as the loss or as linked to this bug.",
+    "unknown": "Coinbase has not said who was responsible or whether any of the funds will be recovered. It said it reported the incident to authorities and is working with law enforcement.",
     "sources": [
       {
         "label": "Cointelegraph, quoting Coinbase's statement (Dec. 25, 2026)",
         "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      },
+      {
+        "label": "BleepingComputer, Coinbase says Christmas Day hack didn't affect customer funds (Dec. 30, 2026), quoting the company",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
       }
     ],
     "timeline": [
@@ -18254,6 +18258,15 @@
         "source": {
           "label": "Cointelegraph, quoting Coinbase's statement (Dec. 25, 2026)",
           "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Company estimate, as reported",
+        "fact": "Coinbase estimated the loss at $87.5 million in corporate funds.",
+        "source": {
+          "label": "BleepingComputer, Coinbase says Christmas Day hack didn't affect customer funds (Dec. 30, 2026), quoting the company",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
         }
       }
     ]
