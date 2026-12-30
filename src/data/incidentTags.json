@@ -780,7 +780,15 @@
     "severity": "Critical"
   },
   "aesto-texas-register-data-breach-1423768-affected": {
-    "states": ["AL", "TX", "CA", "SC", "WA", "OR", "VT"],
+    "states": [
+      "AL",
+      "TX",
+      "CA",
+      "SC",
+      "WA",
+      "OR",
+      "VT"
+    ],
     "sector": "Healthcare",
     "customerData": "yes",
     "severity": "Critical"
@@ -4549,8 +4557,15 @@
     "customerData": "unknown",
     "severity": "Medium"
   },
-  "philadelphia-parking-authority-payments-offline-duncan-solutions-vendor-incident-december-2026": {"states": ["PA",
-      "WI"], "sector": "Government", "customerData": "unknown", "severity": "Medium"},
+  "philadelphia-parking-authority-payments-offline-duncan-solutions-vendor-incident-december-2026": {
+    "states": [
+      "PA",
+      "WI"
+    ],
+    "sector": "Government",
+    "customerData": "unknown",
+    "severity": "Medium"
+  },
   "california-ets-student-data-copied-statewide-testing-contractor-october-2026": {
     "states": [
       "CA"
@@ -5140,6 +5155,14 @@
       "OR"
     ],
     "sector": "Healthcare",
+    "customerData": "yes",
+    "severity": "High"
+  },
+  "appian-community-gainsight-unauthorized-access-december-2026": {
+    "states": [
+      "VA"
+    ],
+    "sector": "Technology",
     "customerData": "yes",
     "severity": "High"
   }
