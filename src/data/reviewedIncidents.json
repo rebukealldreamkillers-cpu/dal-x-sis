@@ -7068,11 +7068,11 @@
   {
     "id": "iowa-state-university-unauthorized-access-websites-systems-offline-december-2026",
     "date": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-29",
     "topic": "national-cyber",
     "title": "Iowa State takes some systems and websites offline after unauthorized access to university sites",
     "evidence": "University statement as reported · Unauthorized access to websites · No evidence sensitive data was accessed, per university",
-    "happened": "Iowa State University said on Monday, Dec. 21 that it is responding to unauthorized access to university websites, KCCI reported. A university spokesperson confirmed the details.",
+    "happened": "Iowa State University said on Monday, Dec. 21 that it is responding to unauthorized access to university websites, KCCI reported. A university spokesperson confirmed the details. On Dec. 29, the Iowa State Daily reported that parts of the university's online services were still unavailable, including departmental webpages, campus wireless, file storage and printing. It said a Dec. 27 university update reported restoration progress but gave no date for full return.",
     "affected": "Some systems and websites are temporarily offline as a precaution. Students and staff can still use Canvas, Workday and Microsoft 365, KCCI reported.",
     "confirmed": "The university said in an email that there is no evidence sensitive data was accessed. DAL-X read this through KCCI, not a university page, and has not independently verified it.",
     "unknown": "The university has not said when the access happened, how it was gained, who is responsible or when the offline services will return.",
@@ -7080,6 +7080,10 @@
       {
         "label": "KCCI, Iowa State University responds to unauthorized access to websites (Dec. 21, 2026)",
         "url": "https://www.kcci.com/article/iowa-state-university-responds-to-unauthorized-access-to-websites/74764443"
+      },
+      {
+        "label": "Iowa State Daily, Iowa State website remains offline over a week after cybersecurity incident (Dec. 29, 2026)",
+        "url": "https://iowastatedaily.com/350589/news/iowa-state-website-remains-offline-over-a-week-after-cybersecurity-incident/"
       }
     ],
     "timeline": [
@@ -7090,6 +7094,15 @@
         "source": {
           "label": "KCCI, Iowa State University responds to unauthorized access to websites (Dec. 21, 2026)",
           "url": "https://www.kcci.com/article/iowa-state-university-responds-to-unauthorized-access-to-websites/74764443"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Outage continues, as reported",
+        "fact": "Parts of the university's online services were still unavailable with no full restoration date.",
+        "source": {
+          "label": "Iowa State Daily, Iowa State website remains offline over a week after cybersecurity incident (Dec. 29, 2026)",
+          "url": "https://iowastatedaily.com/350589/news/iowa-state-website-remains-offline-over-a-week-after-cybersecurity-incident/"
         }
       }
     ]
@@ -28461,6 +28474,70 @@
         "source": {
           "label": "TAPinto Newton, Major Cyberattack Avoided In Sussex County, Administrator Says (Dec. 29, 2026), quoting the county administrator",
           "url": "https://www.tapinto.net/towns/newton/categories/news/articles/major-cyberattack-avoided-in-sussex-county-administrator-says"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cranbury-township-new-jersey-business-email-compromise-wire-theft-september-2026",
+    "date": "2026-11-06",
+    "lastUpdated": "2026-12-29",
+    "topic": "national-cyber",
+    "title": "Cranbury, New Jersey, lost about $26 million to fraudulent wiring instructions sent by email",
+    "evidence": "Township statement and court papers as reported · Business email compromise · Funds stolen",
+    "happened": "Cranbury Township said on Nov. 6, 2026, that about $26 million meant for an affordable housing land purchase was stolen in a wire transfer on Sept. 28 after it received fraudulent wiring instructions. On Dec. 29, MyCentralJersey reported that court papers from the Middlesex County Prosecutor's Office describe the theft as a business email compromise scheme, and put the amount at $25.8 million.",
+    "affected": "Township affordable housing funds raised through a bond. The township said the money is separate from its operating budget and school budget.",
+    "confirmed": "The township confirmed the theft. On Nov. 23 it said about $17.3 million had been frozen or seized and forfeiture proceedings were underway. MyCentralJersey reported on Dec. 29 that the prosecutor is seeking forfeiture of $11.98 million held in three accounts. DAL-X read the court papers only through that report.",
+    "unknown": "Who is responsible is not known, and the criminal investigation remains open. It is not settled how much the township will get back. DAL-X has seen no statement that personal information was involved.",
+    "sources": [
+      {
+        "label": "Cranbury Township, Official Statement (Nov. 6, 2026)",
+        "url": "https://www.cranburytownship.org/m/newsflash/Home/Detail/119"
+      },
+      {
+        "label": "Cranbury Township, Wire Transfer FAQs (Nov. 23, 2026)",
+        "url": "https://www.cranburytownship.org/m/newsflash/Home/Detail/126"
+      },
+      {
+        "label": "MyCentralJersey, Prosecutor goes to court to recover $11 million in Cranbury theft (Dec. 29, 2026), citing court papers",
+        "url": "https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/12/29/prosecutor-goes-to-court-to-recover-11-million-in-cranbury-theft/93395948007/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-09-28",
+        "kind": "Theft",
+        "fact": "The township sent the wire following fraudulent instructions.",
+        "source": {
+          "label": "Cranbury Township, Wire Transfer FAQs (Nov. 23, 2026)",
+          "url": "https://www.cranburytownship.org/m/newsflash/Home/Detail/126"
+        }
+      },
+      {
+        "date": "2026-11-06",
+        "kind": "Township disclosure",
+        "fact": "Cranbury said about $26 million had been stolen.",
+        "source": {
+          "label": "Cranbury Township, Official Statement (Nov. 6, 2026)",
+          "url": "https://www.cranburytownship.org/m/newsflash/Home/Detail/119"
+        }
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "Recovery update",
+        "fact": "The township said about $17.3 million had been frozen or seized.",
+        "source": {
+          "label": "Cranbury Township, Wire Transfer FAQs (Nov. 23, 2026)",
+          "url": "https://www.cranburytownship.org/m/newsflash/Home/Detail/126"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Court action, as reported",
+        "fact": "The prosecutor was reported to be seeking forfeiture of $11.98 million.",
+        "source": {
+          "label": "MyCentralJersey, Prosecutor goes to court to recover $11 million in Cranbury theft (Dec. 29, 2026), citing court papers",
+          "url": "https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/12/29/prosecutor-goes-to-court-to-recover-11-million-in-cranbury-theft/93395948007/"
         }
       }
     ]
