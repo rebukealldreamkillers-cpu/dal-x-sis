@@ -28655,12 +28655,12 @@
     "date": "2026-12-23",
     "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
-    "title": "Unifyr keeps its partner portal software offline after a security incident",
-    "evidence": "Company status page · Security incident · Platform offline · Data access not disclosed",
-    "happened": "Unifyr, a North Carolina software company formerly known as Zift Solutions, took its platform offline on Dec. 23, 2026, for security reasons. On Dec. 29 it said final security checks were in progress and that it expected the platform to be available again on Dec. 30, a date that could still change. At 3:25 a.m. Eastern on Dec. 30, Unifyr said its platform was available again in the European Union and that the U.S. platform was planned to follow later that day. It said some portals and functions might not be available yet.",
+    "title": "Unifyr brings its partner portal software back online after a security incident",
+    "evidence": "Company status page · Security incident · Platform restored · Data access not disclosed",
+    "happened": "Unifyr, a North Carolina software company formerly known as Zift Solutions, took its platform offline on Dec. 23, 2026, for security reasons. On Dec. 29 it said final security checks were in progress and that it expected the platform to be available again on Dec. 30, a date that could still change. At 3:25 a.m. Eastern on Dec. 30, Unifyr said its platform was available again in the European Union and that the U.S. platform was planned to follow later that day. It said some portals and functions might not be available yet. At 10:47 a.m. Eastern on Dec. 30, Unifyr said its platform was available again in both the EU and the U.S., with added protection on sign-in, though some portals and functions might not be available yet.",
     "affected": "Technology vendors and their resellers who use Unifyr partner portals and administration tools in its U.S. and European data centers. The company asked users to watch for suspicious messages that refer to Unifyr or a partner program.",
     "confirmed": "Unifyr's status page confirms a security incident, a deliberate shutdown and an investigation.",
-    "unknown": "Unifyr's status page does not say how the incident happened, whether any data was accessed or taken, or how many customers are affected. The return date is an estimate.",
+    "unknown": "Unifyr's status page does not say how the incident happened, whether any data was accessed or taken, or how many customers are affected.",
     "sources": [
       {
         "label": "Unifyr, Status page (updates of Dec. 23 to 29, 2026)",
@@ -28668,6 +28668,10 @@
       },
       {
         "label": "Unifyr, Status page (update of Dec. 30, 2026)",
+        "url": "https://status.unifyr.com/"
+      },
+      {
+        "label": "Unifyr, Status page (update of Dec. 30, 2026, 10:47 a.m. EST)",
         "url": "https://status.unifyr.com/"
       }
     ],
@@ -28696,6 +28700,15 @@
         "fact": "Unifyr restored its EU platform; the U.S. platform was still to follow.",
         "source": {
           "label": "Unifyr, Status page (update of Dec. 30, 2026)",
+          "url": "https://status.unifyr.com/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Platform restored",
+        "fact": "Unifyr said the platform was available again in the EU and U.S.",
+        "source": {
+          "label": "Unifyr, Status page (update of Dec. 30, 2026, 10:47 a.m. EST)",
           "url": "https://status.unifyr.com/"
         }
       }
@@ -29271,6 +29284,35 @@
         "source": {
           "label": "WHOP, Cybersecurity incident with third-party provider behind ongoing payment issues with HWEA (Dec. 30, 2026), reporting the utility's update",
           "url": "https://whopam.com/2026/12/30/cybersecurity-incident-with-third-party-provided-behind-ongoing-payment-issues-with-hwea/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "accountantsworld-unauthorized-access-payroll-payments-paused-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "AccountantsWorld says personal information may have been taken and pauses some payment processing",
+    "evidence": "Company email, as published by trade press · Unauthorized access confirmed · Investigation open",
+    "happened": "AccountantsWorld, which provides cloud accounting and payroll software to accountants, told customers on Dec. 28, 2026, that it had confirmed unauthorized access to certain systems and found evidence that personal information may have been taken, CPA Practice Advisor reported.",
+    "affected": "Accountants, employers and employees who use its services. Some may be unable to sign in or finish normal processing, and some payment processing is paused. Employers should confirm that payroll and tax payments went through.",
+    "confirmed": "The company confirmed unauthorized access in its email. It said it had not identified a loss of customer funds but was still validating payments. DAL-X read the email as published by the trade publication.",
+    "unknown": "It is not yet known what information was involved, whose it is, how many people are affected or when payment processing will resume.",
+    "sources": [
+      {
+        "label": "CPA Practice Advisor, AccountantsWorld Warns Customers of Security Breach (Dec. 30, 2026), quoting the company's email",
+        "url": "https://www.cpapracticeadvisor.com/2026/12/30/accountantsworld-warns-customers-of-security-breach/196915/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "Customer email",
+        "fact": "The company told customers about the incident.",
+        "source": {
+          "label": "CPA Practice Advisor, AccountantsWorld Warns Customers of Security Breach (Dec. 30, 2026), quoting the company's email",
+          "url": "https://www.cpapracticeadvisor.com/2026/12/30/accountantsworld-warns-customers-of-security-breach/196915/"
         }
       }
     ]
