@@ -29172,5 +29172,52 @@
         }
       }
     ]
+  },
+  {
+    "id": "nutiliti-rent-platform-exposed-storage-tenant-data-december-2026",
+    "date": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Rent platform Nutiliti left tenant details in publicly accessible storage, researchers say",
+    "evidence": "Security researcher findings · Data exposed · No company statement seen",
+    "happened": "Cybernews reported on Dec. 30, 2026, that its researchers found nearly 32 million files in a publicly accessible storage bucket belonging to Nutiliti, a rent and utility management platform in Austin, Texas. They found it on Oct. 16, told Nutiliti on Oct. 22 and saw it closed on Nov. 26.",
+    "affected": "Tenants and property owners whose properties were managed through the platform. Researchers reported tenant names and contact details, addresses, lease dates, sometimes monthly rent, and some customer passwords stored in readable form. Change a reused password and check payment requests directly with your property manager.",
+    "confirmed": "The exposure is the researchers' finding. DAL-X found no statement from Nutiliti.",
+    "unknown": "It is not known whether anyone else accessed the files or how many people are affected. The report does not describe confirmed misuse. The file count is not a count of people.",
+    "sources": [
+      {
+        "label": "Cybernews, US rent platform exposed tenant details in 31.7 million files (Dec. 30, 2026), reporting its own research",
+        "url": "https://cybernews.com/security/nutiliti-rent-platform-tenant-data-exposure/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-16",
+        "kind": "Exposure found",
+        "fact": "Researchers found the open storage.",
+        "source": {
+          "label": "Cybernews, US rent platform exposed tenant details in 31.7 million files (Dec. 30, 2026), reporting its own research",
+          "url": "https://cybernews.com/security/nutiliti-rent-platform-tenant-data-exposure/"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "kind": "Closed",
+        "fact": "Researchers saw the storage closed.",
+        "source": {
+          "label": "Cybernews, US rent platform exposed tenant details in 31.7 million files (Dec. 30, 2026), reporting its own research",
+          "url": "https://cybernews.com/security/nutiliti-rent-platform-tenant-data-exposure/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Published",
+        "fact": "Cybernews published its findings.",
+        "source": {
+          "label": "Cybernews, US rent platform exposed tenant details in 31.7 million files (Dec. 30, 2026), reporting its own research",
+          "url": "https://cybernews.com/security/nutiliti-rent-platform-tenant-data-exposure/"
+        }
+      }
+    ]
   }
 ]
