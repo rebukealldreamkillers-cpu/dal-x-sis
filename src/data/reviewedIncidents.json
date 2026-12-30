@@ -28588,17 +28588,21 @@
   {
     "id": "unifyr-partner-portal-platform-offline-security-incident-december-2026",
     "date": "2026-12-23",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
     "title": "Unifyr keeps its partner portal software offline after a security incident",
     "evidence": "Company status page · Security incident · Platform offline · Data access not disclosed",
-    "happened": "Unifyr, a North Carolina software company formerly known as Zift Solutions, took its platform offline on Dec. 23, 2026, for security reasons. On Dec. 29 it said final security checks were in progress and that it expected the platform to be available again on Dec. 30, a date that could still change.",
+    "happened": "Unifyr, a North Carolina software company formerly known as Zift Solutions, took its platform offline on Dec. 23, 2026, for security reasons. On Dec. 29 it said final security checks were in progress and that it expected the platform to be available again on Dec. 30, a date that could still change. At 3:25 a.m. Eastern on Dec. 30, Unifyr said its platform was available again in the European Union and that the U.S. platform was planned to follow later that day. It said some portals and functions might not be available yet.",
     "affected": "Technology vendors and their resellers who use Unifyr partner portals and administration tools in its U.S. and European data centers. The company asked users to watch for suspicious messages that refer to Unifyr or a partner program.",
     "confirmed": "Unifyr's status page confirms a security incident, a deliberate shutdown and an investigation.",
     "unknown": "Unifyr's status page does not say how the incident happened, whether any data was accessed or taken, or how many customers are affected. The return date is an estimate.",
     "sources": [
       {
         "label": "Unifyr, Status page (updates of Dec. 23 to 29, 2026)",
+        "url": "https://status.unifyr.com/"
+      },
+      {
+        "label": "Unifyr, Status page (update of Dec. 30, 2026)",
         "url": "https://status.unifyr.com/"
       }
     ],
@@ -28618,6 +28622,15 @@
         "fact": "Unifyr said it expected the platform back on Dec. 30.",
         "source": {
           "label": "Unifyr, Status page (updates of Dec. 23 to 29, 2026)",
+          "url": "https://status.unifyr.com/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Partial restoration",
+        "fact": "Unifyr restored its EU platform; the U.S. platform was still to follow.",
+        "source": {
+          "label": "Unifyr, Status page (update of Dec. 30, 2026)",
           "url": "https://status.unifyr.com/"
         }
       }
@@ -28750,6 +28763,208 @@
         "source": {
           "label": "SecurityWeek, Red Hat Investigating Ansible Galaxy Hack (Dec. 29, 2026), reporting research by Lava",
           "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eztaxreturn-data-breach-social-security-numbers-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Tax filing service ezTaxReturn reports a breach affecting about 2.6 million people",
+    "evidence": "State breach registers · Data accessed",
+    "happened": "ezTaxReturn, an online tax preparation company in Jersey City, New Jersey, reported that data was accessed on Dec. 10, 2026. Wisconsin's consumer protection agency lists about 2.6 million people affected and says the public was notified on Dec. 21. Oregon's list shows 2,600,000.",
+    "affected": "Customers. Wisconsin lists names, Social Security numbers, W-2 wage and income information and tax related documents. People who used the service should watch for a notice and consider an IRS Identity Protection PIN.",
+    "confirmed": "Two state registers record the company's report, including the date and number affected.",
+    "unknown": "The registers do not say how the data was accessed, whether it was copied or who was responsible. DAL-X found no public statement from ezTaxReturn.",
+    "sources": [
+      {
+        "label": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Data Breaches (December 2026)",
+        "url": "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+      },
+      {
+        "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "ezTaxReturn, Contact page",
+        "url": "https://www.eztaxreturn.com/contact"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "Incident",
+        "fact": "The date of the incident given in the state filings.",
+        "source": {
+          "label": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Data Breaches (December 2026)",
+          "url": "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Public notice",
+        "fact": "Wisconsin lists this as the date the public was notified.",
+        "source": {
+          "label": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Data Breaches (December 2026)",
+          "url": "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Oregon report",
+        "fact": "The report appears on Oregon's list.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "flight-centre-usa-third-party-booking-system-customer-data-december-2026",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Flight Centre's U.S. business reports customer data taken from a third-party booking system",
+    "evidence": "Company statement and state registers · Data taken",
+    "happened": "Flight Centre Travel Group said unusual activity in a third-party booking system used by some of its leisure travel brands exposed customer information, and that it has emailed customers whose details were taken. Its U.S. company reported the incident to states in December 2026; Oregon's list shows 24,095 people affected.",
+    "affected": "Varies by customer: name, email address, phone number, date of birth, trip details and, for a small share of bookings, passport details.",
+    "confirmed": "The company confirmed the exposure and that details were taken. It said it has found no access to card, payment or bank account details.",
+    "unknown": "The investigation was still open. The company has not said who was responsible or given a worldwide count.",
+    "sources": [
+      {
+        "label": "Flight Centre Travel Group, Update on unusual activity in a third-party booking system (updated Dec. 17, 2026)",
+        "url": "https://fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+      },
+      {
+        "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-26",
+        "kind": "Company announcement",
+        "fact": "Flight Centre first announced the unusual activity.",
+        "source": {
+          "label": "Flight Centre Travel Group, Update on unusual activity in a third-party booking system (updated Dec. 17, 2026)",
+          "url": "https://fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "State filing",
+        "fact": "The U.S. company appears on Vermont's list.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "Company update",
+        "fact": "Flight Centre said its investigation was continuing.",
+        "source": {
+          "label": "Flight Centre Travel Group, Update on unusual activity in a third-party booking system (updated Dec. 17, 2026)",
+          "url": "https://fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+        }
+      }
+    ]
+  },
+  {
+    "id": "backloggd-admin-access-account-data-breach-november-2026",
+    "date": "2026-11-25",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Video game tracking site Backloggd says account details were accessed",
+    "evidence": "Company notice and state registers · Account data accessed",
+    "happened": "Backloggd, a site where people log and review video games, said that on Nov. 25, 2026, someone exploited a software flaw to reach its administrator tools and account information. Oregon's list shows 1,077,437 people affected.",
+    "affected": "Usernames, email addresses, hashed passwords and sign-in IP addresses. Users should change their Backloggd password and any other account where they reused it.",
+    "confirmed": "The company confirmed the access, fixed the flaw, removed the access and reset all sessions.",
+    "unknown": "The notice does not say who was responsible. The company says it does not store payment card, financial or government ID information.",
+    "sources": [
+      {
+        "label": "Backloggd, Security Notices (notice of Nov. 25, 2026)",
+        "url": "https://www.backloggd.com/security-notices/"
+      },
+      {
+        "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "kind": "Incident and notice",
+        "fact": "Backloggd took the site offline and posted its notice.",
+        "source": {
+          "label": "Backloggd, Security Notices (notice of Nov. 25, 2026)",
+          "url": "https://www.backloggd.com/security-notices/"
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "State filing",
+        "fact": "Backloggd appears on Vermont's list.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mediasignage-digitalsignage-login-credentials-breach-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "MediaSignage, maker of DigitalSignage.com, reports a breach of login credentials",
+    "evidence": "State breach registers · Login credentials",
+    "happened": "MediaSignage Inc., a Westlake Village, California, company that runs the DigitalSignage.com screen software, reported a breach to states in December 2026. Oregon's list gives Dec. 10 as the date of the breach and 349,000 people affected.",
+    "affected": "Account holders. Vermont's list names login credentials. Users should change their DigitalSignage.com password and any other account where they reused it.",
+    "confirmed": "Two state registers record the company's report.",
+    "unknown": "The registers do not say how the breach happened, whether passwords were readable or who was responsible. DAL-X found no public statement from the company.",
+    "sources": [
+      {
+        "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+        "url": "https://justice.oregon.gov/consumer/DataBreach/"
+      },
+      {
+        "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      },
+      {
+        "label": "DigitalSignage.com, About",
+        "url": "https://www.digitalsignage.com/about/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "kind": "Incident",
+        "fact": "The breach date on Oregon's list.",
+        "source": {
+          "label": "Oregon Department of Justice, Data Breach Notifications (list read Dec. 30, 2026)",
+          "url": "https://justice.oregon.gov/consumer/DataBreach/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "State filing",
+        "fact": "The report appears on Vermont's list.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices (list read Dec. 30, 2026)",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
         }
       }
     ]
