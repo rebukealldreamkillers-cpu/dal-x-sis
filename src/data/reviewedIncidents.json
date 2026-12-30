@@ -27420,10 +27420,10 @@
     "topic": "national-cyber",
     "title": "Hunting and fishing license vendor incident reaches customers or portals in Florida, South Carolina, Tennessee, Georgia and Idaho",
     "evidence": "State agency notices · Customer data compromised",
-    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29. Tennessee's agency said in a Dec. 29 notice that it is still working to learn what information was taken and that there is currently no evidence credit card information was included. WSMV reported on Dec. 29 that the license vendor involved is Brandt Information Services. The Tennessee agency told the station it does not yet know what was taken. Idaho Fish and Game announced on Dec. 29 that it was notified of unauthorized access to data hosted on GoOutdoorsIdaho.com, NBC Montana reported. The agency said the incident was promptly addressed, there is no indication of further unauthorized access and affected people will be notified as appropriate.",
+    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29. Tennessee's agency said in a Dec. 29 notice that it is still working to learn what information was taken and that there is currently no evidence credit card information was included. WSMV reported on Dec. 29 that the license vendor involved is Brandt Information Services. The Tennessee agency told the station it does not yet know what was taken. Idaho Fish and Game announced on Dec. 29 that it was notified of unauthorized access to data hosted on GoOutdoorsIdaho.com, NBC Montana reported. The agency said the incident was promptly addressed, there is no indication of further unauthorized access and affected people will be notified as appropriate. Georgia's Department of Natural Resources named the vendor as Brandt Information Services and said Brandt discovered the unauthorized access on Dec. 24 and 25, the access point was addressed by Dec. 26, and it does not yet have a list of affected customers or compromised data.",
     "affected": "Florida said certain customer information was compromised and that numerous states, including Florida, were affected. South Carolina said information belonging to some GoOutdoorsSC customers was involved. It took the app offline for a time and has restored it. Tennessee said some customer information was compromised and that services such as harvest reporting were affected and have been restored. Oklahoma said some mobile app features were disabled during the response and have been restored.",
     "confirmed": "All three state agencies confirmed that customer information was involved. Florida said the incident was addressed and there is no indication of further or ongoing unauthorized access.",
-    "unknown": "The agencies have not named the vendor, given a count, said what information was involved or said when the incident happened. Georgia did not say whether its residents' information was involved.",
+    "unknown": "Georgia DNR said neither a list of affected customers nor a list of compromised data is available yet. No count has been given.",
     "sources": [
       {
         "label": "Florida Fish and Wildlife Conservation Commission, Public Notice Regarding Security Incident (Dec. 28, 2026)",
@@ -27456,6 +27456,10 @@
       {
         "label": "NBC Montana, Idaho Fish and Game reports security breach involving licensing website (Dec. 30, 2026), reporting the agency's announcement",
         "url": "https://nbcmontana.com/news/local/idaho-fish-and-game-reports-security-breach-involving-licensing-website"
+      },
+      {
+        "label": "Georgia Department of Natural Resources, Vendor security incident (posted Dec. 29, 2026)",
+        "url": "https://georgiawildlife.com/vendorsecurityincident"
       }
     ],
     "timeline": [
@@ -27529,6 +27533,15 @@
         "source": {
           "label": "NBC Montana, Idaho Fish and Game reports security breach involving licensing website (Dec. 30, 2026), reporting the agency's announcement",
           "url": "https://nbcmontana.com/news/local/idaho-fish-and-game-reports-security-breach-involving-licensing-website"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Unauthorized access",
+        "fact": "Georgia DNR said its vendor, Brandt Information Services, discovered unauthorized access on Dec. 24 and 25.",
+        "source": {
+          "label": "Georgia Department of Natural Resources, Vendor security incident (posted Dec. 29, 2026)",
+          "url": "https://georgiawildlife.com/vendorsecurityincident"
         }
       }
     ]
@@ -29264,16 +29277,20 @@
     "date": "2026-12-30",
     "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
-    "title": "Hopkinsville, Kentucky, water utility cannot take some payments after a provider's cybersecurity incident",
+    "title": "Western Kentucky water utilities lose payment services after a billing provider's cybersecurity incident",
     "evidence": "Utility update, as reported · Vendor incident · Service disruption",
-    "happened": "WHOP reported on Dec. 30, 2026, that the Hopkinsville Water Environment Authority said its payment processing provider had determined that an outage, which began about five days earlier, is related to a cybersecurity incident.",
-    "affected": "Utility customers. Online, automated telephone and card payments are unavailable. The utility is waiving late penalties and suspending disconnections for nonpayment until further notice.",
+    "happened": "WHOP reported on Dec. 30, 2026, that the Hopkinsville Water Environment Authority said its payment processing provider had determined that an outage, which began about five days earlier, is related to a cybersecurity incident. WPKY reported on Dec. 29 that other western Kentucky water providers had the same kind of trouble with a third-party billing provider: the Caldwell County Water District, whose general manager said the outage began Dec. 23, the city of Cadiz and the Barkley Lake Water District. The general manager said the district had not been notified of any compromised customer financial information.",
+    "affected": "Customers of the Hopkinsville Water Environment Authority, Caldwell County Water District, city of Cadiz water department and Barkley Lake Water District. Which payment methods work differs by utility, so check with yours.",
     "confirmed": "The utility's update, as reported. The provider took some services offline as a precaution.",
     "unknown": "The provider has not been named in the report. It says it has found no indication of a data breach at this time. No restoration date has been given.",
     "sources": [
       {
         "label": "WHOP, Cybersecurity incident with third-party provider behind ongoing payment issues with HWEA (Dec. 30, 2026), reporting the utility's update",
         "url": "https://whopam.com/2026/12/30/cybersecurity-incident-with-third-party-provided-behind-ongoing-payment-issues-with-hwea/"
+      },
+      {
+        "label": "WPKY, Water Utilities Across Western Kentucky Reporting Payment Disruptions (Dec. 29, 2026)",
+        "url": "https://www.wpkyonline.com/2026/12/29/water-utilities-across-western-kentucky-reporting-payment-disruptions/news-edge/"
       }
     ],
     "timeline": [
@@ -29284,6 +29301,15 @@
         "source": {
           "label": "WHOP, Cybersecurity incident with third-party provider behind ongoing payment issues with HWEA (Dec. 30, 2026), reporting the utility's update",
           "url": "https://whopam.com/2026/12/30/cybersecurity-incident-with-third-party-provided-behind-ongoing-payment-issues-with-hwea/"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Outage began",
+        "fact": "Caldwell County Water District's general manager said its electronic payment outage began Dec. 23.",
+        "source": {
+          "label": "WPKY, Water Utilities Across Western Kentucky Reporting Payment Disruptions (Dec. 29, 2026)",
+          "url": "https://www.wpkyonline.com/2026/12/29/water-utilities-across-western-kentucky-reporting-payment-disruptions/news-edge/"
         }
       }
     ]
@@ -29313,6 +29339,354 @@
         "source": {
           "label": "CPA Practice Advisor, AccountantsWorld Warns Customers of Security Breach (Dec. 30, 2026), quoting the company's email",
           "url": "https://www.cpapracticeadvisor.com/2026/12/30/accountantsworld-warns-customers-of-security-breach/196915/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kanes-furniture-breach-report-vermont-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Kane's Furniture reports a breach involving Social Security numbers, government ID numbers and health records",
+    "evidence": "State record · Social Security numbers, government ID numbers and health records listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 29, 2026, from Kane's Furniture.",
+    "affected": "The list shows 12 Vermont residents and names Social Security numbers, government ID numbers and health records as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "baron-and-budd-breach-report-vermont-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Baron & Budd reports a breach involving Social Security numbers and health records",
+    "evidence": "State record · Social Security numbers and health records listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 29, 2026, from Baron & Budd.",
+    "affected": "The list shows 22 Vermont residents and names Social Security numbers and health records as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chatnode-ai-breach-report-vermont-december-2026",
+    "date": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "ChatNode AI reports a breach involving login credentials",
+    "evidence": "State record · Login credentials listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 30, 2026, from ChatNode AI.",
+    "affected": "The list shows 3 Vermont residents and names login credentials as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "plus500us-financial-services-breach-report-vermont-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Plus500US Financial Services reports a breach involving government ID numbers",
+    "evidence": "State record · Government ID numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 29, 2026, from Plus500US Financial Services.",
+    "affected": "The list shows 5 Vermont residents and names government ID numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "medforth-university-support-services-breach-report-vermont-december-2026",
+    "date": "2026-12-29",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Medforth Global Education (University Support Services) reports a breach involving Social Security numbers",
+    "evidence": "State record · Social Security numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 29, 2026, from Medforth Global Education (University Support Services).",
+    "affected": "The list shows 4 Vermont residents and names Social Security numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "teachable-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Teachable reports a breach involving Social Security numbers",
+    "evidence": "State record · Social Security numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from Teachable.",
+    "affected": "The list shows 3 Vermont residents and names Social Security numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "miley-legal-group-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Miley Legal Group reports a breach involving Social Security numbers",
+    "evidence": "State record · Social Security numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from Miley Legal Group.",
+    "affected": "The list shows 6 Vermont residents and names Social Security numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "coastal-carolina-neuropsychiatric-center-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Coastal Carolina Neuropsychiatric Center reports a breach involving health records",
+    "evidence": "State record · Health records listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from Coastal Carolina Neuropsychiatric Center.",
+    "affected": "The list shows 1 Vermont resident and names health records as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "biocatch-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "BioCatch reports a breach involving Social Security numbers",
+    "evidence": "State record · Social Security numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from BioCatch.",
+    "affected": "The list shows 1 Vermont resident and names Social Security numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "greater-washington-community-foundation-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "The Greater Washington Community Foundation reports a breach involving Social Security numbers",
+    "evidence": "State record · Social Security numbers listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from The Greater Washington Community Foundation.",
+    "affected": "The list shows 1 Vermont resident and names Social Security numbers as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "splitsuit-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "SplitSuit reports a breach involving financial account codes and credit and debit account information",
+    "evidence": "State record · Financial account codes and credit and debit account information listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from SplitSuit.",
+    "affected": "The list shows 2 Vermont residents and names financial account codes and credit and debit account information as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pan-african-academy-of-christian-surgeons-breach-report-vermont-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Pan-African Academy of Christian Surgeons reports a breach involving financial account codes and credit and debit account information",
+    "evidence": "State record · Financial account codes and credit and debit account information listed",
+    "happened": "Vermont's Attorney General lists a security breach report dated Dec. 28, 2026, from Pan-African Academy of Christian Surgeons.",
+    "affected": "The list shows 1 Vermont resident and names financial account codes and credit and debit account information as the data involved. It does not give a total for all states.",
+    "confirmed": "A breach report for the organization appears on the Vermont Attorney General's list.",
+    "unknown": "The list does not say what happened, when it happened, who was responsible or how many people are affected outside Vermont. DAL-X has not read the organization's notice letter.",
+    "sources": [
+      {
+        "label": "Vermont Attorney General, Security Breach Notices",
+        "url": "https://ago.vermont.gov/categories/security-breach-notices"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "State record",
+        "fact": "Vermont listed the report.",
+        "source": {
+          "label": "Vermont Attorney General, Security Breach Notices",
+          "url": "https://ago.vermont.gov/categories/security-breach-notices"
         }
       }
     ]
