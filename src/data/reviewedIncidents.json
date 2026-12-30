@@ -28592,5 +28592,136 @@
         }
       }
     ]
+  },
+  {
+    "id": "shields-health-care-group-massachusetts-ag-settlement-2022-breach-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Shields Health settles with Massachusetts over a 2022 ransomware breach of patient data",
+    "evidence": "Attorney General announcement and court filing · Settlement of allegations · 2022 incident",
+    "happened": "The Massachusetts Attorney General said on Dec. 23, 2026, that Shields Health Care Group agreed to a settlement over a March 2022 ransomware attack. Shields must pay $500,000 and could owe up to $1.95 million, with $1.45 million suspended if it complies with the agreement.",
+    "affected": "About 827,811 Massachusetts residents. The Attorney General said the extracted information included Social Security numbers and protected health information. Shields provides medical imaging and surgical services.",
+    "confirmed": "The settlement was announced and filed in court. It requires a security program, multifactor authentication, employee training and annual assessments for three years.",
+    "unknown": "The state's claims that Shields failed to keep adequate safeguards are allegations. Shields does not admit wrongdoing.",
+    "sources": [
+      {
+        "label": "Massachusetts Attorney General, AG's Office secures at least $500,000 settlement with Shields (Dec. 23, 2026)",
+        "url": "https://www.mass.gov/news/ags-office-secures-at-least-500000-settlement-with-massachusetts-based-health-care-group-for-failing-to-safeguard-sensitive-patient-medical-information-during-data-breach"
+      },
+      {
+        "label": "Assurance of Discontinuance, Suffolk Superior Court (filed Dec. 23, 2026)",
+        "url": "https://www.mass.gov/doc/shields-settlement/download"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2022-03-07",
+        "kind": "Start of intrusion",
+        "fact": "The filing says an unknown actor accessed Shields systems between March 7 and 21, 2022.",
+        "source": {
+          "label": "Assurance of Discontinuance, Suffolk Superior Court (filed Dec. 23, 2026)",
+          "url": "https://www.mass.gov/doc/shields-settlement/download"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Settlement",
+        "fact": "The Attorney General announced the settlement.",
+        "source": {
+          "label": "Massachusetts Attorney General, AG's Office secures at least $500,000 settlement with Shields (Dec. 23, 2026)",
+          "url": "https://www.mass.gov/news/ags-office-secures-at-least-500000-settlement-with-massachusetts-based-health-care-group-for-failing-to-safeguard-sensitive-patient-medical-information-during-data-breach"
+        }
+      }
+    ]
+  },
+  {
+    "id": "apache-software-foundation-unauthorized-access-internal-infrastructure-december-2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Apache Software Foundation reports unauthorized access to internal systems and backups",
+    "evidence": "Organization security notice · Unauthorized access confirmed",
+    "happened": "The Apache Software Foundation, which oversees many widely used open-source software projects, said on Dec. 21, 2026, that on Dec. 8 it identified unauthorized access to parts of its internal infrastructure. It traced the access to a public demonstration system for its Apache Syncope identity software.",
+    "affected": "Some internal systems, plus backups and credentials stored there. The foundation said it contacted the projects and parties who need to take action. Organizations that run Apache Syncope should read the foundation's advisory and update.",
+    "confirmed": "The foundation confirmed the access, replaced credentials that may have been exposed, took the demonstration system offline and closed the access paths.",
+    "unknown": "The notice does not say whether any data was copied or who was responsible. The foundation said it does not believe any project source code or releases were affected.",
+    "sources": [
+      {
+        "label": "Apache Software Foundation, Security Notice (Dec. 21, 2026)",
+        "url": "https://infra.apache.org/blog/security-notice-2026.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "kind": "Access identified",
+        "fact": "The foundation identified unauthorized access.",
+        "source": {
+          "label": "Apache Software Foundation, Security Notice (Dec. 21, 2026)",
+          "url": "https://infra.apache.org/blog/security-notice-2026.html"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Public notice",
+        "fact": "The foundation published its security notice.",
+        "source": {
+          "label": "Apache Software Foundation, Security Notice (Dec. 21, 2026)",
+          "url": "https://infra.apache.org/blog/security-notice-2026.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ansible-galaxy-red-hat-security-incident-site-offline-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-30",
+    "topic": "national-cyber",
+    "title": "Ansible Galaxy, a Red Hat community site for automation code, is offline after a security incident",
+    "evidence": "Community team notice and security researcher findings · Security incident · Site offline",
+    "happened": "The Ansible Community team said it was aware of a security incident involving Ansible Community Galaxy, a free site where developers share automation code. It took the site offline, rotated credentials and ended all sessions. SecurityWeek reported on Dec. 29 that the security firm Lava traced the intrusion to Dec. 7 and found access tokens and administrator credentials exposed.",
+    "affected": "Developers and organizations that publish to or download from Ansible Galaxy. Lava advised users to check collections downloaded since Dec. 7 and to replace tokens connected to the site.",
+    "confirmed": "The Ansible Community team confirmed the incident and the containment steps. The findings about what was exposed come from Lava and have not been confirmed in the team's notice.",
+    "unknown": "It is not known whether any published collection was changed or how much user information was accessed. No return date had been given.",
+    "sources": [
+      {
+        "label": "Ansible Community Forum, Galaxy.ansible.com currently down (staff notice updated Dec. 28, 2026)",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+      },
+      {
+        "label": "SecurityWeek, Red Hat Investigating Ansible Galaxy Hack (Dec. 29, 2026), reporting research by Lava",
+        "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-26",
+        "kind": "Site offline",
+        "fact": "Galaxy was taken offline.",
+        "source": {
+          "label": "Ansible Community Forum, Galaxy.ansible.com currently down (staff notice updated Dec. 28, 2026)",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Incident confirmed",
+        "fact": "The community team said it was responding to a security incident.",
+        "source": {
+          "label": "Ansible Community Forum, Galaxy.ansible.com currently down (staff notice updated Dec. 28, 2026)",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Researcher findings, as reported",
+        "fact": "SecurityWeek reported Lava's findings and said Red Hat was investigating.",
+        "source": {
+          "label": "SecurityWeek, Red Hat Investigating Ansible Galaxy Hack (Dec. 29, 2026), reporting research by Lava",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        }
+      }
+    ]
   }
 ]
