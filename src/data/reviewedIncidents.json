@@ -27798,18 +27798,22 @@
   {
     "id": "highmark-cybersecurity-incident-systems-offline-december-2026",
     "date": "2026-12-29",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
     "title": "Highmark takes several systems offline and reports unauthorized access to employee cloud software",
     "evidence": "Company statement · Unauthorized access · Systems offline",
-    "happened": "Health insurer Highmark said on Dec. 29, 2026, that it is investigating a cybersecurity incident that, so far, appears limited to unauthorized access to cloud-based employee productivity software after a social engineering attack. It said that, separately, it is investigating additional suspicious activity and deliberately took several systems offline as a precaution.",
-    "affected": "Highmark said it is working to restore services and understands the disruption this may cause. The statement does not list which services are affected.",
+    "happened": "Health insurer Highmark said on Dec. 29, 2026, that it is investigating a cybersecurity incident that, so far, appears limited to unauthorized access to cloud-based employee productivity software after a social engineering attack. It said that, separately, it is investigating additional suspicious activity and deliberately took several systems offline as a precaution. Highmark's provider notice, updated Dec. 29, said a few applications, including Provider Facing Analytics and Provider Chat, remained offline, while authorization submissions, enhanced claim status and most other Availity Essentials functions were available.",
+    "affected": "Doctors and hospitals that use Highmark's provider tools: Provider Facing Analytics, Provider Chat and some other applications were offline. Highmark said it is working to restore services and has not listed every affected system.",
     "confirmed": "Highmark confirmed the investigation, said it notified law enforcement and said outside advisers are assisting.",
     "unknown": "The company has not said whether personal information was compromised, when the access happened, how many people may be affected or when systems will return. It said it will notify people if it finds their information was compromised.",
     "sources": [
       {
         "label": "Highmark, Statement on Cybersecurity Incident (Dec. 29, 2026)",
         "url": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+      },
+      {
+        "label": "Highmark, provider notice: Some Highmark Systems Temporarily Unavailable (updated Dec. 29, 2026)",
+        "url": "https://providers.highmark.com/communications-hub/news-and-updates/some-functionality-in-highmarks-provider-portal-currently-unavai.html"
       }
     ],
     "timeline": [
@@ -27820,6 +27824,15 @@
         "source": {
           "label": "Highmark, Statement on Cybersecurity Incident (Dec. 29, 2026)",
           "url": "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Provider notice",
+        "fact": "Highmark told providers that Provider Chat and Provider Facing Analytics remained offline.",
+        "source": {
+          "label": "Highmark, provider notice: Some Highmark Systems Temporarily Unavailable (updated Dec. 29, 2026)",
+          "url": "https://providers.highmark.com/communications-hub/news-and-updates/some-functionality-in-highmarks-provider-portal-currently-unavai.html"
         }
       }
     ]
