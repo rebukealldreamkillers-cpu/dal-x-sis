@@ -30648,18 +30648,22 @@
   {
     "id": "third-judicial-circuit-michigan-wayne-county-court-cyberattack-december-2026",
     "date": "2026-12-30",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
     "title": "Wayne County, Michigan, court says a cyberattack took down its systems",
     "evidence": "Court statement, as reported · Cyberattack · Systems down",
-    "happened": "The Third Judicial Circuit of Michigan, the circuit court in Wayne County, said on Dec. 30, 2026, that it was targeted by a cyberattack, WDIV reported.",
-    "affected": "The court's systems, including its website, phones and court email, are down. The court is closed for all non-essential business for the rest of the holiday week and reopens Monday, Jan. 4, at 8:30 a.m.",
+    "happened": "The Third Judicial Circuit of Michigan, the circuit court in Wayne County, said on Dec. 30, 2026, that it was targeted by a cyberattack, WDIV reported. On Dec. 31, the court said its systems remained down and adjourned two weeks of jury trials, FOX 2 reported.",
+    "affected": "The court's systems, including its website, phones and court email, were still down on Dec. 31. All jury trials from Jan. 4 through Jan. 15 are adjourned, and jurors summoned for those dates do not need to report. The court is closed for non-essential business on Jan. 4 and plans to resume most operations on Tuesday, Jan. 5, at 8:30 a.m. The Wayne County Clerk's Office plans to take in-person filings by appointment on Jan. 4.",
     "confirmed": "The court confirmed the cyberattack and the outage in a statement posted on social media. DAL-X read it through WDIV.",
     "unknown": "The court has not said what kind of attack it was, who was responsible or whether any information was accessed.",
     "sources": [
       {
         "label": "ClickOnDetroit (WDIV), Third Judicial Circuit of Michigan targeted by cyberattack (Dec. 30, 2026)",
         "url": "https://www.clickondetroit.com/news/local/2026/12/30/third-judicial-circuit-of-michigan-targeted-by-cyberattack/"
+      },
+      {
+        "label": "FOX 2 Detroit, Third Judicial Circuit Court of Michigan cyberattack: services still down, trials adjourned (Dec. 31, 2026)",
+        "url": "https://www.fox2detroit.com/news/third-judicial-circuit-court-michigan-cyberattack-services-still-down-trials-adjourned"
       }
     ],
     "timeline": [
@@ -30670,6 +30674,15 @@
         "source": {
           "label": "ClickOnDetroit (WDIV), Third Judicial Circuit of Michigan targeted by cyberattack (Dec. 30, 2026)",
           "url": "https://www.clickondetroit.com/news/local/2026/12/30/third-judicial-circuit-of-michigan-targeted-by-cyberattack/"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Court update, as reported",
+        "fact": "Jury trials from Jan. 4 to Jan. 15 were adjourned and most operations are now set to resume Jan. 5.",
+        "source": {
+          "label": "FOX 2 Detroit, Third Judicial Circuit Court of Michigan cyberattack: services still down, trials adjourned (Dec. 31, 2026)",
+          "url": "https://www.fox2detroit.com/news/third-judicial-circuit-court-michigan-cyberattack-services-still-down-trials-adjourned"
         }
       }
     ]
@@ -31830,6 +31843,53 @@
         "source": {
           "label": "The Gazette, Data breach hits platform running Colorado Springs data center survey (Dec. 31, 2026)",
           "url": "https://gazette.com/2026/12/31/data-breach-hits-platform-running-colorado-springs-data-center-survey/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "influxdata-ci-systems-github-token-customer-support-data-downloaded-december-2026",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "InfluxData says an attacker downloaded some customer support data using a GitHub access token",
+    "evidence": "Company advisory · Unauthorized access confirmed · Support data downloaded",
+    "happened": "InfluxData, a database software company, said on Dec. 11, 2026, that an attacker used an existing GitHub access token to get into some of its internal code repositories and build systems. It said the attack began around 23:00 UTC on Dec. 7, was detected on Dec. 8 and the token was revoked that day.",
+    "affected": "A small number of customers. Workload data they had given support was downloaded. Some customer support files, including login credentials sent for troubleshooting, were exposed. The company also saw some evidence of possible unauthorized access to clusters of a few InfluxDB Cloud 1 customers. It is contacting affected customers. Anyone who sent InfluxData support a credential that is still valid should change it.",
+    "confirmed": "The company confirmed the unauthorized access and the download of support data. It said it has not seen evidence that exposed credentials were accessed, or that its published software or signing key were altered. It said InfluxDB 2 and 3 Cloud deployments and self-managed installations were not affected.",
+    "unknown": "The company had not confirmed whether Cloud 1 clusters were accessed. Its investigation was ongoing when the advisory was posted. It did not give a customer count or say who was responsible.",
+    "sources": [
+      {
+        "label": "InfluxData, Security Update Regarding InfluxData CI Systems (Dec. 11, 2026)",
+        "url": "https://www.influxdata.com/blog/influxdata-ci-systems-security-advisory/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "kind": "Attack began",
+        "fact": "The attack began at about 23:00 UTC.",
+        "source": {
+          "label": "InfluxData, Security Update Regarding InfluxData CI Systems (Dec. 11, 2026)",
+          "url": "https://www.influxdata.com/blog/influxdata-ci-systems-security-advisory/"
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "Detected and contained",
+        "fact": "InfluxData detected the activity and revoked the token.",
+        "source": {
+          "label": "InfluxData, Security Update Regarding InfluxData CI Systems (Dec. 11, 2026)",
+          "url": "https://www.influxdata.com/blog/influxdata-ci-systems-security-advisory/"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "Company advisory",
+        "fact": "InfluxData said support data for a small number of customers was downloaded.",
+        "source": {
+          "label": "InfluxData, Security Update Regarding InfluxData CI Systems (Dec. 11, 2026)",
+          "url": "https://www.influxdata.com/blog/influxdata-ci-systems-security-advisory/"
         }
       }
     ]
