@@ -18109,17 +18109,21 @@
   {
     "id": "coupler-io-unauthorized-access-stored-connection-credentials-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
     "title": "Coupler.io says an attacker accessed stored connection credentials and some customer data",
     "evidence": "Company statement · Unauthorized access to credentials and customer data",
-    "happened": "Coupler.io, a data integration service run by Railsware, said an attacker gained unauthorized access to its service, including credentials customers use to connect data sources and destinations, and some customer data. It first saw the attacker's activity on Dec. 20 and detected the incident on Dec. 21.",
-    "affected": "Coupler.io said it has preliminarily established which customers and records are affected. It has not published a count. It asked all customers to revoke the credentials used with Coupler.io and check the logs of connected systems.",
+    "happened": "Coupler.io, a data integration service run by Railsware, said an attacker gained unauthorized access to its service, including credentials customers use to connect data sources and destinations, and some customer data. It first saw the attacker's activity on Dec. 20 and detected the incident on Dec. 21. In a Dec. 31 update, Coupler.io said it has identified the root cause, a weakness in how part of its service handled user input, and fixed it. It estimated that about 15% of registered organizations were affected, mostly through account information such as email addresses, and that stored connection credentials or data may have been accessed for about 2%.",
+    "affected": "Coupler.io estimated that about 15% of registered organizations were affected, mostly account information such as email addresses, and that stored connection credentials or data may have been accessed for about 2%. It asked all customers to revoke the credentials used with Coupler.io and check the logs of connected systems.",
     "confirmed": "The company said it blocked the access route on Dec. 21, rotated and revoked credentials, reported the incident to the FBI and police, and restored its service on Dec. 23 with added controls. It found no evidence that its EU infrastructure, still being rolled out, was affected.",
-    "unknown": "The root cause is still under investigation. Coupler.io said it believes autonomous AI agents carried out the attack; it has not published evidence for that. It has not said how many customers or records are affected.",
+    "unknown": "Coupler.io said it believes autonomous AI agents carried out the attack; it has not published evidence for that. It has not given the number of organizations or people affected, and its investigation continues.",
     "sources": [
       {
         "label": "Coupler.io, Update on the December 21, 2026 Security Incident (Dec. 24, 2026)",
+        "url": "https://blog.coupler.io/security-incident-dec-2026/"
+      },
+      {
+        "label": "Coupler.io, Update on the December 2026 Security Incident (updated Dec. 31, 2026)",
         "url": "https://blog.coupler.io/security-incident-dec-2026/"
       }
     ],
@@ -18148,6 +18152,15 @@
         "fact": "Coupler.io published its account and asked all customers to replace credentials.",
         "source": {
           "label": "Coupler.io, Update on the December 21, 2026 Security Incident (Dec. 24, 2026)",
+          "url": "https://blog.coupler.io/security-incident-dec-2026/"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Company update",
+        "fact": "Coupler.io estimated that about 15% of registered organizations were affected, including about 2% for credential or data access.",
+        "source": {
+          "label": "Coupler.io, Update on the December 2026 Security Incident (updated Dec. 31, 2026)",
           "url": "https://blog.coupler.io/security-incident-dec-2026/"
         }
       }
@@ -31043,6 +31056,135 @@
         "source": {
           "label": "ConnectWise Trust Center advisories, Auvik API Key Revocation (Dec. 30, 2026)",
           "url": "https://www.connectwise.com/company/trust/advisories"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stacksync-data-sync-platform-blocked-security-incident-december-2026",
+    "date": "2026-12-25",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Stacksync blocks its data sync platform after a security incident",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "Stacksync, a service that keeps data in step between business systems, said on its status page that a security incident happened on Dec. 25, 2026, and that the platform was fully blocked until it is resolved. On Dec. 28, Salesforce said it disabled the Stacksync connected app after identifying unauthorized access to the environment associated with Stacksync.",
+    "affected": "Stacksync's sync, workflow, database and related services. Customers' Salesforce connections to Stacksync were disabled.",
+    "confirmed": "Stacksync confirmed a security incident. Salesforce reported the unauthorized access.",
+    "unknown": "Neither company has said what data or credentials were reached or how many customers were affected. Stacksync said affected customers should have received an email.",
+    "sources": [
+      {
+        "label": "Stacksync status page, security incident of Dec. 25, 2026",
+        "url": "https://status.stacksync.com/"
+      },
+      {
+        "label": "Salesforce Trust Status, Security Advisory: Stacksync Connected Applications (Dec. 28, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000304"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "kind": "Company statement",
+        "fact": "Stacksync reported a security incident and blocked its platform.",
+        "source": {
+          "label": "Stacksync status page, security incident of Dec. 25, 2026",
+          "url": "https://status.stacksync.com/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Platform action",
+        "fact": "Salesforce disabled the Stacksync connected app after identifying unauthorized access.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: Stacksync Connected Applications (Dec. 28, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000304"
+        }
+      }
+    ]
+  },
+  {
+    "id": "avoma-meeting-assistant-unauthorized-access-salesforce-connection-disabled-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Salesforce cuts off Avoma after unauthorized access to the meeting software provider",
+    "evidence": "Platform advisory · Unauthorized access",
+    "happened": "Salesforce said on Dec. 28, 2026, that it disabled connections from Avoma's connected apps to customers' Salesforce systems as a precaution after identifying unauthorized access to the environment associated with Avoma, which makes meeting and sales call software.",
+    "affected": "Salesforce customers who connect Avoma. The connections stay off until Avoma completes security fixes.",
+    "confirmed": "Salesforce reported the unauthorized access. DAL-X did not find a public statement from Avoma.",
+    "unknown": "It is not known when the access happened, whether customer data was reached or how many customers were affected.",
+    "sources": [
+      {
+        "label": "Salesforce Trust Status, Security Advisory: Avoma Connected Applications (Dec. 28, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000305"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "Platform action",
+        "fact": "Salesforce disabled Avoma's connected apps after identifying unauthorized access.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: Avoma Connected Applications (Dec. 28, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000305"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iris-agent-support-software-unauthorized-access-salesforce-connection-disabled-december-2026",
+    "date": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Salesforce cuts off IrisAgent after unauthorized access linked to Iris Agent",
+    "evidence": "Platform advisory · Unauthorized access",
+    "happened": "Salesforce said on Dec. 31, 2026, that it disabled the IrisAgent Dashboard connected app and its packages as a precaution after identifying unauthorized access associated with Iris Agent Inc, which makes customer support software.",
+    "affected": "Salesforce customers who use the IrisAgent Dashboard app. The connections stay off until Iris Agent completes security fixes.",
+    "confirmed": "Salesforce reported the unauthorized access. DAL-X did not find a public statement from Iris Agent.",
+    "unknown": "It is not known when the access happened, whether customer data was reached or how many customers were affected.",
+    "sources": [
+      {
+        "label": "Salesforce Trust Status, Security Advisory: IrisAgent Dashboard Connected Applications (Dec. 31, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000315"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "Platform action",
+        "fact": "Salesforce disabled the IrisAgent Dashboard app after identifying unauthorized access.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: IrisAgent Dashboard Connected Applications (Dec. 31, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000315"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fluint-sales-software-unauthorized-activity-salesforce-connection-disabled-december-2026",
+    "date": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Salesforce cuts off Fluint after unauthorized activity linked to the provider",
+    "evidence": "Platform advisory · Unauthorized activity",
+    "happened": "Salesforce said on Dec. 31, 2026, that it disabled a Fluint connected app as a precaution after discovering unauthorized activity associated with Fluint.io, which makes sales software.",
+    "affected": "Salesforce customers who use the app. The connections stay off until Fluint completes security fixes.",
+    "confirmed": "Salesforce reported the unauthorized activity. DAL-X did not find a public statement from Fluint.",
+    "unknown": "Salesforce did not say what the activity was, when it happened or whether customer data was reached.",
+    "sources": [
+      {
+        "label": "Salesforce Trust Status, Security Advisory: V2 Fluint Production Connected Applications (Dec. 31, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000314"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "Platform action",
+        "fact": "Salesforce disabled a Fluint connected app after discovering unauthorized activity.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: V2 Fluint Production Connected Applications (Dec. 31, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000314"
         }
       }
     ]
