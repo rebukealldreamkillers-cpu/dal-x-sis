@@ -9291,11 +9291,11 @@
   {
     "id": "rapides-parish-sheriffs-office-la-inmate-inquiry-server-quarantined-iis-vulnerability-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
     "title": "Rapides Parish Sheriff's Office (Louisiana) quarantines its public inmate inquiry server after the IIS vulnerability targeted it",
     "evidence": "Agency-reported targeting through a software vulnerability · One server quarantined · Agency says no spread and no data loss · Not independently verified",
-    "happened": "The Rapides Parish Sheriff's Office in Louisiana said in a statement distributed to local media on Dec. 15 that Louisiana State Police's Cyber Crime Unit had warned on Dec. 8 of a critical flaw in Microsoft Windows Server and IIS, that the unit identified multiple Louisiana organizations being targeted including the sheriff's office, and that the office shut down its Public Inmate Inquiry website immediately.",
+    "happened": "The Rapides Parish Sheriff's Office in Louisiana said in a statement distributed to local media on Dec. 15 that Louisiana State Police's Cyber Crime Unit had warned on Dec. 8 of a critical flaw in Microsoft Windows Server and IIS, that the unit identified multiple Louisiana organizations being targeted including the sheriff's office, and that the office shut down its Public Inmate Inquiry website immediately. The Rapides Parish Journal reported on Dec. 31 that the online inmate bookings page was still offline on Dec. 30, nearly three weeks after public access stopped.",
     "affected": "The public inmate bookings website has been offline for several days with no restoration timeline. The sheriff's office said mugshots are available only during business hours because remote access is not available.",
     "confirmed": "The sheriff's office said the inmate inquiry server was quarantined, that there was no lateral movement to other servers, that its IT staff acted quickly to prevent unauthorized access, data theft or ransomware, that additional Microsoft patches have been installed and other servers are being certified, and that a new inquiry server is being configured. DAL-X read the statement as reproduced by the Rapides Parish Journal.",
     "unknown": "The office did not say whether the server was actually accessed before it was shut down, and its claim that damage was prevented has not been independently verified. It has not said when the new server will be live.",
@@ -9303,6 +9303,10 @@
       {
         "label": "Rapides Parish Journal, RPSO internet access issues continue, no access to arrest summary (Dec. 17, 2026), reproducing the sheriff's office statement",
         "url": "https://rapidesparishjournal.com/2026/12/17/rpso-internet-access-issues-continue-no-access-to-arrest-summary/"
+      },
+      {
+        "label": "Rapides Parish Journal, Year ends, RPSO's online inmate bookings still unavailable (Dec. 31, 2026)",
+        "url": "https://rapidesparishjournal.com/2026/12/31/year-ends-rpsos-online-inmate-bookings-still-unavailable/"
       }
     ],
     "timeline": [
@@ -9313,6 +9317,15 @@
         "source": {
           "label": "Rapides Parish Journal, RPSO internet access issues continue, no access to arrest summary (Dec. 17, 2026), reproducing the sheriff's office statement",
           "url": "https://rapidesparishjournal.com/2026/12/17/rpso-internet-access-issues-continue-no-access-to-arrest-summary/"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Original reporting",
+        "fact": "The inmate bookings page was still offline on Dec. 30, the Rapides Parish Journal reported.",
+        "source": {
+          "label": "Rapides Parish Journal, Year ends, RPSO's online inmate bookings still unavailable (Dec. 31, 2026)",
+          "url": "https://rapidesparishjournal.com/2026/12/31/year-ends-rpsos-online-inmate-bookings-still-unavailable/"
         }
       }
     ]
@@ -17359,7 +17372,7 @@
   {
     "id": "scylladb-cloud-unauthorized-access-customer-database-clusters-december-2026",
     "date": "2026-12-18",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
     "title": "ScyllaDB Cloud intruder read data from some customer databases, affecting 11 customers",
     "evidence": "Incident responder report · Company update as reported · Unauthorized access confirmed",
@@ -28891,14 +28904,14 @@
   {
     "id": "nightfall-data-security-vendor-access-used-customer-files-downloaded-december-2026",
     "date": "2026-12-29",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
-    "title": "A customer of U.S. data security vendor Nightfall says its access was used to download files",
-    "evidence": "Customer statement, as reported · Vendor access misused",
-    "happened": "Endowus, a Singapore wealth platform, told affected clients on Dec. 29, 2026, that an unauthorized party used access held by Nightfall, a U.S. data security company, to download files from Endowus' internal document storage on Dec. 24, CNA and Reuters reported. Separately, ChosunBiz identified Nightfall as the vendor behind an exposure of employee data at Toss, a Korean fintech company.",
-    "affected": "Endowus said the files included client names, email addresses, broker account numbers, amounts invested or deposited, residency status, funding sources and account status. It said it found no sign that any client account, app or website was accessed. Endowus said other Nightfall clients in the region were also affected. No U.S. customer has been identified in the reporting DAL-X reviewed.",
-    "confirmed": "Endowus said Nightfall disabled the access key used to download the files on Dec. 24. DAL-X read the Endowus notice through news reports.",
-    "unknown": "DAL-X found no public statement from Nightfall. It is not known how the access was obtained, how many Nightfall customers were affected or whether any are in the United States.",
+    "title": "U.S. data security vendor Nightfall confirms an intruder accessed customer data",
+    "evidence": "Company statement · Customer data accessed",
+    "happened": "Endowus, a Singapore wealth platform, told affected clients on Dec. 29, 2026, that an unauthorized party used access held by Nightfall, a U.S. data security company, to download files from Endowus' internal document storage on Dec. 24, CNA and Reuters reported. Separately, ChosunBiz identified Nightfall as the vendor behind an exposure of employee data at Toss, a Korean fintech company. On Dec. 30, Nightfall said that on Dec. 23 it detected a security incident in which an unauthorized party gained access to part of its production infrastructure, that credentials it uses to connect to customers' applications were exposed, and that customer data was accessed, with the impact varying by customer.",
+    "affected": "Endowus said the files included client names, email addresses, broker account numbers, amounts invested or deposited, residency status, funding sources and account status. It said it found no sign that any client account, app or website was accessed. Endowus said other Nightfall clients in the region were also affected. DAL-X has not seen a U.S. customer named as affected.",
+    "confirmed": "Nightfall said an unauthorized party accessed part of its production infrastructure and that customer data was accessed. Endowus said Nightfall disabled the access key used to download its files on Dec. 24. DAL-X read the Endowus notice through news reports.",
+    "unknown": "Nightfall has not said how the access was obtained, who is responsible or how many customers were affected. Its investigation continues.",
     "sources": [
       {
         "label": "CNA, Endowus customer data downloaded without authorisation in third-party security breach (Dec. 29, 2026)",
@@ -28911,6 +28924,14 @@
       {
         "label": "ChosunBiz, Toss Hacked Two Months After Hiring U.S. Security Firm Nightfall (Dec. 30, 2026)",
         "url": "https://www.chosun.com/english/market-money-en/2026/12/30/MX25BG7MRJA3NKZ5EDFUPTVKHM/"
+      },
+      {
+        "label": "Nightfall AI, Statement on the December 23 security incident (Dec. 30, 2026)",
+        "url": "https://www.nightfall.ai/blog/statement-on-the-december-23-security-incident"
+      },
+      {
+        "label": "Salesforce Trust Status, Security Advisory: NightfallDLP Connected Applications (Dec. 30, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000312"
       }
     ],
     "timeline": [
@@ -28930,6 +28951,24 @@
         "source": {
           "label": "Reuters via StreetInsider, Endowus says vendor breach exposed client data, no sign of account access (Dec. 29, 2026)",
           "url": "https://www.streetinsider.com/Reuters/Endowus+says+vendor+breach+exposed+client+data%2C+no+sign+of+account+access/27522107.html"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Company statement",
+        "fact": "Nightfall said customer data was accessed and credentials used to connect to customers' applications were exposed.",
+        "source": {
+          "label": "Nightfall AI, Statement on the December 23 security incident (Dec. 30, 2026)",
+          "url": "https://www.nightfall.ai/blog/statement-on-the-december-23-security-incident"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Platform action",
+        "fact": "Salesforce said it disabled the NightfallDLP connected app's access to customer instances as a precaution.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: NightfallDLP Connected Applications (Dec. 30, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000312"
         }
       }
     ]
