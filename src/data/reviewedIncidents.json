@@ -10007,11 +10007,11 @@
   {
     "id": "omaha-douglas-county-dotcomm-cyberattack-services-offline-december-2026",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
     "title": "Omaha and Douglas County say data was stolen in a ransomware attack on their shared IT network",
     "evidence": "Officials confirmed ransomware and data theft · Prolonged outage of city and county services · Types of data not disclosed",
-    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office. On Dec. 21, WOWT reported that Douglas County Treasurer offices had reopened with limited services, new vehicle registrations were still unavailable, and courts had begun emergency modified operations using paper backups. On Dec. 22, WOWT reported that the Douglas County Sheriff's Office said title inspections, warrants, civil process, sex offender registration and records services were online again. The city said public buildings were open but services remained limited. Late on Dec. 22, the Nebraska Examiner reported that the city and county confirmed in a release that this was a ransomware attack in which data was stolen, that a forensic analysis is under way and that they intend to follow all required disclosure procedures. The report says a ransom was demanded. On Dec. 24 the Omaha World-Herald reported that real estate title companies cannot perform new title searches through county government because of the attack, making it harder to secure loans and complete some property purchases.",
+    "happened": "At a Dec. 15 news conference, officials in Omaha, Nebraska and Douglas County said a prolonged outage of city and county IT services was caused by a cyberattack on the Douglas Omaha Technology Commission (DOTComm), the IT provider for both governments. DOTComm Chief Information Officer Derek Kruse said the attack was discovered Sunday morning, Dec. 13, and that the matter is an active criminal investigation involving the FBI, the Nebraska State Patrol, the Omaha Police Department and the Douglas County Sheriff’s Office. On Dec. 21, WOWT reported that Douglas County Treasurer offices had reopened with limited services, new vehicle registrations were still unavailable, and courts had begun emergency modified operations using paper backups. On Dec. 22, WOWT reported that the Douglas County Sheriff's Office said title inspections, warrants, civil process, sex offender registration and records services were online again. The city said public buildings were open but services remained limited. Late on Dec. 22, the Nebraska Examiner reported that the city and county confirmed in a release that this was a ransomware attack in which data was stolen, that a forensic analysis is under way and that they intend to follow all required disclosure procedures. The report says a ransom was demanded. On Dec. 24 the Omaha World-Herald reported that real estate title companies cannot perform new title searches through county government because of the attack, making it harder to secure loans and complete some property purchases. KETV reported on Dec. 30 that the Douglas County District Court clerk's office was closed to the public and was taking some filings through a county court window. Nebraska's court administrator said it is not yet known whether court records were compromised, and that data such as evidence had not been restored.",
     "affected": "DOTComm provides IT infrastructure for about 70 city and county entities, including the Omaha Police Department and the Mayor’s Office. Phones at city and county offices remain unavailable. The Douglas County Health Department office was closed Monday and Tuesday. Council and board meetings went ahead without livestreams, and city and county websites are online but not being updated. Police Chief Todd Schmaderer said 911 and emergency services remain fully operational and that reports are being written by hand. Payroll is expected to run as normal on Friday. On Dec. 17 WOWT reported the Douglas County Health Department was scheduled to reopen with limited services, with WIC and vital statistics first, then environmental health. The impound lot and county General Assistance were also set to reopen. The Election Commission and Veterans Service Office stayed closed, and the Treasurer's Office could not process payments online or in person. Officials said 911 was last reported operational, though nonemergency responses could be delayed. The Nebraska Judicial Branch said Douglas County District Court and County Court issued administrative orders on Dec. 18 for modified emergency operations, in effect Dec. 21 through Jan. 4, 2027 unless vacated, extended or amended after secure network operations are restored and verified.",
     "confirmed": "Officials confirmed that a cyberattack caused the outage, that it is a criminal investigation, and that restoration could take days or weeks for some services and will be staggered. Kruse said some entities are more affected than others because each uses different systems. DAL-X read these statements through news outlets reporting the news conference, not a city, county or DOTComm release. Health Director Dr. Lindsay Huse said the department hopes services will return to normal within a week. Kruse said a staggered return of services is planned and some may have to be taken down again depending on how repairs go. Officials said the outage began Sunday and a criminal investigation is underway (read through WOWT). On Dec. 17 DOTComm, through Kruse, said the attackers used the critical Microsoft vulnerability known as NemesIIS to enter the shared city-county IT network, and that some systems are coming back online, including the mayor's hotline and online vehicle registrations. This updates his earlier decline to describe the attack type. Mayor John Ewing called it an unprecedented outage.",
     "unknown": "Officials have not said what kinds of data were stolen, whether personal information is involved, how much was demanded, who is responsible or when all services will return.",
@@ -10055,6 +10055,10 @@
       {
         "label": "Omaha World-Herald, Ransomware attack leaves some Douglas County property buyers and sellers in limbo (Dec. 24, 2026)",
         "url": "https://omaha.com/news/local/government-politics/article_ff912bd5-49ad-42bb-9068-2045717a7d68.html"
+      },
+      {
+        "label": "KETV, How the Omaha-Douglas County cyberattack is impacting courts (Dec. 30, 2026)",
+        "url": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-impacting-courts/74820842"
       }
     ],
     "timeline": [
@@ -10137,6 +10141,15 @@
         "source": {
           "label": "Omaha World-Herald, Ransomware attack leaves some Douglas County property buyers and sellers in limbo (Dec. 24, 2026)",
           "url": "https://omaha.com/news/local/government-politics/article_ff912bd5-49ad-42bb-9068-2045717a7d68.html"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Court impact",
+        "fact": "The district court clerk's office was closed to the public and some court data was not yet restored.",
+        "source": {
+          "label": "KETV, How the Omaha-Douglas County cyberattack is impacting courts (Dec. 30, 2026)",
+          "url": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-impacting-courts/74820842"
         }
       }
     ]
@@ -20027,7 +20040,7 @@
     "topic": "national-cyber",
     "title": "University of Arizona resumes winter classes while systems stay offline after a cybersecurity incident",
     "evidence": "University notice · Cybersecurity incident · Access suspended",
-    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable. At 7:40 p.m. on Dec. 27, the university said winter session classes would be briefly delayed, with instructions to affected students and instructors to follow on Dec. 28. It said it had mobilized its Critical Incident Response Team and that the investigation was in its early stages. At 6:55 p.m. on Dec. 28, the university said it had set up a temporary way for students and instructors to take part in winter session classes starting Tuesday, Dec. 29. It said university systems, including UAWiFi and NetID applications, remain offline. On Dec. 29, KJZZ reported that winter session classes had resumed through a workaround while many other university systems remained offline. The university said the same day that it plans to start spring classes on Jan. 13 as scheduled, and veterinary medicine classes on Jan. 4, the Arizona Daily Star reported. At 5:31 p.m. on Dec. 29, the university advised employees to stop using university-owned laptops, desktops and iPads, and said it still expects the spring semester to start on Jan. 13. In a recorded update on Dec. 29, President Suresh Garimella said similar incidents have occurred at major universities and organizations around the country and in Arizona, the Arizona Republic reported. He did not name them. The university's chief information officer said several systems were shut down proactively to protect university data and resources. The Arizona Daily Star reported on Dec. 29 that a college dean told staff the university's chief information officer had said it will take at least several months to fully resolve the incident, and described it as a sophisticated cyberattack on this and other universities, with the attacker unknown. In a video update the same day, the chief information officer said the university could not give a definitive timeline. KTAR reported on Dec. 30 that the university is telling employees to stop using university-owned computers and iPads while it recovers. Leaders said they do not expect the outage to delay the spring semester, which begins Jan. 13, and students will not be charged late fees because of the disruption. The university's incident page said it is doing all it can to ensure the next payroll transactions proceed as planned. It posted frequently asked questions on Dec. 30.",
+    "happened": "The University of Arizona said it is addressing a cybersecurity incident that occurred on Thursday, Dec. 24, 2026. As a precaution, it temporarily removed access to university systems that require a NetID and password. In a Dec. 27 update at 11 a.m., the university said it continues to address the incident and that enterprise systems, including its UAWifi network, remain unavailable. At 7:40 p.m. on Dec. 27, the university said winter session classes would be briefly delayed, with instructions to affected students and instructors to follow on Dec. 28. It said it had mobilized its Critical Incident Response Team and that the investigation was in its early stages. At 6:55 p.m. on Dec. 28, the university said it had set up a temporary way for students and instructors to take part in winter session classes starting Tuesday, Dec. 29. It said university systems, including UAWiFi and NetID applications, remain offline. On Dec. 29, KJZZ reported that winter session classes had resumed through a workaround while many other university systems remained offline. The university said the same day that it plans to start spring classes on Jan. 13 as scheduled, and veterinary medicine classes on Jan. 4, the Arizona Daily Star reported. At 5:31 p.m. on Dec. 29, the university advised employees to stop using university-owned laptops, desktops and iPads, and said it still expects the spring semester to start on Jan. 13. In a recorded update on Dec. 29, President Suresh Garimella said similar incidents have occurred at major universities and organizations around the country and in Arizona, the Arizona Republic reported. He did not name them. The university's chief information officer said several systems were shut down proactively to protect university data and resources. The Arizona Daily Star reported on Dec. 29 that a college dean told staff the university's chief information officer had said it will take at least several months to fully resolve the incident, and described it as a sophisticated cyberattack on this and other universities, with the attacker unknown. In a video update the same day, the chief information officer said the university could not give a definitive timeline. KTAR reported on Dec. 30 that the university is telling employees to stop using university-owned computers and iPads while it recovers. Leaders said they do not expect the outage to delay the spring semester, which begins Jan. 13, and students will not be charged late fees because of the disruption. The university's incident page said it is doing all it can to ensure the next payroll transactions proceed as planned. It posted frequently asked questions on Dec. 30. Tucson Sentinel reported on Dec. 30 that the university had not confirmed it can run payroll as scheduled on Jan. 8, and that it said it cannot confirm whether any research datasets were compromised.",
     "affected": "The university named Microsoft 365, including Outlook email and Teams, UAccess, EDGE Learning, Brightspace and Box, among other systems. On Dec. 27 it said enterprise systems, including UAWifi, were still unavailable. Winter session classes were briefly delayed and had resumed by Dec. 29. Campus Health is temporarily closed and appointments are being rescheduled. The university said Banner Health and its medical facilities are running without interruption.",
     "confirmed": "The university confirmed the incident and the access restriction. It asked people to report suspicious email or Duo prompts they did not start.",
     "unknown": "The university has not described the incident or named who was responsible, and has not given a full restoration time. It said it cannot confirm whether any personal financial information was stolen.",
@@ -20075,6 +20088,10 @@
       {
         "label": "University of Arizona, Cybersecurity Incident Updates",
         "url": "https://it.arizona.edu/incident"
+      },
+      {
+        "label": "Tucson Sentinel, University of Arizona systems still down (Dec. 30, 2026)",
+        "url": "https://www.tucsonsentinel.com/local/report/123026_ua_cybersecurity/ua-cannot-confirm-if-student-faculty-data-stolen-cybersecurity-breach/"
       }
     ],
     "timeline": [
@@ -20184,6 +20201,15 @@
         "source": {
           "label": "University of Arizona, Cybersecurity Incident Updates",
           "url": "https://it.arizona.edu/incident"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Payroll and research",
+        "fact": "The university had not confirmed the Jan. 8 payroll or ruled out an effect on research data.",
+        "source": {
+          "label": "Tucson Sentinel, University of Arizona systems still down (Dec. 30, 2026)",
+          "url": "https://www.tucsonsentinel.com/local/report/123026_ua_cybersecurity/ua-cannot-confirm-if-student-faculty-data-stolen-cybersecurity-breach/"
         }
       }
     ]
@@ -27613,9 +27639,9 @@
     "date": "2026-12-28",
     "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
-    "title": "Hunting and fishing license vendor incident reaches Florida, South Carolina, Tennessee, Georgia, Idaho and Oklahoma",
+    "title": "Hunting and fishing license vendor incident reaches seven states, including Florida, Georgia and North Carolina",
     "evidence": "State agency notices · Customer data compromised",
-    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29. Tennessee's agency said in a Dec. 29 notice that it is still working to learn what information was taken and that there is currently no evidence credit card information was included. WSMV reported on Dec. 29 that the license vendor involved is Brandt Information Services. The Tennessee agency told the station it does not yet know what was taken. Idaho Fish and Game announced on Dec. 29 that it was notified of unauthorized access to data hosted on GoOutdoorsIdaho.com, NBC Montana reported. The agency said the incident was promptly addressed, there is no indication of further unauthorized access and affected people will be notified as appropriate. Georgia's Department of Natural Resources named the vendor as Brandt Information Services and said Brandt discovered the unauthorized access on Dec. 24 and 25, the access point was addressed by Dec. 26, and it does not yet have a list of affected customers or compromised data. The Oklahoma Department of Wildlife Conservation said in a Dec. 30 notice that the incident affected agencies in numerous states and compromised certain customer information, including that of some Oklahoma customers. Affected people will be notified. The Tennessee Wildlife Resources Agency said there is no evidence at this time that credit card information was included, and that affected customers will be notified directly. South Carolina said on Dec. 30 that the app and website are fully operational, the system does not store full card numbers, and the vendor's preliminary report found no evidence that payment card information was accessed. It does not yet know which people or what information were affected.",
+    "happened": "The Florida Fish and Wildlife Conservation Commission said on Dec. 28, 2026, that it was recently notified of a security incident at a third-party vendor that provides licensing and recreational services to state natural resource agencies, including the Go Outdoors Florida platform. The South Carolina Department of Natural Resources said the same day that the vendor behind its GoOutdoorsSC app was compromised, WIS reported. The Tennessee Wildlife Resources Agency also said it was recently notified of an incident at the vendor behind its Go Outdoors Tennessee platform, WBIR reported. On Dec. 29, the Georgia Department of Natural Resources said it had also been notified of an incident at the vendor, affecting its GoOutdoorsGeorgia.com licensing portal, Atlanta News First reported. The Oklahoma Department of Wildlife Conservation said the incident compromised some customer information, including information belonging to Oklahoma customers, News On 6 reported on Dec. 29. Tennessee's agency said in a Dec. 29 notice that it is still working to learn what information was taken and that there is currently no evidence credit card information was included. WSMV reported on Dec. 29 that the license vendor involved is Brandt Information Services. The Tennessee agency told the station it does not yet know what was taken. Idaho Fish and Game announced on Dec. 29 that it was notified of unauthorized access to data hosted on GoOutdoorsIdaho.com, NBC Montana reported. The agency said the incident was promptly addressed, there is no indication of further unauthorized access and affected people will be notified as appropriate. Georgia's Department of Natural Resources named the vendor as Brandt Information Services and said Brandt discovered the unauthorized access on Dec. 24 and 25, the access point was addressed by Dec. 26, and it does not yet have a list of affected customers or compromised data. The Oklahoma Department of Wildlife Conservation said in a Dec. 30 notice that the incident affected agencies in numerous states and compromised certain customer information, including that of some Oklahoma customers. Affected people will be notified. The Tennessee Wildlife Resources Agency said there is no evidence at this time that credit card information was included, and that affected customers will be notified directly. South Carolina said on Dec. 30 that the app and website are fully operational, the system does not store full card numbers, and the vendor's preliminary report found no evidence that payment card information was accessed. It does not yet know which people or what information were affected. The North Carolina Wildlife Resources Commission said in a Dec. 29 notice that a security incident at its vendor, Brandt Information Services, compromised some customer information. It took its mobile app offline on Dec. 24 and 25 and said the app has been restored and is safe to use.",
     "affected": "Florida said certain customer information was compromised and that numerous states, including Florida, were affected. South Carolina said information belonging to some GoOutdoorsSC customers was involved. It took the app offline for a time and has restored it. Tennessee said some customer information was compromised and that services such as harvest reporting were affected and have been restored. Oklahoma said some mobile app features were disabled during the response and have been restored.",
     "confirmed": "All three state agencies confirmed that customer information was involved. Florida said the incident was addressed and there is no indication of further or ongoing unauthorized access.",
     "unknown": "Georgia DNR said neither a list of affected customers nor a list of compromised data is available yet. No count has been given.",
@@ -27667,6 +27693,10 @@
       {
         "label": "South Carolina DNR, Update on GoOutdoorsSC Security Incident and Mobile App Restoration (Dec. 30, 2026)",
         "url": "https://www.dnr.sc.gov/news/2026/Dec/dec30-gooutdoors.php"
+      },
+      {
+        "label": "North Carolina Wildlife Resources Commission, Data Security Incident Updates (Dec. 29, 2026)",
+        "url": "https://www.ncwildlife.gov/data-security-incident-updates"
       }
     ],
     "timeline": [
@@ -27776,6 +27806,15 @@
         "source": {
           "label": "South Carolina DNR, Update on GoOutdoorsSC Security Incident and Mobile App Restoration (Dec. 30, 2026)",
           "url": "https://www.dnr.sc.gov/news/2026/Dec/dec30-gooutdoors.php"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Agency notice",
+        "fact": "North Carolina said some customer information was compromised.",
+        "source": {
+          "label": "North Carolina Wildlife Resources Commission, Data Security Incident Updates (Dec. 29, 2026)",
+          "url": "https://www.ncwildlife.gov/data-security-incident-updates"
         }
       }
     ]
@@ -30389,7 +30428,7 @@
     "topic": "national-cyber",
     "title": "Monroe Township, New Jersey, police say data on their systems was accessed or taken",
     "evidence": "Police notification, as reported · Data accessed or obtained",
-    "happened": "The Monroe Township Police Department is notifying residents about a breach, News 12 New Jersey reported on Dec. 30, 2026. Police said they noticed suspicious activity on their network in July.",
+    "happened": "The Monroe Township Police Department is notifying residents about a breach, News 12 New Jersey reported on Dec. 30, 2026. Police said they noticed suspicious activity on their network in July. Shore News Network reported that the department, in Middlesex County, said the access happened on July 24 and that its review of the files confirmed some contained personal information.",
     "affected": "People whose personal information was on the affected systems. They will be notified directly and offered free credit monitoring.",
     "confirmed": "Police said an investigation found that unauthorized parties accessed or obtained certain data. They said no money was stolen and public safety was never at risk.",
     "unknown": "The types of information, the number of people and who was responsible have not been given.",
@@ -30397,6 +30436,10 @@
       {
         "label": "News 12 New Jersey, Monroe Township police notify residents about data breach (Dec. 30, 2026)",
         "url": "https://newjersey.news12.com/2026/12/30/monroe-township-police-notify-residents-about-data-breach/230GVABB5UULPWr0JIznlN"
+      },
+      {
+        "label": "Shore News Network, NJ police department suffers cyber breach (Dec. 30, 2026)",
+        "url": "https://www.shorenewsnetwork.com/nj-police-department-suffers-cyber-breach-exposing-personal-information/"
       }
     ],
     "timeline": [
@@ -30407,6 +30450,15 @@
         "source": {
           "label": "News 12 New Jersey, Monroe Township police notify residents about data breach (Dec. 30, 2026)",
           "url": "https://newjersey.news12.com/2026/12/30/monroe-township-police-notify-residents-about-data-breach/230GVABB5UULPWr0JIznlN"
+        }
+      },
+      {
+        "date": "2026-07-24",
+        "kind": "Unauthorized access",
+        "fact": "Police said data was accessed or acquired from their systems.",
+        "source": {
+          "label": "Shore News Network, NJ police department suffers cyber breach (Dec. 30, 2026)",
+          "url": "https://www.shorenewsnetwork.com/nj-police-department-suffers-cyber-breach-exposing-personal-information/"
         }
       }
     ]
