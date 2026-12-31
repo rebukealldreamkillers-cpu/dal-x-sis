@@ -24069,14 +24069,14 @@
   {
     "id": "halo-psa-itsm-hosted-service-offline-software-vulnerabilities-december-2026",
     "date": "2026-12-27",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
-    "title": "Halo restores its hosted help desk software after patching critical security flaws",
-    "evidence": "Vendor status page · Security researcher findings · Patched and restored · No breach found by vendor",
-    "happened": "Halo Service Solutions, maker of the HaloPSA and HaloITSM service desk software, took all hosted customer instances offline on Dec. 27, 2026, after an independent researcher published a working exploit. Halo said it patched the original flaw, confirmed some further critical flaws the researcher published and was preparing fixes for them. At 6:25 a.m. UTC on Dec. 28 (1:25 a.m. Eastern), Halo said it had patched all hosted instances and brought them back online. It said fixed files were available to customers who run the software themselves, and that it was still investigating and monitoring logs.",
+    "title": "Halo patches critical help desk flaw and says some unpatched self-hosted servers were attacked",
+    "evidence": "Vendor status page · Exploitation observed on unpatched self-hosted servers · Hosted service patched",
+    "happened": "Halo Service Solutions, maker of the HaloPSA and HaloITSM service desk software, took all hosted customer instances offline on Dec. 27, 2026, after an independent researcher published a working exploit. Halo said it patched the original flaw, confirmed some further critical flaws the researcher published and was preparing fixes for them. At 6:25 a.m. UTC on Dec. 28 (1:25 a.m. Eastern), Halo said it had patched all hosted instances and brought them back online. It said fixed files were available to customers who run the software themselves, and that it was still investigating and monitoring logs. Later on Dec. 28, Halo said exploitation of the flaw had been observed in some self-hosted instances that had not been patched, while hosted instances showed no evidence of compromise. On Dec. 30, it said security hardening was continuing and recommended keeping functions that work without a login turned off.",
     "affected": "Halo listed USA customers among the affected locations, along with other regions. The North Dakota University System said Halo had taken its work management system offline. Huntress said IT service providers and organizations that run HaloPSA on their own servers need to take action.",
-    "confirmed": "Halo confirmed the security flaws and the precautionary shutdown. It said its review of firewall logs showed no evidence of a breach. It later said hosted instances were patched and back online.",
-    "unknown": "Halo's no-breach finding concerns its hosted service and does not cover servers that customers run themselves. Huntress said it had not observed exploitation as of Dec. 27. Halo had not closed the incident at the time of the last update DAL-X read.",
+    "confirmed": "Halo confirmed the security flaws and the precautionary shutdown. It said exploitation was observed in some unpatched self-hosted instances. It said hosted instances are patched and no evidence of compromise has been found in them.",
+    "unknown": "Halo has not said how many self-hosted servers were attacked or what data was reached. Huntress said it had not observed exploitation as of Dec. 27.",
     "sources": [
       {
         "label": "Halo Service Solutions status page, incident updates (Dec. 27 and 28, 2026, UTC)",
@@ -24092,6 +24092,10 @@
       },
       {
         "label": "Halo Service Solutions status page, restoration update (Dec. 28, 2026, 6:25 a.m. UTC)",
+        "url": "https://status.haloservicesolutions.com/"
+      },
+      {
+        "label": "Halo Service Solutions status page, updates of Dec. 28 to 30, 2026",
         "url": "https://status.haloservicesolutions.com/"
       }
     ],
@@ -24129,6 +24133,24 @@
         "fact": "Halo said all hosted instances were patched and back online, and released fixed files for self-hosted customers.",
         "source": {
           "label": "Halo Service Solutions status page, restoration update (Dec. 28, 2026, 6:25 a.m. UTC)",
+          "url": "https://status.haloservicesolutions.com/"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Company update",
+        "fact": "Halo said attacks had been observed on some unpatched self-hosted instances.",
+        "source": {
+          "label": "Halo Service Solutions status page, updates of Dec. 28 to 30, 2026",
+          "url": "https://status.haloservicesolutions.com/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Company update",
+        "fact": "Halo said hardening work continued and no additional issues had been identified.",
+        "source": {
+          "label": "Halo Service Solutions status page, updates of Dec. 28 to 30, 2026",
           "url": "https://status.haloservicesolutions.com/"
         }
       }
