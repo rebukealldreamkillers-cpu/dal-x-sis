@@ -1,6 +1,6 @@
 // One post image per reviewed incident: /share/incidents/<id>.png (1200 × 675).
 import type { APIRoute } from 'astro';
-import reviewed from '../../../data/reviewedIncidents.json';
+import reviewed from '../../../lib/reviewedCards.js';
 import { renderPng, pngResponse, incidentSvg } from '../../../lib/shareImages';
 
 export function getStaticPaths() {

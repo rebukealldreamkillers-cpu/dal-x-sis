@@ -4,7 +4,7 @@ import CyberWeeklySignup from '../../../components/CyberWeeklySignup.astro';
 import SeverityBadge from '../../../components/SeverityBadge.astro';
 import { getAuthorityLens, LENS_CONTROLS } from '../../../data/authorityLens';
 import { getRelatedGroups } from '../../../data/relatedCases';
-import reviewed from '../../../data/reviewedIncidents.json';
+import reviewed from '../../../lib/reviewedCards.js';
 
 export function getStaticPaths() {
   return reviewed.map((c) => ({ params: { id: c.id }, props: { c } }));

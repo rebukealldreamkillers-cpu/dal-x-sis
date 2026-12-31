@@ -1,7 +1,7 @@
 // Builds the subscriber email for the latest Decision Governance Weekly issue, plus the reviewed
 // U.S. cyber cases updated around it. Runs at build time only. The Apps Script mailer in
 // scripts/weekly-mailer fetches the result from /weekly/email.json and sends it to the signup list.
-import reviewed from '../data/reviewedIncidents.json';
+import reviewed from './reviewedCards.js';
 
 const SITE = 'https://www.dal-x.com';
 const UNSUBSCRIBE = '{{UNSUBSCRIBE_URL}}';

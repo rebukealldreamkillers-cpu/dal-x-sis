@@ -1,6 +1,6 @@
 // RSS feed of reviewed U.S. cyber cases, newest development first. Each material update gets its
 // own item (guid includes lastUpdated), so subscribers see when a case develops.
-import reviewed from '../../data/reviewedIncidents.json';
+import reviewed from '../../lib/reviewedCards.js';
 import { getIncidentTags } from '../../data/incidentTags';
 
 const LIMIT = 50;

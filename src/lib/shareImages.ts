@@ -2,7 +2,7 @@
 // resvg draws text with the bundled Barlow files, so output does not depend on the build machine's fonts.
 import { Resvg } from '@resvg/resvg-js';
 import path from 'node:path';
-import reviewed from '../data/reviewedIncidents.json';
+import reviewed from './reviewedCards.js';
 import { getIncidentTags, type Severity } from '../data/incidentTags';
 import { BUCKETS, bucket, STATE_NAMES, getStateCounts } from '../data/stateCounts';
 import { STATE_SHAPES, CALLOUT_STATES, US_WIDTH, US_HEIGHT } from '../data/usMap';

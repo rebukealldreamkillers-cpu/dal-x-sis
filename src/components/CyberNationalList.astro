@@ -1,5 +1,5 @@
 ---
-import reviewed from '../data/reviewedIncidents.json';
+import reviewed from '../lib/reviewedCards.js';
 import SeverityBadge from './SeverityBadge.astro';
 const ranked = [...reviewed].sort((a,b) => b.lastUpdated.localeCompare(a.lastUpdated) || b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 const accessLabel = (url: string) => /^(?:www\.)?(?:theverge\.com|washingtonpost\.com|bloomberg\.com|ft\.com|reuters\.com|forbes\.com)$/.test(new URL(url).hostname) ? ' (may require subscription)' : '';
