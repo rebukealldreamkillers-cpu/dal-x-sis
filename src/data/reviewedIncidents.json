@@ -27761,10 +27761,10 @@
     "topic": "national-cyber",
     "title": "Utility billing vendor Caselle takes services offline after unauthorized access",
     "evidence": "Town and city notices · Unauthorized access",
-    "happened": "Wellington, Colorado, said on Dec. 28, 2026, that its utility billing provider, Caselle, took services offline on Dec. 25 following suspected unauthorized access. The Iowa cities of Clive and Norwalk said the same day that Caselle had identified unauthorized access to data belonging to the cities, WOI reported. On Dec. 29, Woodstock, Illinois, said Caselle had told it that utility account holder names, account numbers, service addresses, contact information and billing history may have been accessed, Shaw Local reported. Portland, Tennessee, said the same day that Caselle had notified it of unauthorized activity, WSMV reported. WOI reported on Dec. 29 that Van Meter and Carlisle, Iowa, also saw Caselle disruptions; Carlisle said Caselle had not shared information suggesting its data was compromised. The Town of Westlake, Texas, posted the same day that its Caselle billing portal was experiencing service disruptions affecting online payments. On Dec. 30, Ozarks First reported that Lebanon, Missouri, cannot view utility accounts or take payments online, in person or by phone. The city said Caselle told customers it identified unauthorized access to data for a small number of them and would contact those affected; Lebanon said it had received no such notice. GilaValleyCentral reported on Dec. 30 that Safford, Willcox and Benson in Arizona suspended online utility payments after Caselle took its Community Connect system down. Payments can still be made in person by cash, check or money order, and Safford said it is suspending late fees and disconnections while the system is down. KCCI reported on Dec. 29 that Carlisle, Iowa, was also affected and had not been told whether any user information was compromised.",
-    "affected": "Online utility payments were unavailable in Wellington, Clive and Norwalk. Clive and Norwalk said the information that may have been accessed includes account holder names, account numbers, service addresses, contact information and billing history, with no evidence that full card or bank account numbers were accessed. Woodstock customers cannot use online utility accounts or online payments. Portland said it cannot access or process certain information, while online bill pay is not affected. Lebanon, Missouri, reported that payments by any method were unavailable. Safford, Willcox and Benson, Arizona, reported online payments were unavailable. Carlisle, Iowa, said its services were also affected.",
+    "happened": "Wellington, Colorado, said on Dec. 28, 2026, that its utility billing provider, Caselle, took services offline on Dec. 25 following suspected unauthorized access. The Iowa cities of Clive and Norwalk said the same day that Caselle had identified unauthorized access to data belonging to the cities, WOI reported. On Dec. 29, Woodstock, Illinois, said Caselle had told it that utility account holder names, account numbers, service addresses, contact information and billing history may have been accessed, Shaw Local reported. Portland, Tennessee, said the same day that Caselle had notified it of unauthorized activity, WSMV reported. WOI reported on Dec. 29 that Van Meter and Carlisle, Iowa, also saw Caselle disruptions; Carlisle said Caselle had not shared information suggesting its data was compromised. The Town of Westlake, Texas, posted the same day that its Caselle billing portal was experiencing service disruptions affecting online payments. On Dec. 30, Ozarks First reported that Lebanon, Missouri, cannot view utility accounts or take payments online, in person or by phone. The city said Caselle told customers it identified unauthorized access to data for a small number of them and would contact those affected; Lebanon said it had received no such notice. GilaValleyCentral reported on Dec. 30 that Safford, Willcox and Benson in Arizona suspended online utility payments after Caselle took its Community Connect system down. Payments can still be made in person by cash, check or money order, and Safford said it is suspending late fees and disconnections while the system is down. KCCI reported on Dec. 29 that Carlisle, Iowa, was also affected and had not been told whether any user information was compromised. The Journal reported on Dec. 30 that Cortez, Colorado, took the affected system offline. Its city manager said the city was told several hundred of Caselle's customers have been affected, and there was no indication that customer financial account information was affected. Electronic payments through Xpress Bill Pay still work but may post late.",
+    "affected": "Online utility payments were unavailable in Wellington, Clive and Norwalk. Clive and Norwalk said the information that may have been accessed includes account holder names, account numbers, service addresses, contact information and billing history, with no evidence that full card or bank account numbers were accessed. Woodstock customers cannot use online utility accounts or online payments. Portland said it cannot access or process certain information, while online bill pay is not affected. Lebanon, Missouri, reported that payments by any method were unavailable. Safford, Willcox and Benson, Arizona, reported online payments were unavailable. Carlisle, Iowa, said its services were also affected. Cortez, Colorado, reported utility billing disruptions; electronic payments there still go through but may post late.",
     "confirmed": "The town and cities confirmed the outage. Caselle told Clive and Norwalk it had identified unauthorized access to their data.",
-    "unknown": "Caselle has not given a restoration date. Wellington said Caselle had not identified unauthorized access to its residents' information. The number of communities and people affected is not known, and DAL-X found no public statement from Caselle.",
+    "unknown": "Caselle has not given a restoration date. Wellington said Caselle had not identified unauthorized access to its residents' information. The exact number of communities and people affected is not known, and DAL-X found no public statement from Caselle.",
     "sources": [
       {
         "label": "Town of Wellington, Colorado, Online Utility Payment Outage (Dec. 28, 2026)",
@@ -27801,6 +27801,10 @@
       {
         "label": "KCCI, Cybersecurity incident causes utility payment outage in central Iowa towns (Dec. 29, 2026)",
         "url": "https://www.kcci.com/article/cybersecurity-incident-causes-utility-payment-outage-in-central-iowa-towns/74813595"
+      },
+      {
+        "label": "The Journal (Cortez, Colo.), Cortez experiences bill pay disruptions after cyber threat to Caselle (Dec. 30, 2026)",
+        "url": "https://www.the-journal.com/articles/news/cortez-experiences-bill-pay-disruptions-after-cyber-threat-to-caselle/"
       }
     ],
     "timeline": [
@@ -27874,6 +27878,15 @@
         "source": {
           "label": "KCCI, Cybersecurity incident causes utility payment outage in central Iowa towns (Dec. 29, 2026)",
           "url": "https://www.kcci.com/article/cybersecurity-incident-causes-utility-payment-outage-in-central-iowa-towns/74813595"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Cortez outage",
+        "fact": "Cortez, Colorado, said it was told several hundred Caselle customers were affected.",
+        "source": {
+          "label": "The Journal (Cortez, Colo.), Cortez experiences bill pay disruptions after cyber threat to Caselle (Dec. 30, 2026)",
+          "url": "https://www.the-journal.com/articles/news/cortez-experiences-bill-pay-disruptions-after-cyber-threat-to-caselle/"
         }
       }
     ]
