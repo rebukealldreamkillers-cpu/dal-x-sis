@@ -18406,11 +18406,11 @@
   {
     "id": "zerotier-unauthorized-access-internal-network-databases-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-31",
     "topic": "national-cyber",
     "title": "ZeroTier reports unauthorized access to its systems and tells users to recreate their networks",
     "evidence": "Company statement · Unauthorized access confirmed · Preliminary findings",
-    "happened": "ZeroTier, a networking software company, said it detected unauthorized access to its systems on Dec. 21, 2026. Its preliminary findings are that the access occurred between Dec. 18 and Dec. 22. In a Dec. 26 update, the company said its investigation had not identified evidence of further impact beyond what it disclosed on Dec. 24. It said initial root cause analysis points to a previously unknown flaw in its Legacy Central software, which it said is now patched.",
+    "happened": "ZeroTier, a networking software company, said it detected unauthorized access to its systems on Dec. 21, 2026. Its preliminary findings are that the access occurred between Dec. 18 and Dec. 22. In a Dec. 26 update, the company said its investigation had not identified evidence of further impact beyond what it disclosed on Dec. 24. It said initial root cause analysis points to a previously unknown flaw in its Legacy Central software, which it said is now patched. The Hacker News reported on Dec. 31 that ZeroTier said the intruder could have reached the keys for ZeroTier-hosted network controllers, which could be used to change customers' network settings. The company said it cannot confirm whether the keys were accessed and has no evidence of that, and it is contacting customers whose data may have been affected.",
     "affected": "The company said the access included its internal network, databases and limited billing data, and potentially code repositories. It has not given a number of customers affected.",
     "confirmed": "ZeroTier said it rotated its credentials and security keys, patched vulnerabilities and deployed new servers. It recommends that users create new ZeroTier networks, reset multifactor authentication and watch their accounts for unexpected changes. It said it is contacting customers whose data may have been affected. On Dec. 26 it said its root servers, self-hosted controllers, the ZeroTier One software and protocol, and ZeroTier Quantum were not affected, and that traffic passing through its networks is end-to-end encrypted.",
     "unknown": "The company said keys for ZeroTier-hosted network controllers could have been accessed, but it cannot confirm that and has no evidence they were misused. It has not said who was responsible. The investigation is continuing.",
@@ -18422,6 +18422,10 @@
       {
         "label": "ZeroTier status page, investigation update and questions (Dec. 26, 2026)",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      },
+      {
+        "label": "The Hacker News, ZeroTier Discloses Breach Linked to Suspected Zero-Day (Dec. 31, 2026)",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
       }
     ],
     "timeline": [
@@ -18459,6 +18463,15 @@
         "source": {
           "label": "ZeroTier status page, investigation update and questions (Dec. 26, 2026)",
           "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Company statement, as reported",
+        "fact": "ZeroTier said it has no evidence that hosted controller keys were accessed, but cannot confirm either way.",
+        "source": {
+          "label": "The Hacker News, ZeroTier Discloses Breach Linked to Suspected Zero-Day (Dec. 31, 2026)",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
         }
       }
     ]
@@ -31224,6 +31237,79 @@
         "source": {
           "label": "Salesforce Trust Status, Security Advisory: V2 Fluint Production Connected Applications (Dec. 31, 2026)",
           "url": "https://status.salesforce.com/generalmessages/20000314"
+        }
+      }
+    ]
+  },
+  {
+    "id": "exalate-cloud-integration-service-unauthorized-access-credentials-sync-data-december-2026",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Exalate says an intruder reached customer sync data and connection credentials",
+    "evidence": "Company statement · Customer data and credentials accessed",
+    "happened": "Exalate, a service that keeps tickets and records in step between systems such as Jira, Salesforce and ServiceNow, said an unauthorized party gained access to part of its Exalate Cloud hosting environment on Dec. 16, 2026. It said the party reached databases holding connection credentials and copies of synchronized items, and had a backup of that data created. Exalate said it cannot confirm whether the backup was copied out, so it treats customer data as copied. On Dec. 30 it said the attack was contained, and on Dec. 31 it said Exalate for Jira Cloud was available again.",
+    "affected": "Exalate Cloud customers. The data includes connection credentials, sync settings, copies of synchronized items, and names and email addresses of people who appear in them. Atlassian, Salesforce, ServiceNow and Zendesk temporarily disabled Exalate's apps. Exalate asked customers to replace credentials and check their logs.",
+    "confirmed": "Exalate confirmed the access on its status page and in a customer FAQ. Salesforce said it was notified of the unauthorized access.",
+    "unknown": "Exalate has not said how many customers or people are affected, who was responsible, or whether the backup left its systems.",
+    "sources": [
+      {
+        "label": "Exalate, Exalate Cloud security incident: Frequently Asked Questions (Dec. 19, 2026, later updated)",
+        "url": "https://community.exalate.com/t/exalate-cloud-security-incident-frequently-asked-questions/8659"
+      },
+      {
+        "label": "Exalate status page, Security incident affecting Exalate Cloud (updates through Dec. 31, 2026)",
+        "url": "https://status.exalate.com/"
+      },
+      {
+        "label": "Salesforce Trust Status, Security Advisory: Exalate connected apps (Dec. 18, 2026)",
+        "url": "https://status.salesforce.com/generalmessages/20000297"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "kind": "Incident",
+        "fact": "An unauthorized party gained access to part of the Exalate Cloud hosting environment.",
+        "source": {
+          "label": "Exalate, Exalate Cloud security incident: Frequently Asked Questions (Dec. 19, 2026, later updated)",
+          "url": "https://community.exalate.com/t/exalate-cloud-security-incident-frequently-asked-questions/8659"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "Platform action",
+        "fact": "Salesforce disabled Exalate's connected apps.",
+        "source": {
+          "label": "Salesforce Trust Status, Security Advisory: Exalate connected apps (Dec. 18, 2026)",
+          "url": "https://status.salesforce.com/generalmessages/20000297"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "Company statement",
+        "fact": "Exalate published what data was concerned and asked customers to replace credentials.",
+        "source": {
+          "label": "Exalate, Exalate Cloud security incident: Frequently Asked Questions (Dec. 19, 2026, later updated)",
+          "url": "https://community.exalate.com/t/exalate-cloud-security-incident-frequently-asked-questions/8659"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Company update",
+        "fact": "Exalate said the attack was contained and disabled all active connections while it cleared sync queues.",
+        "source": {
+          "label": "Exalate status page, Security incident affecting Exalate Cloud (updates through Dec. 31, 2026)",
+          "url": "https://status.exalate.com/"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Company update",
+        "fact": "Exalate said its Jira Cloud app was available again and customers could reactivate connections, except Salesforce ones.",
+        "source": {
+          "label": "Exalate status page, Security incident affecting Exalate Cloud (updates through Dec. 31, 2026)",
+          "url": "https://status.exalate.com/"
         }
       }
     ]
