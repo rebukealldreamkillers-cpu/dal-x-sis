@@ -31483,5 +31483,119 @@
         }
       }
     ]
+  },
+  {
+    "id": "datadog-unauthorized-access-partner-api-keys-user-contacts-december-2026",
+    "date": "2026-12-30",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Datadog reportedly tells a partner an intruder reached its keys and user contacts",
+    "evidence": "Company notice, as reported · No public company statement seen",
+    "happened": "An unauthorized party gained access to a Datadog system this week, The Information reported on Dec. 31, 2026, citing a security notice Datadog sent a partner company on Wednesday, as relayed by Reuters. According to the report, the party used a stored application key to reach the partner's API keys, organization settings and user contact information. Datadog was reported to have removed the access and to have found no evidence that changes were made in any account. Datadog makes software that companies use to monitor their systems.",
+    "affected": "The report describes a Datadog reseller and integration partner, with information including names and email addresses.",
+    "confirmed": "The account rests on the notice as described by The Information. Reuters said Datadog did not immediately respond to a request for comment.",
+    "unknown": "DAL-X found no public statement from Datadog. It is not known how many partners or customers received a notice or how the access began.",
+    "sources": [
+      {
+        "label": "Reuters via StreetInsider, Hackers breached Datadog system and accessed sensitive data, The Information reports (Dec. 31, 2026)",
+        "url": "https://www.streetinsider.com/Reuters/Hackers+breached+Datadog+system+and+accessed+sensitive+data%2C+The+Information+reports/27530396.html"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "kind": "Partner notice, as reported",
+        "fact": "Datadog reportedly sent a partner a security notice about unauthorized access.",
+        "source": {
+          "label": "Reuters via StreetInsider, Hackers breached Datadog system and accessed sensitive data, The Information reports (Dec. 31, 2026)",
+          "url": "https://www.streetinsider.com/Reuters/Hackers+breached+Datadog+system+and+accessed+sensitive+data%2C+The+Information+reports/27530396.html"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Original reporting",
+        "fact": "The Information reported the notice, and Reuters said Datadog had not yet commented.",
+        "source": {
+          "label": "Reuters via StreetInsider, Hackers breached Datadog system and accessed sensitive data, The Information reports (Dec. 31, 2026)",
+          "url": "https://www.streetinsider.com/Reuters/Hackers+breached+Datadog+system+and+accessed+sensitive+data%2C+The+Information+reports/27530396.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jefferson-county-alabama-property-tax-portal-possible-card-skimming-e-ring-2026",
+    "date": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Jefferson County, Alabama warns of possible card skimming on its property tax payment site",
+    "evidence": "County warning, as reported · Possible card theft",
+    "happened": "Jefferson County, Alabama, said its vendor E-Ring, Inc. reported a potential payment card security incident involving the county's online property tax portal, ABC 33/40 reported on Dec. 31, 2026. The county said unauthorized skimming of credit and debit card information may have occurred on payments made from Nov. 1 through Dec. 23. E-Ring believes the issue has been fixed and is still investigating.",
+    "affected": "People who paid by card through the portal from Nov. 1 through Dec. 23. The county advises them to ask their card issuer for a replacement card and to watch for unfamiliar charges.",
+    "confirmed": "The county issued the warning. DAL-X read it through ABC 33/40.",
+    "unknown": "It is not confirmed that any card information was taken, how many people paid during the period or who was responsible.",
+    "sources": [
+      {
+        "label": "ABC 33/40, Jefferson County warns of possible card skimming on property tax payment portal (Dec. 31, 2026)",
+        "url": "https://abc3340.com/news/local/jefferson-county-warns-of-possible-card-skimming-on-property-tax-payment-portal"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "County warning",
+        "fact": "The county said card information may have been skimmed on payments from Nov. 1 through Dec. 23.",
+        "source": {
+          "label": "ABC 33/40, Jefferson County warns of possible card skimming on property tax payment portal (Dec. 31, 2026)",
+          "url": "https://abc3340.com/news/local/jefferson-county-warns-of-possible-card-skimming-on-property-tax-payment-portal"
+        }
+      }
+    ]
+  },
+  {
+    "id": "illinois-dhs-beacon-behavioral-health-portal-unauthorized-access-november-2026",
+    "date": "2026-11-06",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Illinois Human Services says an intruder accessed files in a children's behavioral health portal",
+    "evidence": "State agency notice · Personal and health data accessed",
+    "happened": "The Illinois Department of Human Services said on Dec. 31, 2026, that an unauthorized user accessed the BEACON Portal on Nov. 6 and accessed files containing personal information. The state's technology department discovered it on Nov. 10, deleted the account and required users to change passwords. The portal connects families with community behavioral health services.",
+    "affected": "The department estimates data from about 25 records may have been accessed. It alerted all roughly 6,000 registered portal users. Records include names, behavioral health diagnoses, medical conditions, insurance information, school district and residence.",
+    "confirmed": "The Illinois Department of Human Services issued the notice.",
+    "unknown": "The department has not said who was responsible. It said it is not aware of any actual or attempted misuse of the information.",
+    "sources": [
+      {
+        "label": "Illinois Department of Human Services, notice on the Behavioral Health Care and Ongoing Navigation Portal (Dec. 31, 2026)",
+        "url": "https://idhs.prezly.com/illinois-department-of-human-services-notifies-public-of-incident-involving-behavioral-health-portal"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-06",
+        "kind": "Incident",
+        "fact": "An unauthorized user accessed the BEACON Portal and files containing personal information.",
+        "source": {
+          "label": "Illinois Department of Human Services, notice on the Behavioral Health Care and Ongoing Navigation Portal (Dec. 31, 2026)",
+          "url": "https://idhs.prezly.com/illinois-department-of-human-services-notifies-public-of-incident-involving-behavioral-health-portal"
+        }
+      },
+      {
+        "date": "2026-11-10",
+        "kind": "Containment",
+        "fact": "The state's technology department discovered the access and secured the portal.",
+        "source": {
+          "label": "Illinois Department of Human Services, notice on the Behavioral Health Care and Ongoing Navigation Portal (Dec. 31, 2026)",
+          "url": "https://idhs.prezly.com/illinois-department-of-human-services-notifies-public-of-incident-involving-behavioral-health-portal"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Agency notice",
+        "fact": "The department announced the incident and said notices had been sent.",
+        "source": {
+          "label": "Illinois Department of Human Services, notice on the Behavioral Health Care and Ongoing Navigation Portal (Dec. 31, 2026)",
+          "url": "https://idhs.prezly.com/illinois-department-of-human-services-notifies-public-of-incident-involving-behavioral-health-portal"
+        }
+      }
+    ]
   }
 ]
