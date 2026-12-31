@@ -30694,5 +30694,335 @@
         }
       }
     ]
+  },
+  {
+    "id": "thread-msp-service-desk-platform-unauthorized-activity-december-2026",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Thread, a service desk tool for IT providers, reports unauthorized activity and partner credential exposure",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "Thread, which makes service desk software used by IT service providers, said it identified unauthorized activity in its production environment on Dec. 20, 2026, and took the platform offline. ConnectWise said Thread told it that credentials used to connect Thread to ConnectWise products for some partners may have been exposed, and it disabled Thread connections as a precaution. On Dec. 24, Thread said it had sent direct notices to partners where it identified credentials, personal data, or ticket or call content, and that limited configuration data, which can include staff contact details, was accessed for some workspaces. On Dec. 30, it said the incident was contained and that it had found no unauthorized access to partner credentials, workspaces or content after the platform was restored.",
+    "affected": "Thread told partners to rotate every credential connected to Thread. It said core services returned after being taken offline.",
+    "confirmed": "Thread confirmed the unauthorized activity and sent notices to partners. An independent cybersecurity firm confirmed containment on Dec. 29, according to Thread.",
+    "unknown": "Thread has not publicly said how many partners were affected or who was responsible. Its root cause report is shared with partners and is not public.",
+    "sources": [
+      {
+        "label": "Thread Trust Center, December 20 incident updates",
+        "url": "https://trust.getthread.com/"
+      },
+      {
+        "label": "ConnectWise Trust Center advisories, Thread Integration Security Incident (Dec. 21, 2026)",
+        "url": "https://www.connectwise.com/company/trust/advisories"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Company statement",
+        "fact": "Thread identified unauthorized activity and took its platform offline.",
+        "source": {
+          "label": "Thread Trust Center, December 20 incident updates",
+          "url": "https://trust.getthread.com/"
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "Partner advisory",
+        "fact": "ConnectWise said credentials connecting Thread to its products may have been exposed for some partners.",
+        "source": {
+          "label": "ConnectWise Trust Center advisories, Thread Integration Security Incident (Dec. 21, 2026)",
+          "url": "https://www.connectwise.com/company/trust/advisories"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "Company update",
+        "fact": "Thread said it had notified partners where it identified credentials, personal data, or ticket or call content.",
+        "source": {
+          "label": "Thread Trust Center, December 20 incident updates",
+          "url": "https://trust.getthread.com/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Company update",
+        "fact": "Thread said the incident was contained and its root cause report was available to partners.",
+        "source": {
+          "label": "Thread Trust Center, December 20 incident updates",
+          "url": "https://trust.getthread.com/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mspbots-reporting-platform-breach-partners-told-to-revoke-access-december-2026",
+    "date": "2026-12-25",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "MSPbots breach: IT providers told to revoke the access they gave the reporting tool",
+    "evidence": "Vendor advisories · Breach reported by the company",
+    "happened": "Hudu said on Dec. 25, 2026, that MSPbots, a reporting and automation tool used by IT service providers, had disclosed a security breach and asked current and past customers to revoke all access connected to it. Kaseya said on Dec. 26 that MSPbots had confirmed the breach and that, based on what Kaseya had seen, the attackers used access that partners had previously granted to MSPbots. CloudRadial said it deleted the access keys it identified as belonging to MSPbots. DAL-X read the MSPbots disclosure through these companies.",
+    "affected": "Systems that IT providers had connected to MSPbots. Kaseya and CloudRadial said they cut off MSPbots access to their products.",
+    "confirmed": "Kaseya said MSPbots confirmed a security breach. CloudRadial and Hudu issued their own guidance.",
+    "unknown": "MSPbots has not publicly said, in the sources DAL-X reviewed, how the attackers got in, what data was taken or how many customers were affected.",
+    "sources": [
+      {
+        "label": "Kaseya status, Security Advisory: MSPbots breach and what to do now (Dec. 26, 2026)",
+        "url": "https://status.kaseya.com/incidents/6x02m7929zfy"
+      },
+      {
+        "label": "Hudu, MSPbots security incident: what Hudu customers should do now (Dec. 25, 2026)",
+        "url": "https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg"
+      },
+      {
+        "label": "CloudRadial status, MSPbots Security Incident (Dec. 25, 2026)",
+        "url": "https://status.cloudradial.com/incident/1166576"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "kind": "Partner advisory",
+        "fact": "Hudu said MSPbots had disclosed a breach and asked customers to revoke its access.",
+        "source": {
+          "label": "Hudu, MSPbots security incident: what Hudu customers should do now (Dec. 25, 2026)",
+          "url": "https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg"
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "Partner action",
+        "fact": "CloudRadial deleted the access keys it identified as belonging to MSPbots.",
+        "source": {
+          "label": "CloudRadial status, MSPbots Security Incident (Dec. 25, 2026)",
+          "url": "https://status.cloudradial.com/incident/1166576"
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "kind": "Vendor advisory",
+        "fact": "Kaseya said attackers used access that partners had granted to MSPbots.",
+        "source": {
+          "label": "Kaseya status, Security Advisory: MSPbots breach and what to do now (Dec. 26, 2026)",
+          "url": "https://status.kaseya.com/incidents/6x02m7929zfy"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cloudradial-client-portal-billing-system-access-portal-sign-ins-december-2026",
+    "date": "2026-12-25",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "CloudRadial says an intruder reached billing records and signed into portals",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "CloudRadial, which makes client portals for IT service providers, said it found on Dec. 24, 2026, that an unauthorized party had accessed a development system and obtained credentials that gave read-only access to part of its billing system. It later said that on Dec. 27 it detected someone signing in without permission to its own company portal and to a partner's portal, blocked that access the same day, and found earlier attempts against other partner portals.",
+    "affected": "Customer and subscription records, which may include company and contact names, email addresses, billing addresses and subscription details. CloudRadial said full payment card numbers were not included. Some sign-in features were changed during the investigation.",
+    "confirmed": "CloudRadial confirmed both events in notices on its status page.",
+    "unknown": "CloudRadial has not said whether billing records were copied, how many partners were affected or who was responsible. It said it had found no evidence that the databases behind customer portals were accessed.",
+    "sources": [
+      {
+        "label": "CloudRadial status, Security Notice from CloudRadial (Dec. 25, 2026)",
+        "url": "https://status.cloudradial.com/incident/1166129"
+      },
+      {
+        "label": "CloudRadial status, Security Notice from CloudRadial, Dec. 27, 2026",
+        "url": "https://status.cloudradial.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "kind": "Company notice",
+        "fact": "CloudRadial said stolen credentials gave read-only access to part of its billing system.",
+        "source": {
+          "label": "CloudRadial status, Security Notice from CloudRadial (Dec. 25, 2026)",
+          "url": "https://status.cloudradial.com/incident/1166129"
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "kind": "Company notice",
+        "fact": "CloudRadial said it blocked unauthorized sign-ins to its portal and a partner's portal.",
+        "source": {
+          "label": "CloudRadial status, Security Notice from CloudRadial, Dec. 27, 2026",
+          "url": "https://status.cloudradial.com/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "simplesat-survey-platform-integration-credentials-accessed-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Simplesat incident: stored connection keys for IT providers may be exposed",
+    "evidence": "Vendor advisories · Unauthorized access",
+    "happened": "Kaseya said on Dec. 28, 2026, that on Dec. 25 an unauthorized actor accessed the integration platform of Simplesat, a customer survey tool owned by Pronto Marketing, potentially exposing customer credentials such as access keys. It said the actor used connections belonging to a small number of Simplesat customers on Dec. 26. CloudRadial said Simplesat told customers that an attacker read connection details stored in that platform. DAL-X read the Simplesat account through these companies.",
+    "affected": "Keys and tokens that connect Simplesat to other systems. Kaseya disabled the Autotask users tied to the integration, and CloudRadial reset the keys set up for Simplesat.",
+    "confirmed": "Kaseya and CloudRadial reported the incident and described the steps they took.",
+    "unknown": "It is not public how many customers' credentials were used or what data was reached. Kaseya said it found no unauthorized connections in its products based on the indicators Simplesat provided.",
+    "sources": [
+      {
+        "label": "Kaseya status, Security advisory: Simplesat (Pronto Marketing) security incident (Dec. 28, 2026)",
+        "url": "https://status.kaseya.com/incidents/hlbswyp3b0b9"
+      },
+      {
+        "label": "CloudRadial status, SimpleSat Security Incident (Dec. 28, 2026)",
+        "url": "https://status.cloudradial.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "Vendor advisory",
+        "fact": "Kaseya said an unauthorized actor accessed Simplesat's integration platform on Dec. 25.",
+        "source": {
+          "label": "Kaseya status, Security advisory: Simplesat (Pronto Marketing) security incident (Dec. 28, 2026)",
+          "url": "https://status.kaseya.com/incidents/hlbswyp3b0b9"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Partner action",
+        "fact": "CloudRadial reset the keys set up for Simplesat.",
+        "source": {
+          "label": "CloudRadial status, SimpleSat Security Incident (Dec. 28, 2026)",
+          "url": "https://status.cloudradial.com/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rewst-classic-us-automation-platform-unauthorized-access-december-2026",
+    "date": "2026-12-26",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Rewst blocks unauthorized access to its Rewst Classic US automation platform",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "Rewst, an automation platform used by IT service providers, posted on Dec. 26, 2026, that it had identified a security event involving Rewst Classic and asked users to rotate the passwords and keys used in their integrations. It said later that day that it had blocked the unauthorized access it identified in the Rewst Classic US instance and restored the service.",
+    "affected": "Rewst Classic US. Rewst said it found no evidence that customers in other Rewst Classic regions or on its newer platform were affected. The disruption lasted about two and a half hours.",
+    "confirmed": "Rewst confirmed the unauthorized access on its status page. Kaseya told its customers to rotate credentials used with Rewst.",
+    "unknown": "Rewst has not said how access was gained or whether stored credentials or other data were taken. It said a fuller summary would follow.",
+    "sources": [
+      {
+        "label": "Rewst US status, Security Event (Dec. 26, 2026)",
+        "url": "https://status-us.rewst.io/history/fd4f7ee563a73795"
+      },
+      {
+        "label": "Kaseya status, Security Advisory: Rewst Integration Incident (Dec. 28, 2026)",
+        "url": "https://status.kaseya.com/incidents/nclttjw5jt2y"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-26",
+        "kind": "Company statement",
+        "fact": "Rewst said it blocked unauthorized access to Rewst Classic US and restored the service.",
+        "source": {
+          "label": "Rewst US status, Security Event (Dec. 26, 2026)",
+          "url": "https://status-us.rewst.io/history/fd4f7ee563a73795"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Vendor advisory",
+        "fact": "Kaseya advised customers to rotate credentials used with Rewst.",
+        "source": {
+          "label": "Kaseya status, Security Advisory: Rewst Integration Incident (Dec. 28, 2026)",
+          "url": "https://status.kaseya.com/incidents/nclttjw5jt2y"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zomentum-sales-platform-stolen-token-customer-secrets-exposed-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Zomentum says an intruder exposed company secrets and some customers' secrets",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "Zomentum, a sales and quoting platform used by IT service providers, reported unusual activity on Dec. 23, 2026, and asked affected users to replace their access keys. In a Dec. 29 report it said an unauthorized party used a stolen access token belonging to an employee account, took secrets and configuration from its cloud environment, and exposed some customer secrets.",
+    "affected": "Zomentum's own system secrets and the secrets of some customers. Zomentum said no customer data was deleted or altered and no client information of any IT provider was read or exposed.",
+    "confirmed": "Zomentum confirmed the access and said it had emailed the affected customers. It said the incident was contained on Dec. 23.",
+    "unknown": "Zomentum has not determined how the token was first obtained and has not said how many customers were affected.",
+    "sources": [
+      {
+        "label": "Zomentum status, API Key Rotation incident and Dec. 29 report",
+        "url": "https://stspg.io/99s6cct8n9nt"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "kind": "Company statement",
+        "fact": "Zomentum reported unusual activity and asked affected users to replace their keys.",
+        "source": {
+          "label": "Zomentum status, API Key Rotation incident and Dec. 29 report",
+          "url": "https://stspg.io/99s6cct8n9nt"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "Company report",
+        "fact": "Zomentum said some customer secrets were exposed.",
+        "source": {
+          "label": "Zomentum status, API Key Rotation incident and Dec. 29 report",
+          "url": "https://stspg.io/99s6cct8n9nt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "auvik-network-monitoring-hashed-api-keys-accessed-keys-revoked-december-2026",
+    "date": "2026-12-28",
+    "lastUpdated": "2026-12-31",
+    "topic": "national-cyber",
+    "title": "Auvik revokes all API keys after an intruder accessed hashed keys",
+    "evidence": "Company statement · Unauthorized access",
+    "happened": "Auvik, a network monitoring service used by IT providers, said it identified suspicious activity on Dec. 28, 2026. On Dec. 30 it said an unauthorized user accessed hashed API keys, meaning scrambled copies of the keys that software uses to connect, and that it had revoked all Auvik API keys. ConnectWise, which resells Auvik, told partners to recreate any keys they use.",
+    "affected": "All Auvik API keys stopped working and must be recreated. Emergency maintenance on Dec. 29 interrupted logins and monitoring for a time.",
+    "confirmed": "Auvik confirmed the access on its status page.",
+    "unknown": "Auvik has not said how many customers were affected or who was responsible. It said it had not identified evidence that device credentials, device configuration data or remote access features were exposed. Its response is ongoing.",
+    "sources": [
+      {
+        "label": "Auvik status, Access to Auvik (Dec. 28 to 30, 2026)",
+        "url": "https://status.auvik.com/incidents/8b09162lcdh9"
+      },
+      {
+        "label": "ConnectWise Trust Center advisories, Auvik API Key Revocation (Dec. 30, 2026)",
+        "url": "https://www.connectwise.com/company/trust/advisories"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "kind": "Company statement",
+        "fact": "Auvik began responding to suspicious activity.",
+        "source": {
+          "label": "Auvik status, Access to Auvik (Dec. 28 to 30, 2026)",
+          "url": "https://status.auvik.com/incidents/8b09162lcdh9"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Company update",
+        "fact": "Auvik said an unauthorized user accessed hashed API keys and that it revoked all keys.",
+        "source": {
+          "label": "Auvik status, Access to Auvik (Dec. 28 to 30, 2026)",
+          "url": "https://status.auvik.com/incidents/8b09162lcdh9"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Partner advisory",
+        "fact": "ConnectWise told partners to recreate any Auvik API keys they use.",
+        "source": {
+          "label": "ConnectWise Trust Center advisories, Auvik API Key Revocation (Dec. 30, 2026)",
+          "url": "https://www.connectwise.com/company/trust/advisories"
+        }
+      }
+    ]
   }
 ]
