@@ -8,7 +8,7 @@ import CyberSourceBank from '../components/CyberSourceBank.astro';
 import StateCoverage from '../components/StateCoverage.astro';
 import CyberExplorer from '../components/CyberExplorer.astro';
 import CyberPageNav from '../components/CyberPageNav.astro';
-import reviewed from '../data/reviewedIncidents.json';
+import reviewed from '../lib/reviewedCards.js';
 const dates = reviewed.map((c) => c.date).sort();
 const datasetLd = {
   '@context': 'https://schema.org',

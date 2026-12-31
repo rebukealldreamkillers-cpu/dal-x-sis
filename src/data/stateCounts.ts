@@ -1,5 +1,5 @@
 // Reviewed cases per state, shared by the on-page tile map and the share images.
-import reviewed from './reviewedIncidents.json';
+import reviewed from '../lib/reviewedCards.js';
 import coverage from './stateCyberCoverage.json';
 import { getIncidentTags } from './incidentTags';
 

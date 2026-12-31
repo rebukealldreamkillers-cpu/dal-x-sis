@@ -1,5 +1,5 @@
 // Static browse pages for reviewed cases: /cybersecurity/{severity|sector|state}/<slug>/
-import reviewed from './reviewedIncidents.json';
+import reviewed from '../lib/reviewedCards.js';
 import { getIncidentTags, SECTORS, SEVERITY_SCALE } from './incidentTags';
 import { STATE_NAMES } from './stateCounts';
 

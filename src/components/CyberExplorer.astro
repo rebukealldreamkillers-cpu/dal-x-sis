@@ -2,7 +2,7 @@
 // Interactive explorer for reviewed cases: one set of filters drives the headline numbers, the state map,
 // the sector-by-severity table and the case list. Full case text is read from the National incidents
 // list already on the page, so it is not embedded twice.
-import reviewed from '../data/reviewedIncidents.json';
+import reviewed from '../lib/reviewedCards.js';
 import { getIncidentTags, SECTORS, SEVERITY_SCALE } from '../data/incidentTags';
 import { getAuthorityLens } from '../data/authorityLens';
 import { getRelatedGroups, RELATED_GROUPS } from '../data/relatedCases';
