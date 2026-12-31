@@ -17359,11 +17359,11 @@
   {
     "id": "scylladb-cloud-unauthorized-access-customer-database-clusters-december-2026",
     "date": "2026-12-18",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-30",
     "topic": "national-cyber",
     "title": "ScyllaDB Cloud intruder read data from some customer databases, affecting 11 customers",
     "evidence": "Incident responder report · Company update as reported · Unauthorized access confirmed",
-    "happened": "NebuSec, the incident response firm ScyllaDB hired, said an attacker reached ScyllaDB's development and production environments between Dec. 16 and Dec. 19, 2026, starting with a previously unknown flaw in a small internal service. SecurityWeek reported on Dec. 24 that the company said 11 customers were affected.",
+    "happened": "NebuSec, the incident response firm ScyllaDB hired, said an attacker reached ScyllaDB's development and production environments between Dec. 16 and Dec. 19, 2026, starting with a previously unknown flaw in a small internal service. SecurityWeek reported on Dec. 24 that the company said 11 customers were affected. On Dec. 31, Crypto.com said ScyllaDB, one of its service providers, had notified it of a security incident and that only its Exchange customers' transaction data may have been affected, OnchainBeat reported. It said it had contacted potentially affected customers and that customer funds are safe. It did not give a date for the incident or say whether it is one of the 11 customers ScyllaDB notified.",
     "affected": "NebuSec said the information reached included customer database passwords, source code and customer business data. ScyllaDB's review found data leaving a small number of customer database clusters. SecurityWeek reported the company had no evidence that customer data was altered.",
     "confirmed": "NebuSec said ScyllaDB began containment on Dec. 18, stopped a return attempt on Dec. 19 and replaced exposed credentials. It said the last confirmed attacker access was on Dec. 19. ScyllaDB customers are advised to change database credentials and check firewall rules.",
     "unknown": "Public accounts do not say whether personal information was in the data read, or who was responsible.",
@@ -17375,6 +17375,10 @@
       {
         "label": "SecurityWeek, ScyllaDB Cloud Breach Exposes Customer Data and Source Code (Dec. 24, 2026), reporting a ScyllaDB incident update",
         "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+      },
+      {
+        "label": "OnchainBeat, Crypto.com warns Exchange users of ScyllaDB data incident (Dec. 31, 2026), quoting the company's post",
+        "url": "https://onchainbeat.com/news/2026/12/crypto-com-warns-exchange-users-of-scylladb-data-incident/"
       }
     ],
     "timeline": [
@@ -17394,6 +17398,15 @@
         "source": {
           "label": "NebuSec (incident response firm hired by ScyllaDB), Investigating the ScyllaDB Cloud Security Incident (Dec. 22, 2026)",
           "url": "https://nebusec.ai/research/scylladb-security-incident/"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Customer notice",
+        "fact": "Crypto.com said some Exchange customers' transaction data may have been affected.",
+        "source": {
+          "label": "OnchainBeat, Crypto.com warns Exchange users of ScyllaDB data incident (Dec. 31, 2026), quoting the company's post",
+          "url": "https://onchainbeat.com/news/2026/12/crypto-com-warns-exchange-users-of-scylladb-data-incident/"
         }
       }
     ]
