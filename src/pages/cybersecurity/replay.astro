@@ -1,0 +1,357 @@
+---
+// Animated replay of reviewed incidents: every number and pulse comes from reviewedIncidents.json
+// and incidentTags.json at build time. Preview only: noindex and kept out of the sitemap.
+import Base from '../../layouts/Base.astro';
+import reviewed from '../../data/reviewedIncidents.json';
+import { getIncidentTags, SECTORS } from '../../data/incidentTags';
+import { STATE_SHAPES, US_WIDTH, US_HEIGHT } from '../../data/usMap';
+
+const SEVERITIES = ['Critical', 'High', 'Medium', 'Low'];
+const WEEKS = 18;
+const DAY = 86_400_000;
+const toMs = (d: string) => Date.parse(`${d}T00:00:00Z`);
+const end = reviewed.reduce((m, c) => (c.date > m ? c.date : m), '');
+const startMs = toMs(end) - (WEEKS * 7 - 1) * DAY;
+const start = new Date(startMs).toISOString().slice(0, 10);
+
+// [day, states, severity index (4 = untagged), sector index (-1 = untagged), ai flag, title, id]
+const events = reviewed
+  .filter((c) => c.date >= start)
+  .sort((a, b) => a.date.localeCompare(b.date))
+  .map((c) => {
+    const t = getIncidentTags(c.id);
+    const sev = SEVERITIES.indexOf(t?.severity ?? '');
+    return [Math.round((toMs(c.date) - startMs) / DAY), t?.states ?? [], sev < 0 ? 4 : sev, t ? SECTORS.indexOf(t.sector) : -1, c.topic === 'ai-agent-security' ? 1 : 0, c.title, c.id];
+  });
+
+const sectorTotals = SECTORS.map((_, i) => events.filter((e) => e[3] === i).length);
+const sectorOrder = SECTORS.map((_, i) => i).sort((a, b) => sectorTotals[b] - sectorTotals[a]).slice(0, 7);
+const earlier = reviewed.length - events.length;
+const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sectors: SECTORS, sectorOrder, events };
+---
+<Base title="Incident Replay" description="An animated replay of reviewed U.S. cyber incidents, placed on the map by the date each was reported." noindex>
+  <main class="container replay-page">
+    <header class="replay-head">
+      <p class="overline">Preview · U.S. Cybersecurity Updates</p>
+      <h1>Incident replay</h1>
+      <p class="replay-lede">{events.length} reviewed incidents from {fmt(start)} to {fmt(end)}, replayed day by day in the order they were reported. Every pulse is a case with a published review and linked sources.</p>
+    </header>
+
+    <section class="replay-board" aria-label="Animated incident replay">
+      <div class="replay-stats">
+        <div><span>Reviewed incidents</span><strong data-stat="total">0</strong></div>
+        <div><span>Critical</span><strong data-stat="critical">0</strong></div>
+        <div><span>States and DC reached</span><strong data-stat="states">0</strong></div>
+        <div><span>Healthcare cases</span><strong data-stat="health">0</strong></div>
+        <div><span>AI agent security</span><strong data-stat="ai">0</strong></div>
+      </div>
+
+      <div class="replay-map panel">
+        <div class="replay-map-head">
+          <p class="replay-date" data-date aria-live="off">{fmt(start)}</p>
+          <p class="replay-chip"><span data-stat="nostate">0</span> with no single state</p>
+        </div>
+        <svg viewBox={`-60 -10 ${US_WIDTH + 70} ${US_HEIGHT + 20}`} role="img" aria-label="Map of the United States. Circles grow as reviewed incidents are reported in each state.">
+          <g class="replay-states">
+            {STATE_SHAPES.map((s) => <path d={s.d} data-state={s.code} />)}
+          </g>
+          <g class="replay-rings" data-rings></g>
+          <g class="replay-dots">
+            {STATE_SHAPES.map((s) => <circle cx={s.cx} cy={s.cy} r="0" data-dot={s.code}><title>{s.code}</title></circle>)}
+          </g>
+        </svg>
+        <ul class="replay-legend">
+          {SEVERITIES.map((s) => <li><i class={`sev-${s.toLowerCase()}`}></i>{s}</li>)}
+          <li class="replay-legend-note">Circle size: cases per state · Pulse color: severity</li>
+        </ul>
+      </div>
+
+      <aside class="replay-side panel">
+        <div><h2>Severity</h2>
+        <ul class="replay-bars" data-sev>
+          {SEVERITIES.map((s, i) => <li><span>{s}</span><b><i class={`sev-${s.toLowerCase()}`} data-bar={i}></i></b><em data-count={i}>0</em></li>)}
+        </ul></div>
+        <div><h2>Sectors</h2>
+        <ul class="replay-bars replay-sectors" data-sectors>
+          {sectorOrder.map((i) => <li><span>{SECTORS[i]}</span><b><i data-sbar={i}></i></b><em data-scount={i}>0</em></li>)}
+        </ul></div>
+      </aside>
+
+      <aside class="replay-feed panel">
+        <h2>Critical and AI agent cases <small>as reported</small></h2>
+        <ol data-feed></ol>
+      </aside>
+
+      <div class="replay-timeline panel">
+        <div class="replay-controls">
+          <button type="button" data-play aria-pressed="false">Pause</button>
+          <button type="button" data-restart>Restart</button>
+          <div class="replay-speed" role="group" aria-label="Playback speed">
+            <button type="button" data-speed="1" aria-pressed="true">1×</button>
+            <button type="button" data-speed="2" aria-pressed="false">2×</button>
+            <button type="button" data-speed="4" aria-pressed="false">4×</button>
+          </div>
+          <p>Weekly reviewed cases by severity. Click or drag to jump to a date.</p>
+        </div>
+        <svg class="replay-hist" viewBox="0 0 1000 120" preserveAspectRatio="none" data-hist role="slider" tabindex="0" aria-label="Replay position" aria-valuemin="0" aria-valuemax={WEEKS * 7 - 1} aria-valuenow="0">
+          <g data-ghost></g>
+          <g data-live></g>
+          <line data-head x1="0" x2="0" y1="0" y2="120" />
+        </svg>
+        <div class="replay-axis" data-axis></div>
+      </div>
+    </section>
+
+    <p class="replay-note">Public disclosures reviewed by DAL-X, placed by the date each incident was first reported. This is not live attack telemetry. Weekly volume also reflects how much DAL-X reviewed, which grew through the fall, so read the curve as coverage plus activity. {earlier} earlier 2026 cases are in the <a href="/cybersecurity/#cyber-archive-title">full archive</a>.</p>
+  </main>
+  <script type="application/json" id="replay-data" set:html={JSON.stringify(data)} />
+</Base>
+
+<script>
+  type Ev = [number, string[], number, number, number, string, string];
+  const D = JSON.parse(document.getElementById('replay-data')!.textContent!) as { start: string; days: number; weeks: number; severities: string[]; sectors: string[]; sectorOrder: number[]; events: Ev[] };
+  const $ = <T extends Element>(s: string) => document.querySelector(s) as T;
+  const SEV_CLASS = ['sev-critical', 'sev-high', 'sev-medium', 'sev-low', 'sev-none'];
+  const SEV_COLOR = ['#ff4d2e', '#f08a4b', '#d8b88a', '#7f909c', '#6a5a50'];
+  const HEALTH = D.sectors.indexOf('Healthcare');
+  const startMs = Date.parse(`${D.start}T00:00:00Z`);
+  const dateOf = (day: number) => new Date(startMs + day * 86_400_000 + 43_200_000);
+  const fmt = (day: number, o: Intl.DateTimeFormatOptions) => dateOf(day).toLocaleDateString('en-US', { ...o, timeZone: 'UTC' });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const dots = new Map([...document.querySelectorAll<SVGCircleElement>('[data-dot]')].map((c) => [c.dataset.dot!, c]));
+  const shapes = new Map([...document.querySelectorAll<SVGPathElement>('[data-state]')].map((p) => [p.dataset.state!, p]));
+  const rings = $<SVGGElement>('[data-rings]');
+  const feed = $<HTMLOListElement>('[data-feed]');
+  const head = $<SVGLineElement>('[data-head]');
+  const hist = $<SVGSVGElement>('[data-hist]');
+  const playBtn = $<HTMLButtonElement>('[data-play]');
+  const stat = (k: string) => $<HTMLElement>(`[data-stat="${k}"]`);
+
+  // Weekly histogram: faint full-period bars for orientation, bright bars fill in as the replay passes.
+  const bw = 1000 / D.weeks;
+  const full = Array.from({ length: D.weeks }, () => [0, 0, 0, 0, 0]);
+  for (const e of D.events) full[Math.floor(e[0] / 7)][e[2]]++;
+  const ymax = Math.max(...full.map((w) => w.reduce((a, b) => a + b, 0)));
+  const NS = 'http://www.w3.org/2000/svg';
+  const rect = (g: Element, x: number, y: number, w: number, h: number, fill: string) => {
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', String(x)); r.setAttribute('y', String(y)); r.setAttribute('width', String(w)); r.setAttribute('height', String(h)); r.setAttribute('fill', fill);
+    g.append(r); return r;
+  };
+  full.forEach((w, i) => rect($('[data-ghost]'), i * bw + 3, 118 - (w.reduce((a, b) => a + b, 0) / ymax) * 110, bw - 6, (w.reduce((a, b) => a + b, 0) / ymax) * 110, 'rgba(255,255,255,.07)'));
+  const liveBars = full.map((_, i) => D.severities.concat('none').map((_, s) => rect($('[data-live]'), i * bw + 3, 118, bw - 6, 0, SEV_COLOR[s])));
+  const axis = $<HTMLElement>('[data-axis]');
+  for (let w = 0; w < D.weeks; w += 3) {
+    const s = document.createElement('span');
+    s.style.left = `${(w / D.weeks) * 100}%`;
+    s.textContent = fmt(w * 7, { month: 'short', day: 'numeric' });
+    axis.append(s);
+  }
+
+  // Replay state, rebuilt from scratch on a jump and advanced one day at a time while playing.
+  let day = -1, t = 0, speed = 1, playing = !reduce, hold = 0, last = 0;
+  let perState: Record<string, number>, sev: number[], sec: number[], weeks: number[][], total: number, ai: number, health: number, noState: number;
+  const reset = () => {
+    perState = {}; sev = [0, 0, 0, 0, 0]; sec = D.sectors.map(() => 0); weeks = full.map(() => [0, 0, 0, 0, 0]);
+    total = ai = health = noState = 0; day = -1; feed.replaceChildren(); rings.replaceChildren();
+  };
+
+  function feedItem(e: Ev, animate: boolean) {
+    const li = document.createElement('li');
+    if (animate) li.className = 'is-new';
+    const label = e[2] === 0 ? 'Critical' : 'AI agent';
+    li.innerHTML = `<time>${fmt(e[0], { month: 'short', day: 'numeric' })}</time><span class="${e[2] === 0 ? 'sev-critical' : 'tag-ai'}">${label}</span><a></a>`;
+    const a = li.querySelector('a')!;
+    a.href = `/cybersecurity/incidents/${e[6]}/`;
+    a.textContent = e[5];
+    feed.prepend(li);
+    while (feed.children.length > 6) feed.lastElementChild!.remove();
+  }
+
+  function pulse(code: string, s: number) {
+    const dot = dots.get(code);
+    if (!dot || reduce) return;
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', dot.getAttribute('cx')!); c.setAttribute('cy', dot.getAttribute('cy')!);
+    c.setAttribute('r', String(Math.max(6, Number(dot.getAttribute('r'))))); c.setAttribute('stroke', SEV_COLOR[s]);
+    c.addEventListener('animationend', () => c.remove());
+    rings.append(c);
+  }
+
+  function apply(e: Ev, animate: boolean) {
+    total++; sev[e[2]]++; if (e[3] >= 0) sec[e[3]]++; if (e[4]) ai++; if (e[3] === HEALTH) health++;
+    weeks[Math.floor(e[0] / 7)][e[2]]++;
+    if (!e[1].length) noState++;
+    for (const code of e[1]) { perState[code] = (perState[code] || 0) + 1; if (animate) pulse(code, e[2]); }
+    if (e[2] === 0 || e[4]) feedItem(e, animate);
+  }
+
+  function render() {
+    stat('total').textContent = String(total);
+    stat('critical').textContent = String(sev[0]);
+    stat('states').textContent = String(Object.keys(perState).length);
+    stat('health').textContent = String(health);
+    stat('ai').textContent = String(ai);
+    stat('nostate').textContent = String(noState);
+    const top = Math.max(1, ...Object.values(perState));
+    for (const [code, dot] of dots) {
+      const n = perState[code] || 0;
+      dot.setAttribute('r', n ? (3 + 2.4 * Math.sqrt(n)).toFixed(1) : '0');
+      shapes.get(code)?.style.setProperty('--heat', `${n ? 12 + 48 * Math.sqrt(n / top) : 0}%`);
+    }
+    const tagged = Math.max(1, sev[0] + sev[1] + sev[2] + sev[3]);
+    D.severities.forEach((_, i) => {
+      ($(`[data-bar="${i}"]`) as HTMLElement).style.width = `${(sev[i] / tagged) * 100}%`;
+      $(`[data-count="${i}"]`).textContent = String(sev[i]);
+    });
+    const smax = Math.max(1, ...sec);
+    for (const i of D.sectorOrder) {
+      ($(`[data-sbar="${i}"]`) as HTMLElement).style.width = `${(sec[i] / smax) * 100}%`;
+      $(`[data-scount="${i}"]`).textContent = String(sec[i]);
+    }
+    weeks.forEach((w, i) => {
+      let y = 118;
+      w.forEach((n, s) => { const h = (n / ymax) * 110; y -= h; liveBars[i][s].setAttribute('y', String(y)); liveBars[i][s].setAttribute('height', String(h)); });
+    });
+    $('[data-date]').textContent = fmt(Math.max(0, day), { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function advanceTo(target: number, animate: boolean) {
+    if (target < day) reset();
+    let i = D.events.findIndex((e) => e[0] > day);
+    if (i < 0) i = D.events.length;
+    for (; i < D.events.length && D.events[i][0] <= target; i++) apply(D.events[i], animate);
+    day = target;
+    render();
+  }
+
+  function moveHead() {
+    const x = (Math.min(t, D.days) / D.days) * 1000;
+    head.setAttribute('x1', String(x)); head.setAttribute('x2', String(x));
+    hist.setAttribute('aria-valuenow', String(Math.max(0, day)));
+    hist.setAttribute('aria-valuetext', fmt(Math.max(0, day), { month: 'long', day: 'numeric', year: 'numeric' }));
+  }
+
+  const setPlaying = (p: boolean) => { playing = p; playBtn.textContent = p ? 'Pause' : 'Play'; playBtn.setAttribute('aria-pressed', String(!p)); };
+
+  // About one minute end to end at 1×, then a short hold on the final state before looping.
+  const DAYS_PER_SEC = 2;
+  function frame(now: number) {
+    const dt = last ? Math.min(0.1, (now - last) / 1000) : 0;
+    last = now;
+    if (playing) {
+      if (t >= D.days) {
+        hold += dt;
+        if (hold > 5) { hold = 0; t = 0; advanceTo(0, true); }
+      } else {
+        t = Math.min(D.days, t + dt * DAYS_PER_SEC * speed);
+        const target = Math.min(D.days - 1, Math.floor(t));
+        if (target !== day) advanceTo(target, true);
+      }
+      moveHead();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function jump(clientX: number) {
+    const box = hist.getBoundingClientRect();
+    t = Math.max(0, Math.min(D.days - 0.001, ((clientX - box.left) / box.width) * D.days));
+    hold = 0;
+    advanceTo(Math.floor(t), false);
+    moveHead();
+  }
+  let dragging = false;
+  hist.addEventListener('pointerdown', (ev) => { dragging = true; hist.setPointerCapture(ev.pointerId); jump(ev.clientX); });
+  hist.addEventListener('pointermove', (ev) => { if (dragging) jump(ev.clientX); });
+  hist.addEventListener('pointerup', () => { dragging = false; });
+  hist.addEventListener('keydown', (ev) => {
+    const step = ev.key === 'ArrowRight' ? 7 : ev.key === 'ArrowLeft' ? -7 : 0;
+    if (!step) return;
+    ev.preventDefault();
+    t = Math.max(0, Math.min(D.days - 1, Math.floor(t) + step));
+    advanceTo(t, false); moveHead();
+  });
+  playBtn.addEventListener('click', () => setPlaying(!playing));
+  $('[data-restart]').addEventListener('click', () => { t = 0; hold = 0; advanceTo(0, false); moveHead(); setPlaying(true); });
+  document.querySelectorAll<HTMLButtonElement>('[data-speed]').forEach((b) => b.addEventListener('click', () => {
+    speed = Number(b.dataset.speed);
+    document.querySelectorAll('[data-speed]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+  }));
+
+  // ?at=YYYY-MM-DD opens paused on that date; reduced motion opens paused on the final state.
+  reset();
+  const at = new URLSearchParams(location.search).get('at');
+  const atDay = at ? Math.round((Date.parse(`${at}T00:00:00Z`) - startMs) / 86_400_000) : NaN;
+  if (Number.isFinite(atDay)) { t = Math.max(0, Math.min(D.days - 1, atDay)); advanceTo(t, false); setPlaying(false); }
+  else if (reduce) { t = D.days - 1; advanceTo(t, false); setPlaying(false); }
+  else advanceTo(0, true);
+  moveHead();
+  requestAnimationFrame(frame);
+</script>
+
+<style is:global>
+.replay-page{padding-block:clamp(2rem,5vw,4rem);min-width:0}
+.replay-head h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;margin:.4rem 0 .8rem}
+.replay-head .overline{font:.75rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#f1a373}
+.replay-lede{color:#d6cac1;max-width:68ch;line-height:1.55}
+.replay-board{display:grid;gap:.85rem;margin-top:1.6rem;grid-template-columns:minmax(0,1fr) minmax(0,20rem);grid-template-areas:"stats stats" "map feed" "time time" "side side"}
+.replay-board .panel{background:#131211;border:1px solid #3a2e27;border-radius:.5rem;padding:1rem;min-width:0}
+.replay-board h2{font:500 .72rem/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#f09a63;margin:0 0 .7rem}
+.replay-board h2 small{color:#8f8178;letter-spacing:.06em;text-transform:none;font-size:.72rem;margin-left:.35rem}
+.replay-stats{grid-area:stats;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.85rem}
+.replay-stats div{background:#131211;border:1px solid #3a2e27;border-radius:.5rem;padding:.8rem 1rem}
+.replay-stats span{display:block;font:.68rem/1.4 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#a99a90}
+.replay-stats strong{display:block;font:600 clamp(1.5rem,3.4vw,2.3rem)/1.15 ui-monospace,monospace;color:#f4ede6;font-variant-numeric:tabular-nums;margin-top:.2rem}
+.replay-stats div:nth-child(2) strong{color:#ff6a4a}
+.replay-map{grid-area:map;position:relative}
+.replay-map-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.replay-date{margin:0;font:600 clamp(1.1rem,2.4vw,1.6rem) ui-monospace,monospace;color:#fff;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.replay-chip{margin:0;font:.72rem ui-monospace,monospace;color:#a99a90;border:1px solid #3a2e27;border-radius:999px;padding:.15rem .6rem}
+.replay-map svg{display:block;width:100%;height:auto;margin-top:.4rem}
+.replay-states path{--heat:0%;fill:color-mix(in srgb,#e86020 var(--heat),#1f1a17);stroke:#4a3b32;stroke-width:.6;transition:fill .6s ease}
+.replay-dots circle{fill:rgba(255,140,80,.28);stroke:#ff9a5c;stroke-width:1.2;transition:r .35s ease-out}
+.replay-rings circle{fill:none;stroke-width:2.2;transform-box:fill-box;transform-origin:center;animation:replay-ping 1.5s ease-out forwards}
+@keyframes replay-ping{from{transform:scale(1);opacity:.95}to{transform:scale(3.2);opacity:0}}
+.replay-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.5rem 0 0;padding:0;font:.7rem ui-monospace,monospace;color:#a99a90}
+.replay-legend i{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;margin-right:.35rem;vertical-align:-.05rem}
+.replay-legend-note{margin-left:auto}
+.sev-critical{background:#ff4d2e}.sev-high{background:#f08a4b}.sev-medium{background:#d8b88a}.sev-low{background:#7f909c}
+.replay-side{grid-area:side;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:0 2.5rem}.replay-side>div{min-width:0}.replay-sectors{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}
+.replay-bars{list-style:none;margin:0 0 1.3rem;padding:0;display:grid;gap:.55rem}
+.replay-bars li{display:grid;grid-template-columns:minmax(0,1fr) 2.2rem;grid-template-areas:"label count" "bar bar";gap:.2rem .4rem;font-size:.8rem;color:#ddd1c8}
+.replay-bars span{grid-area:label;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.replay-bars em{grid-area:count;font:normal .78rem ui-monospace,monospace;text-align:right;color:#f4ede6;font-variant-numeric:tabular-nums}
+.replay-bars b{grid-area:bar;display:block;height:.35rem;background:#262120;border-radius:999px;overflow:hidden}
+.replay-bars b i{display:block;height:100%;width:0;border-radius:999px;transition:width .4s ease-out}
+.replay-sectors b i{background:#c9743f}
+.replay-feed{grid-area:feed;overflow:hidden}
+.replay-feed ol{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.replay-feed li{display:grid;grid-template-columns:auto auto;justify-content:start;gap:.15rem .5rem;padding-bottom:.55rem;border-bottom:1px solid #2a231f;font-size:.8rem;line-height:1.4}
+.replay-feed li.is-new{animation:replay-in .5s ease-out}
+@keyframes replay-in{from{opacity:0;transform:translateY(-.6rem);background:rgba(232,96,32,.18)}to{opacity:1;transform:none;background:transparent}}
+.replay-feed time{font:.7rem ui-monospace,monospace;color:#f09a63}
+.replay-feed li>span{justify-self:start;font:600 .62rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#130d0a;border-radius:999px;padding:.05rem .45rem;align-self:center}
+.replay-feed .tag-ai{background:#9fc3d6}
+.replay-feed a{grid-column:1/-1;color:#eee5dd;text-decoration:none}
+.replay-feed a:hover{text-decoration:underline;text-decoration-color:#e86020}
+.replay-timeline{grid-area:time}
+.replay-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.6rem}
+.replay-controls p{margin:0 0 0 auto;font:.72rem ui-monospace,monospace;color:#a99a90}
+.replay-controls button{min-height:40px;padding:.3rem .85rem;border:1px solid #6d5546;border-radius:.3rem;background:transparent;color:#f2e7df;font:inherit;font-size:.82rem;cursor:pointer}
+.replay-controls button:hover{border-color:#e86020}
+.replay-controls button:focus-visible,.replay-hist:focus-visible{outline:2px solid #f6a26d;outline-offset:2px}
+.replay-controls [data-play]{background:#d05010;border-color:#d05010;color:#fff;min-width:5.5rem}
+.replay-speed{display:flex;gap:.25rem}
+.replay-speed button[aria-pressed=true]{background:#3a2a22;border-color:#e86020}
+.replay-hist{display:block;width:100%;height:110px;cursor:pointer;touch-action:none}
+.replay-hist line{stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.replay-axis{position:relative;height:1.2rem;font:.68rem ui-monospace,monospace;color:#8f8178}
+.replay-axis span{position:absolute;top:.2rem;white-space:nowrap}
+.replay-note{font:.74rem/1.55 ui-monospace,monospace;color:#a99a90;max-width:90ch;margin-top:1rem}
+.replay-note a{color:#f4b88f}
+@media(max-width:1000px){.replay-board{grid-template-columns:minmax(0,1fr);grid-template-areas:"stats" "map" "time" "feed" "side"}.replay-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.replay-side,.replay-sectors{grid-template-columns:minmax(0,1fr)}.replay-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.replay-legend-note{margin-left:0}.replay-controls p{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.replay-states path,.replay-dots circle,.replay-bars b i{transition:none}.replay-feed li.is-new{animation:none}}
+</style>
