@@ -6,6 +6,7 @@ import reviewed from './reviewedCards.js';
 import { getIncidentTags, type Severity } from '../data/incidentTags';
 import { BUCKETS, bucket, STATE_NAMES, getStateCounts } from '../data/stateCounts';
 import { STATE_SHAPES, CALLOUT_STATES, US_WIDTH, US_HEIGHT } from '../data/usMap';
+import { getIncidentMapData, MAP_SEVERITIES } from '../data/incidentMap';
 
 type Incident = (typeof reviewed)[number];
 
@@ -54,7 +55,7 @@ function wrap(text: string, maxChars: number, maxLines: number): string[] {
 const textLines = (lines: string[], x: number, y: number, lh: number, attrs: string) =>
   lines.map((l, i) => `<text x="${x}" y="${y + i * lh}" ${attrs}>${esc(l)}</text>`).join('');
 
-function frame(w: number, h: number, body: string, kicker: string) {
+function frame(w: number, h: number, body: string, kicker: string, site = SITE) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Barlow">
 <rect width="${w}" height="${h}" fill="${C.bg}"/>
 <rect x="0" y="0" width="${w}" height="8" fill="${C.accent}"/>
@@ -63,7 +64,7 @@ function frame(w: number, h: number, body: string, kicker: string) {
 ${body}
 <line x1="64" y1="${h - 96}" x2="${w - 64}" y2="${h - 96}" stroke="${C.line}" stroke-width="2"/>
 <text x="64" y="${h - 50}" font-size="24" fill="${C.muted}">Jochanni Labs</text>
-<text x="${w - 64}" y="${h - 50}" text-anchor="end" font-size="26" font-weight="600" fill="${C.accent}">${SITE}</text>
+<text x="${w - 64}" y="${h - 50}" text-anchor="end" font-size="26" font-weight="600" fill="${C.accent}">${site}</text>
 </svg>`;
 }
 
@@ -179,4 +180,75 @@ export function weeklySvg(square: boolean): string {
 ${blocks}
 ${s.top.length ? `<text x="64" y="${listY}" font-size="22" font-weight="600" letter-spacing="2" fill="${C.accent}">MOST SEVERE NEW CASES</text>${items}` : ''}`;
   return frame(w, h, body, 'Weekly summary');
+}
+
+// ── Cyber incident map, 1200 × 675 or 1200 × 1200 ──────────────────
+// A still of the animated map's final frame: state heat and one circle per state, colored like the page.
+const MAP_SEV_COLOR = ['#ff4d2e', '#f08a4b', '#d8b88a', '#7f909c', '#6a5a50'];
+function mixHex(a: string, b: string, p: number) {
+  const ch = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16);
+  return `#${[0, 1, 2].map((i) => Math.round(ch(a, i) * p + ch(b, i) * (1 - p)).toString(16).padStart(2, '0')).join('')}`;
+}
+
+export function incidentMapSvg(square: boolean): string {
+  const d = getIncidentMapData();
+  const w = 1200, h = square ? 1200 : 675;
+  const range = `${fmt(d.start).replace(/, \d{4}$/, '')} to ${fmt(d.end)}`;
+  const top = Math.max(1, ...Object.values(d.perState));
+  // The Aleutians extend about 58 units left of the atlas origin, so the map starts inset.
+  const scale = square ? 1 : 0.62, mx = 64 + 58 * scale, my = square ? 380 : 130;
+  const map = `<g transform="translate(${mx} ${my}) scale(${scale})">
+<g stroke="#4a3b32" stroke-width="${0.9 / scale}" stroke-linejoin="round">${STATE_SHAPES.map((st) => {
+    const n = d.perState[st.code] || 0;
+    return `<path d="${st.d}" fill="${n ? mixHex('#e86020', '#1f1a17', 0.12 + 0.48 * Math.sqrt(n / top)) : '#1f1a17'}"/>`;
+  }).join('')}</g>
+<g fill="#ff8c50" fill-opacity="0.28" stroke="#ff9a5c" stroke-width="${1.4 / scale}">${STATE_SHAPES.filter((st) => d.perState[st.code]).map((st) =>
+    `<circle cx="${st.cx}" cy="${st.cy}" r="${(3 + 2.4 * Math.sqrt(d.perState[st.code])).toFixed(1)}"/>`).join('')}</g>
+</g>`;
+  const stats: [string, number, string][] = [
+    ['Critical', d.totals.critical, MAP_SEV_COLOR[0]],
+    ['States and DC', d.totals.states, C.ink],
+    ['Healthcare', d.totals.health, C.ink],
+    ['AI agent security', d.totals.ai, C.ink],
+  ];
+  const legend = (lx: number, ly: number, gap: number) => MAP_SEVERITIES.map((s, i) =>
+    `<circle cx="${lx + i * gap + 9}" cy="${ly - 7}" r="9" fill="${MAP_SEV_COLOR[i]}"/><text x="${lx + i * gap + 26}" y="${ly}" font-size="20" fill="${C.muted}">${s} ${d.sevTotals[i]}</text>`).join('');
+
+  let body: string;
+  if (square) {
+    const bw = (w - 128 - 3 * 20) / 4;
+    const blocks = stats.map(([label, n, color], i) => {
+      const bx = 64 + i * (bw + 20);
+      return `<rect x="${bx}" y="236" width="${bw}" height="112" rx="12" fill="${C.panel}" stroke="${C.line}" stroke-width="2"/>
+<text x="${bx + 24}" y="300" font-size="52" font-weight="700" fill="${color}">${n}</text>
+<text x="${bx + 24}" y="332" font-size="21" fill="${C.muted}">${esc(label)}</text>`;
+    }).join('');
+    body = `<text x="64" y="150" font-size="54" font-weight="700" fill="${C.ink}">${d.events.length} reviewed U.S. cyber incidents</text>
+<text x="64" y="198" font-size="26" fill="${C.muted}">${esc(range)} · by state, severity and sector</text>
+${blocks}${map}${legend(64, 1050, 190)}`;
+  } else {
+    const rx = 760, cw = w - 64 - rx, bw = (cw - 16) / 2;
+    const blocks = stats.map(([label, n, color], i) => {
+      const bx = rx + (i % 2) * (bw + 16), by = 262 + Math.floor(i / 2) * 94;
+      return `<rect x="${bx}" y="${by}" width="${bw}" height="80" rx="10" fill="${C.panel}" stroke="${C.line}" stroke-width="2"/>
+<text x="${bx + 18}" y="${by + 44}" font-size="38" font-weight="700" fill="${color}">${n}</text>
+<text x="${bx + 18}" y="${by + 68}" font-size="17" fill="${C.muted}">${esc(label)}</text>`;
+    }).join('');
+    // Weekly stacked bars by severity, the same curve as the page's timeline.
+    const wmax = Math.max(1, ...d.weekly.map((wk) => wk.reduce((a, b) => a + b, 0)));
+    const slot = cw / d.weekly.length;
+    const bars = d.weekly.map((wk, i) => {
+      let y = 548;
+      return wk.map((n, s) => { const bh = (n / wmax) * 58; y -= bh; return bh ? `<rect x="${(rx + i * slot + 2).toFixed(1)}" y="${y.toFixed(1)}" width="${(slot - 4).toFixed(1)}" height="${bh.toFixed(1)}" fill="${MAP_SEV_COLOR[s]}"/>` : ''; }).join('');
+    }).join('');
+    body = `${map}
+<text x="${rx}" y="160" font-size="42" font-weight="700" fill="${C.ink}">${d.events.length} reviewed</text>
+<text x="${rx}" y="208" font-size="42" font-weight="700" fill="${C.ink}">cyber incidents</text>
+<text x="${rx}" y="242" font-size="21" fill="${C.muted}">${esc(range)}</text>
+${blocks}
+<text x="${rx}" y="476" font-size="15" font-weight="600" letter-spacing="2" fill="${C.accent}">WEEKLY REVIEWED CASES</text>
+${bars}
+${legend(64, 548, 150)}`;
+  }
+  return frame(w, h, body, 'U.S. Cyber Incident Map', 'dal-x.com/cyber-incident-map');
 }

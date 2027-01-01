@@ -4,41 +4,15 @@
 // so crawlers and no-JS readers see real content; the script resets to day one and plays forward.
 import Base from '../layouts/Base.astro';
 import reviewed from '../data/reviewedIncidents.json';
-import { getIncidentTags, SECTORS } from '../data/incidentTags';
+import { SECTORS } from '../data/incidentTags';
 import { STATE_SHAPES, US_WIDTH, US_HEIGHT } from '../data/usMap';
+import { getIncidentMapData, MAP_SEVERITIES as SEVERITIES, MAP_WEEKS as WEEKS } from '../data/incidentMap';
 
-const SEVERITIES = ['Critical', 'High', 'Medium', 'Low'];
-const WEEKS = 18;
 const DAY = 86_400_000;
 const toMs = (d: string) => Date.parse(`${d}T00:00:00Z`);
-const end = reviewed.reduce((m, c) => (c.date > m ? c.date : m), '');
-const startMs = toMs(end) - (WEEKS * 7 - 1) * DAY;
-const start = new Date(startMs).toISOString().slice(0, 10);
-
-// [day, states, severity index (4 = untagged), sector index (-1 = untagged), ai flag, title, id]
-const events = reviewed
-  .filter((c) => c.date >= start)
-  .sort((a, b) => a.date.localeCompare(b.date))
-  .map((c) => {
-    const t = getIncidentTags(c.id);
-    const sev = SEVERITIES.indexOf(t?.severity ?? '');
-    return [Math.round((toMs(c.date) - startMs) / DAY), t?.states ?? [], sev < 0 ? 4 : sev, t ? SECTORS.indexOf(t.sector) : -1, c.topic === 'ai-agent-security' ? 1 : 0, c.title, c.id];
-  });
-
-const sectorTotals = SECTORS.map((_, i) => events.filter((e) => e[3] === i).length);
-const sectorOrder = SECTORS.map((_, i) => i).sort((a, b) => sectorTotals[b] - sectorTotals[a]).slice(0, 7);
-const earlier = reviewed.length - events.length;
+const { start, end, events, sectorTotals, sectorOrder, earlier, totals, sevTotals } = getIncidentMapData();
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sectors: SECTORS, sectorOrder, events };
-const count = (f: (e: (typeof events)[number]) => boolean) => events.filter(f).length;
-const totals = {
-  critical: count((e) => e[2] === 0),
-  states: new Set(events.flatMap((e) => e[1] as string[])).size,
-  health: count((e) => e[3] === SECTORS.indexOf('Healthcare')),
-  ai: count((e) => e[4] === 1),
-  nostate: count((e) => !(e[1] as string[]).length),
-};
-const sevTotals = SEVERITIES.map((_, i) => count((e) => e[2] === i));
 const sevTagged = sevTotals.reduce((a, b) => a + b, 0);
 const latest = events.filter((e) => e[2] === 0 || e[4]).slice(-6).reverse();
 const description = `Animated map of ${events.length} reviewed U.S. cyber incidents and data breaches from ${fmt(start)} to ${fmt(end)}, by state, severity and sector, with links to each sourced case review.`;
@@ -55,7 +29,7 @@ const pageLd = {
   dateModified: reviewed.reduce((m, c) => (c.lastUpdated > m ? c.lastUpdated : m), ''),
 };
 ---
-<Base title="U.S. Cyber Incident Map" description={description} keywords="cyber incident map, data breach map, U.S. cyberattacks, ransomware attacks by state, healthcare data breaches, AI agent security incidents, cybersecurity trends">
+<Base title="U.S. Cyber Incident Map" description={description} ogImage="/share/cyber-incident-map.png" ogImageAlt={`Map of ${events.length} reviewed U.S. cyber incidents by state, ${fmt(start)} to ${fmt(end)}`} ogImageHeight={675} keywords="cyber incident map, data breach map, U.S. cyberattacks, ransomware attacks by state, healthcare data breaches, AI agent security incidents, cybersecurity trends">
   <script type="application/ld+json" set:html={JSON.stringify(pageLd)} />
   <main class="container replay-page">
     <header class="replay-head">
