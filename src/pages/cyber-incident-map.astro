@@ -49,7 +49,7 @@ const pageLd = {
 
       <div class="replay-map panel">
         <div class="replay-map-head">
-          <p class="replay-date" data-date aria-live="off">{fmt(end)}</p>
+          <p class="replay-date"><span data-date>{fmt(end)}</span> <span class="replay-day"><b data-stat="today">{events.filter((e) => e[0] === WEEKS * 7 - 1).length}</b> reported this day</span></p>
           <p class="replay-chip"><span data-stat="nostate">{totals.nostate}</span> with no single state</p>
         </div>
         <svg viewBox={`-60 -10 ${US_WIDTH + 70} ${US_HEIGHT + 20}`} role="img" aria-label="Map of the United States. Circles grow as reviewed incidents are reported in each state.">
@@ -79,7 +79,7 @@ const pageLd = {
       </aside>
 
       <aside class="replay-feed panel">
-        <h2>Critical and AI agent cases <small>as reported</small></h2>
+        <h2>Critical and AI agent cases <small>only · every case is on the map</small></h2>
         <ol data-feed>{latest.map((e) => <li><time>{new Date(toMs(start) + (e[0] as number) * DAY + 43_200_000).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time><span class={e[2] === 0 ? 'sev-critical' : 'tag-ai'}>{e[2] === 0 ? 'Critical' : 'AI agent'}</span><a href={`/cybersecurity/incidents/${e[6]}/`}>{e[5]}</a></li>)}</ol>
       </aside>
 
@@ -132,6 +132,8 @@ const pageLd = {
   // Weekly histogram: faint full-period bars for orientation, bright bars fill in as the replay passes.
   const bw = 1000 / D.weeks;
   const full = Array.from({ length: D.weeks }, () => [0, 0, 0, 0, 0]);
+  const perDay: number[] = Array(D.days).fill(0);
+  for (const e of D.events) perDay[e[0]]++;
   for (const e of D.events) full[Math.floor(e[0] / 7)][e[2]]++;
   const ymax = Math.max(...full.map((w) => w.reduce((a, b) => a + b, 0)));
   const NS = 'http://www.w3.org/2000/svg';
@@ -195,6 +197,7 @@ const pageLd = {
     stat('health').textContent = String(health);
     stat('ai').textContent = String(ai);
     stat('nostate').textContent = String(noState);
+    stat('today').textContent = String(perDay[Math.max(0, day)] ?? 0);
     const top = Math.max(1, ...Object.values(perState));
     for (const [code, dot] of dots) {
       const n = perState[code] || 0;
@@ -308,6 +311,7 @@ const pageLd = {
 .replay-map{grid-area:map;position:relative}
 .replay-map-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
 .replay-date{margin:0;font:600 clamp(1.1rem,2.4vw,1.6rem) ui-monospace,monospace;color:#fff;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.replay-day{font-size:.55em;font-weight:500;color:#f09a63;letter-spacing:.02em;margin-left:.6rem;white-space:nowrap}.replay-day b{color:#fff}
 .replay-chip{margin:0;font:.72rem ui-monospace,monospace;color:#a99a90;border:1px solid #3a2e27;border-radius:999px;padding:.15rem .6rem}
 .replay-map svg{display:block;width:100%;height:auto;margin-top:.4rem}
 .replay-states path{--heat:0%;fill:color-mix(in srgb,#e86020 var(--heat),#1f1a17);stroke:#4a3b32;stroke-width:.6;transition:fill .6s ease}
