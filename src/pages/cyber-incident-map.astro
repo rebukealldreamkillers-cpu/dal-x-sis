@@ -14,7 +14,12 @@ const { start, end, events, sectorTotals, sectorOrder, earlier, totals, sevTotal
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sectors: SECTORS, sectorOrder, events };
 const sevTagged = sevTotals.reduce((a, b) => a + b, 0);
-const latest = events.slice(-6).reverse();
+// Feed groups: every case for each of the last 14 days with reported cases, newest first, like the activity log.
+const FEED_DAYS = 14;
+const feedDays = [...new Set(events.map((e) => e[0] as number))].slice(-FEED_DAYS).reverse()
+  .map((d) => ({ d, rows: events.filter((e) => e[0] === d).reverse() }));
+const dayLabel = (d: number) => new Date(toMs(start) + d * DAY + 43_200_000).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const plural = (n: number) => `${n} case${n === 1 ? '' : 's'}`;
 const sevLabel = (i: number) => SEVERITIES[i] ?? 'Unrated';
 const sevClass = (i: number) => `sev-${(SEVERITIES[i] ?? 'none').toLowerCase()}`;
 const description = `Animated map of ${events.length} reviewed U.S. cyber incidents and data breaches from ${fmt(start)} to ${fmt(end)}, by state, severity and sector, with links to each sourced case review.`;
@@ -82,8 +87,15 @@ const pageLd = {
       </aside>
 
       <aside class="replay-feed panel">
-        <h2>Latest cases <small data-feed-note>as reported</small></h2>
-        <ol data-feed>{latest.map((e) => <li><time>{new Date(toMs(start) + (e[0] as number) * DAY + 43_200_000).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time><span class={sevClass(e[2] as number)}>{sevLabel(e[2] as number)}</span>{e[4] ? <span class="tag-ai">AI agent</span> : null}<a href={`/cybersecurity/incidents/${e[6]}/`}>{e[5]}</a></li>)}</ol>
+        <h2>Cases by day <small data-feed-note>as reported</small></h2>
+        <div class="replay-feed-scroll">
+          <ol data-feed>{feedDays.map(({ d, rows }) => (
+            <li class="replay-feed-day" data-day={d}>
+              <h3><time>{dayLabel(d)}</time><span>{plural(rows.length)}</span></h3>
+              <ol>{rows.map((e) => <li data-case={e[6]}><span class={sevClass(e[2] as number)}>{sevLabel(e[2] as number)}</span>{e[4] ? <span class="tag-ai">AI agent</span> : null}<a href={`/cybersecurity/incidents/${e[6]}/`}>{e[5]}</a></li>)}</ol>
+            </li>
+          ))}</ol>
+        </div>
       </aside>
 
       <div class="replay-timeline panel">
@@ -176,12 +188,25 @@ const pageLd = {
   function feedItem(e: Ev, animate: boolean) {
     const li = document.createElement('li');
     if (animate) li.className = 'is-new';
-    li.innerHTML = `<time>${fmt(e[0], { month: 'short', day: 'numeric' })}</time><span class="${SEV_CLASS[e[2]]}">${D.severities[e[2]] ?? 'Unrated'}</span>${e[4] ? '<span class="tag-ai">AI agent</span>' : ''}<a></a>`;
+    li.dataset.case = e[6];
+    li.innerHTML = `<span class="${SEV_CLASS[e[2]]}">${D.severities[e[2]] ?? 'Unrated'}</span>${e[4] ? '<span class="tag-ai">AI agent</span>' : ''}<a></a>`;
     const a = li.querySelector('a')!;
     a.href = `/cybersecurity/incidents/${e[6]}/`;
     a.textContent = e[5];
-    feed.prepend(li);
-    while (feed.children.length > 6) feed.lastElementChild!.remove();
+    // One group per day, newest first; the last 14 days with shown cases are kept, matching the activity log.
+    let group = feed.firstElementChild as HTMLLIElement | null;
+    if (!group || group.dataset.day !== String(e[0])) {
+      group = document.createElement('li');
+      group.className = 'replay-feed-day';
+      group.dataset.day = String(e[0]);
+      group.innerHTML = '<h3><time></time><span></span></h3><ol></ol>';
+      group.querySelector('time')!.textContent = fmt(e[0], { weekday: 'short', month: 'short', day: 'numeric' });
+      feed.prepend(group);
+      while (feed.children.length > 14) feed.lastElementChild!.remove();
+    }
+    const list = group.querySelector('ol')!;
+    list.prepend(li);
+    group.querySelector('h3 span')!.textContent = `${list.children.length} case${list.children.length === 1 ? '' : 's'}`;
   }
 
   function pulse(code: string, s: number) {
@@ -381,13 +406,20 @@ const pageLd = {
 .replay-bars b{grid-area:bar;display:block;height:.35rem;background:#262120;border-radius:999px;overflow:hidden}
 .replay-bars b i{display:block;height:100%;width:0;border-radius:999px;transition:width .4s ease-out}
 .replay-sectors b i{background:#c9743f}
-.replay-feed{grid-area:feed;overflow:hidden}
+.replay-feed{grid-area:feed;display:flex;flex-direction:column;position:relative}
+/* The scroller is taken out of flow so the feed matches the map's height instead of stretching the row. */
+.replay-feed-scroll{position:absolute;inset:3rem 1rem 1rem;overflow-y:auto;overscroll-behavior:contain;padding-right:.35rem}
 .replay-feed ol{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.replay-feed-day{display:block!important;border:0!important;padding:0!important}
+.replay-feed-day+.replay-feed-day{margin-top:.6rem}
+.replay-feed-day h3{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;gap:.5rem;margin:0 0 .45rem;padding:.35rem 0;background:#131211;border-bottom:1px solid #4a3b32;font:600 .72rem ui-monospace,monospace;letter-spacing:.04em}
+.replay-feed-day h3 time{color:#fff;font:inherit}
+.replay-feed-day h3 span{color:#f09a63}
 .replay-feed li{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .5rem;padding-bottom:.55rem;border-bottom:1px solid #2a231f;font-size:.8rem;line-height:1.4}
 .replay-feed li.is-new{animation:replay-in .5s ease-out}
 @keyframes replay-in{from{opacity:0;transform:translateY(-.6rem);background:rgba(232,96,32,.18)}to{opacity:1;transform:none;background:transparent}}
 .replay-feed time{font:.7rem ui-monospace,monospace;color:#f09a63}
-.replay-feed li>span{font:600 .62rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#130d0a;border-radius:999px;padding:.05rem .45rem;align-self:center}
+.replay-feed li li>span{font:600 .62rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#130d0a;border-radius:999px;padding:.05rem .45rem;align-self:center}
 .replay-feed .tag-ai{background:#9fc3d6}
 .replay-feed a{flex-basis:100%;color:#eee5dd;text-decoration:none}
 .replay-feed a:hover{text-decoration:underline;text-decoration-color:#e86020}
@@ -406,7 +438,7 @@ const pageLd = {
 .replay-axis span{position:absolute;top:.2rem;white-space:nowrap}
 .replay-note{font:.74rem/1.55 ui-monospace,monospace;color:#a99a90;max-width:90ch;margin-top:1rem}
 .replay-note a{color:#f4b88f}
-@media(max-width:1000px){.replay-board{grid-template-columns:minmax(0,1fr);grid-template-areas:"stats" "map" "time" "feed" "side"}.replay-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.replay-feed{height:30rem}.replay-board{grid-template-columns:minmax(0,1fr);grid-template-areas:"stats" "map" "time" "feed" "side"}.replay-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.replay-side,.replay-sectors{grid-template-columns:minmax(0,1fr)}.replay-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.replay-controls p{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.replay-states path,.replay-dots circle,.replay-bars b i{transition:none}.replay-feed li.is-new{animation:none}}
 </style>
