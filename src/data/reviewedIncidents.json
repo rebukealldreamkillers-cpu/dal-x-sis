@@ -31601,13 +31601,13 @@
   {
     "id": "virginia-department-of-social-services-commonhelp-cyberattack-state-of-emergency-december-2026",
     "date": "2026-12-24",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
     "title": "Virginia says a cyberattack accessed benefit card and personal data, and the governor declares an emergency",
-    "evidence": "State agency statement, as reported · Personal data accessed · Benefit payments delayed",
+    "evidence": "State agency statement · Personal data accessed · Benefit payments delayed",
     "happened": "Gov. Abigail Spanberger declared a state of emergency on Dec. 31, 2026, over cyberattacks on two Virginia agencies. According to Executive Order 27, as reported by FOX 5 DC and Patch, attacks between Dec. 24 and 25 affected multiple Department of Social Services systems, including the CommonHelp benefits portal and the Virginia Case Management System. The second attack hit the vendor behind the wildlife department's Go Outdoors Virginia site, which has its own entry. The order provides up to $12 million and calls in the Virginia National Guard. Later on Dec. 31, the Virginia Department of Social Services said the attack accessed SNAP EBT card information and the personal information of some Virginians, WSET reported. The department said CommonHelp access was restored while other online services remained unavailable, and that Temporary Assistance for Needy Families (TANF) benefits would be delayed by one day.",
     "affected": "Virginia's social services systems, including the portal residents use to apply for food, health care, child care and energy assistance. Patch reported that a notice on Dec. 31 said CommonHelp had been restored and that some users may need to reset passwords.",
-    "confirmed": "The Department of Social Services said personal and EBT card information was accessed. The governor's office declared the emergency. DAL-X read the agency statement and the order's contents through news reports.",
+    "confirmed": "The Department of Social Services said personal and EBT card information was accessed. The governor's office declared the emergency. DAL-X has since read the department's own incident page. It read the order's contents through news reports.",
     "unknown": "The state has not said how many people are affected, whether money was taken or who was responsible. The department is still verifying which records were accessed and says it will notify those affected.",
     "sources": [
       {
@@ -31621,6 +31621,10 @@
       {
         "label": "WSET, VDSS says cyberattack hit multiple systems, TANF benefits delayed (Dec. 31, 2026)",
         "url": "https://wset.com/news/local/vdss-says-cyberattack-hit-multiple-state-systems-tanf-benefits-delayed"
+      },
+      {
+        "label": "Virginia Department of Social Services, VDSS Cybersecurity Incident (updated Dec. 31, 2026)",
+        "url": "https://www.dss.virginia.gov/security/"
       }
     ],
     "timeline": [
@@ -31658,6 +31662,15 @@
         "source": {
           "label": "WSET, VDSS says cyberattack hit multiple systems, TANF benefits delayed (Dec. 31, 2026)",
           "url": "https://wset.com/news/local/vdss-says-cyberattack-hit-multiple-state-systems-tanf-benefits-delayed"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Agency page",
+        "fact": "The department said SNAP EBT card information and some Virginians' personal information were accessed, and January TANF benefits would be a day late.",
+        "source": {
+          "label": "Virginia Department of Social Services, VDSS Cybersecurity Incident (updated Dec. 31, 2026)",
+          "url": "https://www.dss.virginia.gov/security/"
         }
       }
     ]
@@ -32285,6 +32298,48 @@
         "source": {
           "label": "Massachusetts filing 2026-2435, Simpluris Inc. notice of data breach (Dec. 31, 2026)",
           "url": "https://www.mass.gov/doc/2026-2435-simpluris-inc/download"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equipment-east-computer-systems-accessed-social-security-numbers-massachusetts-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2027-01-01",
+    "topic": "national-cyber",
+    "title": "Equipment East says its computer systems were accessed and personal data may have been exposed",
+    "evidence": "Filed notice letter · System access confirmed · Data may have been accessed",
+    "happened": "Equipment East, a heavy construction equipment company, told people in a notice dated Dec. 23, 2026, that an unauthorized party accessed certain company computer systems and that some of their personal information may have been accessed.",
+    "affected": "People sent the notice. The letter names Social Security numbers, driver's license or state identification numbers and financial account information. The Massachusetts report, which lists the filing on Dec. 29, counts 894 residents of that state.",
+    "confirmed": "The company filed the notice in Massachusetts and confirmed the system access. It is offering 24 months of credit monitoring.",
+    "unknown": "The notice does not say when the incident happened, how many people are affected in total or who was responsible. The date shown on this card is the notice date.",
+    "sources": [
+      {
+        "label": "Massachusetts filing 2026-2392, Equipment East, LLC notice of data security incident (Dec. 23, 2026)",
+        "url": "https://www.mass.gov/doc/2026-2392-equipment-east-llc/download"
+      },
+      {
+        "label": "Massachusetts Data Breach Notification Report 2026",
+        "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "kind": "Notice dated",
+        "fact": "Equipment East wrote to affected people about the system access.",
+        "source": {
+          "label": "Massachusetts filing 2026-2392, Equipment East, LLC notice of data security incident (Dec. 23, 2026)",
+          "url": "https://www.mass.gov/doc/2026-2392-equipment-east-llc/download"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "State report",
+        "fact": "The Massachusetts report lists the filing and 894 residents.",
+        "source": {
+          "label": "Massachusetts Data Breach Notification Report 2026",
+          "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
         }
       }
     ]
