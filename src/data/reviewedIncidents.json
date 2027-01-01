@@ -16913,11 +16913,11 @@
   {
     "id": "icims-recruiting-software-offline-potential-security-incident-december-2026",
     "date": "2026-12-17",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
     "title": "iCIMS confirms unauthorized network access; hiring software not expected back until the week of Jan. 4",
     "evidence": "Company status page · Unauthorized access confirmed · Products offline · Data access not determined",
-    "happened": "iCIMS, a New Jersey company whose software employers use to recruit and hire, took its products offline on Dec. 17 while it investigates a potential security incident involving a third-party authentication service. In a Dec. 22 9 p.m. Eastern update it said internal restoration work is now expected to begin Dec. 26 to 27 and that customer access will return no earlier than Dec. 29, later than the Dec. 24 to 25 estimate it had given before. At 6 p.m. Eastern on Dec. 28, iCIMS said its investigation had confirmed a security incident involving unauthorized access to its network, and that it believes the threat is contained. On Dec. 29 it said the first wave of customers is estimated to regain access in the week of Jan. 4, with all waves taking 7 to 14 days after that.",
+    "happened": "iCIMS, a New Jersey company whose software employers use to recruit and hire, took its products offline on Dec. 17 while it investigates a potential security incident involving a third-party authentication service. In a Dec. 22 9 p.m. Eastern update it said internal restoration work is now expected to begin Dec. 26 to 27 and that customer access will return no earlier than Dec. 29, later than the Dec. 24 to 25 estimate it had given before. At 6 p.m. Eastern on Dec. 28, iCIMS said its investigation had confirmed a security incident involving unauthorized access to its network, and that it believes the threat is contained. On Dec. 29 it said the first wave of customers is estimated to regain access in the week of Jan. 4, with all waves taking 7 to 14 days after that. On Dec. 31 at 5 p.m. Eastern, iCIMS said it remains on track to send customers a third-party confirmation of containment by midnight Jan. 1 and of eradication by midnight Jan. 2, with access starting to return mid-week of Jan. 4. It said it has not confirmed whether any customer data was compromised.",
     "affected": "Employers that use iCIMS cannot reach its applicant tracking system, career sites and other products, so job applications through those sites are interrupted. iCIMS recommends that customers change iCIMS related API keys and other integration credentials before access is restored. Job applicants should be cautious with unexpected messages asking them to sign in or confirm personal details.",
     "confirmed": "iCIMS confirmed unauthorized access to its network. It says it took the products offline itself, believes the threat is contained, and will share a forensic firm's attestation before restoring access. It says it has not determined that a personal data breach occurred.",
     "unknown": "iCIMS has said it has not yet determined whether any customer data was accessed or acquired. It has not said who is responsible or how many employers or applicants are affected. The restoration dates are estimates.",
@@ -16928,6 +16928,10 @@
       },
       {
         "label": "iCIMS, Major Incident status page (updates of Dec. 28 and 29, 2026)",
+        "url": "https://statuspage.icims.com/incidents/6v828xks4t72"
+      },
+      {
+        "label": "iCIMS, Major Incident status page (update of Dec. 31, 2026)",
         "url": "https://statuspage.icims.com/incidents/6v828xks4t72"
       }
     ],
@@ -16965,6 +16969,15 @@
         "fact": "iCIMS estimated the first customers will regain access in the week of Jan. 4.",
         "source": {
           "label": "iCIMS, Major Incident status page (updates of Dec. 28 and 29, 2026)",
+          "url": "https://statuspage.icims.com/incidents/6v828xks4t72"
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "kind": "Company update",
+        "fact": "iCIMS said outside confirmation of containment was on track and restoration should start mid-week of Jan. 4.",
+        "source": {
+          "label": "iCIMS, Major Incident status page (update of Dec. 31, 2026)",
           "url": "https://statuspage.icims.com/incidents/6v828xks4t72"
         }
       }
