@@ -1,5 +1,34 @@
 [
   {
+    "id": "anthropic-claude-chat-titles-sift-data-sharing-december-2026",
+    "date": "2026-12-31",
+    "lastUpdated": "2027-01-01",
+    "topic": "national-cyber",
+    "title": "Anthropic says Claude chat titles and some location data were sent to fraud prevention vendor",
+    "evidence": "Company disclosure · Unintended data sharing · No intrusion reported",
+    "happened": "Anthropic said it unintentionally sent Claude chat, project and artifact titles to Sift, its fraud prevention vendor, and in limited cases shared mobile location data. It said titles from Claude on the web and desktop across all plans were affected from June 2024 to December 2026. Anthropic said full conversations were not shared.",
+    "affected": "Claude web and desktop users across all plans, along with certain Claude Code and Claude Duet surfaces. Anthropic said page addresses could include prefilled prompts or search text. Mobile location data may have been collected where users granted location access on affected app versions. Titles can contain prompts word for word.",
+    "confirmed": "Anthropic, in its Claude Help Center notice. The company said it is fixing the issue and working with Sift to delete the relevant data. Sift assured Anthropic it does not use the title data to train its models.",
+    "unknown": "Anthropic did not say how many users were affected or how much data was collected. Its investigation continues. The notice does not describe an intrusion or establish misuse of the data.",
+    "sources": [
+      {
+        "label": "Anthropic, Chat titles and location data erroneously shared with our fraud prevention provider",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "Company disclosure",
+        "fact": "Anthropic disclosed the unintended sharing of titles and limited mobile location data with Sift, described affected products, and said the companies were working to delete the relevant data.",
+        "source": {
+          "label": "Anthropic, Chat titles and location data erroneously shared with our fraud prevention provider",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        }
+      }
+    ]
+  },
+  {
     "id": "philadelphia-parking-authority-payments-offline-duncan-solutions-vendor-incident-december-2026",
     "date": "2026-12-28",
     "lastUpdated": "2026-12-29",
