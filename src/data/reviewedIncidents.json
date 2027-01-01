@@ -30933,18 +30933,22 @@
   {
     "id": "37signals-basecamp-hey-internal-key-account-details-76000-december-2026",
     "date": "2026-12-30",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
-    "title": "Basecamp and HEY maker 37signals says details of about 76,000 accounts were read using a key it published by mistake",
+    "title": "Basecamp and HEY maker 37signals says details of 75,868 accounts were read using a key it published by mistake",
     "evidence": "Company notice · Unauthorized access confirmed · Account details",
-    "happened": "37signals, the company behind Basecamp, HEY and Fizzy, said on Dec. 30, 2026, that someone used one of its internal keys that day to read the details of about 76,000 accounts. It said it had published the key in public code by mistake.",
-    "affected": "Account owners. Details included names, email addresses, account names and plans, and for some accounts billing addresses, invoice details and a card's brand, last four digits and expiration date. Owners are being emailed. Watch for fake emails about your account or bill.",
+    "happened": "37signals, the company behind Basecamp, HEY and Fizzy, said on Dec. 30, 2026, that someone used one of its internal keys that day to read the details of about 76,000 accounts. It said it had published the key in public code by mistake. In a follow-up updated Jan. 1, 2027, the company said 75,868 accounts belonging to 73,201 people were read. It said 43,668 of those accounts were already closed, and that about 10,700 owners could not be reached.",
+    "affected": "Account owners, including owners of closed accounts. Every account read included the owner's name and email address and the account's name, plan and opening date. Some also included billing addresses, invoice details, account notes and a card's brand, last four digits and expiration date. Two notes held a bank account number, and the company says it emailed both people. Watch for fake emails about your account or bill.",
     "confirmed": "The company said passwords, full card numbers and content customers keep in its products were not accessed, and that it shut off the key the same day.",
-    "unknown": "The key had been public for over a year. Company logs go back about a month, so earlier use cannot be ruled out. Who used it has not been given.",
+    "unknown": "Company detailed logs go back about a month, so earlier use of the key cannot be ruled out. Who used it has not been given.",
     "sources": [
       {
         "label": "37signals, Some of our customers' account details were exposed (Dec. 30, 2026)",
         "url": "https://37signals.com/notice/2026-12-30"
+      },
+      {
+        "label": "37signals, How we exposed customer account details on December 30 (post-mortem, updated Jan. 1, 2027)",
+        "url": "https://37signals.com/notice/2026-12-30/post-mortem"
       }
     ],
     "timeline": [
@@ -30955,6 +30959,15 @@
         "source": {
           "label": "37signals, Some of our customers' account details were exposed (Dec. 30, 2026)",
           "url": "https://37signals.com/notice/2026-12-30"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "Company follow-up",
+        "fact": "37signals gave the count of 75,868 accounts belonging to 73,201 people and described how the key was exposed.",
+        "source": {
+          "label": "37signals, How we exposed customer account details on December 30 (post-mortem, updated Jan. 1, 2027)",
+          "url": "https://37signals.com/notice/2026-12-30/post-mortem"
         }
       }
     ]
@@ -32481,6 +32494,44 @@
         "source": {
           "label": "Massachusetts Data Breach Notification Report 2026",
           "url": "https://www.mass.gov/doc/data-breach-report-2026/download"
+        }
+      }
+    ]
+  },
+  {
+    "id": "thingsboard-cloud-us-region-customer-data-secrets-taken-december-2026",
+    "date": "2027-01-01",
+    "lastUpdated": "2027-01-01",
+    "topic": "national-cyber",
+    "title": "ThingsBoard says an attacker took customer data and saved secrets from its US cloud service",
+    "evidence": "Company notice · Data taken · Keys and passwords",
+    "happened": "ThingsBoard, which runs a platform for connected devices, said on Jan. 1, 2027, that an attacker gained unauthorized access to ThingsBoard Cloud on Dec. 31, 2026, and took customer data from its US region. It said it blocked the access it found the same evening. It said the speed and pattern of the activity strongly suggest the attacker used AI tools.",
+    "affected": "US region customers of ThingsBoard Cloud. Data taken includes some saved secrets with the keys that protect them, some device credentials and some AI assistant chats and logs. The company says US customers should replace every key, token and password saved in ThingsBoard, replace device credentials and secure their accounts.",
+    "confirmed": "The company confirmed that customer data was taken from the US region. It said no customer data was taken from the EU region and that self-managed ThingsBoard is not affected.",
+    "unknown": "The attacker could have read other data in the US database, including names, email addresses, password hashes and API keys, and the company does not yet know everything that was read. No customer count or attacker has been given. The company said it will update its notice by Jan. 10, 2027.",
+    "sources": [
+      {
+        "label": "ThingsBoard, ThingsBoard Cloud security incident: what happened and what to do (Jan. 1, 2027)",
+        "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "Unauthorized access",
+        "fact": "ThingsBoard discovered the attack at about 17:00 UTC and blocked the access it found that evening.",
+        "source": {
+          "label": "ThingsBoard, ThingsBoard Cloud security incident: what happened and what to do (Jan. 1, 2027)",
+          "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "Company notice",
+        "fact": "ThingsBoard said customer data and some saved secrets were taken from its US region.",
+        "source": {
+          "label": "ThingsBoard, ThingsBoard Cloud security incident: what happened and what to do (Jan. 1, 2027)",
+          "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
         }
       }
     ]
