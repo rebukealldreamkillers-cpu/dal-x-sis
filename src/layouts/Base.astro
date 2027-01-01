@@ -149,7 +149,8 @@ const isActive = (href: string) =>
       <div class="container">
         <div class="nav-items">
           <a href="/cybersecurity/"      aria-current={isActive('/cybersecurity')    ? 'page' : undefined}>US Cybersecurity Update</a>
-          <a href="/briefings"           aria-current={isActive('/briefings')           ? 'page' : undefined}>Briefings</a>
+          <a href="/cyber-incident-map/" aria-current={isActive('/cyber-incident-map') ? 'page' : undefined}>Incident Map</a>
+          <a href="/briefings"         aria-current={isActive('/briefings')           ? 'page' : undefined}>Briefings</a>
           <a href="/decision-governance" aria-current={isActive('/decision-governance') ? 'page' : undefined}>Decision Governance</a>
           <a href="/dal-x"              aria-current={isActive('/dal-x')              ? 'page' : undefined}>DAL-X</a>
           <a href="/weekly"             aria-current={isActive('/weekly')             ? 'page' : undefined}>Decision Governance Weekly</a>
@@ -169,6 +170,7 @@ const isActive = (href: string) =>
         <span class="footer-copy">© {new Date().getFullYear()} Jochanni Labs</span>
         <nav class="footer-nav" aria-label="Footer navigation">
           <a href="/cybersecurity/">US Cybersecurity Update</a>
+          <a href="/cyber-incident-map/">Incident Map</a>
           <a href="/briefings">Briefings</a>
           <a href="/decision-governance">Decision Governance</a>
           <a href="/dal-x">DAL-X</a>

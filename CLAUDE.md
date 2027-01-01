@@ -23,6 +23,7 @@ It publishes the Decision Governance Strategic Intelligence Series, establishes 
 | `/dal-x` | `src/pages/dal-x.astro` | DAL-X initiative page |
 | `/about` | `src/pages/about.astro` | About Kevin Moore |
 | `/jochanni-labs` | `src/pages/jochanni-labs.astro` | Jochanni Labs |
+| `/cyber-incident-map` | `src/pages/cyber-incident-map.astro` | Animated replay of the last 18 weeks of reviewed incidents (built from `reviewedIncidents.json` + `incidentTags.json`) |
 
 ## Navigation
 
