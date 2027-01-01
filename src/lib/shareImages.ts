@@ -148,8 +148,9 @@ ${compactLegend}`;
 export function weeklyStats(end = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' })) {
   const start = new Date(Date.parse(`${end}T12:00:00Z`) - 6 * 86_400_000).toISOString().slice(0, 10);
   const inWeek = (d: string) => d >= start && d <= end;
-  const added = reviewed.filter((c) => inWeek(c.timeline[0].date));
-  const updated = reviewed.filter((c) => !inWeek(c.timeline[0].date) && c.timeline.some((t) => inWeek(t.date)));
+  // New means first publicly reported this week (c.date), the same rule as the activity log and the incident map.
+  const added = reviewed.filter((c) => inWeek(c.date));
+  const updated = reviewed.filter((c) => !inWeek(c.date) && c.timeline.some((t) => t.date > c.date && inWeek(t.date)));
   const sev = (c: Incident) => getIncidentTags(c.id)?.severity;
   const ranked = [...added].sort((a, b) => (SEVERITY_RANK[sev(a) ?? 'Low'] + (sev(a) ? 0 : 4)) - (SEVERITY_RANK[sev(b) ?? 'Low'] + (sev(b) ? 0 : 4)) || b.date.localeCompare(a.date));
   return { start, end, added: added.length, updated: updated.length, critical: added.filter((c) => sev(c) === 'Critical').length, top: ranked };

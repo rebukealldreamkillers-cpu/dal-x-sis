@@ -4,16 +4,17 @@ const DAYS = 14;
 const today = new Date().toISOString().slice(0, 10);
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const byDay = new Map<string, { id: string; title: string; kind: string; isNew: boolean }[]>();
+// A case is new on its first public disclosure date (c.date), matching the incident pages and the Cyber Incident Map.
+// Later timeline entries are updates; earlier ones (when a breach began, say) are background kept on the case page.
+const add = (date: string, row: { id: string; title: string; kind: string; isNew: boolean }) => {
+  if (date > today) return;
+  const rows = byDay.get(date) ?? [];
+  if (!rows.some((r) => r.id === row.id)) rows.push(row);
+  byDay.set(date, rows);
+};
 for (const c of reviewed) {
-  c.timeline.forEach((t, i) => {
-    if (t.date > today) return;
-    const rows = byDay.get(t.date) ?? [];
-    // One row per case per day; the first timeline entry marks a new case.
-    const existing = rows.find((r) => r.id === c.id);
-    if (existing) { existing.isNew ||= i === 0; return; }
-    rows.push({ id: c.id, title: c.title, kind: t.kind, isNew: i === 0 });
-    byDay.set(t.date, rows);
-  });
+  add(c.date, { id: c.id, title: c.title, kind: c.timeline.find((t) => t.date === c.date)?.kind ?? 'First reported', isNew: true });
+  for (const t of c.timeline) if (t.date > c.date) add(t.date, { id: c.id, title: c.title, kind: t.kind, isNew: false });
 }
 const days = [...byDay.keys()].sort().reverse().slice(0, DAYS).map((date) => {
   const rows = byDay.get(date)!.sort((a, b) => Number(b.isNew) - Number(a.isNew) || a.title.localeCompare(b.title));
@@ -24,7 +25,7 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 <section id="activity-log" class="cyber-activity" aria-labelledby="activity-title">
   <p class="overline">Reviewed coverage</p>
   <h2 id="activity-title">Activity log</h2>
-  <p class="cyber-activity-intro">Reviewed cases by the date of each development, newest first. The last {days.length} days with activity are shown. Each case keeps its full timeline on its own page.</p>
+  <p class="cyber-activity-intro">Reviewed cases by date, newest first. A case is new on the day it was first publicly reported and appears again for each later development. The last {days.length} days with activity are shown. Each case keeps its full timeline, including earlier background, on its own page.</p>
   <ol class="cyber-activity-days">
     {days.map((d, i) => (
       <li>
