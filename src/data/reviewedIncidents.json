@@ -7717,11 +7717,11 @@
   {
     "id": "wyoming-state-web-servers-unauthorized-activity-taken-offline-december-2026",
     "date": "2026-12-20",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
     "title": "Wyoming confirms personal information was taken in cyberattacks on state systems",
     "evidence": "State officials · Data taken",
-    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice. On Dec. 28, Gov. Gordon signed Executive Order 2026-0013 declaring a state of emergency, so the state's technology department can use all available resources, including the National Guard. Cowboy State Daily reported that the order describes a Dec. 9 mass exploitation event affecting state servers, further attacks on Dec. 20 and 25, and a Dec. 8 incident at the state's payroll and financial system vendor, CGI, which took systems offline. At a Dec. 28 news conference, Gov. Gordon said the state can now confirm that some personal information has been taken, WyoFile reported. The state's technology director said it includes information belonging to residents and state employees, and that payroll and retirement data was not compromised, SweetwaterNOW reported.",
+    "happened": "Wyoming Governor Mark Gordon's office said in a Dec. 20 news release that early that Sunday morning the State of Wyoming detected unauthorized activity on a group of state web servers. State cybersecurity teams took those servers offline as a precaution. On Dec. 22, StateScoop reported that Wyoming officials said preliminary forensic findings indicate attackers used AI-assisted tools, that the state is investigating whether personal information was accessed and has not indicated citizen data was stolen, and that services will be restored in phases. On Dec. 26 The Open Range Record reported that the Secretary of State's Office still listed business filings, Uniform Commercial Code filings, lobbyist filings and the administrative rules system as unavailable, and had adopted an emergency rule letting state agencies file documents by email or in person. It quoted a Dec. 21 memo from Deputy Secretary of State Colin Crossman saying there was no certainty when the system would return. When DAL-X checked early on Dec. 27, the Secretary of State and Governor websites both showed a temporarily unavailable notice. On Dec. 28, Gov. Gordon signed Executive Order 2026-0013 declaring a state of emergency, so the state's technology department can use all available resources, including the National Guard. Cowboy State Daily reported that the order describes a Dec. 9 mass exploitation event affecting state servers, further attacks on Dec. 20 and 25, and a Dec. 8 incident at the state's payroll and financial system vendor, CGI, which took systems offline. At a Dec. 28 news conference, Gov. Gordon said the state can now confirm that some personal information has been taken, WyoFile reported. The state's technology director said it includes information belonging to residents and state employees, and that payroll and retirement data was not compromised, SweetwaterNOW reported. The state's incident page said on Dec. 30 that three applications supporting the Department of Transportation and the Department of Revenue were back online, with reviews confirming they were not compromised. On Jan. 1, 2027, it said response and phased restoration were continuing.",
     "affected": "State officials say some personal information of residents and state employees was taken. They have not said how much or how many people. Several state websites and online services, including Secretary of State business filing services, are offline or limited.",
     "confirmed": "The governor confirmed on Dec. 28 that some personal information was taken. The state also confirmed unauthorized activity on state web servers and applications and a precautionary shutdown.",
     "unknown": "The state has not said what types of information were taken, how many people are affected, who is responsible or when all services will return. Officials said they have not seen ransomware. There is no set timeline for notifying people.",
@@ -7761,6 +7761,10 @@
       {
         "label": "SweetwaterNOW, State confirms data breach, public and employees affected (Dec. 28, 2026)",
         "url": "https://www.sweetwaternow.com/state-confirms-data-breach-public-and-employees-affected/"
+      },
+      {
+        "label": "State of Wyoming, Cybersecurity Incident Notice and Public Updates (updates through Jan. 1, 2027)",
+        "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
       }
     ],
     "timeline": [
@@ -7834,6 +7838,24 @@
         "source": {
           "label": "WyoFile, Wyoming governor readies National Guard under cyberattack state of emergency (Dec. 28, 2026)",
           "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "Partial restoration",
+        "fact": "Three transportation and revenue applications came back online, and the state said they were not compromised.",
+        "source": {
+          "label": "State of Wyoming, Cybersecurity Incident Notice and Public Updates (updates through Jan. 1, 2027)",
+          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "State update",
+        "fact": "The state said security reviews and phased restoration were continuing.",
+        "source": {
+          "label": "State of Wyoming, Cybersecurity Incident Notice and Public Updates (updates through Jan. 1, 2027)",
+          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
         }
       }
     ]
