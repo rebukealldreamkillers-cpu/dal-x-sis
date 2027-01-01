@@ -32001,15 +32001,19 @@
   {
     "id": "trihealth-cincinnati-unauthorized-access-files-copied-removed-december-2026",
     "date": "2026-12-28",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
     "title": "Cincinnati hospital system TriHealth says files were copied and removed in a cyberattack",
-    "evidence": "Organization statement, as reported · Unauthorized access confirmed · Files copied",
-    "happened": "TriHealth, a hospital system based in Cincinnati, told patients on Dec. 31, 2026, that it became aware on Monday, Dec. 28, of unauthorized access to its computer systems, WLWT reported. The statement said certain files are believed to have been viewed, copied and removed.",
-    "affected": "It is not yet known whether patient information was in the files. TriHealth said daily operations were not affected and patients should keep their appointments.",
-    "confirmed": "TriHealth confirmed the unauthorized access and said the incident was contained. DAL-X read its statement through WLWT.",
-    "unknown": "TriHealth has not said what data was in the files, how many people are affected, how access happened or who was responsible. It said it will share updates in the coming weeks.",
+    "evidence": "Organization notice · Unauthorized access confirmed · Files copied and removed",
+    "happened": "TriHealth, a hospital system based in Cincinnati, told patients on Dec. 31, 2026, that it became aware on Monday, Dec. 28, of unauthorized access to its computer systems, WLWT reported. The statement said certain files are believed to have been viewed, copied and removed. TriHealth's own notice, read on Jan. 1, 2027, says its investigation determined that certain files and documents were viewed, copied and removed.",
+    "affected": "TriHealth has not confirmed what information was in the files, including whether patient or staff information was involved. It said patient care and MyChart were not affected, and that the people responsible have contacted some TriHealth employees and may contact patients.",
+    "confirmed": "TriHealth confirmed the unauthorized access and the copying and removal of files. It said the access appears contained, law enforcement has been notified and it has no evidence that personal information has been misused.",
+    "unknown": "TriHealth has not said what data was in the files, how many people are affected or how access happened. It said it is aware of claims by an outside group but has not confirmed who was responsible.",
     "sources": [
+      {
+        "label": "TriHealth, Cybersecurity Notice (read Jan. 1, 2027)",
+        "url": "https://www.trihealth.com/notices/cybersecurity-notice"
+      },
       {
         "label": "WLWT, TriHealth targeted in cyberattack; unclear if patient information compromised (Dec. 31, 2026)",
         "url": "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875"
@@ -32032,6 +32036,15 @@
         "source": {
           "label": "WLWT, TriHealth targeted in cyberattack; unclear if patient information compromised (Dec. 31, 2026)",
           "url": "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "Organization notice",
+        "fact": "TriHealth's notice page said files and documents were viewed, copied and removed.",
+        "source": {
+          "label": "TriHealth, Cybersecurity Notice (read Jan. 1, 2027)",
+          "url": "https://www.trihealth.com/notices/cybersecurity-notice"
         }
       }
     ]
