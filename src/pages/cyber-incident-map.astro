@@ -1,10 +1,11 @@
 ---
 // Animated replay of reviewed incidents: every number and pulse comes from reviewedIncidents.json
-// and incidentTags.json at build time. Preview only: noindex and kept out of the sitemap.
-import Base from '../../layouts/Base.astro';
-import reviewed from '../../data/reviewedIncidents.json';
-import { getIncidentTags, SECTORS } from '../../data/incidentTags';
-import { STATE_SHAPES, US_WIDTH, US_HEIGHT } from '../../data/usMap';
+// and incidentTags.json at build time. The HTML ships the final totals and latest critical cases,
+// so crawlers and no-JS readers see real content; the script resets to day one and plays forward.
+import Base from '../layouts/Base.astro';
+import reviewed from '../data/reviewedIncidents.json';
+import { getIncidentTags, SECTORS } from '../data/incidentTags';
+import { STATE_SHAPES, US_WIDTH, US_HEIGHT } from '../data/usMap';
 
 const SEVERITIES = ['Critical', 'High', 'Medium', 'Low'];
 const WEEKS = 18;
@@ -29,28 +30,53 @@ const sectorOrder = SECTORS.map((_, i) => i).sort((a, b) => sectorTotals[b] - se
 const earlier = reviewed.length - events.length;
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sectors: SECTORS, sectorOrder, events };
+const count = (f: (e: (typeof events)[number]) => boolean) => events.filter(f).length;
+const totals = {
+  critical: count((e) => e[2] === 0),
+  states: new Set(events.flatMap((e) => e[1] as string[])).size,
+  health: count((e) => e[3] === SECTORS.indexOf('Healthcare')),
+  ai: count((e) => e[4] === 1),
+  nostate: count((e) => !(e[1] as string[]).length),
+};
+const sevTotals = SEVERITIES.map((_, i) => count((e) => e[2] === i));
+const sevTagged = sevTotals.reduce((a, b) => a + b, 0);
+const latest = events.filter((e) => e[2] === 0 || e[4]).slice(-6).reverse();
+const description = `Animated map of ${events.length} reviewed U.S. cyber incidents and data breaches from ${fmt(start)} to ${fmt(end)}, by state, severity and sector, with links to each sourced case review.`;
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'U.S. Cyber Incident Map',
+  description,
+  url: 'https://www.dal-x.com/cyber-incident-map/',
+  isPartOf: { '@type': 'WebSite', name: 'DAL-X', url: 'https://www.dal-x.com/' },
+  publisher: { '@type': 'Organization', name: 'Jochanni Labs', url: 'https://www.dal-x.com/jochanni-labs' },
+  about: ['cybersecurity incidents', 'data breaches', 'AI agent security'],
+  isBasedOn: 'https://www.dal-x.com/cybersecurity/',
+  dateModified: reviewed.reduce((m, c) => (c.lastUpdated > m ? c.lastUpdated : m), ''),
+};
 ---
-<Base title="Incident Replay" description="An animated replay of reviewed U.S. cyber incidents, placed on the map by the date each was reported." noindex>
+<Base title="U.S. Cyber Incident Map" description={description} keywords="cyber incident map, data breach map, U.S. cyberattacks, ransomware attacks by state, healthcare data breaches, AI agent security incidents, cybersecurity trends">
+  <script type="application/ld+json" set:html={JSON.stringify(pageLd)} />
   <main class="container replay-page">
     <header class="replay-head">
-      <p class="overline">Preview · U.S. Cybersecurity Updates</p>
-      <h1>Incident replay</h1>
-      <p class="replay-lede">{events.length} reviewed incidents from {fmt(start)} to {fmt(end)}, replayed day by day in the order they were reported. Every pulse is a case with a published review and linked sources.</p>
+      <p class="overline">U.S. Cybersecurity Updates · A free resource from Jochanni Labs</p>
+      <h1>U.S. Cyber Incident Map</h1>
+      <p class="replay-lede">{events.length} reviewed incidents from {fmt(start)} to {fmt(end)}, replayed day by day in the order they were reported. Every pulse is a case with a published review and linked sources. Full briefings are in <a href="/cybersecurity/">U.S. Cybersecurity Updates</a>.</p>
     </header>
 
-    <section class="replay-board" aria-label="Animated incident replay">
+    <section class="replay-board" aria-label="Animated incident map">
       <div class="replay-stats">
-        <div><span>Reviewed incidents</span><strong data-stat="total">0</strong></div>
-        <div><span>Critical</span><strong data-stat="critical">0</strong></div>
-        <div><span>States and DC reached</span><strong data-stat="states">0</strong></div>
-        <div><span>Healthcare cases</span><strong data-stat="health">0</strong></div>
-        <div><span>AI agent security</span><strong data-stat="ai">0</strong></div>
+        <div><span>Reviewed incidents</span><strong data-stat="total">{events.length}</strong></div>
+        <div><span>Critical</span><strong data-stat="critical">{totals.critical}</strong></div>
+        <div><span>States and DC reached</span><strong data-stat="states">{totals.states}</strong></div>
+        <div><span>Healthcare cases</span><strong data-stat="health">{totals.health}</strong></div>
+        <div><span>AI agent security</span><strong data-stat="ai">{totals.ai}</strong></div>
       </div>
 
       <div class="replay-map panel">
         <div class="replay-map-head">
-          <p class="replay-date" data-date aria-live="off">{fmt(start)}</p>
-          <p class="replay-chip"><span data-stat="nostate">0</span> with no single state</p>
+          <p class="replay-date" data-date aria-live="off">{fmt(end)}</p>
+          <p class="replay-chip"><span data-stat="nostate">{totals.nostate}</span> with no single state</p>
         </div>
         <svg viewBox={`-60 -10 ${US_WIDTH + 70} ${US_HEIGHT + 20}`} role="img" aria-label="Map of the United States. Circles grow as reviewed incidents are reported in each state.">
           <g class="replay-states">
@@ -70,17 +96,17 @@ const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sec
       <aside class="replay-side panel">
         <div><h2>Severity</h2>
         <ul class="replay-bars" data-sev>
-          {SEVERITIES.map((s, i) => <li><span>{s}</span><b><i class={`sev-${s.toLowerCase()}`} data-bar={i}></i></b><em data-count={i}>0</em></li>)}
+          {SEVERITIES.map((s, i) => <li><span>{s}</span><b><i class={`sev-${s.toLowerCase()}`} data-bar={i} style={`width:${(sevTotals[i] / Math.max(1, sevTagged)) * 100}%`}></i></b><em data-count={i}>{sevTotals[i]}</em></li>)}
         </ul></div>
         <div><h2>Sectors</h2>
         <ul class="replay-bars replay-sectors" data-sectors>
-          {sectorOrder.map((i) => <li><span>{SECTORS[i]}</span><b><i data-sbar={i}></i></b><em data-scount={i}>0</em></li>)}
+          {sectorOrder.map((i) => <li><span>{SECTORS[i]}</span><b><i data-sbar={i} style={`width:${(sectorTotals[i] / Math.max(1, ...sectorTotals)) * 100}%`}></i></b><em data-scount={i}>{sectorTotals[i]}</em></li>)}
         </ul></div>
       </aside>
 
       <aside class="replay-feed panel">
         <h2>Critical and AI agent cases <small>as reported</small></h2>
-        <ol data-feed></ol>
+        <ol data-feed>{latest.map((e) => <li><time>{new Date(toMs(start) + (e[0] as number) * DAY + 43_200_000).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time><span class={e[2] === 0 ? 'sev-critical' : 'tag-ai'}>{e[2] === 0 ? 'Critical' : 'AI agent'}</span><a href={`/cybersecurity/incidents/${e[6]}/`}>{e[5]}</a></li>)}</ol>
       </aside>
 
       <div class="replay-timeline panel">
@@ -103,7 +129,7 @@ const data = { start, days: WEEKS * 7, weeks: WEEKS, severities: SEVERITIES, sec
       </div>
     </section>
 
-    <p class="replay-note">Public disclosures reviewed by DAL-X, placed by the date each incident was first reported. This is not live attack telemetry. Weekly volume also reflects how much DAL-X reviewed, which grew through the fall, so read the curve as coverage plus activity. {earlier} earlier 2026 cases are in the <a href="/cybersecurity/#cyber-archive-title">full archive</a>.</p>
+    <p class="replay-note">Public disclosures reviewed by DAL-X, placed by the date each incident was first reported. This is not live attack telemetry. The tracker began reporting in production in 2026, so weekly volume rises as it came fully online and covers more sources. {earlier} earlier 2026 cases are in the <a href="/cybersecurity/#cyber-archive-title">full archive</a>.</p>
   </main>
   <script type="application/json" id="replay-data" set:html={JSON.stringify(data)} />
 </Base>
