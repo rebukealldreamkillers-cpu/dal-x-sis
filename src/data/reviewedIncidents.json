@@ -14834,10 +14834,10 @@
     "id": "colorado-takes-mycolorado-digital-id-app-offline-after-unauthorized-access",
     "date": "2026-11-23",
     "title": "Colorado takes myColorado digital ID app offline after unauthorized access",
-    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Dec. 3 the state said it had restored the Digital ID function for existing users. New account creation and other app features remain unavailable. OIT said notification letters to affected people are expected this week.",
+    "happened": "Colorado took the myColorado app offline after detecting unauthorized activity on Nov. 18. On Dec. 3 the state said it had restored the Digital ID function for existing users. New account creation and other app features remain unavailable. OIT sent letters to affected users dated Dec. 3, saying an unauthorized actor copied data including names, email addresses and driver's license numbers, Colorado Newsline reported on Dec. 14.",
     "affected": "OIT estimates that roughly 100,000 people had data involved. The accessed files included user-uploaded PDFs and photos of documents such as passports, vehicle registrations, and insurance cards. Payment information was not involved.",
     "confirmed": "Colorado’s Office of Information Technology confirmed the accessed document categories and published its estimate. KOAA quoted the agency’s Dec. 1 statement on the notification delay, and CBS Colorado and StateScoop reported the agency’s Dec. 3 statement on the partial restoration.",
-    "unknown": "The final count, entry method, attribution, letter mailing date, and restoration date for the remaining app features have not been disclosed.",
+    "unknown": "The final count, entry method, attribution and restoration date for the remaining app features have not been disclosed.",
     "sources": [
       {
         "label": "Colorado Office of Information Technology",
@@ -14870,6 +14870,10 @@
       {
         "label": "StateScoop, quoting the OIT news release",
         "url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/"
+      },
+      {
+        "label": "Colorado Newsline, Colorado's state financial system taken offline amid wave of cybersecurity disruptions (Dec. 14, 2026)",
+        "url": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/"
       }
     ],
     "timeline": [
@@ -14926,11 +14930,20 @@
           "label": "StateScoop, quoting the OIT news release",
           "url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/"
         }
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "Letters reported",
+        "fact": "Colorado Newsline reported that OIT's Dec. 3 letters said names, email addresses and driver's license numbers were among the data copied.",
+        "source": {
+          "label": "Colorado Newsline, Colorado's state financial system taken offline amid wave of cybersecurity disruptions (Dec. 14, 2026)",
+          "url": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/"
+        }
       }
     ],
     "topic": "national-cyber",
     "evidence": "Confirmed unauthorized access",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2027-01-01"
   },
   {
     "id": "u-s-ports-report-a-surge-in-attempted-cyberattacks",
@@ -32147,18 +32160,22 @@
   {
     "id": "foxit-admin-console-customer-integration-credentials-accessed-december-2026",
     "date": "2026-12-29",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "topic": "national-cyber",
-    "title": "Foxit says attackers accessed customer sign-in and integration credentials through its Admin Console",
-    "evidence": "Company notice · Unauthorized access confirmed · Credentials accessed",
-    "happened": "Foxit, a document software company in Fremont, California, said on Dec. 31, 2026, that attackers used a flaw in access checks in its Foxit Admin Console to reach certain customer integration settings and credentials. It detected unusual activity on Dec. 29 and linked it to a separate scouting incident on Nov. 24. It released an emergency fix on Dec. 30.",
-    "affected": "Certain Foxit Admin Console customers. The information included integration settings, single sign-on credentials and some secrets used to sync Microsoft Entra ID directories. Foxit says its fix does not cancel existing credentials, so customers need to replace them and check sign-in logs, following its notice.",
-    "confirmed": "Foxit confirmed the access and also saw unauthorized sign-ins to Microsoft Entra ID applications. It said it has found no evidence that attackers signed in directly to an affected customer's Admin Console.",
-    "unknown": "Foxit has not said how many customers are affected or who was responsible. Its investigation is ongoing.",
+    "title": "Foxit says its breach reaches eSign and account users, and sign-in settings for about 11,000 organizations may have been accessed",
+    "evidence": "Company notice · Unauthorized access confirmed · Not yet contained",
+    "happened": "Foxit, a document software company in Fremont, California, said on Dec. 31, 2026, that attackers used a flaw in access checks in its Foxit Admin Console to reach certain customer integration settings and credentials. It detected unusual activity on Dec. 29 and linked it to a separate scouting incident on Nov. 24. It released an emergency fix on Dec. 30. In an update on Jan. 1, 2027, Foxit said it had also found unauthorized activity in Foxit eSign, Foxit Account and certain internal systems, and that the incident was not yet fully contained.",
+    "affected": "Foxit Admin Console, eSign and Account customers. Foxit estimates sign-on settings for about 11,000 customer organizations may have been accessed, and identity provider credentials may have been exposed for 4,500 to 5,000 of them. It found unauthorized access to 920 eSign accounts, about 889 of them trials, and to customer email addresses and some sign-in tokens. Customers should follow its notice to replace credentials and API keys, change passwords and check sign-in logs.",
+    "confirmed": "Foxit confirmed the access. It said the information involved includes customer names and email addresses, integration credentials, API keys, sign-in tokens and documents stored in certain eSign accounts. It said at least 114 organizations have reported actual or attempted unauthorized use of credentials, which it is investigating.",
+    "unknown": "Foxit is still reviewing affected documents and internal systems, which may hold other personal information, including employee information. It has not said how many Foxit accounts are affected or who was responsible.",
     "sources": [
       {
         "label": "Foxit, Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems (Business Wire, Dec. 31, 2026)",
         "url": "https://www.businesswire.com/news/home/20261231559500/en/Foxit-Provides-Notice-of-Coordinated-Cyberattack-Affecting-Foxit-Systems"
+      },
+      {
+        "label": "Foxit, Foxit Provides Update on Cybersecurity Incident; Investigation Identifies Additional Affected Services (Business Wire, Jan. 1, 2027)",
+        "url": "https://www.businesswire.com/news/home/20270101193880/en/Foxit-Provides-Update-on-Cybersecurity-Incident-Investigation-Identifies-Additional-Affected-Services"
       }
     ],
     "timeline": [
@@ -32196,6 +32213,15 @@
         "source": {
           "label": "Foxit, Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems (Business Wire, Dec. 31, 2026)",
           "url": "https://www.businesswire.com/news/home/20261231559500/en/Foxit-Provides-Notice-of-Coordinated-Cyberattack-Affecting-Foxit-Systems"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "kind": "Scope widens",
+        "fact": "Foxit said eSign, Foxit Account and internal systems were also affected and the incident was not fully contained.",
+        "source": {
+          "label": "Foxit, Foxit Provides Update on Cybersecurity Incident; Investigation Identifies Additional Affected Services (Business Wire, Jan. 1, 2027)",
+          "url": "https://www.businesswire.com/news/home/20270101193880/en/Foxit-Provides-Update-on-Cybersecurity-Incident-Investigation-Identifies-Additional-Affected-Services"
         }
       }
     ]
