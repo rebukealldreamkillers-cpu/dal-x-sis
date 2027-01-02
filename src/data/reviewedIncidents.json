@@ -28628,18 +28628,22 @@
   {
     "id": "southern-farm-bureau-life-insurance-systems-offline-suspicious-activity-december-2026",
     "date": "2026-12-18",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2027-01-02",
     "topic": "national-cyber",
     "title": "Southern Farm Bureau Life takes customer and agent systems offline after suspicious activity",
     "evidence": "Company statement · Systems offline · Data impact under investigation",
-    "happened": "Southern Farm Bureau Life Insurance said that during the week of Dec. 14, 2026, it identified suspicious activity that it believes came from an AI-based threat attempting to access its computer systems. On Dec. 18 it took its customer and agent-facing systems offline to protect data.",
-    "affected": "Some online services are temporarily unavailable, including certain policyholder and agent e-application systems. The company said it remains open for business and can be reached by phone.",
+    "happened": "Southern Farm Bureau Life Insurance said that during the week of Dec. 14, 2026, it identified suspicious activity that it believes came from an AI-based threat attempting to access its computer systems. On Dec. 18 it took its customer and agent-facing systems offline to protect data. Its website notice, read Jan. 2, 2027, said it began bringing many systems back online on Dec. 28, with online services returning in phases.",
+    "affected": "Some online services are being restored in phases as they clear security testing, and the company warns of possible network interruptions. It said it remains open for business and can be reached by phone.",
     "confirmed": "The company confirmed the suspicious activity, the systems taken offline and an investigation with outside cybersecurity experts.",
-    "unknown": "The company has not said whether any system was accessed or any personal information was affected. It said it will contact people if it determines their information was affected. It has not given a restoration date.",
+    "unknown": "The investigation is ongoing. The company said it is not aware of any customer personal information being compromised at this time, and will contact people if it determines their information was affected. It has not given a date for full restoration.",
     "sources": [
       {
         "label": "Southern Farm Bureau Life Insurance, notice on company website (read Dec. 29, 2026)",
         "url": "https://www.sfbli.com"
+      },
+      {
+        "label": "Southern Farm Bureau Life Insurance, notice on company website (read Jan. 2, 2027)",
+        "url": "https://www.sfbli.com/"
       }
     ],
     "timeline": [
@@ -28650,6 +28654,15 @@
         "source": {
           "label": "Southern Farm Bureau Life Insurance, notice on company website (read Dec. 29, 2026)",
           "url": "https://www.sfbli.com"
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "kind": "Restoration begins",
+        "fact": "The company began bringing many systems back online after security checks.",
+        "source": {
+          "label": "Southern Farm Bureau Life Insurance, notice on company website (read Jan. 2, 2027)",
+          "url": "https://www.sfbli.com/"
         }
       }
     ]
@@ -32745,6 +32758,35 @@
         "source": {
           "label": "Freshworks, Freshdesk Security Notification FAQ (updated Dec. 30, 2026)",
           "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+        }
+      }
+    ]
+  },
+  {
+    "id": "meilisearch-cloud-unauthorized-access-master-keys-taken-december-2026",
+    "date": "2026-12-31",
+    "lastUpdated": "2027-01-02",
+    "topic": "national-cyber",
+    "title": "Meilisearch says an intruder took data from its systems, including cloud project master keys",
+    "evidence": "Company status notice · Data taken · Access keys",
+    "happened": "Meilisearch, a search software company, said that on the evening of Dec. 31, 2026, it detected unauthorized access by an external user in its internal systems, and that data was exfiltrated, including the master keys of Meilisearch Cloud projects. It said it identified the source and blocked the access.",
+    "affected": "Meilisearch Cloud customers, including those on its US clusters. The company put all projects in read-only mode, which blocks adding or updating documents and changing settings while searches keep working. Customers need to rotate their master key to restore write access, and can contact support@meilisearch.com if they cannot.",
+    "confirmed": "The company confirmed the unauthorized access and that data including project master keys was taken. It said no embedding key was leaked and that customers' keys for embedding providers do not need to be rotated.",
+    "unknown": "The notice does not say what other data was taken, whether personal data was involved, whether any stolen key was used, how many projects are affected or who was responsible.",
+    "sources": [
+      {
+        "label": "Meilisearch Cloud status, Security incident: unauthorized access to internal data (Dec. 31, 2026)",
+        "url": "https://status.meilisearch.com/en/incident/1171339"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "kind": "Company notice",
+        "fact": "Meilisearch reported unauthorized access, said project master keys were taken and put projects in read-only mode.",
+        "source": {
+          "label": "Meilisearch Cloud status, Security incident: unauthorized access to internal data (Dec. 31, 2026)",
+          "url": "https://status.meilisearch.com/en/incident/1171339"
         }
       }
     ]
