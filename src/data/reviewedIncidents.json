@@ -32688,5 +32688,52 @@
         }
       }
     ]
+  },
+  {
+    "id": "freshworks-freshdesk-production-databases-unauthorized-access-december-2026",
+    "date": "2026-12-23",
+    "lastUpdated": "2027-01-02",
+    "topic": "national-cyber",
+    "title": "Freshworks says an attacker accessed Freshdesk production databases and queried customer data",
+    "evidence": "Company notice · Unauthorized access confirmed · Data may have been copied",
+    "happened": "Freshworks, which makes the Freshdesk customer support software, said it became aware on Dec. 20 and 21, 2026, that an attacker had gained unauthorized access to production databases in its Freshdesk environment. It said it took immediate steps to address the vulnerability and sent notification letters on Dec. 23 and 24 to customers whose data may have been accessed.",
+    "affected": "Freshdesk customers who received a letter. Freshworks says two categories may have been accessed and copied: account credentials and authentication information, and support ticket subjects, messages and some conversations. Affected customers should follow their letter, reset API keys and passwords, turn on two-factor authentication and watch for fake messages that quote real support tickets.",
+    "confirmed": "The company confirmed that an unauthorized party accessed its production systems and ran queries to retrieve customer information.",
+    "unknown": "Its logs do not show exactly what the queries returned, so it cannot say which records or how many were obtained, and it advises treating the accessed information as potentially taken. It said it has no evidence the data has been leaked publicly. No number of affected customers or attacker has been given.",
+    "sources": [
+      {
+        "label": "Freshworks, Freshdesk Security Notification FAQ (updated Dec. 30, 2026)",
+        "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "kind": "Access detected",
+        "fact": "Freshworks became aware of unauthorized access on Dec. 20 and 21.",
+        "source": {
+          "label": "Freshworks, Freshdesk Security Notification FAQ (updated Dec. 30, 2026)",
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "Customers notified",
+        "fact": "It sent notification letters on Dec. 23 and 24.",
+        "source": {
+          "label": "Freshworks, Freshdesk Security Notification FAQ (updated Dec. 30, 2026)",
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "kind": "FAQ updated",
+        "fact": "The company said its investigation remains ongoing.",
+        "source": {
+          "label": "Freshworks, Freshdesk Security Notification FAQ (updated Dec. 30, 2026)",
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+        }
+      }
+    ]
   }
 ]
