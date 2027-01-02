@@ -9155,14 +9155,14 @@
   {
     "id": "trellix-hx-appliances-zero-day-exploited-university-of-california-december-2026",
     "date": "2026-12-05",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2027-01-02",
     "topic": "national-cyber",
-    "title": "Trellix says a zero-day in its HX security appliances was exploited; University of California investigates",
-    "evidence": "Vendor-confirmed exploitation of a zero-day · Small number of customers · Customer impact under investigation · No confirmed data compromise at cited campuses",
-    "happened": "Trellix said it confirmed on Dec. 5 that a vulnerability in its HX endpoint security appliances was being exploited after reports from a small number of customers. It released a fix Dec. 7, pushed automatic updates from Dec. 12, and issued three CVE numbers on Dec. 14. The University of California said Trellix told it of the vulnerability last week and that it has applied emergency security updates.",
-    "affected": "Trellix said the issue is limited to the HX platform and that internet-facing HX controllers face the most exposure. Trellix did not say how many customers were exploited. UC said Trellix HX is used at some UC locations; UC Irvine said it has no evidence its computers or user data were compromised.",
+    "title": "Trellix says a zero-day in its HX security appliances was exploited; UC Riverside says it was impacted",
+    "evidence": "Vendor-confirmed exploitation of a zero-day · Small number of customers · One campus says it was impacted · No confirmed data compromise",
+    "happened": "Trellix said it confirmed on Dec. 5 that a vulnerability in its HX endpoint security appliances was being exploited after reports from a small number of customers. It released a fix Dec. 7, pushed automatic updates from Dec. 12, and issued three CVE numbers on Dec. 14. The University of California said Trellix told it of the vulnerability last week and that it has applied emergency security updates. On Dec. 22, UC Riverside said it was recently impacted by a cybersecurity incident involving Trellix, had patched the vulnerability and applied emergency updates, and was working to assess and contain the issue.",
+    "affected": "Trellix said the issue is limited to the HX platform and that internet-facing HX controllers face the most exposure. Trellix did not say how many customers were exploited. UC said Trellix HX is used at some UC locations; UC Irvine said it has no evidence its computers or user data were compromised. UC Riverside says it was impacted.",
     "confirmed": "Trellix confirmed exploitation, said an unauthenticated user could gain control of an internet-facing appliance, and said it patched its own internal HX infrastructure. UC said it is working with Trellix and outside experts to determine scope and will notify people if personal information was compromised.",
-    "unknown": "Trellix has not named affected customers, said what attackers did after gaining control, or attributed the activity. UC has not said whether any UC system or data was affected. This is kept separate from the Microsoft IIS campaign; no link has been reported.",
+    "unknown": "Trellix has not named affected customers, said what attackers did after gaining control, or attributed the activity. UC Riverside says affected people will be notified if its review finds personal information was compromised. This is kept separate from the Microsoft IIS campaign; no link has been reported.",
     "sources": [
       {
         "label": "Trellix, Security Update for Trellix HX Appliances (posted Dec. 14, 2026; updated Dec. 16, 2026)",
@@ -9175,6 +9175,10 @@
       {
         "label": "UC Irvine Office of Information Technology, Cybersecurity Update: Trellix Endpoint Protection (Dec. 16, 2026)",
         "url": "https://www.oit.uci.edu/2026/12/16/cybersecurity-update-trellix-endpoint-protection/"
+      },
+      {
+        "label": "UC Riverside Information Technology Solutions, Trellix Cybersecurity Incident (Dec. 22, 2026)",
+        "url": "https://its.ucr.edu/iso-alert/2026/12/22/trellix-cybersecurity-incident"
       }
     ],
     "timeline": [
@@ -9212,6 +9216,15 @@
         "source": {
           "label": "University of California UCnet, Trellix cybersecurity incident under investigation (Dec. 17, 2026)",
           "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/"
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "Campus notice",
+        "fact": "UC Riverside said it was impacted and was working with the University of California, Trellix and outside experts.",
+        "source": {
+          "label": "UC Riverside Information Technology Solutions, Trellix Cybersecurity Incident (Dec. 22, 2026)",
+          "url": "https://its.ucr.edu/iso-alert/2026/12/22/trellix-cybersecurity-incident"
         }
       }
     ]
